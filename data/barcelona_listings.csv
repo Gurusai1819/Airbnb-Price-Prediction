@@ -1,0 +1,1001 @@
+id,name,price,room_type,accommodates,bedrooms,bathrooms,neighbourhood,city,latitude,longitude
+0,Beautiful apartment in barcelona,129.1152830020568,Private room,2,2,2,Business District,barcelona,-27.6472831151586,156.02609868308565
+1,Beautiful apartment in barcelona,195.86217767082934,Private room,5,3,1,Suburb,barcelona,-56.191665916100455,-115.65462124361791
+2,Beautiful apartment in barcelona,105.49797454957198,Entire home/apt,2,3,1,Historic Area,barcelona,85.57757444691865,-36.07974326580421
+3,Beautiful apartment in barcelona,143.63304104234217,Entire home/apt,1,1,1,Suburb,barcelona,-32.71886580848982,176.15414095318408
+4,Beautiful apartment in barcelona,130.88973823084623,Private room,5,2,1,Suburb,barcelona,34.2909166477006,36.73714542115886
+5,Beautiful apartment in barcelona,167.71067978689857,Private room,4,1,1,Business District,barcelona,75.31808813915447,41.249978518205864
+6,Beautiful apartment in barcelona,242.0459690101613,Entire home/apt,1,2,2,Suburb,barcelona,65.37384593852002,170.68657228443584
+7,Beautiful apartment in barcelona,117.40100591768902,Private room,4,3,1,Historic Area,barcelona,-19.084668465315602,2.1953485869626377
+8,Beautiful apartment in barcelona,165.8692967995153,Entire home/apt,3,2,2,Downtown,barcelona,-34.03583629205775,-179.07813196764957
+9,Beautiful apartment in barcelona,149.2337001206861,Private room,3,3,1,Suburb,barcelona,55.66464912141413,-168.84732835149927
+10,Beautiful apartment in barcelona,126.69474033088771,Private room,3,2,2,Suburb,barcelona,-53.071540568495365,65.30332805686893
+11,Beautiful apartment in barcelona,152.52075424270006,Shared room,2,1,1,Suburb,barcelona,39.11780793704165,-103.85595774696782
+12,Beautiful apartment in barcelona,240.98995801955897,Private room,2,1,1,Historic Area,barcelona,60.351570263130554,-7.74693512061674
+13,Beautiful apartment in barcelona,146.54794146673612,Entire home/apt,5,1,2,Historic Area,barcelona,62.85966515063072,18.494012251430433
+14,Beautiful apartment in barcelona,146.54163971301372,Private room,1,2,2,Historic Area,barcelona,-88.3948624080233,60.24604059641712
+15,Beautiful apartment in barcelona,131.0614144479567,Private room,1,3,2,Business District,barcelona,-0.023269175112616836,-149.85120515415835
+16,Beautiful apartment in barcelona,170.76988460517518,Entire home/apt,3,1,2,Downtown,barcelona,-25.633647495593706,93.61572563761905
+17,Beautiful apartment in barcelona,100.00605297176638,Entire home/apt,3,2,1,Business District,barcelona,86.19478475782421,151.26048538735597
+18,Beautiful apartment in barcelona,156.07231710725486,Entire home/apt,2,2,1,Downtown,barcelona,7.933678700605469,-87.93160680175257
+19,Beautiful apartment in barcelona,172.29121602958207,Private room,4,1,2,Suburb,barcelona,-13.060201429547007,-43.0394126548525
+20,Beautiful apartment in barcelona,107.59392889844821,Private room,1,1,1,Historic Area,barcelona,-46.01455783038333,87.77453600769701
+21,Beautiful apartment in barcelona,229.89394431118973,Entire home/apt,1,1,2,Historic Area,barcelona,62.213432912036666,-90.56136143620957
+22,Beautiful apartment in barcelona,228.0620444729667,Entire home/apt,4,1,1,Historic Area,barcelona,-32.5132232337226,15.208043006244168
+23,Beautiful apartment in barcelona,262.38401082707236,Entire home/apt,1,2,2,Suburb,barcelona,58.81569664604726,57.58086108398567
+24,Beautiful apartment in barcelona,178.56798535825135,Entire home/apt,1,3,2,Downtown,barcelona,70.48943582483625,136.53862593015157
+25,Beautiful apartment in barcelona,170.77945713579373,Entire home/apt,2,3,1,Business District,barcelona,-79.52858745143175,-55.66833310105237
+26,Beautiful apartment in barcelona,146.10288766793033,Shared room,1,2,1,Business District,barcelona,1.79758230661065,-2.6466368023014866
+27,Beautiful apartment in barcelona,153.40846053495193,Private room,3,3,1,Suburb,barcelona,-14.332700563713672,-113.54421357041667
+28,Beautiful apartment in barcelona,196.35086411891842,Entire home/apt,3,2,2,Downtown,barcelona,-19.240580312658537,-69.26022805485754
+29,Beautiful apartment in barcelona,150.85927622338411,Entire home/apt,5,2,1,Historic Area,barcelona,-23.13583351805312,-145.82289862485604
+30,Beautiful apartment in barcelona,142.4588104585899,Entire home/apt,2,2,1,Downtown,barcelona,5.757508331354188,-108.85041179158094
+31,Beautiful apartment in barcelona,177.94626833195625,Entire home/apt,2,3,2,Downtown,barcelona,-66.56377227671652,-55.36392215058204
+32,Beautiful apartment in barcelona,118.68303861276436,Shared room,3,2,1,Historic Area,barcelona,66.83183893529068,-27.26214383837862
+33,Beautiful apartment in barcelona,229.0163053500542,Entire home/apt,2,2,2,Downtown,barcelona,10.436925500261012,74.47590314670248
+34,Beautiful apartment in barcelona,150.42053133906293,Entire home/apt,2,1,1,Suburb,barcelona,-27.520086915503327,-14.958388344967346
+35,Beautiful apartment in barcelona,188.23779172112813,Private room,5,1,2,Business District,barcelona,-46.25493043692998,-162.34230878642103
+36,Beautiful apartment in barcelona,109.91932751735975,Entire home/apt,4,3,2,Suburb,barcelona,20.981454325280197,92.06833630802277
+37,Beautiful apartment in barcelona,147.82704556501326,Entire home/apt,1,1,1,Downtown,barcelona,51.61169131407678,11.80685870666997
+38,Beautiful apartment in barcelona,130.3159946584943,Entire home/apt,5,1,1,Historic Area,barcelona,-10.64527718603928,158.1870452983449
+39,Beautiful apartment in barcelona,132.42495080259866,Entire home/apt,4,1,1,Business District,barcelona,87.21437892208306,48.6864232196331
+40,Beautiful apartment in barcelona,93.1264376663015,Entire home/apt,1,2,2,Suburb,barcelona,6.402265405250205,12.215449441079869
+41,Beautiful apartment in barcelona,202.8157731217346,Private room,3,1,1,Downtown,barcelona,86.20406205306705,-74.00560973026217
+42,Beautiful apartment in barcelona,174.22452285879524,Private room,4,3,2,Historic Area,barcelona,83.26810464855637,-94.87425828610921
+43,Beautiful apartment in barcelona,79.06147752754633,Private room,1,2,1,Suburb,barcelona,17.95402488619817,-97.18783879570893
+44,Beautiful apartment in barcelona,139.37536126938866,Private room,5,3,2,Downtown,barcelona,14.64052793332199,-33.43578257880449
+45,Beautiful apartment in barcelona,139.1237917734239,Private room,1,3,1,Historic Area,barcelona,-70.97884492315019,-118.30628994915547
+46,Beautiful apartment in barcelona,169.9451355187686,Entire home/apt,2,3,1,Suburb,barcelona,77.27029376977544,123.91552988397336
+47,Beautiful apartment in barcelona,142.74325850118157,Private room,1,3,1,Historic Area,barcelona,54.5777395736541,109.87106386725594
+48,Beautiful apartment in barcelona,204.35179755275462,Entire home/apt,3,3,2,Suburb,barcelona,0.08344463229600763,82.38515177941383
+49,Beautiful apartment in barcelona,198.20404516167906,Entire home/apt,5,1,2,Suburb,barcelona,-34.846565382974426,-162.44972321361547
+50,Beautiful apartment in barcelona,260.3419773396905,Private room,4,1,2,Downtown,barcelona,60.938303660552094,-154.11388661764892
+51,Beautiful apartment in barcelona,38.66078396846669,Private room,1,3,2,Business District,barcelona,-37.52683326525002,49.1131016014906
+52,Beautiful apartment in barcelona,218.36845266610084,Entire home/apt,5,3,1,Business District,barcelona,7.53437403579963,89.62857980321081
+53,Beautiful apartment in barcelona,189.74427758138773,Entire home/apt,3,1,2,Historic Area,barcelona,-54.21121099731889,-170.3822612884294
+54,Beautiful apartment in barcelona,141.24359758305613,Entire home/apt,4,3,1,Historic Area,barcelona,54.812466506046206,-75.41992089055154
+55,Beautiful apartment in barcelona,137.16826440904546,Private room,1,1,1,Historic Area,barcelona,45.50558245005902,-130.93805191895953
+56,Beautiful apartment in barcelona,145.58664606724506,Shared room,3,3,2,Historic Area,barcelona,-37.48059483333558,-96.73956567089627
+57,Beautiful apartment in barcelona,162.39330480723817,Private room,2,3,1,Historic Area,barcelona,-68.87591263131617,6.615721154050846
+58,Beautiful apartment in barcelona,122.95640331022106,Private room,5,2,1,Downtown,barcelona,-58.1274205574396,-140.67190719439387
+59,Beautiful apartment in barcelona,69.81821904660255,Entire home/apt,5,3,1,Historic Area,barcelona,20.943830674904518,-97.25971278256633
+60,Beautiful apartment in barcelona,124.01809312304121,Entire home/apt,1,2,1,Business District,barcelona,-62.99281285098755,23.367022149541413
+61,Beautiful apartment in barcelona,136.71229355041353,Private room,3,3,1,Business District,barcelona,-32.377411429552126,2.9192666791764452
+62,Beautiful apartment in barcelona,178.50715225831905,Entire home/apt,4,2,2,Suburb,barcelona,61.05576876405715,128.73276544283385
+63,Beautiful apartment in barcelona,90.60210829525766,Entire home/apt,4,1,2,Suburb,barcelona,-75.28083330363316,-125.79129960879075
+64,Beautiful apartment in barcelona,182.13099020161155,Private room,4,3,2,Downtown,barcelona,14.612589658452151,-46.84149515193573
+65,Beautiful apartment in barcelona,89.76713348628977,Private room,4,1,1,Downtown,barcelona,-18.031251805566484,152.76949443760378
+66,Beautiful apartment in barcelona,169.86204497970542,Entire home/apt,1,2,1,Historic Area,barcelona,-68.34317322651246,106.48737180252914
+67,Beautiful apartment in barcelona,177.61826961789026,Shared room,1,2,2,Suburb,barcelona,1.6982800842224037,35.04863925935783
+68,Beautiful apartment in barcelona,143.48149877463618,Entire home/apt,5,2,1,Downtown,barcelona,2.9961468834004847,96.83731088720486
+69,Beautiful apartment in barcelona,152.3070771358017,Entire home/apt,3,2,2,Downtown,barcelona,-21.944465125678732,-18.582918730146872
+70,Beautiful apartment in barcelona,184.8730201583774,Entire home/apt,2,1,1,Business District,barcelona,-80.0420042841115,147.84738360770393
+71,Beautiful apartment in barcelona,120.89625840586547,Private room,1,2,1,Downtown,barcelona,-52.76390843082588,35.8763180916109
+72,Beautiful apartment in barcelona,165.4409534388502,Entire home/apt,4,3,2,Downtown,barcelona,-17.150494228906,70.42887431288969
+73,Beautiful apartment in barcelona,132.4624909318176,Private room,2,2,1,Suburb,barcelona,-40.099716296192085,54.71498922637298
+74,Beautiful apartment in barcelona,227.50780628439702,Entire home/apt,5,1,1,Historic Area,barcelona,-61.10454113438067,62.19523187983151
+75,Beautiful apartment in barcelona,177.1614676812242,Entire home/apt,4,1,2,Historic Area,barcelona,-2.3461179089009647,50.78269471797006
+76,Beautiful apartment in barcelona,97.78922393212642,Entire home/apt,3,3,2,Downtown,barcelona,-18.43191760566789,-153.44481772142836
+77,Beautiful apartment in barcelona,240.89011621491971,Entire home/apt,2,1,2,Suburb,barcelona,29.689234584226213,37.385701045367824
+78,Beautiful apartment in barcelona,200.08784414081575,Entire home/apt,5,2,2,Historic Area,barcelona,10.877635868614163,102.02379348664459
+79,Beautiful apartment in barcelona,89.67778801929495,Entire home/apt,1,3,2,Historic Area,barcelona,-59.44576195374321,-179.85749530303397
+80,Beautiful apartment in barcelona,73.68749293166965,Private room,3,3,2,Downtown,barcelona,33.77900773342279,141.00328009661888
+81,Beautiful apartment in barcelona,88.60496353079438,Private room,4,1,1,Historic Area,barcelona,-6.231487445643623,162.80413785841432
+82,Beautiful apartment in barcelona,100.89506248689732,Entire home/apt,2,3,1,Historic Area,barcelona,-69.57781194127016,-133.85148383026208
+83,Beautiful apartment in barcelona,157.5641062775039,Entire home/apt,5,2,2,Business District,barcelona,-86.6786214679114,12.618793472306947
+84,Beautiful apartment in barcelona,154.11216596175817,Entire home/apt,2,2,1,Suburb,barcelona,22.756188295545016,-140.18526365035595
+85,Beautiful apartment in barcelona,186.74052119442382,Entire home/apt,3,1,1,Downtown,barcelona,21.356280832183174,-78.11717139950632
+86,Beautiful apartment in barcelona,134.46249665455807,Private room,1,2,2,Downtown,barcelona,57.68465504820003,43.737317392495754
+87,Beautiful apartment in barcelona,136.9685325107166,Entire home/apt,1,2,1,Business District,barcelona,47.238022174877756,-70.97306704155112
+88,Beautiful apartment in barcelona,155.62555903966273,Private room,3,1,1,Downtown,barcelona,67.95065718957002,-48.40194495344494
+89,Beautiful apartment in barcelona,206.29423886449754,Private room,4,2,1,Business District,barcelona,-37.364678021006874,88.60855941699924
+90,Beautiful apartment in barcelona,55.37185439799387,Entire home/apt,2,1,2,Suburb,barcelona,-15.628834419073144,26.993936932591197
+91,Beautiful apartment in barcelona,137.17861382150338,Private room,4,1,1,Historic Area,barcelona,-78.85357114133386,6.496121335400744
+92,Beautiful apartment in barcelona,215.9348695714088,Entire home/apt,5,1,2,Historic Area,barcelona,-15.95737386291799,-63.2975370061621
+93,Beautiful apartment in barcelona,153.3890249153302,Entire home/apt,4,3,2,Suburb,barcelona,-50.442161373810094,73.49437045220736
+94,Beautiful apartment in barcelona,135.25580009226695,Shared room,3,2,1,Downtown,barcelona,54.95708598049981,-27.37201746527637
+95,Beautiful apartment in barcelona,109.2681642140596,Private room,1,2,1,Suburb,barcelona,28.12800367662375,143.57295907202104
+96,Beautiful apartment in barcelona,195.1256942511343,Entire home/apt,3,2,2,Historic Area,barcelona,50.70429083895664,36.57553755745306
+97,Beautiful apartment in barcelona,125.93470139120363,Private room,3,1,2,Business District,barcelona,16.646998646119442,13.792536208190796
+98,Beautiful apartment in barcelona,125.53899813953747,Private room,2,1,2,Business District,barcelona,17.628677844800166,109.1284173200832
+99,Beautiful apartment in barcelona,218.18682343084492,Private room,3,2,1,Downtown,barcelona,-47.65951254079254,-5.241175528596415
+100,Beautiful apartment in barcelona,97.65607716193377,Entire home/apt,5,2,2,Historic Area,barcelona,30.5678875599599,-79.45620120073606
+101,Beautiful apartment in barcelona,231.56887621703402,Private room,2,2,2,Business District,barcelona,-64.08538619148268,-124.16507626772969
+102,Beautiful apartment in barcelona,158.45346609856193,Private room,2,2,2,Business District,barcelona,-40.348415172326995,22.254647308228414
+103,Beautiful apartment in barcelona,151.22726047246692,Entire home/apt,4,3,2,Business District,barcelona,-57.609435387899225,-27.05162368447739
+104,Beautiful apartment in barcelona,164.27019474073572,Entire home/apt,3,1,2,Downtown,barcelona,80.91294572801641,-36.94463862405206
+105,Beautiful apartment in barcelona,151.03905204493185,Entire home/apt,4,3,1,Historic Area,barcelona,71.65570110133567,-54.21341168425732
+106,Beautiful apartment in barcelona,123.59693829560638,Entire home/apt,4,2,1,Suburb,barcelona,67.47049367586231,61.78039771952885
+107,Beautiful apartment in barcelona,167.20853371664586,Entire home/apt,2,1,1,Business District,barcelona,82.83120001188772,6.838717279531039
+108,Beautiful apartment in barcelona,125.50672898449686,Private room,4,3,2,Suburb,barcelona,20.266951439767283,13.40591665778939
+109,Beautiful apartment in barcelona,171.40204392398786,Private room,4,3,2,Suburb,barcelona,71.04561397703691,-69.07507154642491
+110,Beautiful apartment in barcelona,265.62553152925204,Entire home/apt,2,1,1,Downtown,barcelona,-37.46550014941155,40.91435221407281
+111,Beautiful apartment in barcelona,183.00812211606112,Private room,2,3,1,Downtown,barcelona,-20.74356995142864,-34.73421318711772
+112,Beautiful apartment in barcelona,140.56609670964352,Private room,1,2,1,Suburb,barcelona,-5.9461197420891665,97.01277831704118
+113,Beautiful apartment in barcelona,162.77822357096017,Entire home/apt,3,3,2,Downtown,barcelona,-73.90710613773678,10.630999701339363
+114,Beautiful apartment in barcelona,134.00794815943715,Entire home/apt,1,3,2,Suburb,barcelona,58.44478837934369,-75.7970997174196
+115,Beautiful apartment in barcelona,140.80855877542515,Entire home/apt,2,2,1,Business District,barcelona,-68.54836300843166,-126.81731994594477
+116,Beautiful apartment in barcelona,144.41382475643712,Entire home/apt,5,2,1,Historic Area,barcelona,53.937589490215686,71.97695955365461
+117,Beautiful apartment in barcelona,173.76400357491173,Entire home/apt,4,3,2,Suburb,barcelona,76.00621470362819,-46.40194752466215
+118,Beautiful apartment in barcelona,195.3395826341772,Entire home/apt,4,2,2,Historic Area,barcelona,12.209555878028112,-156.41597357494672
+119,Beautiful apartment in barcelona,255.46040815038975,Private room,2,1,2,Suburb,barcelona,-60.13772362515562,149.37073274705256
+120,Beautiful apartment in barcelona,182.4224800653999,Entire home/apt,4,1,1,Business District,barcelona,-11.392899163061116,-40.8077168397906
+121,Beautiful apartment in barcelona,95.15782504734253,Entire home/apt,1,2,1,Downtown,barcelona,-65.0063752153086,88.539573295494
+122,Beautiful apartment in barcelona,85.95252154602122,Shared room,4,2,2,Suburb,barcelona,-68.57317240524299,-14.790532317397776
+123,Beautiful apartment in barcelona,146.64310559343014,Private room,5,1,1,Downtown,barcelona,46.094121008085494,140.73339210379652
+124,Beautiful apartment in barcelona,200.02134940597037,Private room,3,1,1,Business District,barcelona,-19.253383716318254,-169.53399107771466
+125,Beautiful apartment in barcelona,139.60229758647455,Entire home/apt,1,3,2,Historic Area,barcelona,-89.9767886426587,-86.61354442549197
+126,Beautiful apartment in barcelona,140.3772411616093,Private room,3,3,2,Suburb,barcelona,-81.27639920685422,16.479345417709567
+127,Beautiful apartment in barcelona,194.99438586004968,Entire home/apt,3,3,1,Suburb,barcelona,57.19564576958058,-63.637515333699625
+128,Beautiful apartment in barcelona,148.66162608523814,Private room,5,3,2,Historic Area,barcelona,21.54568271998592,87.36787931564544
+129,Beautiful apartment in barcelona,201.72050982521273,Entire home/apt,5,1,1,Suburb,barcelona,62.01255632228788,67.83053223058121
+130,Beautiful apartment in barcelona,74.75905417358594,Entire home/apt,5,1,1,Suburb,barcelona,-40.73913474487636,-170.81125107131788
+131,Beautiful apartment in barcelona,173.8351422631663,Shared room,5,1,2,Historic Area,barcelona,-33.422178656113715,36.18468011827247
+132,Beautiful apartment in barcelona,61.18879524997469,Entire home/apt,1,2,1,Downtown,barcelona,21.03690635383306,120.91910094378795
+133,Beautiful apartment in barcelona,163.33216666084246,Entire home/apt,5,1,1,Downtown,barcelona,29.72762887140479,-66.37607723760426
+134,Beautiful apartment in barcelona,195.03264548829793,Entire home/apt,1,2,2,Historic Area,barcelona,-85.22697746452724,-129.83077954173604
+135,Beautiful apartment in barcelona,68.59232195264964,Entire home/apt,4,2,2,Business District,barcelona,73.29868916713727,85.78695120601759
+136,Beautiful apartment in barcelona,35.238075468419396,Entire home/apt,3,2,2,Historic Area,barcelona,53.849355941523186,144.15388610870463
+137,Beautiful apartment in barcelona,192.54990985303303,Private room,4,3,2,Historic Area,barcelona,-66.26462874843614,56.485519883530486
+138,Beautiful apartment in barcelona,172.47064430706507,Entire home/apt,4,2,1,Downtown,barcelona,-88.14193075648677,124.57571553051741
+139,Beautiful apartment in barcelona,95.07230872096159,Entire home/apt,2,1,1,Suburb,barcelona,48.44965746936205,179.51940152500487
+140,Beautiful apartment in barcelona,162.2179208986008,Private room,4,1,1,Business District,barcelona,72.51823403907753,-0.22100852911469815
+141,Beautiful apartment in barcelona,122.92807178940573,Private room,4,1,1,Suburb,barcelona,-32.02107374962891,156.7039351605618
+142,Beautiful apartment in barcelona,141.04267612362665,Shared room,2,1,1,Suburb,barcelona,-32.25559785365586,-56.02961301064596
+143,Beautiful apartment in barcelona,136.5831305029607,Entire home/apt,4,1,2,Business District,barcelona,2.631352019629631,88.43344076046276
+144,Beautiful apartment in barcelona,83.46399385792371,Entire home/apt,2,1,2,Historic Area,barcelona,31.420144629371435,144.52781124201584
+145,Beautiful apartment in barcelona,195.05478440385554,Entire home/apt,1,2,2,Historic Area,barcelona,26.580511738840713,7.515094891351794
+146,Beautiful apartment in barcelona,97.04668207132468,Private room,3,1,1,Suburb,barcelona,45.47382510646705,45.52823893212815
+147,Beautiful apartment in barcelona,154.6327154315355,Entire home/apt,5,2,2,Suburb,barcelona,-69.48284245037512,169.37778151242435
+148,Beautiful apartment in barcelona,182.6028574661755,Private room,4,3,1,Business District,barcelona,3.5667266495696026,-89.57520970629159
+149,Beautiful apartment in barcelona,108.49618178042914,Shared room,1,1,2,Downtown,barcelona,1.139284429309214,-51.8479611811446
+150,Beautiful apartment in barcelona,136.25629722520443,Entire home/apt,3,3,2,Business District,barcelona,80.9736672823554,98.01960886881017
+151,Beautiful apartment in barcelona,124.56185676591188,Entire home/apt,1,3,2,Business District,barcelona,75.28530577066118,-57.25068127839074
+152,Beautiful apartment in barcelona,236.2246933677119,Entire home/apt,2,3,2,Business District,barcelona,45.057992278812065,0.27914938335436545
+153,Beautiful apartment in barcelona,195.7449668501894,Entire home/apt,1,1,2,Downtown,barcelona,67.84465003339625,-161.8352237039507
+154,Beautiful apartment in barcelona,187.99359103085078,Private room,4,2,1,Historic Area,barcelona,44.211893963433766,23.57425460142042
+155,Beautiful apartment in barcelona,260.5208178381035,Entire home/apt,4,3,1,Business District,barcelona,39.68679923126368,45.64253249159782
+156,Beautiful apartment in barcelona,167.6053397968784,Entire home/apt,5,1,1,Downtown,barcelona,-51.17232933940375,-150.26238002474813
+157,Beautiful apartment in barcelona,133.20213607788523,Entire home/apt,5,2,1,Suburb,barcelona,21.105463464228947,-92.1952191145955
+158,Beautiful apartment in barcelona,78.00861707242697,Entire home/apt,4,3,1,Business District,barcelona,74.89119635706868,-24.05276785384669
+159,Beautiful apartment in barcelona,115.02356207640491,Entire home/apt,1,1,1,Suburb,barcelona,45.02591221686376,101.24678236463086
+160,Beautiful apartment in barcelona,157.96303162857743,Entire home/apt,4,2,2,Suburb,barcelona,18.85009752635058,-172.20348461016485
+161,Beautiful apartment in barcelona,196.56931942980702,Entire home/apt,1,2,2,Downtown,barcelona,-43.52839878536578,-60.71417924579623
+162,Beautiful apartment in barcelona,117.30542703062108,Private room,4,1,2,Suburb,barcelona,32.15537274900416,-178.2386671692694
+163,Beautiful apartment in barcelona,229.1835050673426,Private room,3,3,1,Suburb,barcelona,-27.529265745742826,7.661660242483805
+164,Beautiful apartment in barcelona,73.0205564161035,Shared room,1,1,1,Business District,barcelona,-78.25790498328823,-0.4407445869915989
+165,Beautiful apartment in barcelona,131.2266102178817,Private room,2,3,1,Suburb,barcelona,-46.91673621144805,91.93383490827199
+166,Beautiful apartment in barcelona,170.18961578774721,Entire home/apt,2,1,2,Business District,barcelona,-19.938046493901936,-178.5889487303061
+167,Beautiful apartment in barcelona,156.55858174763674,Private room,5,2,2,Suburb,barcelona,89.40013812554488,93.136902772893
+168,Beautiful apartment in barcelona,173.83626421425552,Entire home/apt,3,2,2,Historic Area,barcelona,46.82102458691759,140.8417437972439
+169,Beautiful apartment in barcelona,156.42563183957202,Entire home/apt,2,2,2,Historic Area,barcelona,-39.67814624162346,-65.72875733417871
+170,Beautiful apartment in barcelona,182.41139856536591,Entire home/apt,4,2,2,Downtown,barcelona,47.23016981465989,-59.871479085397496
+171,Beautiful apartment in barcelona,137.80376401476298,Entire home/apt,2,2,2,Suburb,barcelona,-25.624586400958535,-179.61510181008805
+172,Beautiful apartment in barcelona,134.97047154143365,Private room,4,1,1,Downtown,barcelona,19.424362588014645,-25.51936427928956
+173,Beautiful apartment in barcelona,108.75100875037833,Entire home/apt,3,1,1,Business District,barcelona,47.64253107476395,40.68506238847445
+174,Beautiful apartment in barcelona,258.6856701532649,Entire home/apt,5,1,2,Business District,barcelona,43.350289898970914,-135.82984937774916
+175,Beautiful apartment in barcelona,146.07539509497187,Entire home/apt,2,3,2,Suburb,barcelona,-64.79402822361482,56.57936435572012
+176,Beautiful apartment in barcelona,171.77635847018095,Private room,5,3,1,Suburb,barcelona,58.59691877024488,-48.33263864756543
+177,Beautiful apartment in barcelona,139.4330921431478,Entire home/apt,3,2,2,Historic Area,barcelona,76.12881867960573,62.279240275240966
+178,Beautiful apartment in barcelona,229.59432840663953,Entire home/apt,1,2,1,Business District,barcelona,-47.98428567086539,-89.60497943145862
+179,Beautiful apartment in barcelona,149.4394984932523,Private room,3,2,2,Business District,barcelona,-30.705097545890318,98.87269838407263
+180,Beautiful apartment in barcelona,166.37438785624218,Entire home/apt,3,3,2,Business District,barcelona,78.87554179413848,17.58703031511456
+181,Beautiful apartment in barcelona,106.38156032183088,Private room,3,3,2,Downtown,barcelona,87.06169336182288,11.950178479517348
+182,Beautiful apartment in barcelona,238.02323142335348,Private room,1,1,2,Suburb,barcelona,-8.37002482293741,-4.262874527970695
+183,Beautiful apartment in barcelona,160.8497182756094,Entire home/apt,1,3,1,Business District,barcelona,-83.7832505125246,123.11094851136687
+184,Beautiful apartment in barcelona,239.84315884770047,Private room,3,2,1,Business District,barcelona,77.92040956559259,19.53169239779251
+185,Beautiful apartment in barcelona,119.96277273090199,Shared room,1,1,2,Suburb,barcelona,-85.42930780024504,-122.54427132006032
+186,Beautiful apartment in barcelona,127.90035028173119,Entire home/apt,4,3,1,Suburb,barcelona,-30.562302720903283,45.29019271253199
+187,Beautiful apartment in barcelona,123.64268330381657,Entire home/apt,3,1,2,Downtown,barcelona,-73.85581869082262,5.0711895416563095
+188,Beautiful apartment in barcelona,135.81661641603253,Private room,2,3,1,Historic Area,barcelona,2.1139950498299243,-155.18418585409853
+189,Beautiful apartment in barcelona,183.52758543060122,Entire home/apt,4,3,1,Business District,barcelona,-83.23688808659168,29.189151370600513
+190,Beautiful apartment in barcelona,47.584730490824924,Entire home/apt,3,3,2,Historic Area,barcelona,-49.426348121951065,-151.42150586162336
+191,Beautiful apartment in barcelona,147.58657973989418,Private room,2,2,1,Suburb,barcelona,-7.408105456276559,80.93946841466965
+192,Beautiful apartment in barcelona,110.96646809911613,Entire home/apt,2,3,2,Historic Area,barcelona,-76.649414150842,55.721074736204685
+193,Beautiful apartment in barcelona,105.59744408634894,Private room,5,2,1,Downtown,barcelona,-3.523796155994532,-2.4276860076569164
+194,Beautiful apartment in barcelona,173.4124126855966,Entire home/apt,5,1,2,Historic Area,barcelona,-42.27947759254625,89.56234698643976
+195,Beautiful apartment in barcelona,165.00080207935778,Private room,2,3,1,Business District,barcelona,-41.95555889835301,-78.93266436656248
+196,Beautiful apartment in barcelona,193.15359238981264,Entire home/apt,3,2,2,Downtown,barcelona,78.66622927357685,-19.286583095167998
+197,Beautiful apartment in barcelona,169.36917915312145,Entire home/apt,3,2,1,Suburb,barcelona,34.241262812879384,-174.49618948545816
+198,Beautiful apartment in barcelona,158.9872167129397,Entire home/apt,3,1,2,Downtown,barcelona,77.30641664030372,175.78559354593966
+199,Beautiful apartment in barcelona,122.07124630872505,Entire home/apt,3,1,2,Business District,barcelona,13.62417570152887,-159.74834075559616
+200,Beautiful apartment in barcelona,103.65602773096631,Entire home/apt,2,1,1,Suburb,barcelona,73.29101652589716,-142.39610173762156
+201,Beautiful apartment in barcelona,179.95571580414418,Entire home/apt,1,3,1,Historic Area,barcelona,60.7370617653595,-1.8411869400862315
+202,Beautiful apartment in barcelona,137.20832435604922,Shared room,1,3,1,Business District,barcelona,89.61176301904439,-44.67482159827611
+203,Beautiful apartment in barcelona,169.96081537790351,Entire home/apt,3,1,2,Downtown,barcelona,0.5586305180208768,11.645523167641784
+204,Beautiful apartment in barcelona,149.77438266655065,Entire home/apt,5,3,2,Downtown,barcelona,35.30270230684121,120.6041107170513
+205,Beautiful apartment in barcelona,47.82002414729534,Entire home/apt,2,2,1,Downtown,barcelona,-61.07955322403349,-122.89656254405126
+206,Beautiful apartment in barcelona,174.1750346633015,Shared room,1,2,1,Suburb,barcelona,79.10857023733985,50.23138475078284
+207,Beautiful apartment in barcelona,118.70621742708146,Private room,2,3,1,Downtown,barcelona,-18.225442205082842,-173.50725857759352
+208,Beautiful apartment in barcelona,193.20991376680124,Private room,5,3,2,Suburb,barcelona,74.99401602640913,104.41605394936215
+209,Beautiful apartment in barcelona,57.056405684243956,Entire home/apt,2,2,1,Downtown,barcelona,-71.87172800812702,113.62662774067445
+210,Beautiful apartment in barcelona,244.95303835309335,Entire home/apt,5,2,2,Downtown,barcelona,2.745807904395079,-43.423993029630395
+211,Beautiful apartment in barcelona,120.2004367784941,Entire home/apt,5,3,2,Suburb,barcelona,-89.74791637874938,-117.6000302576019
+212,Beautiful apartment in barcelona,173.5596993536369,Private room,4,3,2,Suburb,barcelona,-15.11670088580037,111.98198638750478
+213,Beautiful apartment in barcelona,114.37110368574834,Entire home/apt,5,1,2,Suburb,barcelona,-75.02690632278589,147.31525281419295
+214,Beautiful apartment in barcelona,121.16695295415045,Private room,4,1,2,Business District,barcelona,-9.147662458072247,-152.88958534125936
+215,Beautiful apartment in barcelona,184.26486790662435,Entire home/apt,5,3,2,Historic Area,barcelona,10.043065094253208,28.730438555901287
+216,Beautiful apartment in barcelona,139.8990845900418,Entire home/apt,5,2,2,Downtown,barcelona,63.4088823465504,157.7355621389474
+217,Beautiful apartment in barcelona,143.3714882441129,Entire home/apt,2,3,2,Business District,barcelona,-36.82215550714996,51.74491120923423
+218,Beautiful apartment in barcelona,192.4731167442426,Entire home/apt,4,2,2,Historic Area,barcelona,12.025530279466764,115.31527269204491
+219,Beautiful apartment in barcelona,159.44663160080432,Entire home/apt,1,3,1,Downtown,barcelona,-78.03777314130565,-97.26409894013115
+220,Beautiful apartment in barcelona,172.41293882355484,Entire home/apt,1,3,1,Downtown,barcelona,74.4308920342132,-143.15926559851627
+221,Beautiful apartment in barcelona,118.7642578226919,Entire home/apt,2,2,2,Downtown,barcelona,-8.688463585791297,-44.57234206055924
+222,Beautiful apartment in barcelona,183.32754487498727,Private room,1,2,1,Historic Area,barcelona,-44.533794757365854,-37.76034322517373
+223,Beautiful apartment in barcelona,155.5802250696448,Entire home/apt,1,3,1,Downtown,barcelona,-6.6184470335388,103.03332862605544
+224,Beautiful apartment in barcelona,171.5199721184581,Entire home/apt,5,2,1,Business District,barcelona,-3.328921192729993,-33.73398670512921
+225,Beautiful apartment in barcelona,168.18843349282722,Entire home/apt,3,2,2,Downtown,barcelona,43.79334940486791,-94.82318839435737
+226,Beautiful apartment in barcelona,206.47770518102652,Entire home/apt,3,3,2,Business District,barcelona,85.42332941696569,139.08258471483452
+227,Beautiful apartment in barcelona,175.2409822273959,Entire home/apt,1,1,1,Suburb,barcelona,-56.494228936063024,101.75556038769054
+228,Beautiful apartment in barcelona,92.00179427097338,Entire home/apt,2,1,2,Historic Area,barcelona,-80.19117918366399,60.228589090957286
+229,Beautiful apartment in barcelona,120.27551816128417,Entire home/apt,2,2,2,Business District,barcelona,28.027304524508054,-105.43944765443631
+230,Beautiful apartment in barcelona,161.31616166783436,Entire home/apt,4,3,2,Downtown,barcelona,69.22411627086953,-106.26767012621406
+231,Beautiful apartment in barcelona,169.92073396562836,Private room,2,2,2,Business District,barcelona,11.707497956744135,-3.112121060450221
+232,Beautiful apartment in barcelona,83.75554667222708,Entire home/apt,2,3,1,Business District,barcelona,-75.62340452641563,11.131497680531169
+233,Beautiful apartment in barcelona,100.38089299641854,Entire home/apt,5,1,1,Suburb,barcelona,-14.080518810787709,-87.80568669643469
+234,Beautiful apartment in barcelona,204.67830499869578,Entire home/apt,5,1,1,Historic Area,barcelona,27.851897874945962,-135.58665569558818
+235,Beautiful apartment in barcelona,248.29024635559784,Entire home/apt,1,1,1,Suburb,barcelona,-30.951418200874798,-49.246662645594625
+236,Beautiful apartment in barcelona,67.28659597660123,Entire home/apt,2,2,2,Historic Area,barcelona,62.083253159249665,-25.530041116037722
+237,Beautiful apartment in barcelona,162.90921701328764,Entire home/apt,3,1,2,Suburb,barcelona,-49.55515413647005,-161.08495955873923
+238,Beautiful apartment in barcelona,152.394069519351,Entire home/apt,2,1,2,Historic Area,barcelona,-24.39095536765582,23.27034248186615
+239,Beautiful apartment in barcelona,200.57040041820073,Private room,2,2,2,Downtown,barcelona,74.95785610031658,-179.27615995787536
+240,Beautiful apartment in barcelona,174.81848780897872,Entire home/apt,1,3,2,Business District,barcelona,13.238962283030972,-125.57773658153846
+241,Beautiful apartment in barcelona,191.45496687417705,Private room,3,1,2,Business District,barcelona,-88.87769368985448,-127.09454495890809
+242,Beautiful apartment in barcelona,35.958350630581634,Private room,1,3,2,Suburb,barcelona,-46.07616016151872,67.51965401914248
+243,Beautiful apartment in barcelona,149.64322820847468,Private room,2,3,2,Downtown,barcelona,45.596914910974675,-5.078975253207716
+244,Beautiful apartment in barcelona,104.69122768939684,Private room,3,2,2,Downtown,barcelona,-80.63132313207703,120.97307129065194
+245,Beautiful apartment in barcelona,105.97115550097847,Entire home/apt,2,3,2,Downtown,barcelona,88.75009968626074,-84.65448810023518
+246,Beautiful apartment in barcelona,88.69764342178046,Entire home/apt,1,3,1,Suburb,barcelona,71.62307466805271,-104.19322350973334
+247,Beautiful apartment in barcelona,161.4189489873453,Private room,1,2,1,Historic Area,barcelona,-49.71117309462858,109.04223262379497
+248,Beautiful apartment in barcelona,166.67167229030892,Entire home/apt,5,3,2,Downtown,barcelona,71.1908700951848,-20.086529218057763
+249,Beautiful apartment in barcelona,181.54720232364656,Shared room,3,1,2,Downtown,barcelona,35.90523752362931,-81.27697191435396
+250,Beautiful apartment in barcelona,129.84634366579223,Entire home/apt,5,2,2,Historic Area,barcelona,-13.436855032253135,-29.426473228151593
+251,Beautiful apartment in barcelona,219.20705604963513,Entire home/apt,3,2,1,Historic Area,barcelona,-54.69885208721609,-26.90153108493513
+252,Beautiful apartment in barcelona,103.39752206786696,Entire home/apt,4,2,2,Downtown,barcelona,-53.961942963836165,25.95875686485499
+253,Beautiful apartment in barcelona,78.37124138233155,Entire home/apt,3,1,1,Suburb,barcelona,16.9333879110293,-166.4401211409788
+254,Beautiful apartment in barcelona,160.93980480686994,Entire home/apt,2,3,2,Suburb,barcelona,-15.108967225672671,-90.73834620040314
+255,Beautiful apartment in barcelona,115.77484999629769,Private room,3,3,1,Business District,barcelona,17.137051659962665,-11.918129692082289
+256,Beautiful apartment in barcelona,176.58990390173378,Entire home/apt,5,3,2,Business District,barcelona,-30.55399968421259,15.2255039173682
+257,Beautiful apartment in barcelona,117.11287795094533,Entire home/apt,1,1,1,Business District,barcelona,-48.58658702857776,-122.84798193833169
+258,Beautiful apartment in barcelona,121.05376092007988,Entire home/apt,1,3,2,Suburb,barcelona,60.58001263536943,-110.29592586015457
+259,Beautiful apartment in barcelona,116.99224544375981,Entire home/apt,3,3,1,Business District,barcelona,75.60783880325596,81.9370518889512
+260,Beautiful apartment in barcelona,113.40036268924631,Entire home/apt,4,1,2,Downtown,barcelona,36.946297113663505,102.80057805552866
+261,Beautiful apartment in barcelona,149.90312980387358,Entire home/apt,1,1,2,Suburb,barcelona,-60.914000925726555,-152.94870168032628
+262,Beautiful apartment in barcelona,161.9585937331958,Entire home/apt,1,3,2,Suburb,barcelona,-73.38412436212818,176.42882446928735
+263,Beautiful apartment in barcelona,113.30835634687513,Shared room,1,1,1,Business District,barcelona,7.035065736769468,-24.075413528886827
+264,Beautiful apartment in barcelona,91.4676878873149,Private room,4,1,1,Downtown,barcelona,9.063395403453285,30.870337941937947
+265,Beautiful apartment in barcelona,174.93409794560205,Private room,5,1,1,Downtown,barcelona,25.063493336908024,33.71431125543606
+266,Beautiful apartment in barcelona,169.39525910803897,Entire home/apt,3,2,1,Suburb,barcelona,73.11157578600503,-55.43216610766062
+267,Beautiful apartment in barcelona,185.73163770144137,Entire home/apt,4,2,2,Suburb,barcelona,26.42289227104868,16.12461974663114
+268,Beautiful apartment in barcelona,97.83216841313978,Private room,3,3,2,Business District,barcelona,74.90636090051976,30.02474858440678
+269,Beautiful apartment in barcelona,108.65994499074338,Private room,2,3,2,Downtown,barcelona,-68.81445462596392,93.87461295385009
+270,Beautiful apartment in barcelona,191.16205252922663,Entire home/apt,3,1,1,Suburb,barcelona,37.66455511519399,58.24527487358529
+271,Beautiful apartment in barcelona,194.80235911471934,Entire home/apt,1,3,2,Historic Area,barcelona,76.93943238774776,-19.196237260689486
+272,Beautiful apartment in barcelona,129.54460374702512,Entire home/apt,4,2,1,Downtown,barcelona,-6.694959882024207,-111.12097977910021
+273,Beautiful apartment in barcelona,102.36933935569395,Entire home/apt,4,3,1,Historic Area,barcelona,84.15365762391326,-170.94239259518926
+274,Beautiful apartment in barcelona,114.92484154163463,Private room,5,3,1,Suburb,barcelona,9.45238524937271,54.66740411861119
+275,Beautiful apartment in barcelona,101.72547832335567,Entire home/apt,2,2,2,Business District,barcelona,79.73534785970949,-8.026247531508034
+276,Beautiful apartment in barcelona,189.896119940346,Entire home/apt,5,2,1,Suburb,barcelona,44.73327853613537,167.58891271777253
+277,Beautiful apartment in barcelona,185.64502737969127,Private room,5,1,1,Suburb,barcelona,-7.603026169554809,-144.60592829879016
+278,Beautiful apartment in barcelona,154.06524299750092,Entire home/apt,2,1,1,Historic Area,barcelona,-83.82754764346802,-153.85564832401278
+279,Beautiful apartment in barcelona,116.10930094528243,Private room,1,1,1,Suburb,barcelona,28.33051374940368,-114.73974796847097
+280,Beautiful apartment in barcelona,105.94229625734835,Private room,4,3,1,Business District,barcelona,-44.22985010812122,-44.33980432042432
+281,Beautiful apartment in barcelona,119.21885672419157,Entire home/apt,3,3,2,Historic Area,barcelona,-38.042058047729924,-116.93711766493129
+282,Beautiful apartment in barcelona,105.5695395232722,Entire home/apt,2,3,1,Historic Area,barcelona,-86.43888489402204,-13.015408427051938
+283,Beautiful apartment in barcelona,161.33061803169497,Entire home/apt,5,2,1,Business District,barcelona,10.37744114899158,-57.70514675432496
+284,Beautiful apartment in barcelona,188.1185158859414,Entire home/apt,3,3,1,Historic Area,barcelona,-37.92701498243526,179.81747348096883
+285,Beautiful apartment in barcelona,189.69472200538405,Private room,2,2,1,Business District,barcelona,86.82991742542413,168.0131362320709
+286,Beautiful apartment in barcelona,105.78329782615225,Private room,2,3,2,Historic Area,barcelona,44.82138181940695,-48.66627982746181
+287,Beautiful apartment in barcelona,120.1133498630513,Private room,1,3,1,Suburb,barcelona,-25.65228969224823,105.15580377237757
+288,Beautiful apartment in barcelona,122.34039209991418,Private room,1,2,2,Suburb,barcelona,-36.99925197182151,-93.0068410605818
+289,Beautiful apartment in barcelona,200.9555077234801,Entire home/apt,4,2,1,Downtown,barcelona,38.695188164116644,-159.211209480488
+290,Beautiful apartment in barcelona,83.29029291510473,Private room,4,2,1,Historic Area,barcelona,-44.24259465784957,-165.42430319325612
+291,Beautiful apartment in barcelona,149.85195595732765,Private room,3,1,1,Business District,barcelona,-9.358945621238561,-169.49624874629816
+292,Beautiful apartment in barcelona,106.25629757670417,Entire home/apt,4,1,2,Business District,barcelona,-61.13063993304878,84.93665093077647
+293,Beautiful apartment in barcelona,140.42483770693715,Shared room,2,3,2,Historic Area,barcelona,-44.26050159190944,-56.799837257379224
+294,Beautiful apartment in barcelona,184.69248335143737,Entire home/apt,2,3,1,Suburb,barcelona,-72.29064426814928,116.5805663570772
+295,Beautiful apartment in barcelona,133.84350636775181,Private room,2,3,2,Business District,barcelona,-13.113387894182225,134.58021704705715
+296,Beautiful apartment in barcelona,112.33283936638102,Private room,2,1,2,Downtown,barcelona,76.82091627378409,-70.01809540648786
+297,Beautiful apartment in barcelona,187.38199824463547,Entire home/apt,1,3,2,Business District,barcelona,-71.84515453386535,-75.90830156771376
+298,Beautiful apartment in barcelona,156.49579488545257,Entire home/apt,2,2,1,Business District,barcelona,-11.2804822186569,-69.1459013279272
+299,Beautiful apartment in barcelona,174.11436324463367,Entire home/apt,2,2,2,Business District,barcelona,-36.30194530876929,-8.838468532183384
+300,Beautiful apartment in barcelona,163.23321587345535,Entire home/apt,2,1,2,Downtown,barcelona,-24.666489454002743,-174.25988843854105
+301,Beautiful apartment in barcelona,89.26100919664346,Entire home/apt,5,2,2,Downtown,barcelona,48.86744825677849,-176.09663414431006
+302,Beautiful apartment in barcelona,215.25796976079076,Entire home/apt,3,2,2,Business District,barcelona,-11.692232624426296,84.77135986842939
+303,Beautiful apartment in barcelona,140.05443909191354,Entire home/apt,3,3,2,Downtown,barcelona,27.07079254669901,110.95501368218669
+304,Beautiful apartment in barcelona,192.12250083379848,Entire home/apt,2,2,2,Suburb,barcelona,84.99554080385138,-106.51420340871039
+305,Beautiful apartment in barcelona,132.4940031587272,Entire home/apt,2,2,1,Business District,barcelona,20.962939057965386,33.795743377775835
+306,Beautiful apartment in barcelona,178.28665152733356,Entire home/apt,3,1,1,Downtown,barcelona,-29.270022120808775,-102.23719255007583
+307,Beautiful apartment in barcelona,200.54079715721986,Private room,4,2,2,Downtown,barcelona,-18.421973981692673,84.31682861747021
+308,Beautiful apartment in barcelona,194.12207786283074,Private room,5,2,2,Downtown,barcelona,35.26363869147643,-28.613802905188976
+309,Beautiful apartment in barcelona,155.2692167234372,Entire home/apt,5,3,1,Suburb,barcelona,34.98013628390066,116.19173289263
+310,Beautiful apartment in barcelona,133.02411933303964,Entire home/apt,4,3,2,Downtown,barcelona,-23.741486324154707,161.47422212717936
+311,Beautiful apartment in barcelona,79.58307319993835,Shared room,2,3,1,Historic Area,barcelona,40.40415331431157,19.962703940326037
+312,Beautiful apartment in barcelona,88.11022931817052,Entire home/apt,3,1,2,Historic Area,barcelona,9.103653604788818,144.2403064383135
+313,Beautiful apartment in barcelona,205.82124177463194,Private room,5,3,1,Suburb,barcelona,86.47566818981764,-167.83516129574585
+314,Beautiful apartment in barcelona,108.81127773710219,Entire home/apt,4,2,1,Suburb,barcelona,73.45639407408447,-13.431141095895839
+315,Beautiful apartment in barcelona,190.2110931472496,Entire home/apt,4,1,2,Downtown,barcelona,58.2935559110513,1.2584415600279897
+316,Beautiful apartment in barcelona,195.7184907870396,Private room,1,2,2,Suburb,barcelona,-83.8197999504309,-30.30747144382309
+317,Beautiful apartment in barcelona,172.76641959796112,Shared room,4,2,2,Downtown,barcelona,-21.521774251259814,-66.65678218150843
+318,Beautiful apartment in barcelona,169.56119152415218,Private room,1,3,1,Downtown,barcelona,13.192411248486053,80.26636664328873
+319,Beautiful apartment in barcelona,91.72472748305078,Private room,1,1,1,Downtown,barcelona,3.8909173909375028,18.965599022046035
+320,Beautiful apartment in barcelona,82.5303838204436,Entire home/apt,5,1,1,Historic Area,barcelona,47.44182373057578,-150.3300998466783
+321,Beautiful apartment in barcelona,117.06419699179119,Entire home/apt,2,3,1,Historic Area,barcelona,73.63509062263353,162.2565006857625
+322,Beautiful apartment in barcelona,232.64092447604364,Entire home/apt,2,1,1,Business District,barcelona,51.685731393238456,139.50622593501214
+323,Beautiful apartment in barcelona,218.73839209536362,Entire home/apt,4,2,2,Suburb,barcelona,-50.36380238283697,-52.75139434417369
+324,Beautiful apartment in barcelona,151.8591678992111,Private room,3,1,1,Historic Area,barcelona,-2.5898078083266256,-91.36911860162621
+325,Beautiful apartment in barcelona,214.71871340945472,Entire home/apt,3,2,1,Suburb,barcelona,-19.1499102404471,46.24992391811921
+326,Beautiful apartment in barcelona,103.25168116320881,Entire home/apt,1,1,2,Downtown,barcelona,47.91611389641213,-164.40926030997903
+327,Beautiful apartment in barcelona,131.52870992870766,Entire home/apt,4,1,2,Suburb,barcelona,71.12232407582047,-1.4423015217593047
+328,Beautiful apartment in barcelona,229.3623714602063,Entire home/apt,4,3,1,Downtown,barcelona,-38.371003473483256,62.14512271309758
+329,Beautiful apartment in barcelona,255.10891977500933,Entire home/apt,2,3,1,Suburb,barcelona,-1.996227797178804,-33.59330545975942
+330,Beautiful apartment in barcelona,188.58091293827454,Entire home/apt,3,1,2,Historic Area,barcelona,41.7453154188334,170.0249567356434
+331,Beautiful apartment in barcelona,70.52862217372946,Entire home/apt,5,2,2,Suburb,barcelona,-81.00846517238314,78.79137495323579
+332,Beautiful apartment in barcelona,217.47696749691323,Private room,4,3,1,Downtown,barcelona,83.35293666127663,156.26403163338642
+333,Beautiful apartment in barcelona,136.60905114488924,Entire home/apt,4,3,1,Historic Area,barcelona,53.99351147508787,146.84083048850573
+334,Beautiful apartment in barcelona,186.12874463338028,Entire home/apt,2,3,2,Downtown,barcelona,7.697959911065766,-132.58902245367346
+335,Beautiful apartment in barcelona,154.9556604329662,Private room,5,1,2,Downtown,barcelona,50.157088511062625,60.70651791115475
+336,Beautiful apartment in barcelona,200.327245619539,Private room,5,2,2,Historic Area,barcelona,60.54443639965908,34.80740427338867
+337,Beautiful apartment in barcelona,152.3355980304927,Entire home/apt,5,2,1,Suburb,barcelona,-1.1096431377515472,-160.26093743060352
+338,Beautiful apartment in barcelona,286.4464687603421,Entire home/apt,5,1,1,Business District,barcelona,-10.78709734961339,-65.56064313628315
+339,Beautiful apartment in barcelona,198.25694974690236,Private room,3,2,1,Business District,barcelona,60.7866247758318,12.448265783650555
+340,Beautiful apartment in barcelona,87.09977952801393,Entire home/apt,1,3,2,Suburb,barcelona,64.74095906814023,17.335623961636145
+341,Beautiful apartment in barcelona,66.08000709440084,Entire home/apt,5,2,1,Suburb,barcelona,-67.74704539129789,113.06795266375576
+342,Beautiful apartment in barcelona,66.70452283943476,Entire home/apt,1,3,1,Historic Area,barcelona,73.4115756964558,31.549493083833454
+343,Beautiful apartment in barcelona,179.74804677977568,Private room,1,3,2,Downtown,barcelona,-40.17708534648464,-12.057664508055666
+344,Beautiful apartment in barcelona,198.1185312247992,Private room,2,1,1,Historic Area,barcelona,30.090131345223625,90.7053842660381
+345,Beautiful apartment in barcelona,20.0,Private room,5,3,1,Historic Area,barcelona,37.675880780171894,25.520388761908748
+346,Beautiful apartment in barcelona,211.0518166054333,Entire home/apt,3,2,2,Downtown,barcelona,-39.649746749983564,138.1523761420383
+347,Beautiful apartment in barcelona,167.52160765871028,Entire home/apt,2,2,2,Downtown,barcelona,-35.248306138981306,145.96769210090343
+348,Beautiful apartment in barcelona,230.8634901506474,Private room,2,2,2,Suburb,barcelona,37.13412051338986,37.57960912669532
+349,Beautiful apartment in barcelona,101.5983634960611,Entire home/apt,1,2,1,Downtown,barcelona,-58.48632321559377,23.160814122191738
+350,Beautiful apartment in barcelona,164.53301946734084,Entire home/apt,4,2,1,Downtown,barcelona,64.51440040234792,72.46083940479619
+351,Beautiful apartment in barcelona,164.1522705212325,Entire home/apt,3,3,1,Suburb,barcelona,-49.878825283904774,81.18454212899559
+352,Beautiful apartment in barcelona,111.31612962220754,Entire home/apt,5,1,1,Historic Area,barcelona,-26.788957428783768,81.78073649930411
+353,Beautiful apartment in barcelona,86.54848965253879,Private room,5,1,2,Business District,barcelona,-42.00148123222021,43.45433966209336
+354,Beautiful apartment in barcelona,196.56762021818955,Entire home/apt,3,2,1,Downtown,barcelona,-45.84638000120884,94.61289883097567
+355,Beautiful apartment in barcelona,161.45636199016684,Entire home/apt,5,3,2,Historic Area,barcelona,86.1959226192723,-128.1183898525603
+356,Beautiful apartment in barcelona,169.69716075393333,Entire home/apt,4,1,1,Historic Area,barcelona,-44.40159506467783,115.73054726390768
+357,Beautiful apartment in barcelona,218.13679807896497,Private room,4,2,2,Business District,barcelona,14.099226089034971,-68.24433191815504
+358,Beautiful apartment in barcelona,148.01421256097325,Private room,5,3,2,Downtown,barcelona,44.16865039356699,138.84758974453297
+359,Beautiful apartment in barcelona,165.74411649315755,Private room,2,1,1,Historic Area,barcelona,-82.44459303691356,-132.5425511825838
+360,Beautiful apartment in barcelona,167.62089587810226,Entire home/apt,5,3,1,Historic Area,barcelona,68.6829574698225,-178.7028820017125
+361,Beautiful apartment in barcelona,168.9506898358145,Private room,5,2,2,Downtown,barcelona,-62.47995531279119,-174.35785616924682
+362,Beautiful apartment in barcelona,79.56110727686458,Entire home/apt,3,3,2,Downtown,barcelona,15.851838085898265,-104.34243415179259
+363,Beautiful apartment in barcelona,149.00410846116134,Entire home/apt,4,1,1,Historic Area,barcelona,25.403061651506675,-139.04113533660177
+364,Beautiful apartment in barcelona,207.91993670572174,Entire home/apt,2,1,2,Suburb,barcelona,23.321851132869625,19.408608607373452
+365,Beautiful apartment in barcelona,143.59978737518486,Entire home/apt,3,3,1,Suburb,barcelona,42.020301620264064,-18.57091145530785
+366,Beautiful apartment in barcelona,126.36666802945635,Private room,3,1,1,Historic Area,barcelona,77.62276042981546,38.178995412377645
+367,Beautiful apartment in barcelona,198.42599030458118,Private room,2,3,1,Downtown,barcelona,76.83984611141025,-110.64345423325335
+368,Beautiful apartment in barcelona,150.68445234410126,Private room,2,3,1,Downtown,barcelona,14.054038856476225,91.38204418688491
+369,Beautiful apartment in barcelona,118.51820388234441,Private room,3,2,2,Suburb,barcelona,-23.41462534997997,39.76881646678487
+370,Beautiful apartment in barcelona,106.9307131389539,Entire home/apt,5,2,2,Suburb,barcelona,-32.129167303035295,-100.3700511876384
+371,Beautiful apartment in barcelona,147.3072005931462,Entire home/apt,2,3,2,Business District,barcelona,69.60370089155322,-36.387007339751506
+372,Beautiful apartment in barcelona,116.921785675254,Private room,1,1,2,Suburb,barcelona,63.56316156412973,78.55397063120142
+373,Beautiful apartment in barcelona,195.0739129666944,Private room,2,2,2,Downtown,barcelona,-36.75205503163815,64.93344242714258
+374,Beautiful apartment in barcelona,111.95571837931925,Shared room,3,1,2,Suburb,barcelona,-62.57703760332925,22.44180551476859
+375,Beautiful apartment in barcelona,163.91434067333049,Entire home/apt,1,3,1,Historic Area,barcelona,65.00558144657506,172.44645030081153
+376,Beautiful apartment in barcelona,170.99265137195044,Private room,3,1,1,Business District,barcelona,19.502850120848578,-132.54386524300656
+377,Beautiful apartment in barcelona,181.64614640422985,Private room,4,1,2,Business District,barcelona,-33.635000683659555,-4.2195402978831
+378,Beautiful apartment in barcelona,228.48522654293868,Entire home/apt,4,3,1,Downtown,barcelona,19.91679284299242,44.65252514718139
+379,Beautiful apartment in barcelona,82.37130265844628,Private room,5,2,1,Historic Area,barcelona,-78.08457198660847,177.849340547893
+380,Beautiful apartment in barcelona,180.3950633002116,Entire home/apt,2,2,2,Suburb,barcelona,-55.77538392134546,15.3325780304599
+381,Beautiful apartment in barcelona,181.14910565357116,Entire home/apt,3,1,1,Business District,barcelona,8.241858437101897,-20.746639561038194
+382,Beautiful apartment in barcelona,95.68050809634286,Private room,1,3,1,Business District,barcelona,7.050298819455648,152.02506617800066
+383,Beautiful apartment in barcelona,163.0306206952322,Private room,2,3,1,Historic Area,barcelona,-45.59968096492252,2.2978945821556636
+384,Beautiful apartment in barcelona,129.02204078526606,Entire home/apt,5,2,1,Business District,barcelona,86.77594263598826,158.1219315415059
+385,Beautiful apartment in barcelona,220.0983203723544,Private room,3,3,1,Historic Area,barcelona,-15.761411757501875,90.1473347456162
+386,Beautiful apartment in barcelona,121.5749922215991,Entire home/apt,3,3,1,Downtown,barcelona,37.53685933396041,-119.55969236661835
+387,Beautiful apartment in barcelona,139.23900131027952,Entire home/apt,4,1,2,Business District,barcelona,-43.477770054036014,-119.71236083535473
+388,Beautiful apartment in barcelona,130.9814869999314,Entire home/apt,5,1,1,Suburb,barcelona,-13.594072514451668,-65.52944334133188
+389,Beautiful apartment in barcelona,108.09231278379649,Private room,3,2,2,Historic Area,barcelona,59.62006471297488,-155.64023506390382
+390,Beautiful apartment in barcelona,72.5294002984316,Private room,4,2,1,Downtown,barcelona,62.74753485707899,15.31470577392426
+391,Beautiful apartment in barcelona,108.36220563743149,Entire home/apt,4,1,1,Suburb,barcelona,-65.65330366390899,129.5072461359331
+392,Beautiful apartment in barcelona,157.19316885642826,Shared room,1,3,2,Historic Area,barcelona,-26.15940556483796,-35.99113375192886
+393,Beautiful apartment in barcelona,164.11936336757498,Private room,5,3,1,Suburb,barcelona,-53.43292116675678,53.393989977959365
+394,Beautiful apartment in barcelona,190.6185319535712,Entire home/apt,5,1,2,Business District,barcelona,70.24831889260247,173.333630924379
+395,Beautiful apartment in barcelona,202.49152000732911,Private room,3,1,1,Downtown,barcelona,45.69504543018931,-110.25563728541584
+396,Beautiful apartment in barcelona,170.03233855718008,Private room,1,1,2,Historic Area,barcelona,11.395990827353216,-51.0963133183113
+397,Beautiful apartment in barcelona,189.83217538562167,Entire home/apt,2,1,2,Historic Area,barcelona,27.015130911545185,-171.0036721445972
+398,Beautiful apartment in barcelona,176.20257459583593,Entire home/apt,3,3,1,Downtown,barcelona,74.54786195833876,-96.5181631255801
+399,Beautiful apartment in barcelona,94.9366468335036,Entire home/apt,4,3,1,Suburb,barcelona,-35.4104141594482,100.59101791500535
+400,Beautiful apartment in barcelona,169.06907450890665,Private room,2,2,2,Downtown,barcelona,-87.5384988047546,56.372481263179
+401,Beautiful apartment in barcelona,150.59363052453585,Private room,2,1,2,Downtown,barcelona,-85.25603922481778,102.17098997174622
+402,Beautiful apartment in barcelona,121.7584925262833,Entire home/apt,3,2,1,Downtown,barcelona,-81.59628513827107,-26.8871316281967
+403,Beautiful apartment in barcelona,150.60978249502483,Private room,1,3,1,Downtown,barcelona,-66.87343591364998,84.82806666809404
+404,Beautiful apartment in barcelona,167.86325682137775,Entire home/apt,5,2,1,Business District,barcelona,12.757365965544011,35.840551038718985
+405,Beautiful apartment in barcelona,139.90769667131977,Entire home/apt,1,3,2,Historic Area,barcelona,86.59556909849948,-61.76941254657824
+406,Beautiful apartment in barcelona,199.58966940754294,Private room,3,3,1,Suburb,barcelona,-14.41487775025486,-31.534654429565677
+407,Beautiful apartment in barcelona,167.0592050860357,Entire home/apt,5,2,2,Suburb,barcelona,38.23497055650279,14.87897019883627
+408,Beautiful apartment in barcelona,193.70949721059532,Entire home/apt,2,2,2,Downtown,barcelona,52.59188350595193,164.3165244083599
+409,Beautiful apartment in barcelona,212.8243843816606,Entire home/apt,4,1,1,Downtown,barcelona,54.25146531365664,155.29035561675005
+410,Beautiful apartment in barcelona,130.21127251040977,Entire home/apt,1,3,2,Suburb,barcelona,-10.206675639362913,175.1318700552058
+411,Beautiful apartment in barcelona,127.76449255902718,Private room,5,1,2,Suburb,barcelona,8.990278573640751,-174.09177872252377
+412,Beautiful apartment in barcelona,207.83849437216924,Entire home/apt,1,1,2,Business District,barcelona,-30.824293034073243,78.18474042326739
+413,Beautiful apartment in barcelona,111.52195073878565,Private room,5,3,1,Downtown,barcelona,33.81498233575954,142.0759624686636
+414,Beautiful apartment in barcelona,145.084853655176,Private room,4,2,2,Suburb,barcelona,-21.083856253349396,86.14282521856353
+415,Beautiful apartment in barcelona,125.63056851302213,Entire home/apt,3,1,1,Historic Area,barcelona,-34.00855575105255,-30.095707763616872
+416,Beautiful apartment in barcelona,100.46289584705968,Private room,3,1,1,Business District,barcelona,22.914567653560212,80.92502485121332
+417,Beautiful apartment in barcelona,174.89651979278156,Shared room,5,3,2,Business District,barcelona,-28.574021438960628,-20.112017693253364
+418,Beautiful apartment in barcelona,136.622760139018,Entire home/apt,5,2,1,Downtown,barcelona,-16.56010679105715,77.11042979843296
+419,Beautiful apartment in barcelona,103.62737630375847,Entire home/apt,3,2,1,Business District,barcelona,37.95725890539711,100.92629677664439
+420,Beautiful apartment in barcelona,196.25940438353854,Private room,2,1,1,Business District,barcelona,63.60021130750829,123.54923034710589
+421,Beautiful apartment in barcelona,83.77645484509067,Entire home/apt,2,3,1,Historic Area,barcelona,-11.735708184691347,82.08878603964592
+422,Beautiful apartment in barcelona,142.6123118932284,Entire home/apt,2,1,1,Business District,barcelona,3.996001597285101,-122.39321712887681
+423,Beautiful apartment in barcelona,194.5162093783108,Entire home/apt,4,2,2,Historic Area,barcelona,44.34885110430167,157.06002258503503
+424,Beautiful apartment in barcelona,195.75186366603864,Entire home/apt,5,1,1,Business District,barcelona,-49.509295045489765,-103.1796465308197
+425,Beautiful apartment in barcelona,171.3763003060444,Entire home/apt,1,3,1,Business District,barcelona,-15.29896695504516,-51.27527125136913
+426,Beautiful apartment in barcelona,105.99611711659202,Entire home/apt,1,1,1,Downtown,barcelona,56.06226281821449,-25.521018159903548
+427,Beautiful apartment in barcelona,158.02721941954283,Entire home/apt,5,2,2,Downtown,barcelona,71.00695297313712,76.46871772281384
+428,Beautiful apartment in barcelona,167.78170538175257,Entire home/apt,3,3,1,Downtown,barcelona,26.082820510271958,72.44514603704133
+429,Beautiful apartment in barcelona,127.9078064041542,Private room,5,3,1,Downtown,barcelona,-19.188831577655876,166.22080886754128
+430,Beautiful apartment in barcelona,168.8297304750229,Private room,2,3,2,Suburb,barcelona,19.066092467130474,-112.13564226755686
+431,Beautiful apartment in barcelona,76.11263869066775,Entire home/apt,2,3,1,Downtown,barcelona,-57.80844180970194,-17.737362631409468
+432,Beautiful apartment in barcelona,62.32982325339009,Entire home/apt,1,3,2,Downtown,barcelona,-84.72675364861252,-106.656302290602
+433,Beautiful apartment in barcelona,117.88978651306294,Private room,5,1,1,Downtown,barcelona,-76.56925624860824,62.12254667527503
+434,Beautiful apartment in barcelona,184.6552757770553,Entire home/apt,1,3,1,Business District,barcelona,-70.52896471490527,-103.30888725277458
+435,Beautiful apartment in barcelona,193.01134878495418,Private room,3,2,1,Business District,barcelona,-49.381290588480944,132.4415415228031
+436,Beautiful apartment in barcelona,86.03989048704359,Entire home/apt,4,3,2,Business District,barcelona,-6.889372271384644,173.7865935560775
+437,Beautiful apartment in barcelona,223.39386386154985,Entire home/apt,4,2,2,Downtown,barcelona,-48.18448676043248,-65.93752992880599
+438,Beautiful apartment in barcelona,154.49930052621784,Entire home/apt,3,2,2,Historic Area,barcelona,15.305726182580258,86.17027951283939
+439,Beautiful apartment in barcelona,72.57338728434839,Private room,2,2,1,Suburb,barcelona,89.69396912511945,11.808269041516326
+440,Beautiful apartment in barcelona,165.17867028135507,Entire home/apt,2,2,2,Historic Area,barcelona,-0.3274029908355516,-50.65951238402752
+441,Beautiful apartment in barcelona,213.61224433600768,Private room,2,2,2,Historic Area,barcelona,46.23396382202455,-111.15846407550355
+442,Beautiful apartment in barcelona,125.76225722515464,Entire home/apt,1,1,2,Historic Area,barcelona,-37.36771966879721,78.91491395632511
+443,Beautiful apartment in barcelona,198.85418316809975,Entire home/apt,1,2,1,Historic Area,barcelona,83.31835256275897,-122.85249870710676
+444,Beautiful apartment in barcelona,222.11848697962787,Entire home/apt,4,2,2,Suburb,barcelona,-45.161014393404585,-78.97049479131412
+445,Beautiful apartment in barcelona,152.02554121163791,Entire home/apt,2,2,2,Historic Area,barcelona,17.393580616037966,151.06015301057062
+446,Beautiful apartment in barcelona,112.73985684760379,Entire home/apt,2,1,2,Downtown,barcelona,86.99952588916213,3.0112474007555363
+447,Beautiful apartment in barcelona,208.51717670965638,Entire home/apt,3,3,2,Historic Area,barcelona,55.48420939126319,127.4704573976727
+448,Beautiful apartment in barcelona,208.34011838504742,Entire home/apt,4,2,1,Suburb,barcelona,88.56599514790256,96.31585679954424
+449,Beautiful apartment in barcelona,87.08094103670118,Entire home/apt,1,1,2,Suburb,barcelona,-21.647162569435167,-44.55398335933032
+450,Beautiful apartment in barcelona,144.9125447161422,Private room,4,1,2,Historic Area,barcelona,-76.02633050151474,-101.51119630082883
+451,Beautiful apartment in barcelona,186.04112389417966,Private room,2,1,1,Downtown,barcelona,-46.171681904047965,-144.0321246988151
+452,Beautiful apartment in barcelona,188.8081709012502,Entire home/apt,2,3,2,Historic Area,barcelona,82.37043074227955,165.82602320669298
+453,Beautiful apartment in barcelona,135.54029075983337,Entire home/apt,1,1,2,Business District,barcelona,-23.295956043384734,-63.10753338576043
+454,Beautiful apartment in barcelona,102.06864429056617,Entire home/apt,1,2,1,Suburb,barcelona,-67.54074583171737,62.32130099894326
+455,Beautiful apartment in barcelona,228.53391932514467,Entire home/apt,4,2,1,Historic Area,barcelona,16.758864464509287,82.9073661210436
+456,Beautiful apartment in barcelona,154.46863831103468,Entire home/apt,5,2,2,Business District,barcelona,0.07625118964176636,-108.83410531187778
+457,Beautiful apartment in barcelona,141.06786356852353,Entire home/apt,2,3,1,Downtown,barcelona,-78.75556822214841,69.76904904065427
+458,Beautiful apartment in barcelona,120.58827319449613,Private room,2,1,2,Business District,barcelona,-8.469783561894133,-176.6480057048652
+459,Beautiful apartment in barcelona,139.9242623129144,Private room,5,2,1,Suburb,barcelona,23.916364574470876,-29.44696850751933
+460,Beautiful apartment in barcelona,71.26796910572111,Entire home/apt,4,2,2,Business District,barcelona,-48.11616660023478,-53.85345971831174
+461,Beautiful apartment in barcelona,199.94966703419192,Private room,3,2,1,Business District,barcelona,-67.60066832755754,155.81294986202857
+462,Beautiful apartment in barcelona,136.45642629662953,Entire home/apt,3,3,1,Business District,barcelona,65.66341514068813,174.96904331525997
+463,Beautiful apartment in barcelona,44.96447819638519,Entire home/apt,2,2,1,Downtown,barcelona,22.58065753428447,-76.34246990814869
+464,Beautiful apartment in barcelona,100.75792152498181,Private room,3,1,2,Downtown,barcelona,-62.05376788540782,39.6012071390015
+465,Beautiful apartment in barcelona,197.8782690013103,Entire home/apt,4,1,1,Downtown,barcelona,23.239457925151356,88.27898697570299
+466,Beautiful apartment in barcelona,142.88732309242593,Private room,3,3,2,Downtown,barcelona,42.3460617941744,-111.20342365681029
+467,Beautiful apartment in barcelona,110.5607044534579,Entire home/apt,1,3,2,Historic Area,barcelona,17.55504499270822,67.17977485180148
+468,Beautiful apartment in barcelona,156.61956577849338,Private room,4,3,1,Business District,barcelona,-69.09177391293483,-87.22780992936923
+469,Beautiful apartment in barcelona,135.0650241154765,Entire home/apt,5,1,2,Suburb,barcelona,-67.54594655752534,-119.2107962221686
+470,Beautiful apartment in barcelona,155.52385078818526,Private room,2,3,2,Business District,barcelona,-81.87392288570452,126.2434032014175
+471,Beautiful apartment in barcelona,165.97890806710717,Entire home/apt,4,3,2,Historic Area,barcelona,-47.879277235234085,0.8924947147069702
+472,Beautiful apartment in barcelona,109.18237320420398,Entire home/apt,3,1,2,Business District,barcelona,-79.26316486762056,-73.09302563698589
+473,Beautiful apartment in barcelona,121.19667745568039,Private room,4,2,2,Business District,barcelona,54.95462777718973,-34.30932958279257
+474,Beautiful apartment in barcelona,113.27936881170193,Private room,5,3,2,Suburb,barcelona,-87.22700497506155,-31.258496649891185
+475,Beautiful apartment in barcelona,114.75320220765946,Private room,4,2,1,Suburb,barcelona,14.583052750016634,97.21238124840954
+476,Beautiful apartment in barcelona,118.60108398834959,Entire home/apt,5,2,2,Suburb,barcelona,55.77001345560268,139.23291016580174
+477,Beautiful apartment in barcelona,135.48249825069107,Entire home/apt,5,2,2,Business District,barcelona,71.07533840370672,-8.761384960091277
+478,Beautiful apartment in barcelona,119.60863348173447,Entire home/apt,4,2,1,Historic Area,barcelona,-16.298090121049256,-63.76097517406366
+479,Beautiful apartment in barcelona,157.9944077595767,Entire home/apt,2,3,1,Downtown,barcelona,21.76637347379925,81.81527481245269
+480,Beautiful apartment in barcelona,134.3181413410132,Private room,2,3,1,Downtown,barcelona,81.21008883189879,145.9120533735071
+481,Beautiful apartment in barcelona,114.67132629061234,Private room,3,3,2,Business District,barcelona,30.88988124262228,-138.92937178863016
+482,Beautiful apartment in barcelona,53.72354617007399,Private room,4,1,1,Downtown,barcelona,72.19662620828251,106.85225555194364
+483,Beautiful apartment in barcelona,104.84396901885006,Entire home/apt,4,1,2,Downtown,barcelona,33.17256167140715,20.5818562780633
+484,Beautiful apartment in barcelona,131.77360943441278,Entire home/apt,1,2,1,Business District,barcelona,-77.76049158909461,132.33783817887598
+485,Beautiful apartment in barcelona,197.8797032257583,Private room,2,1,2,Business District,barcelona,-54.56106000170781,5.077778485196802
+486,Beautiful apartment in barcelona,146.50208666197491,Private room,5,2,2,Historic Area,barcelona,79.28118671822693,130.5272829657432
+487,Beautiful apartment in barcelona,74.33377100635741,Private room,1,2,1,Downtown,barcelona,61.96840656538248,19.614243785044067
+488,Beautiful apartment in barcelona,154.89876085320455,Private room,4,3,2,Business District,barcelona,-13.910078569734864,-127.84238564781447
+489,Beautiful apartment in barcelona,127.37370720213998,Private room,1,3,1,Downtown,barcelona,-60.99738103801007,-178.2195224654972
+490,Beautiful apartment in barcelona,178.54878956727578,Entire home/apt,2,1,2,Suburb,barcelona,-61.70932546326631,43.20494557071632
+491,Beautiful apartment in barcelona,76.87800341256137,Private room,4,3,1,Suburb,barcelona,72.87516224655556,33.16011898030666
+492,Beautiful apartment in barcelona,210.5588484349724,Entire home/apt,2,1,2,Historic Area,barcelona,-60.082581434510864,-104.31941114268865
+493,Beautiful apartment in barcelona,172.35041348455752,Private room,1,3,1,Business District,barcelona,-20.46960560637777,126.22737494122765
+494,Beautiful apartment in barcelona,139.5583236744352,Private room,3,3,1,Downtown,barcelona,72.14477414185211,132.3936925146981
+495,Beautiful apartment in barcelona,72.80773988762353,Entire home/apt,5,1,1,Suburb,barcelona,-83.98208335949649,109.50427545991965
+496,Beautiful apartment in barcelona,76.95314346898469,Entire home/apt,5,2,2,Business District,barcelona,23.533405280992696,157.1712108354817
+497,Beautiful apartment in barcelona,184.2688569390645,Entire home/apt,3,1,2,Suburb,barcelona,-26.89279409036132,2.398781978166994
+498,Beautiful apartment in barcelona,190.15959573514533,Entire home/apt,3,3,1,Suburb,barcelona,-70.59900383549466,72.83033169803505
+499,Beautiful apartment in barcelona,202.0795959213953,Entire home/apt,3,2,2,Business District,barcelona,12.15430373019828,145.60806231620035
+500,Beautiful apartment in barcelona,233.36351091656138,Entire home/apt,2,3,2,Suburb,barcelona,-2.717786407498153,-15.750696945560804
+501,Beautiful apartment in barcelona,187.4575211929021,Entire home/apt,4,3,1,Business District,barcelona,-72.14372312592369,42.63397944554001
+502,Beautiful apartment in barcelona,170.3748015399726,Entire home/apt,3,3,1,Historic Area,barcelona,-41.90197190124688,4.604401637947291
+503,Beautiful apartment in barcelona,269.42297840799336,Entire home/apt,2,2,1,Business District,barcelona,43.26411342057301,173.97078753617376
+504,Beautiful apartment in barcelona,122.72701223554846,Entire home/apt,1,3,2,Suburb,barcelona,46.053042755748606,-22.453453506204795
+505,Beautiful apartment in barcelona,144.96554517647442,Entire home/apt,1,1,2,Suburb,barcelona,17.76289176521604,-65.86853734317573
+506,Beautiful apartment in barcelona,72.93669377177532,Private room,3,1,1,Downtown,barcelona,-70.11230768720682,46.6672718924994
+507,Beautiful apartment in barcelona,181.22407307979364,Private room,1,1,1,Historic Area,barcelona,63.55652584260531,-78.94954468487998
+508,Beautiful apartment in barcelona,139.82739590396645,Shared room,3,2,2,Suburb,barcelona,-58.913283169640415,128.72408987621674
+509,Beautiful apartment in barcelona,118.99200539425522,Entire home/apt,1,1,1,Historic Area,barcelona,39.768909548885574,141.20536607517926
+510,Beautiful apartment in barcelona,120.02995367391676,Private room,1,3,2,Downtown,barcelona,-82.33483282310974,-55.774655254618764
+511,Beautiful apartment in barcelona,110.25065191452082,Entire home/apt,4,2,1,Historic Area,barcelona,-30.270628143242362,-50.98688576561514
+512,Beautiful apartment in barcelona,141.55328456387946,Entire home/apt,4,3,1,Business District,barcelona,-3.8949130830268786,-148.81452995121464
+513,Beautiful apartment in barcelona,77.90847989272527,Entire home/apt,1,3,1,Historic Area,barcelona,-84.96647150871217,-87.8798997774046
+514,Beautiful apartment in barcelona,82.41213379858651,Entire home/apt,4,3,1,Suburb,barcelona,-59.12034820727061,-155.55612931690297
+515,Beautiful apartment in barcelona,94.64215415791887,Entire home/apt,3,1,1,Suburb,barcelona,-32.59615446601148,92.60366323218318
+516,Beautiful apartment in barcelona,118.99463334421105,Private room,5,1,2,Business District,barcelona,86.85132448620334,-115.08517177922735
+517,Beautiful apartment in barcelona,126.80162523977333,Private room,3,2,1,Suburb,barcelona,50.30565183897983,-151.58300992956742
+518,Beautiful apartment in barcelona,47.556631866197336,Shared room,4,2,1,Downtown,barcelona,61.3253649092147,-120.84362968573157
+519,Beautiful apartment in barcelona,124.24211487750122,Private room,2,1,2,Suburb,barcelona,30.15304002758191,-44.16002052741089
+520,Beautiful apartment in barcelona,107.9370948960762,Private room,1,1,1,Downtown,barcelona,-37.36898847381154,-27.902382484068966
+521,Beautiful apartment in barcelona,189.1382344960368,Entire home/apt,4,3,1,Historic Area,barcelona,37.70062263430117,143.48832599038303
+522,Beautiful apartment in barcelona,105.000737031014,Private room,4,1,1,Historic Area,barcelona,31.273376319896144,-79.340122498077
+523,Beautiful apartment in barcelona,200.19875002253954,Private room,4,3,1,Suburb,barcelona,19.791212595491785,78.38172995129872
+524,Beautiful apartment in barcelona,237.0941507512843,Entire home/apt,3,1,1,Suburb,barcelona,-36.3021293583295,142.16772620070418
+525,Beautiful apartment in barcelona,208.34088799627017,Private room,1,3,2,Business District,barcelona,-42.62141463771235,128.41221496222005
+526,Beautiful apartment in barcelona,100.91276172323523,Entire home/apt,5,1,2,Historic Area,barcelona,-29.46613859158426,-108.37112023235632
+527,Beautiful apartment in barcelona,175.9725541485093,Entire home/apt,4,1,1,Downtown,barcelona,-33.76853111889216,-79.3007994965505
+528,Beautiful apartment in barcelona,101.77306055140804,Private room,2,2,2,Business District,barcelona,-75.99012911069912,-160.39886748948896
+529,Beautiful apartment in barcelona,108.72464341869454,Private room,1,2,1,Business District,barcelona,54.410036583455735,-6.015348808117153
+530,Beautiful apartment in barcelona,112.08110571447779,Private room,5,3,2,Historic Area,barcelona,-23.533727426050632,-34.09943315328104
+531,Beautiful apartment in barcelona,156.8070573579087,Private room,2,2,1,Business District,barcelona,37.19462634937116,16.309352449915195
+532,Beautiful apartment in barcelona,106.30334014290847,Entire home/apt,5,2,1,Downtown,barcelona,-39.61359767888952,-15.164096699963693
+533,Beautiful apartment in barcelona,151.9337749749436,Entire home/apt,5,1,1,Business District,barcelona,18.362936492594045,84.8877703617348
+534,Beautiful apartment in barcelona,213.12344926306412,Entire home/apt,1,3,2,Downtown,barcelona,-83.75875167946191,61.14109028691445
+535,Beautiful apartment in barcelona,94.91027159531244,Private room,3,2,2,Downtown,barcelona,-70.91309499593949,-25.70286653842618
+536,Beautiful apartment in barcelona,69.59161368695868,Entire home/apt,2,2,2,Suburb,barcelona,-24.384652459551276,-166.3764047833459
+537,Beautiful apartment in barcelona,117.99307058528333,Private room,4,1,2,Historic Area,barcelona,-41.62737957933649,-56.23074372767607
+538,Beautiful apartment in barcelona,221.3993960149219,Entire home/apt,5,1,2,Historic Area,barcelona,-26.387429812779615,-63.29456914473424
+539,Beautiful apartment in barcelona,184.42861338991918,Private room,2,1,2,Historic Area,barcelona,77.52458800036305,-147.83111841218658
+540,Beautiful apartment in barcelona,107.2727188677404,Entire home/apt,1,3,1,Historic Area,barcelona,-76.69785925289648,-70.47549618596626
+541,Beautiful apartment in barcelona,97.72725166464213,Entire home/apt,2,1,1,Downtown,barcelona,-6.708451508450082,175.45155243441684
+542,Beautiful apartment in barcelona,166.18307444132986,Entire home/apt,4,3,2,Historic Area,barcelona,-54.313807673116926,115.65052404886507
+543,Beautiful apartment in barcelona,154.8802093446572,Entire home/apt,4,1,1,Historic Area,barcelona,-25.94906671636015,108.58978558511558
+544,Beautiful apartment in barcelona,181.13872314846398,Entire home/apt,1,2,1,Downtown,barcelona,31.86627903565349,123.58959798354789
+545,Beautiful apartment in barcelona,92.23785043152013,Private room,2,3,1,Suburb,barcelona,85.12904306023202,131.4183853885565
+546,Beautiful apartment in barcelona,145.80945230569188,Entire home/apt,3,1,2,Historic Area,barcelona,35.05098708366876,-62.87197792490798
+547,Beautiful apartment in barcelona,194.7985590235898,Private room,3,1,2,Business District,barcelona,69.27199746637308,-63.986091329977825
+548,Beautiful apartment in barcelona,206.43152892985833,Private room,5,2,2,Suburb,barcelona,-63.49344017407222,-58.87847065355052
+549,Beautiful apartment in barcelona,88.06139897047589,Private room,5,2,1,Suburb,barcelona,-57.349509404131865,114.67619055405237
+550,Beautiful apartment in barcelona,145.73271812210672,Entire home/apt,2,2,2,Suburb,barcelona,67.81832636257568,107.03268460773069
+551,Beautiful apartment in barcelona,135.7013699039273,Private room,5,1,1,Historic Area,barcelona,19.354021566911626,-173.91499269143927
+552,Beautiful apartment in barcelona,108.15978797077065,Entire home/apt,4,2,1,Downtown,barcelona,52.58148888456617,161.7038573680286
+553,Beautiful apartment in barcelona,113.22724725687178,Entire home/apt,1,2,1,Historic Area,barcelona,-49.885234542683165,-77.19625683312617
+554,Beautiful apartment in barcelona,178.35103698954575,Entire home/apt,5,3,1,Historic Area,barcelona,-27.252904517599553,45.4104572688544
+555,Beautiful apartment in barcelona,111.70155015741847,Entire home/apt,3,3,1,Suburb,barcelona,-75.4137850153573,50.36938005461877
+556,Beautiful apartment in barcelona,143.83812728674357,Private room,4,3,1,Downtown,barcelona,71.20538084380635,-139.18169626961668
+557,Beautiful apartment in barcelona,174.33639430215138,Entire home/apt,3,1,2,Historic Area,barcelona,82.1439764366473,70.46979168583667
+558,Beautiful apartment in barcelona,237.6221082779423,Entire home/apt,5,3,1,Historic Area,barcelona,64.34349255779611,12.088424688947981
+559,Beautiful apartment in barcelona,164.96814197082935,Entire home/apt,5,1,1,Historic Area,barcelona,-11.30754344916339,39.92594083484954
+560,Beautiful apartment in barcelona,186.04012762501668,Entire home/apt,4,2,1,Historic Area,barcelona,-28.59575199431162,-19.106855357588614
+561,Beautiful apartment in barcelona,163.14753796970032,Entire home/apt,3,1,1,Downtown,barcelona,-6.73186063334208,109.57053035970989
+562,Beautiful apartment in barcelona,139.7202932950083,Entire home/apt,1,1,2,Downtown,barcelona,24.771150541302234,48.65783322455769
+563,Beautiful apartment in barcelona,138.8278624798506,Entire home/apt,1,2,1,Downtown,barcelona,-12.328678141141324,-110.54595113350446
+564,Beautiful apartment in barcelona,144.18541420583279,Private room,4,3,2,Business District,barcelona,-14.108349924395554,90.98110797050265
+565,Beautiful apartment in barcelona,43.02175646444728,Private room,5,3,1,Downtown,barcelona,-12.412963191280099,0.9224590693577852
+566,Beautiful apartment in barcelona,133.64862321361167,Entire home/apt,4,3,2,Downtown,barcelona,44.02389290654375,-166.58110038543677
+567,Beautiful apartment in barcelona,171.91427523019544,Private room,3,2,2,Suburb,barcelona,51.622356645361805,-37.85616851722622
+568,Beautiful apartment in barcelona,113.15158372717009,Entire home/apt,1,1,2,Historic Area,barcelona,66.69689801108461,-35.37818536692811
+569,Beautiful apartment in barcelona,222.64043813492842,Private room,5,2,1,Historic Area,barcelona,-46.26229067527129,108.5160687064145
+570,Beautiful apartment in barcelona,156.25976708188765,Entire home/apt,3,2,2,Suburb,barcelona,-61.64914377848857,-95.77199037115281
+571,Beautiful apartment in barcelona,143.44118314168662,Private room,1,2,1,Downtown,barcelona,-27.87697512489592,-17.087325148698113
+572,Beautiful apartment in barcelona,191.79319017394033,Entire home/apt,1,2,2,Historic Area,barcelona,-14.31935936428134,-160.41354950414234
+573,Beautiful apartment in barcelona,178.20363711332485,Entire home/apt,2,1,2,Business District,barcelona,36.33617856491365,137.31833066710135
+574,Beautiful apartment in barcelona,206.6409991347127,Entire home/apt,5,3,1,Business District,barcelona,46.42747809329424,-20.223074055124073
+575,Beautiful apartment in barcelona,216.37992327007066,Entire home/apt,4,3,2,Suburb,barcelona,87.14751603165547,128.37360552527713
+576,Beautiful apartment in barcelona,223.26529810050005,Private room,2,2,1,Business District,barcelona,-21.919926815489063,63.80527447668362
+577,Beautiful apartment in barcelona,172.84284063444034,Private room,1,1,1,Suburb,barcelona,-17.546430782621712,-64.8528771635398
+578,Beautiful apartment in barcelona,98.15215096268729,Entire home/apt,5,2,1,Business District,barcelona,7.574395353709335,76.57445942404297
+579,Beautiful apartment in barcelona,138.08338621595385,Entire home/apt,5,1,2,Business District,barcelona,57.66038600853747,-11.214029478945122
+580,Beautiful apartment in barcelona,231.94989811725958,Entire home/apt,2,2,2,Business District,barcelona,28.968121584052156,-57.155536346516655
+581,Beautiful apartment in barcelona,162.96947366986916,Entire home/apt,3,3,2,Suburb,barcelona,13.078696496835391,60.454051216611475
+582,Beautiful apartment in barcelona,128.29101179776097,Entire home/apt,3,3,2,Historic Area,barcelona,26.66195333544161,98.76100430542931
+583,Beautiful apartment in barcelona,122.75533898138231,Entire home/apt,4,2,2,Suburb,barcelona,-6.398929447263669,67.90045769455261
+584,Beautiful apartment in barcelona,96.12750248182726,Private room,5,3,1,Downtown,barcelona,46.629642431314636,-13.370316811412835
+585,Beautiful apartment in barcelona,195.96677436252193,Entire home/apt,2,2,2,Downtown,barcelona,-76.44677201029795,-86.64896641335548
+586,Beautiful apartment in barcelona,127.41536698382293,Private room,1,1,1,Business District,barcelona,1.6243157258223988,111.74250744941594
+587,Beautiful apartment in barcelona,100.85990303595175,Private room,3,1,2,Business District,barcelona,55.1839771958565,-55.20693182642705
+588,Beautiful apartment in barcelona,106.50594143233701,Entire home/apt,2,1,2,Historic Area,barcelona,-35.546566051829664,40.663932791270895
+589,Beautiful apartment in barcelona,20.0,Entire home/apt,4,1,1,Historic Area,barcelona,61.814887328081,-138.47447716182597
+590,Beautiful apartment in barcelona,185.30595095294478,Private room,4,2,1,Historic Area,barcelona,50.90980321886721,86.50012534001485
+591,Beautiful apartment in barcelona,138.1305988076891,Entire home/apt,5,3,1,Business District,barcelona,14.520446319915521,163.04862254810837
+592,Beautiful apartment in barcelona,88.56521507176905,Entire home/apt,4,1,2,Suburb,barcelona,-44.613255869004306,-18.256212929687422
+593,Beautiful apartment in barcelona,219.35754612365173,Private room,4,3,2,Business District,barcelona,64.99335882886797,17.408767196593743
+594,Beautiful apartment in barcelona,152.32567520978853,Entire home/apt,3,2,1,Downtown,barcelona,-84.60560237986378,143.81637663553994
+595,Beautiful apartment in barcelona,37.92622777933046,Private room,3,3,1,Business District,barcelona,16.65238251864426,106.30735484566156
+596,Beautiful apartment in barcelona,186.09051878283108,Entire home/apt,4,3,2,Historic Area,barcelona,50.861640091588754,166.42082118988003
+597,Beautiful apartment in barcelona,99.46212644271452,Private room,5,3,1,Downtown,barcelona,-2.6274826701007896,-84.21661939548606
+598,Beautiful apartment in barcelona,179.77187293375513,Private room,3,2,1,Business District,barcelona,-71.48589736638051,-10.802510042353362
+599,Beautiful apartment in barcelona,175.25581948696197,Entire home/apt,3,2,1,Historic Area,barcelona,60.11668421390891,-15.968477461162053
+600,Beautiful apartment in barcelona,156.86824963340254,Private room,4,2,2,Business District,barcelona,73.63585280059979,-9.683332586835036
+601,Beautiful apartment in barcelona,87.41455544698209,Private room,5,3,2,Business District,barcelona,11.39574482579063,148.72527680848793
+602,Beautiful apartment in barcelona,88.36849564159229,Entire home/apt,4,1,2,Historic Area,barcelona,51.68783755832476,-106.01460453840785
+603,Beautiful apartment in barcelona,147.55494702084493,Private room,1,1,1,Downtown,barcelona,19.928661618670503,142.1630642335827
+604,Beautiful apartment in barcelona,102.93122046632699,Entire home/apt,1,3,1,Downtown,barcelona,13.190930961360237,25.605647150528966
+605,Beautiful apartment in barcelona,210.96630846679173,Private room,5,1,2,Suburb,barcelona,-66.46104023216361,13.263317684548781
+606,Beautiful apartment in barcelona,144.92656790552465,Entire home/apt,1,1,2,Downtown,barcelona,-11.377329650528168,-30.060062456023445
+607,Beautiful apartment in barcelona,99.75682639322736,Entire home/apt,5,3,1,Business District,barcelona,32.1828749464877,14.27186329680373
+608,Beautiful apartment in barcelona,199.92785771581168,Entire home/apt,1,2,2,Historic Area,barcelona,-8.193048857736926,109.18448592165055
+609,Beautiful apartment in barcelona,54.463245345606325,Entire home/apt,2,1,1,Downtown,barcelona,21.197617868008976,-2.795724557822865
+610,Beautiful apartment in barcelona,143.40830107473067,Private room,3,2,2,Business District,barcelona,71.065562970499,99.36817016378637
+611,Beautiful apartment in barcelona,177.8085595446734,Entire home/apt,4,1,2,Business District,barcelona,-24.080106298230262,-30.010735473309467
+612,Beautiful apartment in barcelona,98.5512296261734,Entire home/apt,5,3,2,Downtown,barcelona,59.127592704034214,-114.15748475250687
+613,Beautiful apartment in barcelona,128.37879192703076,Entire home/apt,1,3,2,Historic Area,barcelona,-84.77186687704268,-30.72143984646246
+614,Beautiful apartment in barcelona,116.2801320665387,Entire home/apt,2,2,2,Historic Area,barcelona,63.47920955575094,80.40386932694202
+615,Beautiful apartment in barcelona,93.77743653600446,Entire home/apt,1,2,2,Suburb,barcelona,-70.79808665983381,126.63066879639496
+616,Beautiful apartment in barcelona,153.8231996696326,Entire home/apt,2,2,1,Historic Area,barcelona,-32.14066970300162,97.7850705527311
+617,Beautiful apartment in barcelona,192.5511741346893,Private room,4,2,1,Historic Area,barcelona,2.420047967272339,-45.19645836734705
+618,Beautiful apartment in barcelona,250.18720081620006,Entire home/apt,3,3,1,Downtown,barcelona,27.006325344294126,28.493583279203108
+619,Beautiful apartment in barcelona,188.0977705728722,Private room,3,3,2,Downtown,barcelona,81.56015432961749,-50.2370411385852
+620,Beautiful apartment in barcelona,136.53292036621767,Private room,2,3,2,Business District,barcelona,-34.73453461880624,73.61898663545168
+621,Beautiful apartment in barcelona,205.73252487932314,Entire home/apt,1,2,2,Downtown,barcelona,-74.63722367001901,-22.87720834135183
+622,Beautiful apartment in barcelona,93.54348044240433,Private room,3,3,1,Suburb,barcelona,-7.409590656742168,95.341419523392
+623,Beautiful apartment in barcelona,123.18550844426288,Entire home/apt,1,3,2,Business District,barcelona,-27.851723872092272,-175.39338327021164
+624,Beautiful apartment in barcelona,197.63145629578307,Entire home/apt,5,1,1,Historic Area,barcelona,18.021441548899915,-57.544722989613575
+625,Beautiful apartment in barcelona,117.09739393162157,Entire home/apt,1,1,2,Downtown,barcelona,76.1008557646187,136.1600808467141
+626,Beautiful apartment in barcelona,152.88837422966185,Entire home/apt,5,1,1,Suburb,barcelona,25.8044590427658,-63.52384057623135
+627,Beautiful apartment in barcelona,114.9435668403519,Entire home/apt,5,2,1,Business District,barcelona,14.042566142649207,-37.88482563269625
+628,Beautiful apartment in barcelona,139.21812305322732,Private room,3,2,1,Suburb,barcelona,-45.704775319453454,104.66336257911155
+629,Beautiful apartment in barcelona,146.53831053599095,Private room,5,3,2,Suburb,barcelona,-42.34244578126002,-145.93831440945314
+630,Beautiful apartment in barcelona,173.566806209894,Private room,1,3,1,Historic Area,barcelona,-11.506339137081298,-67.71869049521847
+631,Beautiful apartment in barcelona,158.28520319908785,Entire home/apt,4,2,2,Business District,barcelona,70.43262910057749,98.80825520771208
+632,Beautiful apartment in barcelona,185.7495981016235,Private room,1,1,1,Downtown,barcelona,14.30706964565367,164.5262942136245
+633,Beautiful apartment in barcelona,169.60606184196635,Private room,2,3,1,Historic Area,barcelona,-0.963401915495524,101.82109645490993
+634,Beautiful apartment in barcelona,140.00698705658257,Entire home/apt,2,1,2,Suburb,barcelona,7.6585537661923695,-117.93152205526843
+635,Beautiful apartment in barcelona,119.53565998966722,Entire home/apt,1,3,1,Business District,barcelona,60.080803433415355,120.6069150338563
+636,Beautiful apartment in barcelona,104.2706920089511,Entire home/apt,2,1,1,Historic Area,barcelona,32.02097928549017,-8.720997246661028
+637,Beautiful apartment in barcelona,20.0,Entire home/apt,4,3,2,Downtown,barcelona,76.93649884169025,101.88196844623099
+638,Beautiful apartment in barcelona,144.24561918627836,Private room,2,1,1,Suburb,barcelona,14.713358971232239,-93.83235461130165
+639,Beautiful apartment in barcelona,92.8474912439993,Private room,3,1,1,Business District,barcelona,-54.71485145174336,-57.19227192058766
+640,Beautiful apartment in barcelona,106.19279838646602,Entire home/apt,4,2,1,Historic Area,barcelona,-86.62934749126009,144.58942422905682
+641,Beautiful apartment in barcelona,134.97314944740123,Private room,3,3,1,Historic Area,barcelona,-32.91949676604655,147.8879210714801
+642,Beautiful apartment in barcelona,123.94644992075322,Private room,3,1,1,Suburb,barcelona,-78.70751544187536,-77.33679212382515
+643,Beautiful apartment in barcelona,177.38043443139665,Private room,4,2,1,Historic Area,barcelona,-16.728294418689728,-149.92124558060672
+644,Beautiful apartment in barcelona,141.66879686150628,Entire home/apt,3,3,2,Downtown,barcelona,-56.17976942152865,154.44537849777612
+645,Beautiful apartment in barcelona,231.33991553877598,Entire home/apt,2,2,1,Downtown,barcelona,-17.11561257339784,-71.85454082934653
+646,Beautiful apartment in barcelona,259.70282676879094,Entire home/apt,1,1,1,Downtown,barcelona,-18.14341098176763,-136.7570220648838
+647,Beautiful apartment in barcelona,134.69472017179157,Private room,4,3,2,Business District,barcelona,-40.271567488486994,-54.678949198457886
+648,Beautiful apartment in barcelona,107.6504818040128,Private room,1,1,1,Historic Area,barcelona,27.507496999726087,-78.48035121326842
+649,Beautiful apartment in barcelona,61.83799916004459,Entire home/apt,4,1,2,Downtown,barcelona,-11.981913718861279,-150.99950976964672
+650,Beautiful apartment in barcelona,241.39023700070362,Entire home/apt,4,2,1,Downtown,barcelona,70.82213520472632,174.14610882959062
+651,Beautiful apartment in barcelona,113.80331842929112,Private room,3,1,1,Business District,barcelona,-76.30552645526807,-74.24252117926542
+652,Beautiful apartment in barcelona,122.98576964916506,Entire home/apt,1,3,1,Historic Area,barcelona,-16.087754126555055,-81.94339330983073
+653,Beautiful apartment in barcelona,115.01758084426183,Entire home/apt,2,2,2,Downtown,barcelona,49.67093597684246,-28.825010708939715
+654,Beautiful apartment in barcelona,133.6667347338177,Entire home/apt,1,1,2,Downtown,barcelona,-0.9836491050832308,-30.66417294288209
+655,Beautiful apartment in barcelona,126.1527866020051,Entire home/apt,4,1,1,Downtown,barcelona,83.89462907931934,-23.822080811831853
+656,Beautiful apartment in barcelona,191.3397832599938,Entire home/apt,2,1,1,Business District,barcelona,-58.53186531083464,146.38678870065934
+657,Beautiful apartment in barcelona,20.0,Entire home/apt,3,2,1,Historic Area,barcelona,-33.11564497611142,-158.3148980414653
+658,Beautiful apartment in barcelona,140.6184868855238,Private room,2,3,2,Downtown,barcelona,-69.09226953356746,158.9922164570711
+659,Beautiful apartment in barcelona,185.8996690923214,Shared room,2,2,2,Suburb,barcelona,-45.5886626861666,59.731372913883234
+660,Beautiful apartment in barcelona,115.48031356129971,Entire home/apt,1,1,1,Business District,barcelona,31.055805341361747,71.10387480912817
+661,Beautiful apartment in barcelona,179.41609142053375,Entire home/apt,4,2,2,Suburb,barcelona,-2.3497204817044803,-123.1732657811738
+662,Beautiful apartment in barcelona,154.47508058695237,Entire home/apt,4,1,2,Historic Area,barcelona,-60.82789865181495,-61.51478467128865
+663,Beautiful apartment in barcelona,114.11011169223158,Entire home/apt,4,2,2,Business District,barcelona,-4.554887521666842,-161.2010208018416
+664,Beautiful apartment in barcelona,59.38970148943599,Private room,5,1,2,Business District,barcelona,62.53226259571545,55.108453906644826
+665,Beautiful apartment in barcelona,170.32654923215495,Entire home/apt,3,2,1,Business District,barcelona,-10.831345612424556,-57.654311234425435
+666,Beautiful apartment in barcelona,165.91524196488294,Entire home/apt,1,1,2,Historic Area,barcelona,-87.62138478117734,18.45125588400552
+667,Beautiful apartment in barcelona,112.96860110508516,Private room,4,1,1,Suburb,barcelona,-80.11412300173136,90.98219127225622
+668,Beautiful apartment in barcelona,187.99434122111322,Private room,2,2,1,Downtown,barcelona,-11.138339944047715,19.27227728059205
+669,Beautiful apartment in barcelona,125.7468900755887,Entire home/apt,5,2,2,Historic Area,barcelona,16.784122628954833,-154.2618154081736
+670,Beautiful apartment in barcelona,201.72167992307956,Entire home/apt,3,1,2,Downtown,barcelona,69.57594283216363,-157.80955021847092
+671,Beautiful apartment in barcelona,165.15008528504103,Entire home/apt,4,3,2,Downtown,barcelona,86.75307275726959,132.17679307415636
+672,Beautiful apartment in barcelona,223.99985590122395,Entire home/apt,5,1,2,Downtown,barcelona,86.4676997523849,-85.6261925122832
+673,Beautiful apartment in barcelona,168.15069644157248,Entire home/apt,3,1,2,Business District,barcelona,10.420916172503098,-49.604136021799604
+674,Beautiful apartment in barcelona,151.40123232671095,Private room,2,3,1,Business District,barcelona,-83.56852352036661,-101.37729879863974
+675,Beautiful apartment in barcelona,55.77115920638998,Entire home/apt,5,1,1,Suburb,barcelona,-51.573217567369234,71.5971445794749
+676,Beautiful apartment in barcelona,152.68379944175885,Private room,1,2,1,Historic Area,barcelona,-11.820291221593237,-41.004494878631874
+677,Beautiful apartment in barcelona,138.03861582534321,Private room,3,2,1,Downtown,barcelona,68.34167287216721,-15.7228444885086
+678,Beautiful apartment in barcelona,230.75812857469447,Entire home/apt,5,3,2,Historic Area,barcelona,-86.11939715984019,62.80697097289598
+679,Beautiful apartment in barcelona,160.67338522454233,Entire home/apt,5,1,2,Historic Area,barcelona,1.6810983174720207,44.30320754752168
+680,Beautiful apartment in barcelona,189.12542711755518,Private room,3,2,2,Historic Area,barcelona,27.623784486835774,98.76386990455484
+681,Beautiful apartment in barcelona,220.19440836216387,Entire home/apt,5,1,2,Business District,barcelona,-38.11863004324102,89.57534163565492
+682,Beautiful apartment in barcelona,216.97610180360266,Entire home/apt,5,3,1,Downtown,barcelona,-33.177893234228605,-21.6379781767545
+683,Beautiful apartment in barcelona,145.64990917565865,Entire home/apt,3,2,1,Downtown,barcelona,-20.083134900494926,-110.93229211855858
+684,Beautiful apartment in barcelona,256.44628304674717,Private room,2,3,2,Historic Area,barcelona,-40.57303116060025,-99.64090934832177
+685,Beautiful apartment in barcelona,124.69553796709972,Entire home/apt,1,1,1,Suburb,barcelona,-11.306083566590729,74.42574204020082
+686,Beautiful apartment in barcelona,216.52437245562356,Entire home/apt,3,1,1,Business District,barcelona,-61.54326922629856,-85.93576668195543
+687,Beautiful apartment in barcelona,112.67143959659727,Private room,4,1,2,Historic Area,barcelona,-54.12025885591512,-21.436373049900823
+688,Beautiful apartment in barcelona,193.00149114826255,Private room,5,3,2,Historic Area,barcelona,-83.31549200780569,-141.1539809838484
+689,Beautiful apartment in barcelona,101.80986489271193,Private room,1,2,1,Downtown,barcelona,-15.963362740243667,-135.98678405223086
+690,Beautiful apartment in barcelona,180.93679874996778,Private room,1,3,2,Suburb,barcelona,37.32088541921229,-90.01886572618858
+691,Beautiful apartment in barcelona,107.30360482649542,Entire home/apt,3,2,2,Historic Area,barcelona,1.1073954986553503,-149.46005111754096
+692,Beautiful apartment in barcelona,98.16272986652817,Shared room,4,1,2,Suburb,barcelona,5.518402034052642,-81.15825241218454
+693,Beautiful apartment in barcelona,101.6845014958374,Entire home/apt,4,1,1,Downtown,barcelona,-9.00965644039627,24.549345365182802
+694,Beautiful apartment in barcelona,174.89893588374287,Private room,2,3,2,Downtown,barcelona,15.27240655789197,88.11676079348581
+695,Beautiful apartment in barcelona,174.72441705769896,Entire home/apt,4,2,1,Historic Area,barcelona,-48.65825593228101,-168.2270260652721
+696,Beautiful apartment in barcelona,174.50981299727593,Private room,3,1,2,Suburb,barcelona,-52.64715603108251,36.22204179778021
+697,Beautiful apartment in barcelona,161.06662130450076,Private room,1,1,2,Historic Area,barcelona,79.55359836511713,-49.25287775304358
+698,Beautiful apartment in barcelona,125.79797509668725,Entire home/apt,1,3,2,Historic Area,barcelona,-8.92630722770815,-98.4091326717811
+699,Beautiful apartment in barcelona,113.9290080762317,Private room,4,3,1,Historic Area,barcelona,58.891645617553706,-168.53120578497493
+700,Beautiful apartment in barcelona,98.24741047236131,Private room,5,2,1,Historic Area,barcelona,75.02971542524438,-62.6626034700905
+701,Beautiful apartment in barcelona,95.25137948033739,Entire home/apt,2,1,2,Suburb,barcelona,20.67901284619782,104.28415194397024
+702,Beautiful apartment in barcelona,210.65150475720924,Entire home/apt,4,2,2,Historic Area,barcelona,-36.21721163543194,10.80824420157785
+703,Beautiful apartment in barcelona,97.05770005216033,Private room,3,2,1,Downtown,barcelona,32.3645780352721,99.23200684179704
+704,Beautiful apartment in barcelona,103.39299492540233,Private room,2,2,2,Downtown,barcelona,-12.435499181144806,-31.551913215067117
+705,Beautiful apartment in barcelona,100.09162965983758,Entire home/apt,4,3,1,Suburb,barcelona,85.15225821652243,123.57153586938364
+706,Beautiful apartment in barcelona,83.66502572718653,Entire home/apt,2,2,2,Historic Area,barcelona,56.032129567824114,-125.87241597108952
+707,Beautiful apartment in barcelona,165.23262505082513,Private room,5,2,1,Historic Area,barcelona,56.69006819813987,115.21212230368474
+708,Beautiful apartment in barcelona,123.20417081943083,Entire home/apt,3,2,2,Business District,barcelona,15.964022080350361,-8.639896910752157
+709,Beautiful apartment in barcelona,141.8100382810589,Entire home/apt,4,3,1,Historic Area,barcelona,-88.48520225198871,88.56132218612572
+710,Beautiful apartment in barcelona,144.17333294404915,Entire home/apt,1,3,2,Suburb,barcelona,59.72772996029724,-93.44803055479994
+711,Beautiful apartment in barcelona,164.4332355291931,Entire home/apt,3,1,2,Suburb,barcelona,-85.43305917246609,-4.983477401698792
+712,Beautiful apartment in barcelona,155.063610906152,Private room,5,3,2,Business District,barcelona,-67.97554901526132,83.80522021722504
+713,Beautiful apartment in barcelona,209.18991491939386,Entire home/apt,5,3,2,Downtown,barcelona,60.96044153569616,-5.848124415216603
+714,Beautiful apartment in barcelona,116.60451569482596,Entire home/apt,1,2,2,Suburb,barcelona,-50.61690489005437,-15.083232440092218
+715,Beautiful apartment in barcelona,120.39366274995172,Entire home/apt,3,1,2,Historic Area,barcelona,61.40270641036025,111.83800267272517
+716,Beautiful apartment in barcelona,145.55361380016652,Entire home/apt,4,3,1,Historic Area,barcelona,-47.45684018090665,-121.55435254462374
+717,Beautiful apartment in barcelona,146.33574580260387,Private room,1,1,2,Downtown,barcelona,48.72749758798258,-8.96339309864075
+718,Beautiful apartment in barcelona,75.85344427813638,Entire home/apt,4,2,2,Business District,barcelona,7.591754936918605,116.05484984633551
+719,Beautiful apartment in barcelona,71.16736233415362,Private room,2,3,2,Suburb,barcelona,30.77889546064904,124.29125544702026
+720,Beautiful apartment in barcelona,142.96118760756667,Private room,4,2,2,Historic Area,barcelona,60.85464324740116,-137.42155871081272
+721,Beautiful apartment in barcelona,219.28988560743085,Entire home/apt,2,2,1,Downtown,barcelona,87.12511463357347,126.0550491150023
+722,Beautiful apartment in barcelona,224.23776388773598,Shared room,4,1,1,Downtown,barcelona,-74.57547409369559,-175.62477392650115
+723,Beautiful apartment in barcelona,94.13961579168381,Entire home/apt,2,3,2,Downtown,barcelona,33.368992088294945,128.00115765817088
+724,Beautiful apartment in barcelona,128.47484121669905,Private room,3,1,2,Historic Area,barcelona,82.57058659107383,-84.6834025235131
+725,Beautiful apartment in barcelona,158.12610677155618,Entire home/apt,5,2,2,Downtown,barcelona,-22.71678758510896,28.140694871849746
+726,Beautiful apartment in barcelona,165.1958544635029,Entire home/apt,3,3,2,Downtown,barcelona,-29.925929774274117,-176.5334508696508
+727,Beautiful apartment in barcelona,101.3198009577017,Private room,1,2,2,Downtown,barcelona,32.39585801589445,83.33736878678303
+728,Beautiful apartment in barcelona,235.12426441594934,Entire home/apt,3,1,2,Suburb,barcelona,-17.648809795122943,-24.637845646017695
+729,Beautiful apartment in barcelona,121.48700957511457,Entire home/apt,3,1,1,Historic Area,barcelona,-51.39710705161855,124.48803669947432
+730,Beautiful apartment in barcelona,168.44462390796656,Entire home/apt,5,2,1,Suburb,barcelona,-60.935924554813525,19.9872008153512
+731,Beautiful apartment in barcelona,133.53683370350808,Entire home/apt,3,1,1,Business District,barcelona,-55.32656154375724,120.47645260439276
+732,Beautiful apartment in barcelona,133.78241492473634,Entire home/apt,1,1,1,Downtown,barcelona,36.77598533874844,40.19926277934988
+733,Beautiful apartment in barcelona,187.83512846173275,Entire home/apt,3,2,2,Historic Area,barcelona,75.36511927686618,88.51309323945208
+734,Beautiful apartment in barcelona,199.24895380703225,Private room,3,3,2,Business District,barcelona,55.0824656406723,89.27155229119467
+735,Beautiful apartment in barcelona,184.0371021502346,Entire home/apt,3,3,1,Suburb,barcelona,-9.32370379988292,-91.2027525002685
+736,Beautiful apartment in barcelona,105.84140582291171,Entire home/apt,3,3,1,Business District,barcelona,5.1482072453850805,27.810236531306998
+737,Beautiful apartment in barcelona,82.72047668909708,Private room,5,2,2,Suburb,barcelona,21.631218353415576,134.59079457230928
+738,Beautiful apartment in barcelona,283.0157653641663,Private room,5,2,1,Historic Area,barcelona,14.390393670483078,136.39553339678127
+739,Beautiful apartment in barcelona,165.34863683539353,Entire home/apt,1,1,1,Suburb,barcelona,84.32509423616196,-41.50524725803342
+740,Beautiful apartment in barcelona,105.10685209980457,Private room,1,3,2,Business District,barcelona,69.60475367592718,-63.03812324854192
+741,Beautiful apartment in barcelona,197.1108281261496,Entire home/apt,1,1,1,Suburb,barcelona,-82.16276712978856,55.428302304402564
+742,Beautiful apartment in barcelona,104.70529718323704,Private room,3,2,2,Suburb,barcelona,60.43785259399857,100.25796676561959
+743,Beautiful apartment in barcelona,248.42105194330952,Entire home/apt,4,3,1,Business District,barcelona,-69.46902690565588,-167.23120618195375
+744,Beautiful apartment in barcelona,129.61412284079978,Entire home/apt,3,2,2,Business District,barcelona,34.2377166940788,-146.36446013260561
+745,Beautiful apartment in barcelona,192.94430610587483,Entire home/apt,4,1,2,Downtown,barcelona,-38.58299772449045,100.34351872056413
+746,Beautiful apartment in barcelona,147.7555180934607,Private room,1,1,2,Business District,barcelona,49.209012466588604,-22.752269018304332
+747,Beautiful apartment in barcelona,73.79405747432018,Entire home/apt,3,2,1,Suburb,barcelona,-88.45087684026917,60.35333810477172
+748,Beautiful apartment in barcelona,100.80277389442722,Shared room,1,2,1,Historic Area,barcelona,-21.19107500554189,115.33086144018245
+749,Beautiful apartment in barcelona,111.6219816468224,Private room,5,3,1,Historic Area,barcelona,-86.12598327986608,92.44893124202923
+750,Beautiful apartment in barcelona,115.75899052215142,Shared room,1,2,1,Downtown,barcelona,81.63540396085878,111.49841892600875
+751,Beautiful apartment in barcelona,159.37341608002257,Entire home/apt,3,1,2,Suburb,barcelona,-87.23431430001881,4.996812192882231
+752,Beautiful apartment in barcelona,28.409380866706414,Private room,5,1,1,Business District,barcelona,-62.04781127901691,-123.20192863958519
+753,Beautiful apartment in barcelona,159.71369774004944,Entire home/apt,5,2,2,Suburb,barcelona,7.0691014117390125,-9.53703671811644
+754,Beautiful apartment in barcelona,51.21101381101745,Entire home/apt,4,2,1,Business District,barcelona,26.307198588207285,166.78385618583974
+755,Beautiful apartment in barcelona,167.89678991370383,Entire home/apt,2,3,2,Business District,barcelona,41.2184266438984,-70.03672616842078
+756,Beautiful apartment in barcelona,109.97256293804955,Entire home/apt,5,1,2,Business District,barcelona,-45.55757673624446,-29.062468286356108
+757,Beautiful apartment in barcelona,156.73096857498527,Private room,2,1,2,Downtown,barcelona,-35.82089894922637,95.55652530133659
+758,Beautiful apartment in barcelona,83.30205724194214,Shared room,1,1,1,Business District,barcelona,-46.81747759812232,-152.64957751065273
+759,Beautiful apartment in barcelona,118.53371785449089,Entire home/apt,1,2,1,Suburb,barcelona,-46.06689198482421,92.53698317895919
+760,Beautiful apartment in barcelona,47.67884160811748,Entire home/apt,5,1,2,Downtown,barcelona,50.7227245871575,-81.2834390883658
+761,Beautiful apartment in barcelona,87.68945821939616,Private room,4,2,1,Downtown,barcelona,80.63978337011847,-83.76214556028397
+762,Beautiful apartment in barcelona,220.0715927625585,Entire home/apt,1,3,2,Historic Area,barcelona,17.244528408340543,29.672383724700467
+763,Beautiful apartment in barcelona,221.39181664904322,Private room,2,2,1,Downtown,barcelona,-61.66249376728246,-88.09662976466221
+764,Beautiful apartment in barcelona,87.79071546706128,Private room,5,3,1,Suburb,barcelona,-78.22209211769001,50.815785512124904
+765,Beautiful apartment in barcelona,133.0718935870139,Entire home/apt,5,3,1,Historic Area,barcelona,-46.9482174637516,147.18658244306886
+766,Beautiful apartment in barcelona,172.91629357802003,Private room,4,2,1,Business District,barcelona,-57.997005625301,-34.33167330352947
+767,Beautiful apartment in barcelona,154.0237842958323,Private room,5,3,2,Historic Area,barcelona,14.13380987253791,159.67922798732224
+768,Beautiful apartment in barcelona,121.2046461415525,Private room,3,2,1,Downtown,barcelona,35.62752002108222,159.21458907990427
+769,Beautiful apartment in barcelona,72.14549797497,Entire home/apt,2,1,1,Business District,barcelona,-89.17365940640455,-105.275132250085
+770,Beautiful apartment in barcelona,193.85142593512896,Private room,3,2,1,Business District,barcelona,-10.868334739235308,-24.55682370289449
+771,Beautiful apartment in barcelona,124.60810420151404,Entire home/apt,3,3,2,Suburb,barcelona,22.136265954236293,176.44102351547605
+772,Beautiful apartment in barcelona,67.72668225045065,Private room,2,3,2,Downtown,barcelona,-55.28237644279323,-133.74327866931478
+773,Beautiful apartment in barcelona,147.7404508983743,Entire home/apt,5,1,2,Suburb,barcelona,72.17475019606309,-8.872839796110554
+774,Beautiful apartment in barcelona,132.82133876369548,Entire home/apt,5,2,2,Downtown,barcelona,8.822208641113122,-24.52379030035155
+775,Beautiful apartment in barcelona,124.56815258032316,Private room,3,1,2,Downtown,barcelona,-27.828399861023406,111.5980085848363
+776,Beautiful apartment in barcelona,156.32808754230433,Entire home/apt,2,3,2,Business District,barcelona,-86.63838934432671,-121.64915015931197
+777,Beautiful apartment in barcelona,139.35746277270323,Entire home/apt,1,2,1,Business District,barcelona,-2.8247643714227166,-100.25637516546561
+778,Beautiful apartment in barcelona,206.06509945736815,Entire home/apt,2,3,2,Historic Area,barcelona,-29.529714090172035,-116.80081717594003
+779,Beautiful apartment in barcelona,104.33836193841552,Entire home/apt,3,2,2,Downtown,barcelona,84.51833255875738,-120.01325015262128
+780,Beautiful apartment in barcelona,111.45933922698646,Entire home/apt,2,1,1,Downtown,barcelona,-21.824106546874845,-87.1966735267432
+781,Beautiful apartment in barcelona,188.5782524584244,Entire home/apt,2,1,1,Business District,barcelona,75.78133477887368,10.159513155035626
+782,Beautiful apartment in barcelona,274.76654370751993,Entire home/apt,1,3,1,Downtown,barcelona,33.48978956342515,74.48123708349354
+783,Beautiful apartment in barcelona,266.9429934330964,Entire home/apt,4,1,1,Downtown,barcelona,-76.68664964476497,-43.08871251679528
+784,Beautiful apartment in barcelona,186.59485337553946,Entire home/apt,4,1,2,Downtown,barcelona,77.88968595712325,-19.35744066138426
+785,Beautiful apartment in barcelona,132.47228574937566,Entire home/apt,1,3,2,Suburb,barcelona,-59.67928375986513,105.26165289233631
+786,Beautiful apartment in barcelona,123.29800135922672,Entire home/apt,2,3,2,Historic Area,barcelona,-9.355757898983683,9.078645656756947
+787,Beautiful apartment in barcelona,130.645847678929,Entire home/apt,3,3,2,Historic Area,barcelona,76.14072392784246,32.319982519790074
+788,Beautiful apartment in barcelona,62.938786731921425,Private room,1,2,1,Downtown,barcelona,59.131779584308276,6.470482994552924
+789,Beautiful apartment in barcelona,184.14718428081335,Entire home/apt,4,3,2,Downtown,barcelona,-2.2352768321258765,104.3004153902645
+790,Beautiful apartment in barcelona,216.06759113319356,Private room,4,2,2,Business District,barcelona,-52.75430249280548,-113.9465293116778
+791,Beautiful apartment in barcelona,143.24785046589778,Private room,1,3,1,Historic Area,barcelona,1.666988756846436,173.2506644094662
+792,Beautiful apartment in barcelona,254.64520772496024,Entire home/apt,2,2,1,Historic Area,barcelona,8.574187508167569,136.59418513200256
+793,Beautiful apartment in barcelona,286.30389434129154,Entire home/apt,5,3,1,Business District,barcelona,89.44859132824234,-35.90633728094548
+794,Beautiful apartment in barcelona,194.2543134721193,Entire home/apt,3,2,2,Historic Area,barcelona,58.32563167479756,-30.566913453817023
+795,Beautiful apartment in barcelona,116.48164006294817,Entire home/apt,5,1,2,Suburb,barcelona,65.03706431199853,125.63779036854783
+796,Beautiful apartment in barcelona,107.08994361196434,Entire home/apt,3,3,1,Business District,barcelona,87.51373645636426,-19.5967328000888
+797,Beautiful apartment in barcelona,188.703471339123,Private room,5,3,1,Downtown,barcelona,4.197482730348099,2.938793989763468
+798,Beautiful apartment in barcelona,202.66381707633965,Entire home/apt,5,2,2,Suburb,barcelona,15.340768007580621,88.55134103513228
+799,Beautiful apartment in barcelona,117.15757753877611,Entire home/apt,3,1,2,Historic Area,barcelona,-8.200040944474694,-40.32365211874742
+800,Beautiful apartment in barcelona,92.02286530424263,Private room,3,1,1,Downtown,barcelona,-67.41827219442396,-16.553190812593527
+801,Beautiful apartment in barcelona,64.46410915108633,Private room,4,2,2,Historic Area,barcelona,4.546210223312585,-166.6371875160829
+802,Beautiful apartment in barcelona,97.8178774341016,Entire home/apt,2,3,2,Historic Area,barcelona,14.865999256905397,-132.0551654000406
+803,Beautiful apartment in barcelona,129.09002479772207,Entire home/apt,2,1,2,Downtown,barcelona,-47.291013876303865,-14.882614797815478
+804,Beautiful apartment in barcelona,204.52365839891658,Private room,4,3,1,Downtown,barcelona,50.90837544840326,-163.56078441418978
+805,Beautiful apartment in barcelona,121.36384276661586,Entire home/apt,5,2,1,Suburb,barcelona,-67.59318094712594,-69.47525315995966
+806,Beautiful apartment in barcelona,20.0,Private room,3,3,1,Historic Area,barcelona,0.35986490579601593,-22.59213744792868
+807,Beautiful apartment in barcelona,117.23874167384716,Entire home/apt,1,1,1,Business District,barcelona,29.288355255231124,-143.4177516530021
+808,Beautiful apartment in barcelona,133.3425501480104,Entire home/apt,5,2,1,Business District,barcelona,-80.11236232356518,-156.48280729941536
+809,Beautiful apartment in barcelona,132.2463474825305,Entire home/apt,2,1,2,Business District,barcelona,54.729595733827324,-174.13905543708958
+810,Beautiful apartment in barcelona,20.82701387486125,Private room,3,3,1,Historic Area,barcelona,-35.252245251902956,-5.28385292468073
+811,Beautiful apartment in barcelona,132.94257279297406,Private room,4,3,2,Historic Area,barcelona,39.194857417261915,-127.13935988907156
+812,Beautiful apartment in barcelona,216.00175287691934,Entire home/apt,5,2,2,Downtown,barcelona,-70.52233474415272,67.89476596858651
+813,Beautiful apartment in barcelona,126.69204721547229,Entire home/apt,1,1,1,Suburb,barcelona,21.653749646794452,-2.5414186848192344
+814,Beautiful apartment in barcelona,116.26000582641669,Entire home/apt,5,1,1,Historic Area,barcelona,10.29818221454589,-173.1826520429533
+815,Beautiful apartment in barcelona,111.39217008114984,Private room,4,1,1,Business District,barcelona,-62.999533285255445,-158.74747266409867
+816,Beautiful apartment in barcelona,157.66105569508056,Entire home/apt,1,2,1,Historic Area,barcelona,22.454081135668105,150.40206215132883
+817,Beautiful apartment in barcelona,73.83403931657949,Private room,5,3,1,Suburb,barcelona,34.43835225877032,-135.2394861856532
+818,Beautiful apartment in barcelona,93.32532562324812,Private room,4,3,2,Historic Area,barcelona,-0.26957789396919907,92.63664435897766
+819,Beautiful apartment in barcelona,206.10470654003856,Entire home/apt,5,3,1,Suburb,barcelona,14.143817758725305,-91.34228476355702
+820,Beautiful apartment in barcelona,183.5532537946621,Private room,3,1,2,Downtown,barcelona,69.73552033216538,-64.23610716828021
+821,Beautiful apartment in barcelona,122.87882300875833,Entire home/apt,5,2,1,Suburb,barcelona,35.586542602477564,-171.07527788269013
+822,Beautiful apartment in barcelona,174.31636427044896,Entire home/apt,4,1,1,Business District,barcelona,73.0718394005211,20.21348676956589
+823,Beautiful apartment in barcelona,104.01673251511892,Private room,2,2,2,Historic Area,barcelona,9.421911668213909,-11.863978339297233
+824,Beautiful apartment in barcelona,103.39430761059765,Entire home/apt,4,1,1,Historic Area,barcelona,-58.526449018706316,88.18363498355905
+825,Beautiful apartment in barcelona,102.37853808642161,Private room,5,2,1,Business District,barcelona,-45.66765833779615,146.04814804719194
+826,Beautiful apartment in barcelona,71.51107835936905,Entire home/apt,3,1,2,Suburb,barcelona,-58.24609833939721,17.175167709539295
+827,Beautiful apartment in barcelona,145.2640579052687,Entire home/apt,2,1,1,Historic Area,barcelona,-29.65526101687169,162.81603302735152
+828,Beautiful apartment in barcelona,249.50823621082827,Shared room,4,2,1,Historic Area,barcelona,-4.043492978320259,-126.66698580063468
+829,Beautiful apartment in barcelona,50.12090127915191,Private room,2,3,1,Suburb,barcelona,-43.93233133368557,-55.927573662048786
+830,Beautiful apartment in barcelona,234.30030094649015,Private room,3,3,1,Suburb,barcelona,-4.385744821645346,118.74303817623093
+831,Beautiful apartment in barcelona,20.0,Entire home/apt,1,2,1,Suburb,barcelona,-24.415545148772765,19.19319722789089
+832,Beautiful apartment in barcelona,174.95422565457974,Entire home/apt,2,2,2,Historic Area,barcelona,9.962507631271535,16.909737513414854
+833,Beautiful apartment in barcelona,57.14037172777992,Private room,4,3,2,Business District,barcelona,-12.867520776182275,-14.261102002720719
+834,Beautiful apartment in barcelona,175.55848371033625,Entire home/apt,3,1,1,Business District,barcelona,-11.8632946353803,-173.28015585254772
+835,Beautiful apartment in barcelona,109.35446069638911,Shared room,4,3,2,Downtown,barcelona,-1.6881868842124135,-151.0774908394909
+836,Beautiful apartment in barcelona,185.90729868026386,Entire home/apt,3,2,2,Suburb,barcelona,87.81754150445539,-147.77472285752174
+837,Beautiful apartment in barcelona,109.76257511310551,Entire home/apt,4,1,1,Business District,barcelona,10.1787206957802,-111.79501855384903
+838,Beautiful apartment in barcelona,174.6632044916,Entire home/apt,3,2,1,Suburb,barcelona,40.200791988318514,-146.06063510859147
+839,Beautiful apartment in barcelona,139.17856388421475,Entire home/apt,5,3,2,Historic Area,barcelona,-14.985793570747404,-141.62262563083775
+840,Beautiful apartment in barcelona,210.40629058294434,Private room,4,1,2,Business District,barcelona,-31.34716968033033,49.28061433711983
+841,Beautiful apartment in barcelona,140.28863464976013,Shared room,3,3,2,Historic Area,barcelona,74.98389560295655,-137.39501430949744
+842,Beautiful apartment in barcelona,160.33864754608598,Entire home/apt,1,3,1,Downtown,barcelona,43.62485901648273,-12.588186022895428
+843,Beautiful apartment in barcelona,152.77559297761277,Entire home/apt,3,3,2,Business District,barcelona,14.837357836388435,-157.27348948117287
+844,Beautiful apartment in barcelona,193.65025596570464,Private room,1,1,2,Business District,barcelona,-29.442367144279054,-83.01346178618572
+845,Beautiful apartment in barcelona,196.52944932790137,Private room,2,3,2,Downtown,barcelona,-43.58515070273026,152.7657442038231
+846,Beautiful apartment in barcelona,151.79456950183967,Entire home/apt,3,1,1,Suburb,barcelona,-44.627097647295564,-168.8375434076104
+847,Beautiful apartment in barcelona,63.17161329340354,Entire home/apt,2,3,2,Business District,barcelona,0.6715506941212368,135.70623831206433
+848,Beautiful apartment in barcelona,101.03832476621702,Entire home/apt,2,3,1,Downtown,barcelona,67.46768389783034,93.45933276226549
+849,Beautiful apartment in barcelona,189.03117067545332,Private room,5,2,1,Historic Area,barcelona,68.58860765809877,151.5298039182395
+850,Beautiful apartment in barcelona,72.35639547456809,Entire home/apt,3,3,1,Downtown,barcelona,44.09734747625424,103.2737685201169
+851,Beautiful apartment in barcelona,112.98250609887702,Private room,5,1,2,Historic Area,barcelona,7.648410228053265,117.42444949771391
+852,Beautiful apartment in barcelona,119.28144092823236,Entire home/apt,5,2,1,Downtown,barcelona,-47.716247206765786,-141.21940327512385
+853,Beautiful apartment in barcelona,138.0938960610767,Private room,2,1,1,Business District,barcelona,-3.80656568505961,120.79661968680813
+854,Beautiful apartment in barcelona,130.95435315461054,Entire home/apt,4,3,2,Suburb,barcelona,35.05005934887818,-8.236438358642914
+855,Beautiful apartment in barcelona,151.5985483768906,Entire home/apt,2,2,1,Business District,barcelona,17.102996883025583,-53.43153199009329
+856,Beautiful apartment in barcelona,96.2680588804988,Entire home/apt,2,2,1,Business District,barcelona,2.526142540673149,-124.61110605553807
+857,Beautiful apartment in barcelona,106.22980255086875,Private room,1,2,1,Historic Area,barcelona,-12.921908484001037,-179.7589194117425
+858,Beautiful apartment in barcelona,238.5204914021867,Entire home/apt,4,1,1,Business District,barcelona,45.452573377047315,51.346476938625955
+859,Beautiful apartment in barcelona,219.82286246686022,Private room,2,2,1,Downtown,barcelona,61.60232225489605,81.36796140528628
+860,Beautiful apartment in barcelona,175.36783298419562,Private room,4,2,1,Suburb,barcelona,40.12402267444571,-40.28805196954414
+861,Beautiful apartment in barcelona,180.4610484429336,Entire home/apt,1,1,2,Business District,barcelona,78.8269567208383,-120.87202667256733
+862,Beautiful apartment in barcelona,162.78324326227744,Private room,4,1,2,Suburb,barcelona,50.377228505879145,-127.9562998318271
+863,Beautiful apartment in barcelona,146.4529448685122,Private room,3,1,1,Historic Area,barcelona,-8.891126637756315,-119.43439900535921
+864,Beautiful apartment in barcelona,105.60715498987744,Private room,1,3,1,Business District,barcelona,21.015627493997002,-159.76500966419093
+865,Beautiful apartment in barcelona,221.5304217593041,Private room,4,1,2,Suburb,barcelona,0.7860959675046786,-50.52674536526354
+866,Beautiful apartment in barcelona,242.46696594728115,Private room,5,1,2,Downtown,barcelona,8.338193448458114,41.81810128594472
+867,Beautiful apartment in barcelona,121.36496014117506,Entire home/apt,4,2,1,Suburb,barcelona,71.22597551788942,-19.041402058213237
+868,Beautiful apartment in barcelona,203.88200914681426,Private room,1,3,1,Downtown,barcelona,-35.845467067971875,-134.82679912013464
+869,Beautiful apartment in barcelona,127.08132576238792,Private room,5,2,1,Downtown,barcelona,-87.64293697868298,113.81382570550431
+870,Beautiful apartment in barcelona,109.04137298603563,Entire home/apt,4,1,2,Historic Area,barcelona,35.21642402941811,-76.65976077556803
+871,Beautiful apartment in barcelona,126.55347902692696,Entire home/apt,4,1,2,Suburb,barcelona,-57.41753719755913,36.96476135548741
+872,Beautiful apartment in barcelona,129.48865782543552,Private room,1,2,2,Business District,barcelona,-62.238165067571956,-91.5538190537126
+873,Beautiful apartment in barcelona,178.18626635851996,Entire home/apt,5,3,1,Business District,barcelona,88.64571745847724,34.196550993443026
+874,Beautiful apartment in barcelona,125.80036654042914,Private room,5,3,2,Business District,barcelona,-41.980453836869586,-133.32344866679804
+875,Beautiful apartment in barcelona,190.7884097479536,Entire home/apt,4,2,1,Business District,barcelona,-53.321803277657445,55.97995219804048
+876,Beautiful apartment in barcelona,111.51517276517326,Private room,3,1,1,Suburb,barcelona,-55.623010191675355,26.339074241032364
+877,Beautiful apartment in barcelona,145.0504906284791,Entire home/apt,1,3,1,Historic Area,barcelona,-15.776362786963901,6.945462165307646
+878,Beautiful apartment in barcelona,91.39967522915194,Private room,1,3,2,Business District,barcelona,-16.30479127132216,-101.84816419895867
+879,Beautiful apartment in barcelona,82.82983595963313,Entire home/apt,2,2,2,Business District,barcelona,23.849910212107616,10.49712223795541
+880,Beautiful apartment in barcelona,166.3665965625737,Private room,5,3,1,Downtown,barcelona,-71.3450356749244,142.9576338366785
+881,Beautiful apartment in barcelona,153.42650495579866,Entire home/apt,5,1,1,Suburb,barcelona,24.380083780154905,-134.9045739045675
+882,Beautiful apartment in barcelona,124.99135518327986,Private room,2,2,1,Downtown,barcelona,-8.346078051848579,73.34144880111296
+883,Beautiful apartment in barcelona,101.66043039281274,Entire home/apt,4,3,2,Downtown,barcelona,-52.622263188095474,-139.06347101350767
+884,Beautiful apartment in barcelona,89.95515423418456,Entire home/apt,4,1,2,Historic Area,barcelona,50.079790073653754,-58.26449466481647
+885,Beautiful apartment in barcelona,165.91718742836343,Entire home/apt,1,1,1,Business District,barcelona,-4.668676382005529,66.17909494795575
+886,Beautiful apartment in barcelona,113.53097865062617,Shared room,4,2,1,Business District,barcelona,39.0710234262676,21.683184383902784
+887,Beautiful apartment in barcelona,229.76284523272915,Private room,3,2,2,Suburb,barcelona,75.70252345420047,64.17490979790222
+888,Beautiful apartment in barcelona,157.14259912921906,Entire home/apt,3,1,1,Downtown,barcelona,-26.38713902052124,166.808876025543
+889,Beautiful apartment in barcelona,174.72542786218975,Private room,3,1,1,Business District,barcelona,71.62280068194642,169.0595968105676
+890,Beautiful apartment in barcelona,218.87578666622937,Private room,2,3,2,Historic Area,barcelona,-53.93853293333634,149.3528063165487
+891,Beautiful apartment in barcelona,107.0315322474905,Entire home/apt,3,3,2,Downtown,barcelona,-50.01652306162046,-1.8611579996731962
+892,Beautiful apartment in barcelona,170.89182142569632,Private room,2,3,2,Historic Area,barcelona,29.46556120885117,-57.22499766332521
+893,Beautiful apartment in barcelona,173.5530008929597,Entire home/apt,1,3,1,Historic Area,barcelona,-71.52629857291024,-79.3467688040911
+894,Beautiful apartment in barcelona,122.607543611317,Entire home/apt,1,3,1,Historic Area,barcelona,-8.139598329432047,27.248132069153115
+895,Beautiful apartment in barcelona,71.72093000761285,Private room,3,2,2,Business District,barcelona,-51.510190518992104,-16.71153721786837
+896,Beautiful apartment in barcelona,40.649058045389225,Entire home/apt,2,3,2,Historic Area,barcelona,12.754141781361596,178.02888927580312
+897,Beautiful apartment in barcelona,103.1483897014408,Entire home/apt,3,3,1,Historic Area,barcelona,55.2280500439673,12.807081362030118
+898,Beautiful apartment in barcelona,204.29518892088888,Private room,4,3,2,Business District,barcelona,-82.3635972328294,-61.56566441898168
+899,Beautiful apartment in barcelona,109.3697847029235,Private room,2,1,2,Business District,barcelona,-15.60419660709006,48.94489622746113
+900,Beautiful apartment in barcelona,196.54050385712748,Entire home/apt,2,3,2,Business District,barcelona,41.521070604582576,-164.26169508906855
+901,Beautiful apartment in barcelona,110.40307600645005,Entire home/apt,2,2,1,Suburb,barcelona,-28.394225492364427,-140.1168519775528
+902,Beautiful apartment in barcelona,150.77891484652025,Private room,2,1,2,Downtown,barcelona,-82.49291053245337,58.91867090292834
+903,Beautiful apartment in barcelona,175.01217635095384,Private room,4,1,1,Downtown,barcelona,16.448456488992164,-135.59735657067046
+904,Beautiful apartment in barcelona,200.0747457962014,Private room,3,3,2,Suburb,barcelona,-68.37038619220702,91.94799292736212
+905,Beautiful apartment in barcelona,125.503740079647,Entire home/apt,1,1,1,Suburb,barcelona,-23.41445354472063,-157.7130283540342
+906,Beautiful apartment in barcelona,116.49454700899526,Private room,5,3,1,Suburb,barcelona,88.29597390605599,33.80025211095892
+907,Beautiful apartment in barcelona,49.57509242986271,Entire home/apt,5,3,2,Business District,barcelona,-18.356405615129674,64.25354186138375
+908,Beautiful apartment in barcelona,127.07788673054414,Private room,2,3,1,Historic Area,barcelona,61.714250329942786,100.65402635972993
+909,Beautiful apartment in barcelona,314.60846989458366,Entire home/apt,2,2,1,Business District,barcelona,64.76512218774747,138.85162688733317
+910,Beautiful apartment in barcelona,137.66657166727086,Private room,1,1,2,Historic Area,barcelona,-42.69038949177988,-67.59495821884245
+911,Beautiful apartment in barcelona,77.49549459902751,Entire home/apt,5,1,1,Downtown,barcelona,17.19089637490275,78.89920394868642
+912,Beautiful apartment in barcelona,141.0033227096503,Private room,2,1,2,Historic Area,barcelona,80.54255949652782,-150.937332043008
+913,Beautiful apartment in barcelona,185.58705818883615,Entire home/apt,4,1,2,Suburb,barcelona,19.139873508580337,118.72608816411969
+914,Beautiful apartment in barcelona,118.62535718493837,Entire home/apt,5,1,1,Downtown,barcelona,56.38578027153602,140.48244894767555
+915,Beautiful apartment in barcelona,94.21047149916595,Private room,4,3,1,Historic Area,barcelona,-6.738673837080867,89.51678638927746
+916,Beautiful apartment in barcelona,275.62880568736426,Entire home/apt,1,3,1,Suburb,barcelona,39.47893210821084,-78.72139970041478
+917,Beautiful apartment in barcelona,168.59819633544384,Entire home/apt,1,3,1,Historic Area,barcelona,-86.06664119331563,-157.55632551874308
+918,Beautiful apartment in barcelona,226.58161168274674,Entire home/apt,5,2,2,Historic Area,barcelona,51.745222534780254,-28.221965340059626
+919,Beautiful apartment in barcelona,129.98489523611778,Entire home/apt,3,2,2,Historic Area,barcelona,30.932898004565246,-82.57117806677769
+920,Beautiful apartment in barcelona,238.66985683535736,Entire home/apt,5,2,2,Downtown,barcelona,-25.40722633090543,10.868880460693475
+921,Beautiful apartment in barcelona,195.37142661748086,Entire home/apt,4,2,1,Historic Area,barcelona,-14.942536128347129,-38.209925776713476
+922,Beautiful apartment in barcelona,175.55874113552338,Private room,3,1,2,Suburb,barcelona,-31.20949677857194,-131.0437729053849
+923,Beautiful apartment in barcelona,88.56281185723279,Private room,4,2,2,Historic Area,barcelona,4.3715854389171085,121.20621155207425
+924,Beautiful apartment in barcelona,113.21422301164078,Entire home/apt,4,1,2,Suburb,barcelona,-70.43838584516844,131.28006258643723
+925,Beautiful apartment in barcelona,172.5028063179488,Entire home/apt,4,1,1,Business District,barcelona,62.08468892128005,112.73228555204594
+926,Beautiful apartment in barcelona,132.6358844994721,Private room,2,1,1,Downtown,barcelona,-3.9503378726691807,-104.27147211757956
+927,Beautiful apartment in barcelona,168.62702240938304,Entire home/apt,3,3,1,Business District,barcelona,-82.24160790047675,-25.742703779442593
+928,Beautiful apartment in barcelona,126.1608982832271,Entire home/apt,2,3,1,Business District,barcelona,9.533113354251327,-118.2722412955342
+929,Beautiful apartment in barcelona,171.0748329091504,Entire home/apt,2,1,2,Downtown,barcelona,77.49308443713869,59.473612264065764
+930,Beautiful apartment in barcelona,117.23745825814294,Entire home/apt,4,2,1,Business District,barcelona,-74.25710890835566,109.79274329157346
+931,Beautiful apartment in barcelona,172.51309905650365,Entire home/apt,1,1,2,Suburb,barcelona,-67.82533823390301,29.352934548080015
+932,Beautiful apartment in barcelona,99.5743960248731,Private room,5,3,1,Suburb,barcelona,-20.30700905131046,16.599527126944253
+933,Beautiful apartment in barcelona,132.86007935350594,Entire home/apt,1,2,2,Suburb,barcelona,42.41236693226983,77.39239070121789
+934,Beautiful apartment in barcelona,139.2497118819819,Private room,4,3,1,Suburb,barcelona,18.831948673562437,-139.11926500935078
+935,Beautiful apartment in barcelona,104.90894418168753,Private room,5,2,2,Business District,barcelona,-7.567291740287985,-90.84347827044613
+936,Beautiful apartment in barcelona,117.91312722041808,Private room,5,3,2,Downtown,barcelona,88.69426036878593,-67.07564604821957
+937,Beautiful apartment in barcelona,164.00288200464513,Entire home/apt,4,1,1,Business District,barcelona,-56.55720903211057,11.702064306852975
+938,Beautiful apartment in barcelona,185.39216138055275,Entire home/apt,2,3,1,Downtown,barcelona,57.91622308631034,171.36969355002856
+939,Beautiful apartment in barcelona,162.53583799540712,Entire home/apt,5,2,1,Downtown,barcelona,-67.7093488383431,130.68447851977442
+940,Beautiful apartment in barcelona,175.3379953706912,Entire home/apt,5,3,1,Business District,barcelona,-57.67073527025495,-91.06376346346207
+941,Beautiful apartment in barcelona,154.29025943083622,Private room,5,2,1,Business District,barcelona,-36.82003219676752,-96.12552455747301
+942,Beautiful apartment in barcelona,115.25520612341396,Entire home/apt,5,3,1,Suburb,barcelona,67.15722939657553,-23.16667847963032
+943,Beautiful apartment in barcelona,63.657084483871884,Private room,3,3,1,Downtown,barcelona,-10.042968740467103,170.87313347601923
+944,Beautiful apartment in barcelona,123.52259936255992,Private room,2,1,1,Downtown,barcelona,-18.7586259668809,-125.1166298678038
+945,Beautiful apartment in barcelona,143.91892226170657,Private room,3,2,2,Historic Area,barcelona,-1.6693575682549522,164.49949096320552
+946,Beautiful apartment in barcelona,118.61023238202337,Entire home/apt,3,2,2,Downtown,barcelona,23.5631397733832,-111.4491240189636
+947,Beautiful apartment in barcelona,227.64292491708343,Private room,4,1,1,Suburb,barcelona,-13.771049754764817,139.11680801234064
+948,Beautiful apartment in barcelona,163.81980987162189,Shared room,2,3,2,Downtown,barcelona,83.25570392903381,118.90329571778233
+949,Beautiful apartment in barcelona,145.4239839051005,Entire home/apt,1,2,2,Historic Area,barcelona,-65.6384562282517,137.63544685739788
+950,Beautiful apartment in barcelona,177.35353719260758,Entire home/apt,2,2,1,Historic Area,barcelona,-4.3800652300978555,141.0349466720407
+951,Beautiful apartment in barcelona,251.1228402509991,Entire home/apt,1,2,1,Downtown,barcelona,-15.222049540766406,-101.47097654391042
+952,Beautiful apartment in barcelona,135.92278235832651,Entire home/apt,5,1,2,Suburb,barcelona,34.68722720102171,100.33261624567638
+953,Beautiful apartment in barcelona,101.78788251459802,Entire home/apt,1,1,1,Historic Area,barcelona,83.35500484411168,65.54577983332155
+954,Beautiful apartment in barcelona,166.0923122945188,Entire home/apt,1,2,2,Historic Area,barcelona,-38.08568260707041,136.41166179625077
+955,Beautiful apartment in barcelona,92.53547581157085,Entire home/apt,1,3,1,Historic Area,barcelona,81.95877070355158,-3.4872723088140276
+956,Beautiful apartment in barcelona,102.33206765637547,Private room,5,3,2,Business District,barcelona,58.985933777446064,-31.1567562489883
+957,Beautiful apartment in barcelona,221.20024157629837,Entire home/apt,5,1,1,Suburb,barcelona,55.8860241369276,81.4401504204605
+958,Beautiful apartment in barcelona,214.79039361075263,Private room,3,3,2,Suburb,barcelona,-76.84632907068955,-82.85628489611246
+959,Beautiful apartment in barcelona,182.5120897570277,Entire home/apt,1,1,1,Business District,barcelona,79.30502147546466,115.21976947855484
+960,Beautiful apartment in barcelona,169.49359181408417,Private room,2,2,2,Downtown,barcelona,61.007012360943264,-77.04736313544167
+961,Beautiful apartment in barcelona,88.94961603875495,Entire home/apt,4,2,2,Historic Area,barcelona,33.22496239607011,-164.44316811506548
+962,Beautiful apartment in barcelona,109.56762503697769,Private room,3,2,1,Historic Area,barcelona,-66.98533699163484,18.53228356440721
+963,Beautiful apartment in barcelona,216.1512713686834,Entire home/apt,1,1,2,Business District,barcelona,-14.393293329783546,120.9504789722917
+964,Beautiful apartment in barcelona,124.6538959557067,Entire home/apt,3,3,2,Downtown,barcelona,61.241086055362445,68.5689370794127
+965,Beautiful apartment in barcelona,110.00385691710252,Private room,1,2,1,Suburb,barcelona,-11.244352214893368,176.14520341652496
+966,Beautiful apartment in barcelona,140.50302293139376,Private room,1,3,2,Downtown,barcelona,-11.438069662252161,-129.3376425921453
+967,Beautiful apartment in barcelona,178.85191982492415,Entire home/apt,3,3,2,Suburb,barcelona,-41.37735458084723,-55.95610570988292
+968,Beautiful apartment in barcelona,139.6249691367859,Shared room,1,1,2,Historic Area,barcelona,-80.78611483241679,-43.22051760025019
+969,Beautiful apartment in barcelona,141.100715885464,Entire home/apt,1,1,1,Downtown,barcelona,2.340686346526681,-159.06615628068297
+970,Beautiful apartment in barcelona,41.09641539934479,Entire home/apt,4,3,2,Suburb,barcelona,49.40450883915915,-164.51832449330792
+971,Beautiful apartment in barcelona,146.4593748084476,Private room,2,3,1,Downtown,barcelona,-63.70715608725024,-169.3997672417632
+972,Beautiful apartment in barcelona,199.87077632254173,Entire home/apt,5,2,2,Downtown,barcelona,70.87996210609117,-32.803419954351995
+973,Beautiful apartment in barcelona,146.57018093668574,Entire home/apt,4,2,1,Downtown,barcelona,9.951117309404694,124.11392094866301
+974,Beautiful apartment in barcelona,253.49684321782718,Entire home/apt,5,2,2,Business District,barcelona,56.213798512309694,75.4716710820241
+975,Beautiful apartment in barcelona,113.88428218009636,Entire home/apt,5,3,1,Suburb,barcelona,30.06717707314685,-19.165172102535223
+976,Beautiful apartment in barcelona,125.52409369387225,Entire home/apt,2,1,2,Suburb,barcelona,-65.70978777577615,-84.95388680469887
+977,Beautiful apartment in barcelona,116.47365041439556,Entire home/apt,4,3,2,Historic Area,barcelona,73.18659899613854,-174.39478640463233
+978,Beautiful apartment in barcelona,115.07658069060491,Private room,1,2,1,Suburb,barcelona,39.26695551197028,-116.86327020439899
+979,Beautiful apartment in barcelona,176.84620713604983,Entire home/apt,2,2,2,Historic Area,barcelona,-83.59578184899041,-40.61194432884997
+980,Beautiful apartment in barcelona,136.2546567121524,Entire home/apt,1,1,2,Business District,barcelona,14.407962971178392,-46.63536069332096
+981,Beautiful apartment in barcelona,247.2171212403794,Private room,1,3,2,Historic Area,barcelona,-3.5772828163782293,-86.62994577747448
+982,Beautiful apartment in barcelona,162.35894083925186,Entire home/apt,1,2,1,Historic Area,barcelona,64.6477337234235,178.96652858026027
+983,Beautiful apartment in barcelona,106.40106176960731,Entire home/apt,1,1,1,Business District,barcelona,-67.89871588614989,-18.943116527214727
+984,Beautiful apartment in barcelona,100.36936497596463,Shared room,4,2,2,Business District,barcelona,16.351928263179204,-83.5804772870484
+985,Beautiful apartment in barcelona,233.33458076389428,Private room,5,1,1,Business District,barcelona,-34.1495928311027,-33.456530888499145
+986,Beautiful apartment in barcelona,161.0359716555599,Entire home/apt,5,3,2,Downtown,barcelona,-45.788603941225574,-79.41121817918673
+987,Beautiful apartment in barcelona,215.26198394669507,Private room,4,1,1,Suburb,barcelona,-85.94363693008498,-53.2465273363658
+988,Beautiful apartment in barcelona,153.47534056209471,Private room,5,3,1,Downtown,barcelona,-30.19889450700544,-134.68484964707062
+989,Beautiful apartment in barcelona,150.79385891759495,Private room,2,3,1,Historic Area,barcelona,-18.70274112264012,-179.69507374988856
+990,Beautiful apartment in barcelona,216.9889760678451,Entire home/apt,1,2,2,Business District,barcelona,-9.398393096202923,-3.0152215816641785
+991,Beautiful apartment in barcelona,168.63962984712364,Entire home/apt,1,3,2,Business District,barcelona,42.24990066365595,-3.908834258282866
+992,Beautiful apartment in barcelona,168.08922934196983,Entire home/apt,1,2,1,Downtown,barcelona,-17.362362380505857,-123.49377451116743
+993,Beautiful apartment in barcelona,129.73626789029996,Private room,3,2,1,Historic Area,barcelona,-54.856821365975534,119.76466883468436
+994,Beautiful apartment in barcelona,193.57098268099082,Private room,2,3,1,Suburb,barcelona,-18.333677838975674,-110.94998521204434
+995,Beautiful apartment in barcelona,146.28685181181655,Private room,3,1,1,Historic Area,barcelona,-77.47829894035783,97.26824299288
+996,Beautiful apartment in barcelona,122.24651887648969,Entire home/apt,4,3,2,Business District,barcelona,84.97336126443054,-111.50261036316459
+997,Beautiful apartment in barcelona,257.6243288797182,Entire home/apt,3,3,1,Historic Area,barcelona,-78.07798643958387,-78.74519680838995
+998,Beautiful apartment in barcelona,135.0195650811305,Entire home/apt,5,1,1,Downtown,barcelona,-53.659646369985886,-82.84076598023317
+999,Beautiful apartment in barcelona,110.48184502971147,Private room,5,2,1,Historic Area,barcelona,-12.954305441541806,-97.34809362975145

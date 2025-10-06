@@ -1,0 +1,1001 @@
+id,name,price,room_type,accommodates,bedrooms,bathrooms,neighbourhood,city,latitude,longitude
+0,Beautiful apartment in berlin,42.80153466783621,Entire home/apt,5,3,2,Historic Area,berlin,65.35379292248595,-152.1480909234486
+1,Beautiful apartment in berlin,80.02086670864912,Entire home/apt,3,1,2,Historic Area,berlin,67.18233722708183,-140.09872835072932
+2,Beautiful apartment in berlin,153.85424120475025,Private room,1,2,1,Downtown,berlin,-18.273347492583753,-102.03635859861372
+3,Beautiful apartment in berlin,152.31119471597552,Private room,3,2,1,Historic Area,berlin,-88.39389508531839,17.447783432472363
+4,Beautiful apartment in berlin,213.770496763927,Entire home/apt,1,3,1,Business District,berlin,-56.41818814800146,20.804112671186914
+5,Beautiful apartment in berlin,148.36245587616543,Entire home/apt,1,2,1,Downtown,berlin,73.67333908042056,38.247776223437484
+6,Beautiful apartment in berlin,106.09359515484459,Entire home/apt,3,1,1,Historic Area,berlin,71.7748806699104,30.174104522734666
+7,Beautiful apartment in berlin,210.14586542982104,Entire home/apt,2,2,2,Business District,berlin,-8.39794534317943,-1.7146860899707974
+8,Beautiful apartment in berlin,237.5571367336094,Private room,3,3,2,Suburb,berlin,-35.258992690341856,108.75551565675926
+9,Beautiful apartment in berlin,195.82871241875011,Private room,4,2,1,Downtown,berlin,-35.505307421069105,156.20389105459407
+10,Beautiful apartment in berlin,146.63708303195475,Private room,5,2,2,Business District,berlin,71.49506447313686,-82.88592001947744
+11,Beautiful apartment in berlin,134.5985819867488,Private room,4,3,2,Historic Area,berlin,-31.548004024407028,-133.13027436968343
+12,Beautiful apartment in berlin,90.4214467128746,Private room,1,2,2,Business District,berlin,2.084446753219723,-26.96857419385512
+13,Beautiful apartment in berlin,110.49420701621763,Entire home/apt,3,2,2,Downtown,berlin,41.58198910672161,-170.48794496616867
+14,Beautiful apartment in berlin,127.58247147444047,Entire home/apt,2,3,2,Suburb,berlin,-52.29341251030461,137.99479453620353
+15,Beautiful apartment in berlin,83.78611462823413,Entire home/apt,2,3,1,Historic Area,berlin,-44.308965314539144,-93.70574631132331
+16,Beautiful apartment in berlin,133.2535520284942,Private room,4,1,2,Business District,berlin,-25.54885924287717,17.746786709386186
+17,Beautiful apartment in berlin,135.91963927728986,Entire home/apt,4,3,1,Suburb,berlin,27.760210082530193,-138.56580363726874
+18,Beautiful apartment in berlin,213.71952011047276,Entire home/apt,1,3,1,Downtown,berlin,57.148317206339016,19.17264212758232
+19,Beautiful apartment in berlin,69.048157358903,Entire home/apt,5,2,2,Historic Area,berlin,8.407037399579906,-165.9623569553288
+20,Beautiful apartment in berlin,158.62076943130185,Private room,1,3,2,Suburb,berlin,-66.07282740306773,96.7704104120611
+21,Beautiful apartment in berlin,81.95074359476163,Private room,2,2,2,Downtown,berlin,-9.675805847450206,163.95172655180932
+22,Beautiful apartment in berlin,52.20081115809883,Entire home/apt,3,3,2,Historic Area,berlin,-67.01567001782507,-69.48861662030565
+23,Beautiful apartment in berlin,125.28707345259375,Private room,4,1,1,Business District,berlin,-74.10650945999484,-87.04274023645466
+24,Beautiful apartment in berlin,150.9434587445087,Entire home/apt,2,1,2,Suburb,berlin,16.131018573260604,-18.721810228737525
+25,Beautiful apartment in berlin,213.61114797795244,Private room,1,2,1,Downtown,berlin,82.11818012362613,43.190517690135295
+26,Beautiful apartment in berlin,136.53763332287275,Entire home/apt,5,2,1,Business District,berlin,60.770130000130706,-111.97351368294912
+27,Beautiful apartment in berlin,123.07535127752797,Entire home/apt,3,2,2,Historic Area,berlin,49.40482725764875,109.19087901463593
+28,Beautiful apartment in berlin,114.90233503412065,Entire home/apt,5,1,1,Suburb,berlin,40.87007385576007,-108.52746719385212
+29,Beautiful apartment in berlin,124.12443631271607,Entire home/apt,1,1,1,Downtown,berlin,71.48301428442556,-178.0292808058651
+30,Beautiful apartment in berlin,20.0,Private room,1,3,1,Suburb,berlin,45.51031514569999,8.730210090806821
+31,Beautiful apartment in berlin,109.03572719759896,Shared room,2,3,2,Business District,berlin,22.83792215413885,-138.54610398027177
+32,Beautiful apartment in berlin,190.07798667571507,Entire home/apt,3,2,1,Business District,berlin,-24.357585550730334,71.36594113934308
+33,Beautiful apartment in berlin,27.321502072254233,Entire home/apt,1,1,2,Downtown,berlin,-71.83009982523731,-119.71080148733813
+34,Beautiful apartment in berlin,129.24382642314882,Private room,2,3,1,Suburb,berlin,-7.013994508078127,114.25694238721275
+35,Beautiful apartment in berlin,135.56472926178614,Entire home/apt,1,1,1,Suburb,berlin,76.46116250616612,-10.667472164640714
+36,Beautiful apartment in berlin,185.81945689757848,Entire home/apt,2,1,2,Business District,berlin,14.95804776752746,23.860045661998498
+37,Beautiful apartment in berlin,155.834264591167,Entire home/apt,5,2,1,Suburb,berlin,-56.789247618875955,-112.82934049102377
+38,Beautiful apartment in berlin,171.0878273063879,Private room,2,1,2,Suburb,berlin,26.824195526551904,-127.19229208903337
+39,Beautiful apartment in berlin,112.70248281753277,Private room,5,2,1,Suburb,berlin,-6.216797865509193,47.265287947276306
+40,Beautiful apartment in berlin,62.08509559515868,Private room,4,3,1,Downtown,berlin,77.64841594493396,-88.03417847699333
+41,Beautiful apartment in berlin,123.49909515141755,Entire home/apt,1,1,2,Business District,berlin,-61.03081618883954,-41.066795405607195
+42,Beautiful apartment in berlin,142.86621360259326,Private room,4,2,1,Historic Area,berlin,38.16211473121726,-7.398304582685057
+43,Beautiful apartment in berlin,207.89712359906878,Entire home/apt,3,1,2,Downtown,berlin,32.6884436652243,-97.33190199086171
+44,Beautiful apartment in berlin,78.61535323479355,Entire home/apt,4,1,1,Business District,berlin,87.03748413387083,106.3525718014933
+45,Beautiful apartment in berlin,254.43995264705723,Private room,2,3,2,Downtown,berlin,11.68418279131896,158.19278720720598
+46,Beautiful apartment in berlin,158.6255988826448,Shared room,2,2,1,Historic Area,berlin,66.8833264680552,-24.518461658318017
+47,Beautiful apartment in berlin,111.94104571192608,Private room,3,1,2,Downtown,berlin,-85.55149124434247,150.31741841595493
+48,Beautiful apartment in berlin,109.34613667491571,Private room,3,1,2,Downtown,berlin,-67.87944571965613,137.76581424324905
+49,Beautiful apartment in berlin,142.01577579498513,Private room,1,3,2,Historic Area,berlin,-27.731056887624504,-120.22299766075471
+50,Beautiful apartment in berlin,146.61639465675972,Private room,2,1,1,Suburb,berlin,21.478931488302806,-117.58249950375125
+51,Beautiful apartment in berlin,150.6614361761362,Private room,3,2,2,Business District,berlin,-9.165717905866444,-8.134177870661887
+52,Beautiful apartment in berlin,181.8787210666093,Entire home/apt,4,2,1,Historic Area,berlin,-53.514675477614006,9.3085845235033
+53,Beautiful apartment in berlin,116.94057512689804,Entire home/apt,2,2,2,Downtown,berlin,16.056673180458205,-57.19329876513905
+54,Beautiful apartment in berlin,155.3169603442166,Private room,3,1,2,Suburb,berlin,12.005830681445303,-67.3484472580978
+55,Beautiful apartment in berlin,133.25070618193217,Private room,1,1,2,Downtown,berlin,4.400546133752755,-24.707775671443585
+56,Beautiful apartment in berlin,232.3359361155801,Entire home/apt,5,2,1,Suburb,berlin,-73.69989982007434,68.57254130371231
+57,Beautiful apartment in berlin,59.604228735784204,Private room,2,1,2,Downtown,berlin,76.86458869612156,-149.61829211572282
+58,Beautiful apartment in berlin,257.25795919608834,Entire home/apt,2,3,1,Business District,berlin,16.605954666258555,75.80952126444254
+59,Beautiful apartment in berlin,105.81991883589535,Private room,2,2,2,Business District,berlin,-42.4814855042417,153.44649418756853
+60,Beautiful apartment in berlin,95.72476408264782,Private room,2,3,2,Downtown,berlin,33.73527427101372,94.86241518277063
+61,Beautiful apartment in berlin,135.1914919167181,Entire home/apt,5,3,2,Historic Area,berlin,-32.77656164360028,-110.99633171538274
+62,Beautiful apartment in berlin,160.8038113112353,Private room,5,1,1,Downtown,berlin,1.0540848193966497,-148.5067720402289
+63,Beautiful apartment in berlin,131.83672939271423,Private room,1,1,2,Downtown,berlin,-28.596281209383065,-3.4630527637659725
+64,Beautiful apartment in berlin,179.87431495409612,Private room,2,2,1,Historic Area,berlin,68.47092477678473,164.30619210443535
+65,Beautiful apartment in berlin,127.52648316456435,Private room,3,1,2,Historic Area,berlin,88.91650521628745,114.8613434599755
+66,Beautiful apartment in berlin,117.81716179529833,Entire home/apt,4,3,1,Downtown,berlin,-60.98722824097824,22.58411004467743
+67,Beautiful apartment in berlin,103.77146730565443,Entire home/apt,2,1,1,Suburb,berlin,-85.75578889981256,-128.5266875696666
+68,Beautiful apartment in berlin,213.02345402941162,Private room,5,2,2,Business District,berlin,-50.52194874323236,76.9812415601744
+69,Beautiful apartment in berlin,169.21910504709624,Private room,1,1,2,Suburb,berlin,16.19135695757042,112.67936589872329
+70,Beautiful apartment in berlin,92.1532485257315,Entire home/apt,2,3,1,Historic Area,berlin,-58.68879487604405,156.62488911330354
+71,Beautiful apartment in berlin,127.38361835120666,Entire home/apt,1,3,1,Business District,berlin,56.06719642910761,40.36184429756949
+72,Beautiful apartment in berlin,83.80755876662505,Entire home/apt,3,2,1,Downtown,berlin,-16.439296177000372,5.207693272347058
+73,Beautiful apartment in berlin,286.28783676845393,Entire home/apt,3,2,2,Business District,berlin,19.895893328543323,42.90553568436454
+74,Beautiful apartment in berlin,159.15525951411064,Private room,3,1,1,Downtown,berlin,-7.988788507885403,159.57090167707605
+75,Beautiful apartment in berlin,50.51274536773013,Entire home/apt,3,1,2,Downtown,berlin,72.59902589141166,46.1257510223823
+76,Beautiful apartment in berlin,82.00322564329417,Entire home/apt,4,2,2,Historic Area,berlin,-83.67563932879,-87.26693421826526
+77,Beautiful apartment in berlin,87.47896908253057,Private room,1,3,1,Suburb,berlin,41.27434121818794,49.01450685924465
+78,Beautiful apartment in berlin,164.63245289888664,Entire home/apt,2,1,1,Historic Area,berlin,27.390984001356003,136.70804620855972
+79,Beautiful apartment in berlin,65.10844994225106,Private room,4,2,1,Historic Area,berlin,26.912705577436782,24.120730294566073
+80,Beautiful apartment in berlin,81.72057281897747,Entire home/apt,2,2,1,Business District,berlin,-15.481909253123078,0.971578083494677
+81,Beautiful apartment in berlin,137.43470439605738,Private room,5,3,1,Suburb,berlin,-87.17845887433845,84.0129298209053
+82,Beautiful apartment in berlin,145.8542922759054,Entire home/apt,4,2,1,Suburb,berlin,34.063329954232415,57.95593025213239
+83,Beautiful apartment in berlin,122.29178646255997,Entire home/apt,4,1,1,Suburb,berlin,59.30481830548558,-159.59246437667198
+84,Beautiful apartment in berlin,129.2373221079078,Entire home/apt,5,1,2,Suburb,berlin,-74.65854402227734,81.11201072307506
+85,Beautiful apartment in berlin,78.2450269150402,Private room,4,2,1,Business District,berlin,-10.508849236085652,-33.28220516900956
+86,Beautiful apartment in berlin,172.30706483857244,Entire home/apt,1,2,1,Business District,berlin,-60.73292628953024,158.72338081106534
+87,Beautiful apartment in berlin,49.921302664639214,Entire home/apt,3,3,1,Historic Area,berlin,19.968801557329485,169.4890758306749
+88,Beautiful apartment in berlin,141.77381827304438,Private room,2,3,2,Historic Area,berlin,51.40887774462661,-18.454025475161927
+89,Beautiful apartment in berlin,239.02464027076797,Entire home/apt,5,2,2,Suburb,berlin,30.007181686933137,168.7661447968522
+90,Beautiful apartment in berlin,131.69728457059645,Private room,3,1,1,Historic Area,berlin,-32.74918731254061,-68.10461461584134
+91,Beautiful apartment in berlin,80.04832382552,Entire home/apt,4,3,2,Business District,berlin,-64.84811349017092,65.751991722712
+92,Beautiful apartment in berlin,144.16683345594845,Entire home/apt,1,2,1,Historic Area,berlin,52.9682662890832,-152.98030400060964
+93,Beautiful apartment in berlin,134.58986826225427,Entire home/apt,4,3,1,Downtown,berlin,-31.694965471315413,-127.803834534439
+94,Beautiful apartment in berlin,159.2233459366048,Entire home/apt,5,3,1,Historic Area,berlin,-86.0148302860033,131.22932485601467
+95,Beautiful apartment in berlin,158.41485153141517,Entire home/apt,4,3,2,Business District,berlin,12.85581858286514,141.76225414690686
+96,Beautiful apartment in berlin,198.1111467639937,Entire home/apt,1,3,2,Suburb,berlin,-45.5980841579919,11.740029109108093
+97,Beautiful apartment in berlin,124.8982828230613,Entire home/apt,4,3,2,Downtown,berlin,61.41707970447183,-57.6815662991105
+98,Beautiful apartment in berlin,108.21113927703993,Private room,4,3,2,Downtown,berlin,-64.21406320965986,-17.63138456497782
+99,Beautiful apartment in berlin,109.47577029601943,Private room,4,1,2,Downtown,berlin,-11.735847169334946,133.06481609207617
+100,Beautiful apartment in berlin,117.16617332436235,Private room,4,3,2,Historic Area,berlin,-44.43656335001788,-104.04236785646955
+101,Beautiful apartment in berlin,164.32761257512126,Entire home/apt,1,2,1,Historic Area,berlin,34.12829145979464,-73.8467167314253
+102,Beautiful apartment in berlin,80.79919074654208,Private room,2,2,2,Downtown,berlin,8.735563684335872,102.75945633099639
+103,Beautiful apartment in berlin,102.73714108445205,Entire home/apt,3,3,1,Downtown,berlin,52.37778946474728,156.6970005299097
+104,Beautiful apartment in berlin,152.51536875739092,Private room,5,3,2,Suburb,berlin,-7.44973645974261,-146.54615759441845
+105,Beautiful apartment in berlin,210.24226041381675,Entire home/apt,2,2,1,Suburb,berlin,-89.1344823220088,109.35802848682647
+106,Beautiful apartment in berlin,105.77685129193763,Private room,1,3,1,Downtown,berlin,-51.264633502890774,52.224590495456766
+107,Beautiful apartment in berlin,167.4612447325802,Private room,5,2,2,Suburb,berlin,89.84827947496925,-96.9222439929424
+108,Beautiful apartment in berlin,139.57716420583398,Private room,5,2,1,Business District,berlin,-17.03790192428815,92.0941907993165
+109,Beautiful apartment in berlin,175.17937954619637,Private room,4,1,2,Historic Area,berlin,21.64231941952059,82.04978339975804
+110,Beautiful apartment in berlin,152.97268224664654,Entire home/apt,3,1,1,Suburb,berlin,72.88768945057629,-128.86926784221188
+111,Beautiful apartment in berlin,151.352465318402,Private room,3,2,1,Business District,berlin,-86.30564721388409,0.8103806680999242
+112,Beautiful apartment in berlin,277.62764515598406,Entire home/apt,1,3,2,Historic Area,berlin,28.729331351531158,92.9847898262397
+113,Beautiful apartment in berlin,296.48917579577125,Entire home/apt,2,2,1,Suburb,berlin,-38.092144683881386,-111.0441143491875
+114,Beautiful apartment in berlin,136.8491947184848,Entire home/apt,4,2,1,Historic Area,berlin,-39.735314036562336,-13.404231939178743
+115,Beautiful apartment in berlin,104.12618977061258,Private room,3,3,1,Business District,berlin,-49.52674741530476,-136.53319510968788
+116,Beautiful apartment in berlin,162.10219471595445,Entire home/apt,4,1,2,Business District,berlin,58.09125893240878,-69.5394273452783
+117,Beautiful apartment in berlin,180.19983245583165,Entire home/apt,2,2,1,Historic Area,berlin,-22.869408159630993,-101.53983567544769
+118,Beautiful apartment in berlin,216.03497253083145,Entire home/apt,5,1,1,Downtown,berlin,-77.91902311312336,1.8256056209481244
+119,Beautiful apartment in berlin,37.750695911759394,Private room,2,3,2,Suburb,berlin,-72.56679158103064,-129.16247946452913
+120,Beautiful apartment in berlin,129.46787233114912,Private room,5,1,1,Downtown,berlin,-63.249414716375625,-42.065728058695356
+121,Beautiful apartment in berlin,124.59956138401066,Entire home/apt,2,3,1,Business District,berlin,71.80696570516653,-80.94135420516261
+122,Beautiful apartment in berlin,109.6497102839414,Entire home/apt,4,3,2,Historic Area,berlin,-13.060183228678355,88.57760911451163
+123,Beautiful apartment in berlin,75.15682743702772,Entire home/apt,2,1,1,Suburb,berlin,74.88888112791375,71.88111832872377
+124,Beautiful apartment in berlin,138.77270494103382,Entire home/apt,3,2,1,Suburb,berlin,57.14630509718239,-145.8250093203758
+125,Beautiful apartment in berlin,185.22731777855654,Private room,3,2,2,Downtown,berlin,60.818871826412646,163.2541996360506
+126,Beautiful apartment in berlin,87.7719510613409,Entire home/apt,1,3,2,Suburb,berlin,-38.37027399627012,88.08585050883198
+127,Beautiful apartment in berlin,154.38856602463895,Entire home/apt,3,1,2,Suburb,berlin,-41.16340571228357,41.745130469196624
+128,Beautiful apartment in berlin,170.9912689734916,Private room,3,1,1,Suburb,berlin,10.812308370809035,-8.027461877513502
+129,Beautiful apartment in berlin,232.17165170216583,Entire home/apt,5,1,1,Business District,berlin,-14.773506841808867,-115.94792852444198
+130,Beautiful apartment in berlin,181.75889787677485,Private room,4,1,1,Downtown,berlin,1.6309238940624056,166.32575171524576
+131,Beautiful apartment in berlin,145.73226595156527,Private room,4,3,1,Business District,berlin,-80.4232436656141,-177.17098438713305
+132,Beautiful apartment in berlin,165.57219371489958,Entire home/apt,5,1,1,Historic Area,berlin,84.88623442725503,69.29320832275593
+133,Beautiful apartment in berlin,188.1370578420791,Entire home/apt,3,1,1,Historic Area,berlin,-79.52961458877783,2.6799568337874575
+134,Beautiful apartment in berlin,156.0413856721658,Entire home/apt,2,2,1,Downtown,berlin,-57.810366420860284,144.92948040884664
+135,Beautiful apartment in berlin,189.33715374093225,Entire home/apt,5,3,1,Historic Area,berlin,32.07609447034645,-42.94897943228065
+136,Beautiful apartment in berlin,133.37790173620658,Entire home/apt,4,1,1,Business District,berlin,-62.00972068885503,6.711990828462291
+137,Beautiful apartment in berlin,210.0219937775363,Private room,1,1,1,Business District,berlin,-70.76341301259798,87.242181088819
+138,Beautiful apartment in berlin,124.51836720560328,Private room,4,3,2,Business District,berlin,-62.348331353234016,-162.87604440389197
+139,Beautiful apartment in berlin,115.71187512400783,Entire home/apt,2,3,1,Business District,berlin,-78.85435622104636,-160.38891323099224
+140,Beautiful apartment in berlin,126.59298572457175,Private room,4,2,2,Downtown,berlin,-44.76262675349802,-103.79781041834565
+141,Beautiful apartment in berlin,101.47846182215447,Entire home/apt,5,3,1,Suburb,berlin,-41.198531217333375,-127.28714992947766
+142,Beautiful apartment in berlin,187.72362588685417,Private room,1,1,2,Historic Area,berlin,-0.24802424130209033,-177.68035139979858
+143,Beautiful apartment in berlin,71.37546378739077,Entire home/apt,4,2,2,Downtown,berlin,-11.029946903140484,44.27633595823585
+144,Beautiful apartment in berlin,128.3287637775907,Entire home/apt,5,1,2,Suburb,berlin,-4.731585273207884,106.53766828416269
+145,Beautiful apartment in berlin,166.22063304151527,Private room,5,3,1,Downtown,berlin,20.88711075760247,164.5613914808128
+146,Beautiful apartment in berlin,150.60518804856218,Entire home/apt,5,3,1,Historic Area,berlin,-48.42694237508211,-21.27588563810943
+147,Beautiful apartment in berlin,147.9030395979058,Entire home/apt,1,3,2,Downtown,berlin,-65.75325640345886,-79.3005630330354
+148,Beautiful apartment in berlin,142.86993422030366,Entire home/apt,5,2,1,Historic Area,berlin,68.19809015619785,131.0048815602591
+149,Beautiful apartment in berlin,158.2228911298527,Entire home/apt,1,1,2,Downtown,berlin,24.109441122411226,123.98242062218122
+150,Beautiful apartment in berlin,99.86739927793933,Private room,2,1,1,Downtown,berlin,-79.08060709173607,44.94355593613321
+151,Beautiful apartment in berlin,126.0292293137868,Private room,2,2,2,Business District,berlin,82.98929698214764,-81.66634608890354
+152,Beautiful apartment in berlin,137.12484813836872,Entire home/apt,2,3,2,Downtown,berlin,34.7523304083136,147.06633416613641
+153,Beautiful apartment in berlin,172.79157177828924,Entire home/apt,5,1,2,Downtown,berlin,-62.69316442433791,-115.77551879095954
+154,Beautiful apartment in berlin,197.14906202415446,Entire home/apt,1,3,2,Suburb,berlin,84.44419770175213,-164.28725868827317
+155,Beautiful apartment in berlin,143.3963447228648,Private room,2,3,2,Business District,berlin,-24.226678215066045,106.78258250185115
+156,Beautiful apartment in berlin,186.71538953098775,Entire home/apt,3,1,1,Historic Area,berlin,87.21181437565863,22.917261756405082
+157,Beautiful apartment in berlin,154.48449648559938,Private room,2,3,1,Business District,berlin,-71.41038670920807,-91.27158583733095
+158,Beautiful apartment in berlin,146.46843022439094,Shared room,5,1,2,Downtown,berlin,-61.20554093361077,61.52243843527657
+159,Beautiful apartment in berlin,189.2208176101314,Entire home/apt,3,1,1,Historic Area,berlin,28.33551915747195,96.01794857259546
+160,Beautiful apartment in berlin,77.62190060892694,Entire home/apt,4,2,1,Downtown,berlin,-86.01417627010682,124.03654248322567
+161,Beautiful apartment in berlin,172.1097980030477,Private room,3,1,2,Business District,berlin,-86.63586458071758,-78.43463425129278
+162,Beautiful apartment in berlin,115.71713790088128,Entire home/apt,4,2,1,Business District,berlin,52.55690980048206,-170.7885175492982
+163,Beautiful apartment in berlin,201.93030847585197,Entire home/apt,3,3,1,Downtown,berlin,-59.79954028683234,3.6139752096669895
+164,Beautiful apartment in berlin,117.10612913675325,Private room,1,2,2,Downtown,berlin,75.38219866576932,128.1882953269416
+165,Beautiful apartment in berlin,134.47566738329303,Private room,3,3,1,Downtown,berlin,-13.338690809153093,-105.18431858570226
+166,Beautiful apartment in berlin,71.76050518959605,Entire home/apt,2,2,2,Suburb,berlin,67.25742377386962,-28.394829677326157
+167,Beautiful apartment in berlin,168.3652502970323,Entire home/apt,4,3,2,Business District,berlin,-14.802554864424877,-87.68853536944006
+168,Beautiful apartment in berlin,129.11940268219874,Entire home/apt,4,1,1,Suburb,berlin,5.4414008949852075,-175.1894454873925
+169,Beautiful apartment in berlin,123.14001868484124,Private room,2,2,2,Business District,berlin,-33.027450898245704,143.4686747196049
+170,Beautiful apartment in berlin,151.3698467604481,Private room,1,1,1,Business District,berlin,28.45375519606833,-131.38083838476302
+171,Beautiful apartment in berlin,66.5010661380337,Private room,3,1,2,Historic Area,berlin,-32.7237901302481,96.03616167126245
+172,Beautiful apartment in berlin,115.3395024854712,Private room,1,3,2,Historic Area,berlin,-49.829382386991135,-55.2228365550022
+173,Beautiful apartment in berlin,140.68580969724403,Entire home/apt,2,3,2,Business District,berlin,-75.41148384671386,-80.03451279360053
+174,Beautiful apartment in berlin,223.23514999271393,Entire home/apt,3,3,2,Historic Area,berlin,-79.6195173909876,158.77039914193267
+175,Beautiful apartment in berlin,159.16970300808856,Entire home/apt,2,3,1,Business District,berlin,-34.92461642358799,56.59181522663127
+176,Beautiful apartment in berlin,169.80233242663732,Private room,4,2,1,Business District,berlin,42.56520214486599,67.29215829173128
+177,Beautiful apartment in berlin,153.09779692405917,Entire home/apt,4,1,1,Downtown,berlin,-52.98838805814907,93.47505064338407
+178,Beautiful apartment in berlin,320.4867018775029,Private room,4,3,1,Historic Area,berlin,-36.13905897489062,-57.263999031840896
+179,Beautiful apartment in berlin,194.94172431048696,Private room,5,1,1,Suburb,berlin,72.9308553339823,22.919213050478334
+180,Beautiful apartment in berlin,48.346225039249305,Private room,5,2,1,Suburb,berlin,25.048349246037716,-82.71959614312117
+181,Beautiful apartment in berlin,161.11499559668422,Private room,4,3,2,Historic Area,berlin,75.55003009595578,120.43494557167287
+182,Beautiful apartment in berlin,204.5146550165699,Entire home/apt,5,2,1,Business District,berlin,74.02068612065415,35.75065654751759
+183,Beautiful apartment in berlin,77.45755498926222,Entire home/apt,5,2,1,Suburb,berlin,-78.58607715257581,-92.37354262519766
+184,Beautiful apartment in berlin,155.2469179764991,Entire home/apt,2,1,1,Historic Area,berlin,81.90167848710567,143.91302627584014
+185,Beautiful apartment in berlin,123.09734599717734,Entire home/apt,3,1,1,Suburb,berlin,-80.78796736897398,29.10240017418664
+186,Beautiful apartment in berlin,107.26810042429474,Entire home/apt,4,2,1,Downtown,berlin,76.61140519472764,-1.7890188273312901
+187,Beautiful apartment in berlin,216.79849951934187,Entire home/apt,5,2,1,Business District,berlin,8.41201859820886,-167.58446888449183
+188,Beautiful apartment in berlin,116.84498182732864,Private room,2,3,1,Downtown,berlin,5.974124917930467,147.52872185782047
+189,Beautiful apartment in berlin,117.30422920452527,Entire home/apt,2,1,1,Suburb,berlin,38.38753127156741,162.8186097712961
+190,Beautiful apartment in berlin,104.93640411683668,Private room,3,2,2,Business District,berlin,68.2580287371114,22.535506021609393
+191,Beautiful apartment in berlin,95.58691806745017,Entire home/apt,2,2,1,Business District,berlin,21.060820019026238,-20.695192698759342
+192,Beautiful apartment in berlin,122.67619928347898,Shared room,1,1,2,Business District,berlin,-13.428026319362132,-50.55657623831149
+193,Beautiful apartment in berlin,120.20218402758496,Entire home/apt,1,2,1,Historic Area,berlin,-69.85991826274078,-83.50272628702716
+194,Beautiful apartment in berlin,90.6068319366292,Entire home/apt,4,3,1,Historic Area,berlin,52.05767506107816,26.830561609514234
+195,Beautiful apartment in berlin,148.63130737115844,Entire home/apt,3,2,1,Business District,berlin,-66.90717135525507,-133.88578091475648
+196,Beautiful apartment in berlin,23.5101142760836,Private room,1,2,1,Business District,berlin,40.745855015863725,150.90249896825048
+197,Beautiful apartment in berlin,155.07844923158217,Entire home/apt,3,1,1,Business District,berlin,5.026490240764673,-116.6548542991845
+198,Beautiful apartment in berlin,198.81546634285053,Private room,4,1,1,Downtown,berlin,-20.549533543547668,88.38477444366623
+199,Beautiful apartment in berlin,123.46256001485648,Private room,2,3,1,Downtown,berlin,20.33754952560618,-69.52040194728546
+200,Beautiful apartment in berlin,167.70455650936643,Entire home/apt,2,2,1,Suburb,berlin,49.02409549341775,-98.61441203567581
+201,Beautiful apartment in berlin,137.37345798192666,Entire home/apt,2,3,2,Business District,berlin,79.40513132111178,20.832904567720703
+202,Beautiful apartment in berlin,267.59641714980785,Private room,1,2,2,Business District,berlin,-42.35456108919602,95.44499321742182
+203,Beautiful apartment in berlin,198.66141926014342,Entire home/apt,3,2,2,Downtown,berlin,80.48342883810568,81.62520081851329
+204,Beautiful apartment in berlin,106.67835087580431,Private room,1,1,1,Suburb,berlin,82.97064827780258,-95.8477136770053
+205,Beautiful apartment in berlin,214.57672693174914,Entire home/apt,5,3,1,Suburb,berlin,56.45349260634242,-61.01915390294366
+206,Beautiful apartment in berlin,270.5599633126767,Private room,3,2,1,Business District,berlin,68.65869148962284,132.77958588013541
+207,Beautiful apartment in berlin,139.17353365963115,Private room,4,2,2,Historic Area,berlin,34.6369524690909,80.3677480259069
+208,Beautiful apartment in berlin,174.34048558918616,Private room,1,1,2,Suburb,berlin,-82.96250041236875,76.56980592692236
+209,Beautiful apartment in berlin,200.64497843668815,Entire home/apt,2,1,1,Suburb,berlin,13.514138046970572,-83.19417252051925
+210,Beautiful apartment in berlin,94.02829973818639,Private room,2,1,2,Business District,berlin,44.496821332938964,105.1215507627968
+211,Beautiful apartment in berlin,58.29070796144585,Private room,2,3,2,Business District,berlin,79.50656424714032,-50.9695936443224
+212,Beautiful apartment in berlin,157.9784108907825,Entire home/apt,1,3,1,Business District,berlin,12.681332463397254,-35.499412742648445
+213,Beautiful apartment in berlin,108.88748601666833,Private room,1,2,2,Downtown,berlin,52.956122086329,-76.47800795973862
+214,Beautiful apartment in berlin,139.08915984680942,Entire home/apt,2,3,2,Business District,berlin,36.90696915800892,-136.2995110658729
+215,Beautiful apartment in berlin,201.2421438619226,Private room,2,1,1,Historic Area,berlin,-39.45548006143527,-28.65831732151267
+216,Beautiful apartment in berlin,178.25001586495947,Private room,2,1,2,Historic Area,berlin,-62.148946472755455,-173.9017793079473
+217,Beautiful apartment in berlin,177.9068500713484,Entire home/apt,5,3,1,Suburb,berlin,45.16295916202208,-15.872313806186497
+218,Beautiful apartment in berlin,143.56876198334595,Entire home/apt,1,2,1,Downtown,berlin,-47.92169498768867,81.00231771713504
+219,Beautiful apartment in berlin,117.77993474718897,Shared room,2,2,2,Suburb,berlin,-45.95552016657464,165.86821179521104
+220,Beautiful apartment in berlin,114.56100488842193,Entire home/apt,4,2,1,Downtown,berlin,25.910322966116567,-151.69926795622797
+221,Beautiful apartment in berlin,237.1868285058064,Shared room,2,2,2,Business District,berlin,52.03232352531512,-78.73534649682178
+222,Beautiful apartment in berlin,262.80655520061254,Private room,1,1,2,Suburb,berlin,14.819776715022513,-2.112821419787906
+223,Beautiful apartment in berlin,203.9410830276467,Entire home/apt,4,3,1,Historic Area,berlin,69.29696769823283,-118.66033846731013
+224,Beautiful apartment in berlin,135.9577039461844,Entire home/apt,1,1,2,Downtown,berlin,-51.94021153487859,-137.9417320525303
+225,Beautiful apartment in berlin,94.35801568607981,Entire home/apt,1,2,1,Suburb,berlin,-44.56540268266688,-17.16548203780181
+226,Beautiful apartment in berlin,286.05667718163966,Private room,1,2,2,Historic Area,berlin,24.651990748340012,29.06299040119444
+227,Beautiful apartment in berlin,172.6571248835411,Entire home/apt,3,1,1,Historic Area,berlin,59.28627323129345,115.27478155669041
+228,Beautiful apartment in berlin,171.59281003791813,Entire home/apt,4,2,1,Business District,berlin,7.083324302082033,179.20923184590436
+229,Beautiful apartment in berlin,120.11652036221778,Private room,5,1,1,Downtown,berlin,-88.13131680554169,98.73748079538649
+230,Beautiful apartment in berlin,184.40766967903085,Entire home/apt,5,1,1,Suburb,berlin,31.849763257249393,-100.31743729212471
+231,Beautiful apartment in berlin,139.61086048070806,Entire home/apt,3,1,1,Historic Area,berlin,56.444837943228265,89.27210475404911
+232,Beautiful apartment in berlin,97.22680692876517,Entire home/apt,1,1,1,Downtown,berlin,-40.222146978724666,13.375304754869632
+233,Beautiful apartment in berlin,133.0708663232571,Entire home/apt,5,2,1,Business District,berlin,-80.24431880119187,-17.708552746761995
+234,Beautiful apartment in berlin,170.14960935644,Entire home/apt,4,2,1,Downtown,berlin,3.2313560593586743,156.8622578066171
+235,Beautiful apartment in berlin,226.6658200823206,Entire home/apt,2,2,2,Downtown,berlin,-82.41206033682839,72.75333129107813
+236,Beautiful apartment in berlin,71.26084495495945,Entire home/apt,4,3,2,Suburb,berlin,-15.116986095256024,65.40950647582486
+237,Beautiful apartment in berlin,88.05955157745576,Entire home/apt,1,1,2,Downtown,berlin,-86.79278799534683,-175.76785269806393
+238,Beautiful apartment in berlin,128.67086985934108,Private room,4,3,2,Business District,berlin,-49.50598987657143,131.4257368967219
+239,Beautiful apartment in berlin,103.20091365625251,Private room,1,1,2,Historic Area,berlin,-20.011958660356214,105.58817186771199
+240,Beautiful apartment in berlin,150.12549049172503,Entire home/apt,4,1,2,Suburb,berlin,-69.89293984585359,-72.38092394504068
+241,Beautiful apartment in berlin,125.41009656520201,Entire home/apt,3,2,2,Historic Area,berlin,-69.45193728203702,-74.83917149762087
+242,Beautiful apartment in berlin,156.23365688355162,Entire home/apt,4,1,2,Downtown,berlin,58.87111325861267,-160.74775438131599
+243,Beautiful apartment in berlin,158.37379547178156,Entire home/apt,5,3,1,Business District,berlin,-82.54370398366808,-161.6916874576762
+244,Beautiful apartment in berlin,82.30512691636818,Entire home/apt,2,2,2,Historic Area,berlin,34.013924761256234,60.69402484620528
+245,Beautiful apartment in berlin,139.55912148341648,Private room,3,2,2,Business District,berlin,56.60676888288327,-112.95445935319941
+246,Beautiful apartment in berlin,110.06503671171909,Entire home/apt,4,1,2,Downtown,berlin,-66.469976255585,152.4772259418782
+247,Beautiful apartment in berlin,206.9088477476131,Entire home/apt,1,2,2,Downtown,berlin,-54.833267787574925,123.26559408898288
+248,Beautiful apartment in berlin,116.01710528479897,Private room,3,3,1,Historic Area,berlin,25.468794287105283,-54.40134238841385
+249,Beautiful apartment in berlin,125.2482738283535,Private room,5,1,1,Suburb,berlin,-33.183609706220594,-43.17532134752324
+250,Beautiful apartment in berlin,104.61283603832734,Shared room,2,3,2,Business District,berlin,-4.243847177717953,-62.180438092278976
+251,Beautiful apartment in berlin,148.506677952757,Entire home/apt,2,2,2,Business District,berlin,60.48048749035175,-146.73783125096665
+252,Beautiful apartment in berlin,142.39273930883445,Entire home/apt,4,3,1,Business District,berlin,-65.16302915082782,-168.68514324592155
+253,Beautiful apartment in berlin,224.0904404097544,Entire home/apt,5,3,1,Downtown,berlin,21.53745394284708,-17.232062997636973
+254,Beautiful apartment in berlin,148.48413637530484,Entire home/apt,5,2,1,Downtown,berlin,79.63159001054402,159.49444121693796
+255,Beautiful apartment in berlin,217.2682165077424,Entire home/apt,2,1,2,Historic Area,berlin,-79.6560066563093,150.20975549488867
+256,Beautiful apartment in berlin,226.91361346573927,Private room,2,1,1,Historic Area,berlin,-79.19878230274298,111.54194680369119
+257,Beautiful apartment in berlin,132.3137069836997,Private room,5,2,1,Downtown,berlin,9.853627071174685,46.29417387948169
+258,Beautiful apartment in berlin,141.24946554466237,Entire home/apt,2,1,1,Suburb,berlin,82.81364329697925,128.24006640892162
+259,Beautiful apartment in berlin,121.31049811194067,Entire home/apt,1,3,1,Business District,berlin,-50.314744373978016,5.424666383363103
+260,Beautiful apartment in berlin,88.61448034576631,Private room,2,2,1,Business District,berlin,-30.457445451083906,-115.14235211257258
+261,Beautiful apartment in berlin,267.92696400661924,Entire home/apt,1,2,1,Downtown,berlin,-72.24336458138274,66.30132520412346
+262,Beautiful apartment in berlin,121.57407896845034,Private room,2,1,2,Suburb,berlin,-24.795498521367037,151.43257266425832
+263,Beautiful apartment in berlin,104.91455598315368,Private room,3,1,2,Suburb,berlin,-82.02015359638561,-172.94216493393117
+264,Beautiful apartment in berlin,96.9590568634147,Shared room,3,2,1,Suburb,berlin,-19.96308040594623,-89.48014120514493
+265,Beautiful apartment in berlin,118.7309774369686,Private room,3,2,1,Suburb,berlin,9.987799489565575,-84.44225114234229
+266,Beautiful apartment in berlin,134.81941017455765,Entire home/apt,1,2,1,Suburb,berlin,85.50086880316704,-144.34576609814607
+267,Beautiful apartment in berlin,212.13244018976457,Private room,1,2,2,Historic Area,berlin,57.30983633555098,-98.82208029652223
+268,Beautiful apartment in berlin,240.63655462801938,Entire home/apt,4,3,2,Downtown,berlin,57.971773939562866,-41.76645195188922
+269,Beautiful apartment in berlin,45.927617396818434,Entire home/apt,4,3,2,Downtown,berlin,-48.934021577004515,158.34075294539667
+270,Beautiful apartment in berlin,229.38104975989535,Entire home/apt,2,2,2,Downtown,berlin,-74.29775360960788,129.69567688564672
+271,Beautiful apartment in berlin,233.88116135236385,Entire home/apt,1,2,1,Business District,berlin,18.55344673876384,160.56224073454206
+272,Beautiful apartment in berlin,119.00403644629203,Entire home/apt,3,2,2,Suburb,berlin,3.8048751100381395,-136.59416037995788
+273,Beautiful apartment in berlin,104.45233644391571,Entire home/apt,3,3,1,Suburb,berlin,2.970697783973634,-169.9025538170676
+274,Beautiful apartment in berlin,176.09450276151503,Entire home/apt,3,1,1,Business District,berlin,-70.37856248387223,-140.44206081200218
+275,Beautiful apartment in berlin,118.0927027832636,Shared room,2,3,1,Suburb,berlin,-1.1007190326013472,149.14642854694574
+276,Beautiful apartment in berlin,224.89658722106876,Entire home/apt,1,2,1,Suburb,berlin,-62.9359666920777,-123.30409012720177
+277,Beautiful apartment in berlin,174.5428615898283,Entire home/apt,2,2,1,Suburb,berlin,-14.019373131869116,26.149214366108936
+278,Beautiful apartment in berlin,112.28110024276623,Entire home/apt,5,2,1,Suburb,berlin,-78.81072612393311,-98.07034685012569
+279,Beautiful apartment in berlin,164.61701474483516,Entire home/apt,5,2,1,Suburb,berlin,64.24066789354242,-172.5712470299522
+280,Beautiful apartment in berlin,153.51422251335558,Private room,4,3,1,Historic Area,berlin,-87.62758446493478,-149.53631682867206
+281,Beautiful apartment in berlin,53.98367056395563,Private room,1,1,2,Downtown,berlin,79.07816510015937,75.52692826790872
+282,Beautiful apartment in berlin,100.64781839330584,Entire home/apt,3,2,1,Historic Area,berlin,65.32052809120901,-114.34807727519792
+283,Beautiful apartment in berlin,117.11131997659443,Entire home/apt,1,2,2,Suburb,berlin,45.46945306247454,-97.5098860439474
+284,Beautiful apartment in berlin,168.97441966626928,Private room,4,2,1,Downtown,berlin,86.85910481143043,-44.187659703473116
+285,Beautiful apartment in berlin,178.3189257427062,Entire home/apt,3,1,1,Downtown,berlin,-80.31240051703504,56.60696164902242
+286,Beautiful apartment in berlin,210.32729862567263,Entire home/apt,2,3,1,Downtown,berlin,25.487479089422393,-11.02593853452015
+287,Beautiful apartment in berlin,114.76596210235249,Private room,3,1,1,Downtown,berlin,62.87437628490889,160.05967775775707
+288,Beautiful apartment in berlin,75.89568317197251,Private room,5,3,1,Business District,berlin,-67.20892262446151,-23.694411333721206
+289,Beautiful apartment in berlin,107.6488241672508,Entire home/apt,2,2,2,Downtown,berlin,15.259496159974915,-108.31286872891019
+290,Beautiful apartment in berlin,114.69705056193584,Entire home/apt,3,1,1,Business District,berlin,-19.09405643495907,13.011422187242914
+291,Beautiful apartment in berlin,109.91049726890208,Private room,2,1,2,Business District,berlin,-11.551119597523197,-17.679738565847885
+292,Beautiful apartment in berlin,148.92015390245606,Entire home/apt,5,2,1,Downtown,berlin,74.25433536934071,103.36980187261071
+293,Beautiful apartment in berlin,184.91108140928873,Private room,5,1,2,Suburb,berlin,6.95726104945183,156.64364299421368
+294,Beautiful apartment in berlin,129.40738878704803,Entire home/apt,1,2,2,Suburb,berlin,-73.21283192766165,121.06628209314266
+295,Beautiful apartment in berlin,175.05479423865253,Entire home/apt,5,2,2,Downtown,berlin,78.6989112919972,-39.945699026660805
+296,Beautiful apartment in berlin,198.50261935627978,Entire home/apt,5,3,1,Downtown,berlin,-56.66198929867881,-102.19819597511051
+297,Beautiful apartment in berlin,149.47277522462048,Private room,5,3,2,Business District,berlin,70.67462696497151,149.21601732501387
+298,Beautiful apartment in berlin,93.12812010508564,Private room,4,2,2,Historic Area,berlin,84.76572979536479,-41.06172548261952
+299,Beautiful apartment in berlin,136.04651186846027,Private room,5,2,1,Business District,berlin,68.0107433689252,97.27438444153563
+300,Beautiful apartment in berlin,201.0208552137925,Entire home/apt,1,1,1,Suburb,berlin,31.884080005605682,176.22984283664061
+301,Beautiful apartment in berlin,181.51315960696775,Private room,2,2,1,Historic Area,berlin,43.83932756815625,27.879365345499394
+302,Beautiful apartment in berlin,96.63413688733915,Private room,4,2,2,Historic Area,berlin,35.97610387765593,-7.243031387201199
+303,Beautiful apartment in berlin,208.87249245179362,Entire home/apt,2,1,1,Historic Area,berlin,-7.105610186088725,71.95348169323753
+304,Beautiful apartment in berlin,133.46973380332577,Shared room,2,2,1,Business District,berlin,-40.60445062586632,-110.18484691536929
+305,Beautiful apartment in berlin,96.3638014371574,Private room,1,2,2,Business District,berlin,-38.699508608814654,-4.233694032485943
+306,Beautiful apartment in berlin,148.40462772125747,Shared room,4,3,1,Downtown,berlin,41.610215031504765,-67.56092744028273
+307,Beautiful apartment in berlin,73.75254871585258,Private room,3,2,1,Business District,berlin,22.686560697699036,-120.87796655675524
+308,Beautiful apartment in berlin,182.51101682552783,Private room,5,2,1,Business District,berlin,15.279126114446427,39.649157651143014
+309,Beautiful apartment in berlin,207.23222586783697,Private room,2,1,1,Historic Area,berlin,27.469590826391567,27.254190764932815
+310,Beautiful apartment in berlin,99.93604276100997,Entire home/apt,2,3,2,Historic Area,berlin,49.46152237755999,94.03329590731431
+311,Beautiful apartment in berlin,141.58299160042358,Private room,1,3,1,Business District,berlin,44.70136463619605,134.26924472689007
+312,Beautiful apartment in berlin,193.5807204770377,Entire home/apt,1,2,2,Suburb,berlin,-71.02864695736767,-100.66464503247987
+313,Beautiful apartment in berlin,83.45716351589792,Private room,1,3,1,Historic Area,berlin,-24.6536910527914,100.69295473936808
+314,Beautiful apartment in berlin,88.93076460353177,Private room,4,3,2,Downtown,berlin,-42.485915378864576,-47.74134212894555
+315,Beautiful apartment in berlin,138.14884064397611,Private room,5,3,2,Suburb,berlin,6.882959200346136,46.370016645632944
+316,Beautiful apartment in berlin,136.05452708926535,Private room,4,1,1,Historic Area,berlin,-78.94510517311582,126.08640993449205
+317,Beautiful apartment in berlin,152.44020041845422,Entire home/apt,1,1,1,Downtown,berlin,47.243528548651256,-87.7733584971052
+318,Beautiful apartment in berlin,144.7462113534265,Entire home/apt,1,3,1,Historic Area,berlin,-70.8250799227097,36.34606222770137
+319,Beautiful apartment in berlin,83.51008199791762,Entire home/apt,2,3,2,Downtown,berlin,-41.147635336088776,-7.085204207934851
+320,Beautiful apartment in berlin,69.24933203371029,Entire home/apt,4,2,2,Historic Area,berlin,50.89347093978856,104.60782564225883
+321,Beautiful apartment in berlin,84.09405705262549,Private room,4,3,1,Historic Area,berlin,-80.71920307463247,71.00686761879788
+322,Beautiful apartment in berlin,175.14473902752547,Entire home/apt,5,1,2,Business District,berlin,28.836192340078483,97.06746092516698
+323,Beautiful apartment in berlin,197.55370926762393,Entire home/apt,4,2,1,Suburb,berlin,76.40608892298954,-76.34047334284507
+324,Beautiful apartment in berlin,145.55062002584052,Entire home/apt,5,1,1,Suburb,berlin,21.174807093801817,73.56826587207453
+325,Beautiful apartment in berlin,185.52670131697263,Entire home/apt,3,1,1,Business District,berlin,38.27834773225396,38.09011473346271
+326,Beautiful apartment in berlin,119.59106489722137,Private room,5,1,1,Historic Area,berlin,52.60803705405846,-15.595035823527581
+327,Beautiful apartment in berlin,131.6433363724625,Private room,1,1,2,Suburb,berlin,-49.995662006492736,-43.796271467465886
+328,Beautiful apartment in berlin,196.20829919174122,Entire home/apt,3,1,1,Downtown,berlin,14.573505242261376,-60.62398891364488
+329,Beautiful apartment in berlin,173.26057251279153,Private room,2,2,2,Downtown,berlin,-34.369791114565956,-176.51722993098122
+330,Beautiful apartment in berlin,158.82711177337626,Entire home/apt,2,1,1,Historic Area,berlin,-45.09083173944505,-118.95892152955645
+331,Beautiful apartment in berlin,142.62931286538014,Private room,2,3,1,Historic Area,berlin,-55.3578452846002,-158.76784359957367
+332,Beautiful apartment in berlin,92.08986977979535,Entire home/apt,1,2,2,Downtown,berlin,15.377510754487943,125.40871534668094
+333,Beautiful apartment in berlin,154.27528929100512,Shared room,2,3,2,Historic Area,berlin,53.01574677968492,129.63199334942954
+334,Beautiful apartment in berlin,165.4969340510542,Entire home/apt,5,2,1,Business District,berlin,67.66003155392019,124.62960120813636
+335,Beautiful apartment in berlin,260.406027036664,Private room,1,3,1,Suburb,berlin,-12.854529694465313,114.4511151673617
+336,Beautiful apartment in berlin,146.0529030520549,Entire home/apt,4,1,2,Downtown,berlin,-22.878179964371,-100.32103672992832
+337,Beautiful apartment in berlin,131.51682697589422,Entire home/apt,1,3,2,Business District,berlin,33.71524237810638,-2.9569771761573804
+338,Beautiful apartment in berlin,164.09325245855788,Entire home/apt,1,1,2,Downtown,berlin,50.464663533423106,146.8237579086229
+339,Beautiful apartment in berlin,222.4164069355419,Entire home/apt,4,2,1,Downtown,berlin,-44.402519398968614,93.5214458569431
+340,Beautiful apartment in berlin,167.60397768534676,Private room,5,1,1,Historic Area,berlin,-36.4876408420134,-179.34469705643008
+341,Beautiful apartment in berlin,141.04860170572468,Entire home/apt,3,3,1,Suburb,berlin,6.010797447171058,-14.606432494634362
+342,Beautiful apartment in berlin,110.7477966311238,Private room,4,1,1,Business District,berlin,-10.010576188810134,-176.15872826652435
+343,Beautiful apartment in berlin,108.37343561996187,Private room,1,1,2,Downtown,berlin,37.041791950749996,-78.96202308695706
+344,Beautiful apartment in berlin,189.0567552140377,Entire home/apt,2,2,2,Downtown,berlin,0.8072983777942682,-23.12552115832139
+345,Beautiful apartment in berlin,135.61021380303313,Entire home/apt,4,1,2,Historic Area,berlin,-69.91216096993512,141.44374535410043
+346,Beautiful apartment in berlin,250.34832490539537,Private room,4,2,2,Business District,berlin,-60.12842493814118,55.57834229303754
+347,Beautiful apartment in berlin,154.2002393740726,Entire home/apt,3,3,2,Historic Area,berlin,72.34359188771512,-49.505556423633266
+348,Beautiful apartment in berlin,174.403653690579,Entire home/apt,1,2,2,Historic Area,berlin,-49.068294330612794,-3.3642351169484357
+349,Beautiful apartment in berlin,122.29185206743725,Private room,2,3,1,Business District,berlin,-80.98450354477797,114.26021589491063
+350,Beautiful apartment in berlin,108.88030876004535,Entire home/apt,2,3,1,Suburb,berlin,41.66182049170055,-72.12398431906325
+351,Beautiful apartment in berlin,188.19071028698818,Entire home/apt,3,1,2,Historic Area,berlin,33.12200589203535,41.41251916871994
+352,Beautiful apartment in berlin,209.78194010498345,Entire home/apt,2,2,2,Downtown,berlin,18.013683357867578,-85.59112180037384
+353,Beautiful apartment in berlin,100.31164799169659,Shared room,5,3,1,Suburb,berlin,0.4061078036569086,-7.213162599481478
+354,Beautiful apartment in berlin,113.2517023227798,Entire home/apt,4,1,2,Downtown,berlin,84.52446372842752,-171.1229387176572
+355,Beautiful apartment in berlin,117.05560020293547,Shared room,4,1,1,Suburb,berlin,-68.4301867346784,126.8191150170091
+356,Beautiful apartment in berlin,183.8319514598245,Entire home/apt,2,3,1,Downtown,berlin,1.829300864067008,-162.5944206556152
+357,Beautiful apartment in berlin,168.087132086373,Entire home/apt,2,1,2,Historic Area,berlin,11.52808982460786,-99.23022005816456
+358,Beautiful apartment in berlin,145.03670608089953,Private room,2,2,2,Historic Area,berlin,-85.95127469144892,-59.935723574828216
+359,Beautiful apartment in berlin,111.00519871139008,Entire home/apt,4,3,1,Historic Area,berlin,-15.841363535219074,45.05800203618537
+360,Beautiful apartment in berlin,230.39567164814815,Entire home/apt,2,3,1,Business District,berlin,50.9043825699554,79.21204760702005
+361,Beautiful apartment in berlin,198.88008243239344,Entire home/apt,5,1,2,Historic Area,berlin,-5.202224056272158,-151.0376247772404
+362,Beautiful apartment in berlin,50.23094251254486,Shared room,5,3,1,Suburb,berlin,67.55012096236504,-164.35242508147547
+363,Beautiful apartment in berlin,192.8359709030231,Entire home/apt,4,3,2,Historic Area,berlin,26.06380774010266,107.63635918656558
+364,Beautiful apartment in berlin,135.56644406755342,Private room,1,3,1,Business District,berlin,47.89536552897735,76.3799522054855
+365,Beautiful apartment in berlin,119.92479569727834,Entire home/apt,1,2,2,Downtown,berlin,54.80642433462478,119.35812753167636
+366,Beautiful apartment in berlin,188.3112047269364,Entire home/apt,1,2,1,Business District,berlin,34.11004309922399,63.55377546606587
+367,Beautiful apartment in berlin,167.54983671013497,Entire home/apt,5,2,2,Suburb,berlin,44.8885188047432,90.364417328395
+368,Beautiful apartment in berlin,154.449854414005,Private room,3,2,2,Suburb,berlin,35.15589716782458,-43.54618210302789
+369,Beautiful apartment in berlin,105.03314962036981,Private room,1,1,2,Business District,berlin,9.08347472165218,32.46635534218913
+370,Beautiful apartment in berlin,200.73550234935126,Private room,3,3,2,Downtown,berlin,11.975933807177938,109.94124343325132
+371,Beautiful apartment in berlin,88.17954683450158,Entire home/apt,4,2,2,Historic Area,berlin,-55.820739125375766,-118.03768761365384
+372,Beautiful apartment in berlin,188.7063875748084,Entire home/apt,5,1,1,Suburb,berlin,58.93906200823025,-27.783734102571003
+373,Beautiful apartment in berlin,154.48567926210524,Private room,1,2,1,Historic Area,berlin,-33.81528352105822,86.57631665275005
+374,Beautiful apartment in berlin,148.2139636340741,Private room,5,1,2,Downtown,berlin,6.432638843759605,11.749165835466755
+375,Beautiful apartment in berlin,122.4419795325219,Private room,4,2,1,Suburb,berlin,-45.08179957034712,65.39668305342175
+376,Beautiful apartment in berlin,158.2342068275373,Entire home/apt,5,2,1,Downtown,berlin,35.25569623912094,-74.56708948470698
+377,Beautiful apartment in berlin,81.21903633895066,Shared room,2,3,2,Downtown,berlin,85.53041139310841,-168.3567175256335
+378,Beautiful apartment in berlin,211.73214061239418,Entire home/apt,1,2,1,Business District,berlin,54.349242236533314,-169.5075192884246
+379,Beautiful apartment in berlin,129.85000085842825,Entire home/apt,5,2,1,Downtown,berlin,21.43718673976204,159.40122355092518
+380,Beautiful apartment in berlin,115.51123038683721,Private room,5,1,1,Suburb,berlin,12.15117607357817,160.0344158382149
+381,Beautiful apartment in berlin,140.160278563523,Private room,5,3,2,Business District,berlin,-1.8411736764727777,-103.938357616337
+382,Beautiful apartment in berlin,131.31879311470294,Entire home/apt,4,3,1,Suburb,berlin,-53.10514228255196,-126.91236313046015
+383,Beautiful apartment in berlin,212.17011710749244,Private room,1,1,1,Business District,berlin,-27.35819066803581,-173.46965979851248
+384,Beautiful apartment in berlin,63.33183184571499,Entire home/apt,1,2,2,Business District,berlin,-16.84906664916589,-96.74753172650694
+385,Beautiful apartment in berlin,146.28973794846718,Entire home/apt,2,1,1,Downtown,berlin,80.02243347138187,-59.6334811843535
+386,Beautiful apartment in berlin,229.13727290582847,Private room,2,2,2,Downtown,berlin,-13.395086273517776,-93.15265189036279
+387,Beautiful apartment in berlin,153.41397013154295,Entire home/apt,5,2,1,Historic Area,berlin,15.514263863266677,107.0582905102325
+388,Beautiful apartment in berlin,159.4224421804667,Entire home/apt,1,3,2,Suburb,berlin,76.03641731011658,89.79497973915676
+389,Beautiful apartment in berlin,148.5910369838722,Entire home/apt,1,2,2,Suburb,berlin,3.316753406041755,-150.83490791308537
+390,Beautiful apartment in berlin,117.54632323808784,Entire home/apt,5,3,2,Historic Area,berlin,-44.73903962447381,71.03577891675334
+391,Beautiful apartment in berlin,177.00907920679458,Entire home/apt,3,3,1,Downtown,berlin,-21.41890081234604,7.410643159649965
+392,Beautiful apartment in berlin,140.41571777588206,Private room,1,1,2,Suburb,berlin,-22.402943918499076,-132.42020170505052
+393,Beautiful apartment in berlin,157.0388864776264,Entire home/apt,5,2,1,Suburb,berlin,38.649161646387824,86.23275497747369
+394,Beautiful apartment in berlin,177.45181795675998,Entire home/apt,5,1,1,Downtown,berlin,-36.698268517195345,-149.02359653728706
+395,Beautiful apartment in berlin,172.09794703452206,Private room,3,1,1,Business District,berlin,41.451943996870966,-116.22576031150678
+396,Beautiful apartment in berlin,154.8435253526267,Private room,2,1,1,Downtown,berlin,70.0636881396106,-126.2784666408613
+397,Beautiful apartment in berlin,194.92804182821806,Private room,5,1,2,Historic Area,berlin,-29.506857891531865,158.05202549993425
+398,Beautiful apartment in berlin,200.58410813594065,Entire home/apt,1,3,2,Suburb,berlin,-65.63860195576157,71.33616115367354
+399,Beautiful apartment in berlin,189.23675435852078,Entire home/apt,2,3,2,Business District,berlin,24.939783174355696,-31.9370655006864
+400,Beautiful apartment in berlin,202.76510774677655,Private room,2,3,1,Historic Area,berlin,-25.04619584568104,115.99349430556873
+401,Beautiful apartment in berlin,217.78797470248026,Entire home/apt,2,3,2,Downtown,berlin,6.117510086024026,-102.25461257198484
+402,Beautiful apartment in berlin,89.68236190909491,Entire home/apt,5,2,1,Business District,berlin,24.149813731129925,155.19358045623557
+403,Beautiful apartment in berlin,287.88629773015,Private room,1,3,1,Suburb,berlin,-16.60627006903593,70.9190355164769
+404,Beautiful apartment in berlin,157.82430194148077,Entire home/apt,3,2,2,Business District,berlin,76.44500132221344,21.449030762927606
+405,Beautiful apartment in berlin,137.84505603309,Shared room,4,1,2,Suburb,berlin,-18.06936224931502,106.07344153319809
+406,Beautiful apartment in berlin,158.42929838574088,Private room,4,2,1,Downtown,berlin,-34.6726210967948,52.12115331305702
+407,Beautiful apartment in berlin,76.2156065391678,Private room,2,3,1,Business District,berlin,69.42153979779977,139.35933900377364
+408,Beautiful apartment in berlin,161.70274421342003,Private room,4,3,2,Business District,berlin,-65.46568978335425,118.49495762679197
+409,Beautiful apartment in berlin,110.3447488177714,Entire home/apt,4,3,2,Business District,berlin,-67.64239281859378,-108.78101818531962
+410,Beautiful apartment in berlin,153.6321137503724,Private room,5,1,2,Suburb,berlin,78.42567736901265,-93.72103180402736
+411,Beautiful apartment in berlin,157.24136179295948,Private room,3,1,1,Downtown,berlin,-52.38568546029918,-156.56493104076833
+412,Beautiful apartment in berlin,120.36858785963845,Entire home/apt,4,3,1,Downtown,berlin,-63.28126734756471,-100.72838981779111
+413,Beautiful apartment in berlin,59.81643234494351,Private room,3,1,2,Suburb,berlin,6.330294723518733,-56.34400862227152
+414,Beautiful apartment in berlin,163.68551099589732,Private room,4,2,1,Business District,berlin,-81.57807608214645,-169.62215213790248
+415,Beautiful apartment in berlin,149.94748613387796,Shared room,2,2,1,Suburb,berlin,21.602700130960812,-66.61348336417899
+416,Beautiful apartment in berlin,159.61734833649047,Private room,2,2,2,Suburb,berlin,-8.472456298968353,97.75650298582815
+417,Beautiful apartment in berlin,128.92463012483452,Entire home/apt,3,2,2,Historic Area,berlin,25.27415359465202,122.51793528490145
+418,Beautiful apartment in berlin,117.15406893596254,Entire home/apt,3,3,1,Downtown,berlin,-38.89135736410491,-176.80561560452762
+419,Beautiful apartment in berlin,139.24524249495994,Entire home/apt,3,3,1,Suburb,berlin,72.98499858280951,-177.42706622307622
+420,Beautiful apartment in berlin,156.95754195261418,Entire home/apt,3,2,2,Business District,berlin,-41.29547170943778,-127.3294410296396
+421,Beautiful apartment in berlin,183.68359254391282,Entire home/apt,1,2,2,Suburb,berlin,24.761643397714906,134.1277418641643
+422,Beautiful apartment in berlin,109.4911499975216,Entire home/apt,2,3,2,Suburb,berlin,80.11653311297243,-11.059901592352645
+423,Beautiful apartment in berlin,189.55757630524056,Private room,4,1,2,Suburb,berlin,-17.854328098569127,173.84474742047308
+424,Beautiful apartment in berlin,182.69232976551615,Entire home/apt,1,2,2,Business District,berlin,-60.9432249072879,139.4393276760485
+425,Beautiful apartment in berlin,176.03050654007532,Entire home/apt,3,1,1,Historic Area,berlin,-77.69115433586992,140.44612085029434
+426,Beautiful apartment in berlin,241.51275944691162,Entire home/apt,4,3,2,Suburb,berlin,83.34323942536912,-133.74848450564275
+427,Beautiful apartment in berlin,62.03025257114912,Private room,2,2,2,Downtown,berlin,47.466267478909,-8.917434283424967
+428,Beautiful apartment in berlin,247.53031385930058,Shared room,3,2,1,Suburb,berlin,75.41137081274115,177.69261503448678
+429,Beautiful apartment in berlin,117.31685764673645,Private room,5,1,2,Historic Area,berlin,35.78994956876606,-126.34407710624907
+430,Beautiful apartment in berlin,162.0775337883566,Entire home/apt,3,1,1,Suburb,berlin,-28.359269245915755,26.72404330255003
+431,Beautiful apartment in berlin,152.20264223755785,Entire home/apt,4,1,2,Downtown,berlin,-67.85701452299156,-56.059202896889474
+432,Beautiful apartment in berlin,83.08992599325502,Private room,2,1,1,Historic Area,berlin,77.27523466950012,-40.371069592672114
+433,Beautiful apartment in berlin,176.45046602048637,Entire home/apt,3,2,1,Downtown,berlin,-1.8685720564305939,140.68530145458044
+434,Beautiful apartment in berlin,193.18807601891257,Shared room,2,3,2,Downtown,berlin,-18.628380670027894,31.644924909221885
+435,Beautiful apartment in berlin,171.11032822312396,Entire home/apt,1,1,2,Downtown,berlin,14.00257102304218,93.15950017996994
+436,Beautiful apartment in berlin,76.15758302213813,Entire home/apt,5,1,1,Historic Area,berlin,-70.81932214240757,62.364383098286794
+437,Beautiful apartment in berlin,87.99167715512404,Entire home/apt,1,3,1,Historic Area,berlin,-34.34331251259289,10.445648605189007
+438,Beautiful apartment in berlin,115.13577846093563,Private room,5,2,2,Downtown,berlin,24.81769927767006,105.01603155733534
+439,Beautiful apartment in berlin,213.63798463384538,Entire home/apt,1,3,1,Downtown,berlin,-71.97786965571206,169.46384612773824
+440,Beautiful apartment in berlin,154.8060089214914,Entire home/apt,2,3,1,Business District,berlin,-65.6563033863209,168.05503942408302
+441,Beautiful apartment in berlin,49.96650048273747,Entire home/apt,2,1,1,Historic Area,berlin,1.9058155363899942,104.20272035761332
+442,Beautiful apartment in berlin,253.21620956131886,Entire home/apt,1,3,2,Suburb,berlin,22.222282428196394,-4.561287930277558
+443,Beautiful apartment in berlin,225.01216402221866,Shared room,4,3,1,Historic Area,berlin,-56.33969295711767,-121.26277469116755
+444,Beautiful apartment in berlin,95.66299641853112,Entire home/apt,1,2,2,Business District,berlin,-84.04476579801147,-163.990616770118
+445,Beautiful apartment in berlin,129.53600791298356,Entire home/apt,3,1,1,Business District,berlin,82.50604069801611,-96.67981138826013
+446,Beautiful apartment in berlin,135.68392127325322,Entire home/apt,4,1,1,Downtown,berlin,-85.05132158113977,-57.50712014488437
+447,Beautiful apartment in berlin,176.15784688867518,Entire home/apt,2,1,2,Historic Area,berlin,-89.63063252628459,-133.25413826950103
+448,Beautiful apartment in berlin,159.94390059493512,Entire home/apt,1,2,2,Suburb,berlin,-31.79869761092405,-99.0844813395172
+449,Beautiful apartment in berlin,115.93507306718836,Entire home/apt,4,2,2,Historic Area,berlin,-49.95842962039772,-149.92363275808174
+450,Beautiful apartment in berlin,215.55508211394076,Private room,3,2,1,Business District,berlin,13.245545177677968,8.523709942672383
+451,Beautiful apartment in berlin,237.19889710792384,Private room,5,2,1,Suburb,berlin,70.95759783139442,-134.52545117752305
+452,Beautiful apartment in berlin,147.52746408120555,Entire home/apt,2,1,2,Suburb,berlin,-3.4006189609233672,87.39670677226366
+453,Beautiful apartment in berlin,121.31447982548798,Private room,4,1,1,Downtown,berlin,49.19421758705471,-60.246079868130224
+454,Beautiful apartment in berlin,229.75602093000074,Private room,4,3,2,Historic Area,berlin,73.66086692621099,61.942577116043225
+455,Beautiful apartment in berlin,40.277154197300774,Entire home/apt,4,2,1,Historic Area,berlin,-55.90806235088265,137.70699662893844
+456,Beautiful apartment in berlin,105.28213269740789,Entire home/apt,1,3,2,Historic Area,berlin,-2.104040498038941,-149.03404468667625
+457,Beautiful apartment in berlin,198.96828052014075,Private room,2,2,2,Suburb,berlin,25.572599927771307,176.04028346857575
+458,Beautiful apartment in berlin,219.577182520645,Private room,2,3,1,Business District,berlin,-30.26101717433798,52.28760325202475
+459,Beautiful apartment in berlin,134.0236537822126,Entire home/apt,1,1,2,Business District,berlin,43.15537997791654,-160.78826324280388
+460,Beautiful apartment in berlin,264.0148819334311,Entire home/apt,1,1,2,Downtown,berlin,36.95669553992849,-66.9591965065799
+461,Beautiful apartment in berlin,27.771054913254133,Entire home/apt,1,2,2,Business District,berlin,-14.203028852744481,139.04825361892426
+462,Beautiful apartment in berlin,204.73662166641768,Entire home/apt,3,1,2,Historic Area,berlin,-74.16832438359694,34.64409757424323
+463,Beautiful apartment in berlin,154.32076566981004,Private room,4,2,2,Downtown,berlin,-87.91761897313567,-76.59994779183056
+464,Beautiful apartment in berlin,125.66743693573981,Private room,3,3,1,Business District,berlin,-23.517078811046915,158.57805038346504
+465,Beautiful apartment in berlin,193.88873807644072,Private room,2,2,2,Business District,berlin,-75.22760787883232,103.41092534681587
+466,Beautiful apartment in berlin,130.48958672956977,Entire home/apt,1,3,1,Downtown,berlin,50.69239977748697,84.79385861398123
+467,Beautiful apartment in berlin,95.64827052288922,Entire home/apt,4,3,2,Suburb,berlin,-29.82135901158346,139.83376320241297
+468,Beautiful apartment in berlin,155.77242430847505,Private room,5,2,1,Downtown,berlin,29.897689642505426,97.12078009510168
+469,Beautiful apartment in berlin,147.29046059511347,Entire home/apt,4,1,2,Suburb,berlin,-27.6517822859175,-76.77419284840937
+470,Beautiful apartment in berlin,110.97207312237295,Private room,5,3,1,Historic Area,berlin,53.26891502904326,30.198987189218855
+471,Beautiful apartment in berlin,121.34248046490747,Private room,4,1,2,Suburb,berlin,69.91424939156062,123.22302039430679
+472,Beautiful apartment in berlin,129.34787480095042,Private room,1,3,2,Downtown,berlin,60.752546867293205,-114.89468157977943
+473,Beautiful apartment in berlin,68.68759061474945,Private room,5,3,1,Historic Area,berlin,-2.79475848362641,-121.31161937956685
+474,Beautiful apartment in berlin,65.46575974037717,Private room,5,3,1,Downtown,berlin,-74.88871004343231,-122.76855087448322
+475,Beautiful apartment in berlin,196.65447156374066,Entire home/apt,2,3,1,Downtown,berlin,-23.09200095718269,-110.06810112149252
+476,Beautiful apartment in berlin,78.811536832717,Private room,4,2,2,Suburb,berlin,-13.597920953085122,-142.83690637924164
+477,Beautiful apartment in berlin,149.10981496291237,Entire home/apt,3,3,1,Suburb,berlin,82.84572195423743,121.54644718709989
+478,Beautiful apartment in berlin,56.53484757948847,Shared room,3,1,2,Suburb,berlin,11.789514937277218,114.5945593430942
+479,Beautiful apartment in berlin,225.30702548068325,Entire home/apt,2,1,1,Historic Area,berlin,25.35232192135949,-125.5071629307258
+480,Beautiful apartment in berlin,136.5164463964593,Entire home/apt,2,2,2,Suburb,berlin,50.76064458037331,73.99338361572455
+481,Beautiful apartment in berlin,205.88575664402944,Private room,2,3,2,Historic Area,berlin,12.276444097860974,45.71120131558186
+482,Beautiful apartment in berlin,255.72059703451453,Private room,1,2,1,Downtown,berlin,17.72722965289715,-80.5700643795499
+483,Beautiful apartment in berlin,85.55879303029937,Private room,1,1,2,Downtown,berlin,-45.84099647977104,-98.14736387040499
+484,Beautiful apartment in berlin,115.96203033039379,Entire home/apt,1,3,2,Suburb,berlin,-79.40401063897039,-89.78909210084828
+485,Beautiful apartment in berlin,193.600716774229,Private room,1,1,1,Business District,berlin,39.849458239626415,83.02701891847232
+486,Beautiful apartment in berlin,118.35498340336645,Entire home/apt,2,2,1,Downtown,berlin,62.763245523796684,-65.04585611743768
+487,Beautiful apartment in berlin,164.51845241832828,Entire home/apt,2,2,1,Business District,berlin,-15.839967001481313,-79.93466005770958
+488,Beautiful apartment in berlin,155.12886578141723,Private room,1,1,1,Business District,berlin,8.804601584677755,-171.9068040472864
+489,Beautiful apartment in berlin,32.85528929188753,Private room,1,3,1,Business District,berlin,-34.68865907957335,146.96513775954776
+490,Beautiful apartment in berlin,197.18346092126825,Entire home/apt,5,3,2,Suburb,berlin,-8.960293176167752,90.97349201242702
+491,Beautiful apartment in berlin,143.14274208212183,Entire home/apt,4,1,2,Historic Area,berlin,-52.39984927203808,-9.797876709580635
+492,Beautiful apartment in berlin,90.29866934250697,Private room,5,1,2,Downtown,berlin,46.77962545889298,159.453691326206
+493,Beautiful apartment in berlin,227.34208458220297,Private room,4,3,2,Business District,berlin,-1.4558782004828714,-74.328403760848
+494,Beautiful apartment in berlin,114.85592225886359,Entire home/apt,1,1,1,Historic Area,berlin,8.488179577994202,62.893815545933336
+495,Beautiful apartment in berlin,112.10870504360298,Private room,1,2,1,Suburb,berlin,-83.32414591297983,-70.14586403565924
+496,Beautiful apartment in berlin,59.95755814427697,Private room,1,3,2,Downtown,berlin,22.031710612802527,-66.75392681317867
+497,Beautiful apartment in berlin,179.7520186359532,Entire home/apt,5,3,2,Historic Area,berlin,-53.521953838597895,124.09530001749715
+498,Beautiful apartment in berlin,152.12418983863526,Entire home/apt,2,2,2,Suburb,berlin,-20.988964014323017,103.32790324409905
+499,Beautiful apartment in berlin,63.090400851204706,Entire home/apt,4,1,2,Downtown,berlin,-15.71117398274842,-74.12132496335444
+500,Beautiful apartment in berlin,162.28133946111095,Private room,5,3,2,Downtown,berlin,-9.228132452143683,-150.69977436002623
+501,Beautiful apartment in berlin,191.37685505463,Entire home/apt,1,3,1,Suburb,berlin,-49.06144995934261,-51.26970974716855
+502,Beautiful apartment in berlin,173.1067121949786,Private room,2,3,2,Business District,berlin,63.0198404488153,93.62071277471352
+503,Beautiful apartment in berlin,216.23552235303274,Private room,5,1,2,Downtown,berlin,-12.986972873167943,-143.80402997339763
+504,Beautiful apartment in berlin,119.78379201016082,Private room,4,3,2,Downtown,berlin,20.184202423487022,61.956311300370885
+505,Beautiful apartment in berlin,238.38605287213946,Entire home/apt,1,1,2,Business District,berlin,20.508758224879145,140.31477356900575
+506,Beautiful apartment in berlin,150.18218822508757,Entire home/apt,4,2,1,Historic Area,berlin,19.257241395845753,-115.47822398218304
+507,Beautiful apartment in berlin,190.02476532535144,Private room,1,1,1,Downtown,berlin,10.677241610927481,130.3935567430334
+508,Beautiful apartment in berlin,213.88128770847464,Private room,1,1,2,Historic Area,berlin,58.072634687661946,-161.5090023155192
+509,Beautiful apartment in berlin,282.48010693489584,Entire home/apt,3,2,2,Business District,berlin,56.27120647449405,60.07689291260283
+510,Beautiful apartment in berlin,95.94162535940676,Entire home/apt,4,1,1,Downtown,berlin,-14.913976931125376,104.77401133531419
+511,Beautiful apartment in berlin,113.02848276265928,Private room,2,2,1,Business District,berlin,24.452288663511908,-19.884197642640373
+512,Beautiful apartment in berlin,159.49306087841916,Entire home/apt,1,3,1,Downtown,berlin,-71.49073598519638,-106.65766986713513
+513,Beautiful apartment in berlin,131.45703694909682,Private room,2,2,2,Downtown,berlin,-73.66091791169698,152.90261960526203
+514,Beautiful apartment in berlin,109.9107721165461,Entire home/apt,5,2,2,Downtown,berlin,-3.6150470061728583,-172.81120730285923
+515,Beautiful apartment in berlin,73.75779147131219,Private room,1,3,2,Business District,berlin,72.03672424908385,19.825642522631682
+516,Beautiful apartment in berlin,156.29366650100607,Entire home/apt,1,3,2,Downtown,berlin,26.9999464542652,-45.77421286618838
+517,Beautiful apartment in berlin,189.77416456745422,Private room,1,1,2,Historic Area,berlin,30.45895607656695,-14.019409626823546
+518,Beautiful apartment in berlin,167.61276644517883,Entire home/apt,2,1,2,Suburb,berlin,-61.61880382568977,13.16342026040249
+519,Beautiful apartment in berlin,68.50590778246574,Entire home/apt,3,1,2,Suburb,berlin,-8.405200031608999,12.50950401594315
+520,Beautiful apartment in berlin,69.69418571038935,Entire home/apt,4,3,2,Suburb,berlin,-17.857629902791146,-106.69548104768447
+521,Beautiful apartment in berlin,153.0603501983636,Private room,1,3,2,Historic Area,berlin,50.93610241575476,64.69283624401558
+522,Beautiful apartment in berlin,138.05755445264552,Entire home/apt,4,3,2,Downtown,berlin,-65.19166258099176,-173.1066151708274
+523,Beautiful apartment in berlin,134.10798980010912,Entire home/apt,4,1,2,Business District,berlin,7.054381319544788,-172.3737260833716
+524,Beautiful apartment in berlin,136.12046318174936,Shared room,4,3,1,Business District,berlin,74.04327045879333,-7.744557139808421
+525,Beautiful apartment in berlin,125.09152074083316,Entire home/apt,2,3,1,Downtown,berlin,70.64278013743163,15.085036897299318
+526,Beautiful apartment in berlin,157.44125021460766,Entire home/apt,4,2,2,Historic Area,berlin,63.420679754589656,-81.03978658790626
+527,Beautiful apartment in berlin,205.06123717657593,Private room,5,2,2,Suburb,berlin,-22.502643671450997,18.60319210566007
+528,Beautiful apartment in berlin,103.28978007877657,Private room,2,3,2,Historic Area,berlin,79.3981243179104,5.799323874812444
+529,Beautiful apartment in berlin,172.6424743226026,Entire home/apt,2,1,1,Historic Area,berlin,54.95409155868694,-54.28060028184787
+530,Beautiful apartment in berlin,154.1345815200608,Private room,5,2,2,Business District,berlin,63.205437463362586,54.63886915624198
+531,Beautiful apartment in berlin,60.84498862064959,Entire home/apt,3,3,2,Downtown,berlin,77.82368297849769,164.8573979568369
+532,Beautiful apartment in berlin,117.21766846418564,Entire home/apt,3,2,2,Business District,berlin,78.66022781053456,-3.3110300069512277
+533,Beautiful apartment in berlin,150.50525296014237,Entire home/apt,1,2,1,Suburb,berlin,-46.78830661320165,102.97827333899289
+534,Beautiful apartment in berlin,258.219683166257,Entire home/apt,3,1,2,Suburb,berlin,-67.01621188010996,-90.86523711372372
+535,Beautiful apartment in berlin,113.74095588217011,Entire home/apt,1,3,1,Business District,berlin,34.357489842836756,94.30221366269325
+536,Beautiful apartment in berlin,119.48734199290317,Entire home/apt,4,3,2,Downtown,berlin,11.378512194685626,53.606143620717944
+537,Beautiful apartment in berlin,170.6578594927643,Entire home/apt,1,1,1,Downtown,berlin,-31.06322898625222,50.29120077418938
+538,Beautiful apartment in berlin,144.33620872192927,Entire home/apt,3,1,1,Historic Area,berlin,33.20091121986282,141.49272255920192
+539,Beautiful apartment in berlin,86.9152142519388,Entire home/apt,1,1,2,Historic Area,berlin,-78.84056208313409,-95.99390821718939
+540,Beautiful apartment in berlin,63.249181204692704,Entire home/apt,2,3,2,Business District,berlin,-81.50250303074098,-47.35795784726085
+541,Beautiful apartment in berlin,56.931874517751595,Entire home/apt,3,2,1,Suburb,berlin,-26.224094843683183,-150.09571547604514
+542,Beautiful apartment in berlin,192.50128490763902,Entire home/apt,1,3,2,Downtown,berlin,-55.10760778221105,81.40319163691635
+543,Beautiful apartment in berlin,98.47717341121074,Private room,3,3,1,Business District,berlin,39.34008913276395,123.79222270786022
+544,Beautiful apartment in berlin,268.49524661879354,Private room,5,1,1,Business District,berlin,80.64393082347456,-33.899938692550904
+545,Beautiful apartment in berlin,123.59332834309544,Private room,3,1,2,Suburb,berlin,29.092934463232595,-51.542345351426576
+546,Beautiful apartment in berlin,188.57379004097714,Private room,5,1,1,Historic Area,berlin,27.861186082961495,57.11466810834992
+547,Beautiful apartment in berlin,91.91250367225297,Entire home/apt,1,3,1,Suburb,berlin,-88.81279678447503,-152.7874341158387
+548,Beautiful apartment in berlin,159.49510125234156,Private room,5,1,1,Historic Area,berlin,2.2098549104334353,-74.21691739092705
+549,Beautiful apartment in berlin,220.6746328606454,Private room,3,1,2,Historic Area,berlin,57.07823763152871,-48.163392527333855
+550,Beautiful apartment in berlin,132.50899466320337,Entire home/apt,2,2,2,Downtown,berlin,27.741665760843176,6.692502251070721
+551,Beautiful apartment in berlin,95.72033570410284,Private room,5,2,1,Downtown,berlin,-48.99917076320979,-8.43508099115661
+552,Beautiful apartment in berlin,131.38501650982403,Entire home/apt,3,1,2,Historic Area,berlin,62.72554471689614,-104.87504780113434
+553,Beautiful apartment in berlin,139.18872151244753,Entire home/apt,2,2,2,Historic Area,berlin,83.58781035873281,14.683634590799699
+554,Beautiful apartment in berlin,100.71575789979266,Entire home/apt,4,3,2,Downtown,berlin,-39.78128744995132,153.3127287192371
+555,Beautiful apartment in berlin,232.6477963819728,Private room,5,2,1,Historic Area,berlin,-52.72301841015479,-170.24835949303323
+556,Beautiful apartment in berlin,150.9376363005335,Private room,5,1,2,Historic Area,berlin,-29.06515716251834,64.9103660656821
+557,Beautiful apartment in berlin,214.01189462284708,Private room,1,3,2,Historic Area,berlin,-78.6315089020192,44.89524981443117
+558,Beautiful apartment in berlin,203.71911729593793,Entire home/apt,4,3,2,Suburb,berlin,67.2178811556376,152.7937036961984
+559,Beautiful apartment in berlin,235.06018137241588,Private room,1,2,1,Business District,berlin,77.2739064958466,52.32417854654943
+560,Beautiful apartment in berlin,87.04635811780675,Entire home/apt,1,1,2,Historic Area,berlin,23.99454713396345,44.943376493175634
+561,Beautiful apartment in berlin,182.22748629436006,Entire home/apt,3,1,2,Downtown,berlin,47.580266313620285,97.13003763536648
+562,Beautiful apartment in berlin,124.80853607074141,Private room,1,2,1,Historic Area,berlin,30.357121938328092,-83.58985842492231
+563,Beautiful apartment in berlin,142.89667931871233,Entire home/apt,5,2,2,Historic Area,berlin,-22.076238727823565,34.46361447560534
+564,Beautiful apartment in berlin,95.95467988513826,Entire home/apt,1,2,2,Downtown,berlin,23.76762516976784,6.991599370264538
+565,Beautiful apartment in berlin,266.25342908959885,Entire home/apt,2,1,2,Downtown,berlin,60.53763075752033,-22.149897604209542
+566,Beautiful apartment in berlin,113.24119357455629,Entire home/apt,5,2,1,Historic Area,berlin,55.78333384243808,-151.3846197469941
+567,Beautiful apartment in berlin,182.63978917822362,Entire home/apt,3,2,2,Business District,berlin,-75.40964524499859,-74.65361111537712
+568,Beautiful apartment in berlin,85.71787695804099,Entire home/apt,1,2,1,Downtown,berlin,-6.731827102238924,-79.20658296353899
+569,Beautiful apartment in berlin,137.27707682120422,Entire home/apt,2,1,2,Downtown,berlin,-18.482136487695,80.73034457904038
+570,Beautiful apartment in berlin,203.02970872716318,Entire home/apt,2,3,1,Suburb,berlin,45.36157424037563,151.43620867575657
+571,Beautiful apartment in berlin,167.3671254231131,Entire home/apt,5,1,2,Historic Area,berlin,0.24766911824099225,-96.9165997643345
+572,Beautiful apartment in berlin,102.91726345388078,Private room,1,1,1,Suburb,berlin,-27.053800457504472,-153.13538199912267
+573,Beautiful apartment in berlin,114.24520140580807,Private room,2,3,1,Suburb,berlin,37.14295690677628,179.98450357275726
+574,Beautiful apartment in berlin,158.13974902726721,Private room,1,1,2,Business District,berlin,-4.75586633953823,68.83391884825974
+575,Beautiful apartment in berlin,149.13555013113964,Private room,5,3,1,Historic Area,berlin,-43.8076750044645,139.1295049164927
+576,Beautiful apartment in berlin,84.34964684143092,Entire home/apt,4,3,2,Historic Area,berlin,70.27504606984061,-128.20341028903334
+577,Beautiful apartment in berlin,130.94791149611953,Private room,2,3,1,Suburb,berlin,-69.6513873324507,108.27649480225273
+578,Beautiful apartment in berlin,142.7033542929217,Private room,3,3,2,Downtown,berlin,-86.74421276061241,112.79654855571607
+579,Beautiful apartment in berlin,178.420012928653,Entire home/apt,1,1,1,Downtown,berlin,-64.09601412335292,-125.46398664338071
+580,Beautiful apartment in berlin,200.65284940360766,Entire home/apt,5,3,2,Historic Area,berlin,-60.544214370478045,-121.89449516612554
+581,Beautiful apartment in berlin,183.55708010567128,Private room,5,2,1,Business District,berlin,6.847596008561823,-73.63756219615163
+582,Beautiful apartment in berlin,166.97683617076564,Entire home/apt,3,3,1,Business District,berlin,22.47579011466675,-101.95651885113368
+583,Beautiful apartment in berlin,168.1327642887503,Private room,4,3,2,Historic Area,berlin,-9.249995869416153,171.14756690037382
+584,Beautiful apartment in berlin,173.85252979827223,Private room,1,1,2,Downtown,berlin,-53.24917584978436,-49.34021989088359
+585,Beautiful apartment in berlin,197.83879718508504,Entire home/apt,4,2,1,Business District,berlin,-66.20563821709347,94.07030823619448
+586,Beautiful apartment in berlin,234.59474578412483,Entire home/apt,5,3,1,Historic Area,berlin,-1.4126455577292347,109.81828925376215
+587,Beautiful apartment in berlin,101.36864583440087,Private room,2,2,1,Historic Area,berlin,11.78695577156617,-41.06128062431716
+588,Beautiful apartment in berlin,127.58918301482406,Entire home/apt,4,3,1,Downtown,berlin,-35.28695309337467,65.73079954164078
+589,Beautiful apartment in berlin,200.52635285032775,Private room,2,1,2,Suburb,berlin,-50.32080947862465,-141.19194927753824
+590,Beautiful apartment in berlin,100.24743212914126,Entire home/apt,3,2,2,Downtown,berlin,-75.4933091674631,-37.09366146650305
+591,Beautiful apartment in berlin,85.22253659668377,Shared room,5,2,1,Business District,berlin,-85.27599234139811,168.23183763416392
+592,Beautiful apartment in berlin,117.91690744429485,Entire home/apt,2,1,2,Suburb,berlin,-70.96744244948762,-119.32896459110268
+593,Beautiful apartment in berlin,153.67625387921373,Private room,1,1,2,Downtown,berlin,43.574294211109304,-41.143930307772735
+594,Beautiful apartment in berlin,126.08033863291735,Entire home/apt,5,1,1,Business District,berlin,-28.0766429722999,104.58774356113173
+595,Beautiful apartment in berlin,168.47687583613936,Entire home/apt,3,1,1,Business District,berlin,-85.0645952276576,59.55237176776566
+596,Beautiful apartment in berlin,135.78846159442756,Private room,1,2,1,Suburb,berlin,1.4697489337820286,47.346696566783464
+597,Beautiful apartment in berlin,132.7415734709436,Entire home/apt,5,1,2,Downtown,berlin,6.492108039952555,127.17268536327202
+598,Beautiful apartment in berlin,66.546490290325,Entire home/apt,4,2,2,Downtown,berlin,-12.836019669769172,-169.52621651146887
+599,Beautiful apartment in berlin,179.93898155408468,Entire home/apt,5,3,1,Business District,berlin,-70.07709383361254,97.61917254551719
+600,Beautiful apartment in berlin,180.5961111541022,Entire home/apt,1,3,1,Historic Area,berlin,45.89413156907344,137.71765411769456
+601,Beautiful apartment in berlin,140.64999126841013,Entire home/apt,2,1,1,Historic Area,berlin,34.03468588259145,-174.17718810136915
+602,Beautiful apartment in berlin,157.44981609841858,Private room,2,1,2,Suburb,berlin,-18.948755111114124,21.226662398629998
+603,Beautiful apartment in berlin,157.34429845968918,Entire home/apt,5,2,1,Downtown,berlin,-21.453235785347758,-54.508145324173
+604,Beautiful apartment in berlin,202.56834682629375,Entire home/apt,5,2,2,Historic Area,berlin,-61.931679309730235,-161.7254248271246
+605,Beautiful apartment in berlin,161.13746208943715,Entire home/apt,3,3,2,Suburb,berlin,45.6388824757949,-29.61067704546838
+606,Beautiful apartment in berlin,83.22847012015134,Private room,4,2,2,Business District,berlin,17.923302781157915,51.850850821878936
+607,Beautiful apartment in berlin,245.39834633184043,Private room,3,1,1,Historic Area,berlin,-74.55717980766978,150.8449073721813
+608,Beautiful apartment in berlin,214.4479320149424,Entire home/apt,3,3,2,Downtown,berlin,-21.94857748135557,43.390975138585674
+609,Beautiful apartment in berlin,152.48540722766555,Private room,2,3,2,Business District,berlin,72.64096966233046,128.42750936015534
+610,Beautiful apartment in berlin,157.7428222937168,Private room,2,1,2,Downtown,berlin,-8.572571701879284,-136.23425759715659
+611,Beautiful apartment in berlin,164.46469004483555,Entire home/apt,1,2,1,Business District,berlin,-31.513050125896108,-104.21237969167169
+612,Beautiful apartment in berlin,111.46652595755825,Entire home/apt,3,1,1,Downtown,berlin,25.881133580747075,169.30543111724444
+613,Beautiful apartment in berlin,205.74396336384973,Entire home/apt,1,2,2,Suburb,berlin,-53.46497201686951,139.46424849231977
+614,Beautiful apartment in berlin,200.52732130340596,Entire home/apt,5,3,2,Downtown,berlin,4.284611677292304,-95.31829691279083
+615,Beautiful apartment in berlin,145.67606644814276,Private room,1,1,2,Downtown,berlin,30.514095641456194,43.55059744712861
+616,Beautiful apartment in berlin,183.61936448098174,Entire home/apt,2,3,2,Business District,berlin,63.878114875514,-49.452206929728305
+617,Beautiful apartment in berlin,202.16733679053934,Entire home/apt,3,3,2,Downtown,berlin,34.650774500016595,-11.304536857619269
+618,Beautiful apartment in berlin,161.35052662303588,Entire home/apt,2,1,1,Downtown,berlin,-20.806236509658405,129.9161336732244
+619,Beautiful apartment in berlin,98.45836373863604,Private room,5,3,2,Downtown,berlin,48.20403120269597,84.85653964789185
+620,Beautiful apartment in berlin,184.2892865958317,Entire home/apt,4,2,1,Business District,berlin,71.71198705275151,-94.16067778076567
+621,Beautiful apartment in berlin,152.81839821830337,Entire home/apt,3,1,1,Historic Area,berlin,-4.002547561210875,-66.24249310912232
+622,Beautiful apartment in berlin,95.26278024147905,Shared room,2,2,2,Historic Area,berlin,-89.18985861300918,-75.7042344651608
+623,Beautiful apartment in berlin,201.74361329930312,Entire home/apt,4,2,2,Historic Area,berlin,68.56524467133193,101.03860020266796
+624,Beautiful apartment in berlin,161.84965305442444,Entire home/apt,5,2,2,Downtown,berlin,-60.220441510424834,-3.5681683907407376
+625,Beautiful apartment in berlin,138.52426314696672,Private room,4,1,1,Suburb,berlin,-67.2614091035328,162.260750528779
+626,Beautiful apartment in berlin,253.60269554507812,Private room,2,2,2,Suburb,berlin,-34.61785816679433,114.00738380245832
+627,Beautiful apartment in berlin,122.74343264628112,Entire home/apt,2,1,1,Business District,berlin,-21.602925829662993,-103.97000489235072
+628,Beautiful apartment in berlin,102.85602205634225,Private room,5,2,2,Historic Area,berlin,53.88780567359737,102.93940632763787
+629,Beautiful apartment in berlin,157.8236617050396,Private room,5,1,2,Downtown,berlin,-19.94699067963684,2.1885649970136853
+630,Beautiful apartment in berlin,142.2444923563979,Entire home/apt,4,2,1,Business District,berlin,-81.21219005624701,-88.6643545749462
+631,Beautiful apartment in berlin,122.0671123387786,Entire home/apt,4,3,2,Downtown,berlin,24.473102398310132,-49.20057258555957
+632,Beautiful apartment in berlin,220.43857042501284,Private room,2,2,1,Business District,berlin,30.819784217401505,169.96540202760104
+633,Beautiful apartment in berlin,93.88777329019231,Entire home/apt,5,3,2,Historic Area,berlin,56.55976574977865,-5.773880669715055
+634,Beautiful apartment in berlin,165.48792421190348,Entire home/apt,1,3,1,Downtown,berlin,-18.20410548099629,79.05810585983869
+635,Beautiful apartment in berlin,154.366242724106,Private room,5,2,1,Historic Area,berlin,-74.50720628261813,-8.249293741402056
+636,Beautiful apartment in berlin,149.44869303379676,Entire home/apt,3,2,2,Historic Area,berlin,9.551209985019469,-46.23938141539708
+637,Beautiful apartment in berlin,207.7686143305193,Entire home/apt,3,3,2,Downtown,berlin,-68.22047113604881,106.71120657336905
+638,Beautiful apartment in berlin,252.70396028686724,Entire home/apt,5,1,2,Historic Area,berlin,-86.92644185562422,125.39676663902264
+639,Beautiful apartment in berlin,150.01495331143153,Private room,4,2,1,Business District,berlin,50.14502493324221,-154.1199003602867
+640,Beautiful apartment in berlin,194.40903115684227,Entire home/apt,3,3,2,Business District,berlin,-17.386091939090875,-79.56806791260014
+641,Beautiful apartment in berlin,152.03766680343165,Private room,2,1,2,Business District,berlin,4.500930971238489,2.8335771471170403
+642,Beautiful apartment in berlin,153.94242284249853,Private room,2,2,2,Historic Area,berlin,29.312856498336117,-66.06081092000406
+643,Beautiful apartment in berlin,172.56803595181796,Entire home/apt,2,1,1,Downtown,berlin,-17.815019991977096,102.08988178587123
+644,Beautiful apartment in berlin,158.4260102660806,Shared room,5,3,1,Historic Area,berlin,-80.79631335406877,-138.6959901304073
+645,Beautiful apartment in berlin,104.4324557870582,Private room,3,2,1,Historic Area,berlin,-44.50614161256709,107.20738306316639
+646,Beautiful apartment in berlin,216.5605116532619,Entire home/apt,4,1,2,Business District,berlin,-55.018585559169814,42.43911019015454
+647,Beautiful apartment in berlin,172.47332232484328,Entire home/apt,2,2,1,Downtown,berlin,85.9309237483678,-75.82762132650612
+648,Beautiful apartment in berlin,147.6644819620748,Entire home/apt,4,1,1,Suburb,berlin,43.110981724582786,-55.996312161175524
+649,Beautiful apartment in berlin,118.67655639736083,Entire home/apt,2,1,2,Suburb,berlin,-8.72100031262535,-114.15630416644748
+650,Beautiful apartment in berlin,164.59947595214396,Entire home/apt,5,2,2,Downtown,berlin,-78.59386863764742,-89.07357589267039
+651,Beautiful apartment in berlin,137.84224661103983,Entire home/apt,2,2,2,Downtown,berlin,-69.1469059539113,78.21679283369872
+652,Beautiful apartment in berlin,159.10846805271487,Entire home/apt,5,2,2,Business District,berlin,56.32192246885464,-44.68170940517052
+653,Beautiful apartment in berlin,140.55581212544848,Entire home/apt,3,3,1,Downtown,berlin,80.18083689066012,67.4942899273376
+654,Beautiful apartment in berlin,108.44663016889476,Entire home/apt,3,2,1,Downtown,berlin,-84.35696679444088,5.078714796629299
+655,Beautiful apartment in berlin,230.5193499302817,Entire home/apt,4,1,1,Historic Area,berlin,73.87148208388965,-127.69281012818675
+656,Beautiful apartment in berlin,102.81028047542071,Entire home/apt,2,2,1,Historic Area,berlin,-21.498531590521452,-0.3345667921108486
+657,Beautiful apartment in berlin,110.9619632592055,Entire home/apt,3,3,2,Suburb,berlin,-51.54612108233869,92.32914450334783
+658,Beautiful apartment in berlin,183.90830118125174,Private room,1,3,1,Business District,berlin,-71.59817566562573,-72.83681829924323
+659,Beautiful apartment in berlin,165.48888336331112,Entire home/apt,1,2,2,Business District,berlin,48.914809551575075,53.3093992872941
+660,Beautiful apartment in berlin,183.03634226141293,Private room,4,1,2,Downtown,berlin,-5.596112667273545,-108.34824436498498
+661,Beautiful apartment in berlin,175.15699833656498,Entire home/apt,3,3,1,Business District,berlin,59.83628074834621,-131.14837514996964
+662,Beautiful apartment in berlin,112.34820732743074,Private room,5,1,2,Suburb,berlin,-49.29171238350682,-50.318592975375594
+663,Beautiful apartment in berlin,183.49818140690942,Entire home/apt,1,3,2,Historic Area,berlin,32.142246629836436,-39.8867062681187
+664,Beautiful apartment in berlin,117.84979632075908,Private room,3,3,2,Suburb,berlin,-68.73809312409695,93.96346693215685
+665,Beautiful apartment in berlin,202.68878990963964,Entire home/apt,5,1,2,Suburb,berlin,-73.84487685574145,-14.37164954358289
+666,Beautiful apartment in berlin,100.09845290143392,Shared room,2,1,2,Downtown,berlin,-65.98802693488473,-150.7554376809049
+667,Beautiful apartment in berlin,110.35066730648946,Entire home/apt,3,3,1,Historic Area,berlin,55.6022341008553,48.23981940794232
+668,Beautiful apartment in berlin,111.75870354986353,Entire home/apt,2,1,2,Downtown,berlin,28.01155237787519,-11.068826448222978
+669,Beautiful apartment in berlin,165.5121108660689,Entire home/apt,1,2,1,Suburb,berlin,-60.12649945194151,-60.60844779648619
+670,Beautiful apartment in berlin,147.39835593030924,Private room,2,2,2,Suburb,berlin,-20.741002076666632,108.79877109995499
+671,Beautiful apartment in berlin,155.73686977289648,Shared room,1,3,2,Business District,berlin,47.463481756162224,-124.4214755180696
+672,Beautiful apartment in berlin,144.1031849315007,Entire home/apt,4,2,1,Business District,berlin,-38.5786099055003,148.7564438320668
+673,Beautiful apartment in berlin,147.34215763919786,Private room,4,3,1,Business District,berlin,75.82746821635723,-59.73786348584001
+674,Beautiful apartment in berlin,125.89902325148216,Private room,1,1,2,Business District,berlin,74.62850244304627,-14.061079856654032
+675,Beautiful apartment in berlin,74.44856558040776,Entire home/apt,5,1,1,Suburb,berlin,9.522148625050235,154.52387840166898
+676,Beautiful apartment in berlin,80.24526465265606,Private room,4,2,1,Business District,berlin,23.755368447380675,94.04633942557473
+677,Beautiful apartment in berlin,109.92788530849626,Entire home/apt,5,1,1,Historic Area,berlin,27.579303609809372,-153.25112383026493
+678,Beautiful apartment in berlin,133.89619624727706,Entire home/apt,5,2,2,Suburb,berlin,-43.475677604086385,28.186869151933422
+679,Beautiful apartment in berlin,223.22911549243156,Private room,5,3,1,Suburb,berlin,-24.242150029682335,-68.2693661976498
+680,Beautiful apartment in berlin,99.03638274180025,Entire home/apt,3,2,1,Historic Area,berlin,-65.53060011182076,3.055769942659225
+681,Beautiful apartment in berlin,95.37697003438916,Private room,3,2,1,Downtown,berlin,76.47684149769643,87.46885498829806
+682,Beautiful apartment in berlin,58.97960532325655,Private room,5,1,2,Business District,berlin,40.292898965199385,-1.3777509892859996
+683,Beautiful apartment in berlin,175.06194328594955,Private room,1,1,1,Suburb,berlin,-81.65587206012344,-154.43212429978377
+684,Beautiful apartment in berlin,139.32702195932825,Entire home/apt,4,1,1,Historic Area,berlin,8.889741017625,10.792986699486164
+685,Beautiful apartment in berlin,85.29380890388784,Entire home/apt,2,2,2,Downtown,berlin,-28.24672774716732,-171.31332003834825
+686,Beautiful apartment in berlin,148.57035535306656,Entire home/apt,3,1,1,Downtown,berlin,56.751817871053646,-54.57263135042115
+687,Beautiful apartment in berlin,120.8338834466693,Shared room,3,3,2,Historic Area,berlin,-28.115984189967698,-7.909011747564563
+688,Beautiful apartment in berlin,214.75963038409424,Entire home/apt,2,2,2,Suburb,berlin,25.94702242816109,52.082482815585905
+689,Beautiful apartment in berlin,116.47482624987833,Entire home/apt,5,2,2,Suburb,berlin,-60.16673997781694,2.2344435438049004
+690,Beautiful apartment in berlin,234.90610665515487,Entire home/apt,2,2,1,Business District,berlin,10.575988136830574,-125.29914820301921
+691,Beautiful apartment in berlin,158.61135662307123,Entire home/apt,5,3,1,Business District,berlin,-37.10056814036114,155.59832302597505
+692,Beautiful apartment in berlin,130.25579168285498,Entire home/apt,3,3,2,Historic Area,berlin,-60.3200839747477,54.10788219041112
+693,Beautiful apartment in berlin,137.15181641997458,Entire home/apt,2,1,1,Historic Area,berlin,21.466646448562088,-65.89159735503328
+694,Beautiful apartment in berlin,164.6616353291576,Entire home/apt,1,1,1,Suburb,berlin,24.955416002767635,167.73829024717492
+695,Beautiful apartment in berlin,136.5911446591511,Shared room,4,2,2,Suburb,berlin,87.00368060408158,137.7279392792363
+696,Beautiful apartment in berlin,103.71829331615413,Private room,4,1,1,Historic Area,berlin,30.439090739000818,-128.343568075861
+697,Beautiful apartment in berlin,181.54621251964267,Private room,4,3,1,Historic Area,berlin,2.827788934883074,55.95447423836288
+698,Beautiful apartment in berlin,199.57595318551256,Entire home/apt,2,1,1,Downtown,berlin,74.27175175525494,21.625002751157496
+699,Beautiful apartment in berlin,201.35887497366082,Private room,5,1,1,Downtown,berlin,59.09054736392204,-110.58878776097008
+700,Beautiful apartment in berlin,141.9863393589957,Private room,3,2,2,Downtown,berlin,8.774330119232161,-95.94894942394957
+701,Beautiful apartment in berlin,204.59220909138062,Shared room,4,3,1,Downtown,berlin,2.0428339933453117,22.95855847834912
+702,Beautiful apartment in berlin,165.7737474855299,Entire home/apt,2,3,2,Downtown,berlin,79.55445342885784,-64.33621763976826
+703,Beautiful apartment in berlin,135.36513007220532,Private room,4,3,2,Historic Area,berlin,21.08286791260754,120.53931519425589
+704,Beautiful apartment in berlin,121.9493576475977,Entire home/apt,5,1,2,Business District,berlin,38.48025045051125,-144.8138752897413
+705,Beautiful apartment in berlin,196.03358044529088,Entire home/apt,1,3,1,Historic Area,berlin,-74.39777241350343,149.0510783527605
+706,Beautiful apartment in berlin,65.85572162066245,Entire home/apt,1,1,2,Downtown,berlin,39.29501182486666,122.59891766458429
+707,Beautiful apartment in berlin,219.43738560242957,Private room,3,2,1,Historic Area,berlin,-42.35726840279702,85.90445392094881
+708,Beautiful apartment in berlin,156.29987046136912,Entire home/apt,1,3,2,Suburb,berlin,-69.20317382286748,-85.47578966334109
+709,Beautiful apartment in berlin,120.14922028119864,Entire home/apt,1,2,1,Historic Area,berlin,62.939899584955754,77.3848281751628
+710,Beautiful apartment in berlin,114.2571384856189,Private room,2,1,2,Historic Area,berlin,34.41439559749428,-22.04287933729239
+711,Beautiful apartment in berlin,127.83739708069251,Entire home/apt,2,3,2,Business District,berlin,-16.638423797136525,48.15284300249982
+712,Beautiful apartment in berlin,185.29534697489143,Entire home/apt,3,1,2,Downtown,berlin,-12.344989282548028,-67.48040980679237
+713,Beautiful apartment in berlin,165.57931347739932,Entire home/apt,3,3,2,Downtown,berlin,-54.51881000223305,120.90882737089032
+714,Beautiful apartment in berlin,127.05135043453896,Entire home/apt,2,1,2,Historic Area,berlin,-88.28082081607046,-165.3926042452039
+715,Beautiful apartment in berlin,122.95668465923447,Entire home/apt,1,1,2,Historic Area,berlin,-27.115354877512196,68.92550881053006
+716,Beautiful apartment in berlin,165.70188601559295,Entire home/apt,5,1,2,Downtown,berlin,-63.2854152571346,118.3072465379932
+717,Beautiful apartment in berlin,287.1824729494523,Shared room,1,2,2,Suburb,berlin,-14.089176776283239,52.71412145900371
+718,Beautiful apartment in berlin,286.67220673534473,Private room,1,3,2,Downtown,berlin,60.08851582739251,-110.88295843344751
+719,Beautiful apartment in berlin,202.55968627654613,Entire home/apt,5,1,1,Suburb,berlin,-69.34421458751045,-77.40691927910531
+720,Beautiful apartment in berlin,111.27658319322198,Entire home/apt,3,3,1,Historic Area,berlin,-73.48435161549364,5.365906020990167
+721,Beautiful apartment in berlin,187.70354680780233,Entire home/apt,2,1,1,Historic Area,berlin,72.37839959380116,-61.39833506199247
+722,Beautiful apartment in berlin,112.79340473895715,Entire home/apt,3,3,2,Suburb,berlin,44.125121238898174,-178.23008818540862
+723,Beautiful apartment in berlin,138.55631309393794,Entire home/apt,3,1,1,Downtown,berlin,-80.44742418883379,-165.35587951996285
+724,Beautiful apartment in berlin,218.28199125363756,Entire home/apt,3,1,2,Historic Area,berlin,-75.67731265363491,96.3966351636031
+725,Beautiful apartment in berlin,137.79593189673562,Entire home/apt,2,2,1,Downtown,berlin,33.28636106680695,-149.86541459470885
+726,Beautiful apartment in berlin,135.85866288542425,Entire home/apt,3,3,1,Historic Area,berlin,-23.338043613416488,154.08786802976346
+727,Beautiful apartment in berlin,124.71283809240057,Entire home/apt,3,2,2,Business District,berlin,40.351193197999606,-20.614879477320898
+728,Beautiful apartment in berlin,109.14467335571734,Private room,4,1,1,Business District,berlin,-17.19826752591402,92.94718981117217
+729,Beautiful apartment in berlin,136.90710698869222,Shared room,1,2,2,Business District,berlin,84.20160371781017,-134.81834541530145
+730,Beautiful apartment in berlin,187.02145086244457,Private room,4,2,1,Suburb,berlin,34.994990206917194,153.54267122773376
+731,Beautiful apartment in berlin,183.8436991359805,Shared room,2,2,1,Downtown,berlin,-81.60916232777852,-167.8288212568243
+732,Beautiful apartment in berlin,164.69119012564218,Entire home/apt,5,2,1,Business District,berlin,-30.509680522074085,-164.83062213735977
+733,Beautiful apartment in berlin,208.81907633402318,Private room,5,3,2,Suburb,berlin,11.449113504485268,-160.34911912331157
+734,Beautiful apartment in berlin,63.773215861832384,Entire home/apt,4,2,1,Business District,berlin,-64.46274512393568,-142.77306205314625
+735,Beautiful apartment in berlin,152.6287078191388,Private room,4,1,2,Historic Area,berlin,-89.54634598644678,-4.7406082010719786
+736,Beautiful apartment in berlin,114.55025198924685,Private room,4,1,1,Business District,berlin,-75.72453618209107,103.77951916138863
+737,Beautiful apartment in berlin,249.21819413345952,Entire home/apt,1,2,1,Downtown,berlin,4.367425985310234,-77.41878067572081
+738,Beautiful apartment in berlin,137.19630563217476,Entire home/apt,2,2,2,Downtown,berlin,23.805916359402772,88.4796558096944
+739,Beautiful apartment in berlin,187.08162890596634,Entire home/apt,3,2,2,Suburb,berlin,-73.27739237504176,98.66195091666833
+740,Beautiful apartment in berlin,199.8639463334393,Entire home/apt,4,1,1,Downtown,berlin,29.728174303010377,146.97983874663254
+741,Beautiful apartment in berlin,131.33281725982158,Shared room,1,2,1,Business District,berlin,21.08234830584165,-126.23330874680352
+742,Beautiful apartment in berlin,196.48175017479218,Private room,5,3,2,Historic Area,berlin,79.18145676202727,-131.20757674763655
+743,Beautiful apartment in berlin,202.11656933810713,Entire home/apt,5,2,2,Historic Area,berlin,61.32158848120861,-136.04578000771755
+744,Beautiful apartment in berlin,189.48954325351767,Entire home/apt,5,3,1,Suburb,berlin,79.78353547301373,-50.6481807405155
+745,Beautiful apartment in berlin,123.89201511952126,Entire home/apt,4,2,2,Historic Area,berlin,83.8993721682179,-3.8114408908872974
+746,Beautiful apartment in berlin,78.4672326299537,Shared room,5,1,1,Suburb,berlin,-10.654463523668042,-13.820632194377936
+747,Beautiful apartment in berlin,256.92076255024347,Private room,5,1,2,Suburb,berlin,-2.1760773699580653,-87.46245669607396
+748,Beautiful apartment in berlin,135.46201631458985,Entire home/apt,5,2,2,Suburb,berlin,-39.30804570796182,43.91266516685991
+749,Beautiful apartment in berlin,200.21730802859244,Private room,3,3,1,Downtown,berlin,1.5178324670706473,-58.22149294780414
+750,Beautiful apartment in berlin,126.76650482107341,Private room,5,1,1,Business District,berlin,-62.87135432414186,-48.210124291372836
+751,Beautiful apartment in berlin,254.89085492042324,Entire home/apt,1,1,1,Downtown,berlin,30.857572936475634,-142.00917739106663
+752,Beautiful apartment in berlin,125.08516768165337,Private room,4,1,1,Historic Area,berlin,-85.51214376029468,33.20328063278723
+753,Beautiful apartment in berlin,155.02890226703283,Entire home/apt,3,2,2,Downtown,berlin,-47.587003868601045,55.900935082184816
+754,Beautiful apartment in berlin,266.1008520040838,Entire home/apt,3,2,2,Suburb,berlin,-52.54709432556328,92.86207936617325
+755,Beautiful apartment in berlin,70.08394060414751,Entire home/apt,4,2,2,Downtown,berlin,78.82003285596971,145.44331672578375
+756,Beautiful apartment in berlin,210.30937688534823,Private room,5,3,2,Downtown,berlin,-63.91768469258716,95.76160403652585
+757,Beautiful apartment in berlin,148.73609880616488,Entire home/apt,5,2,2,Historic Area,berlin,70.33958114095694,-95.13228018597535
+758,Beautiful apartment in berlin,185.38290239141085,Private room,2,3,1,Business District,berlin,-67.61552015373053,-95.16414259282688
+759,Beautiful apartment in berlin,132.59986897262462,Private room,5,2,1,Suburb,berlin,27.125637530483232,149.4313904022829
+760,Beautiful apartment in berlin,231.8017431553061,Private room,1,3,2,Downtown,berlin,-32.420525728799134,104.44808498946219
+761,Beautiful apartment in berlin,109.40414435269393,Private room,5,3,2,Historic Area,berlin,-33.119573661541516,101.60871491192574
+762,Beautiful apartment in berlin,151.8583632814843,Entire home/apt,4,2,1,Historic Area,berlin,89.68879802186373,79.09691763979293
+763,Beautiful apartment in berlin,196.77123064114744,Entire home/apt,5,3,2,Suburb,berlin,-49.312285597273664,-83.80728314863873
+764,Beautiful apartment in berlin,108.9792961050048,Entire home/apt,4,1,1,Historic Area,berlin,-53.539187771800336,125.0677232665364
+765,Beautiful apartment in berlin,156.3696308777101,Entire home/apt,3,1,2,Business District,berlin,16.080254837633447,-128.5615158911546
+766,Beautiful apartment in berlin,98.74288872416903,Private room,2,2,2,Historic Area,berlin,43.33543146514313,-53.99366065275474
+767,Beautiful apartment in berlin,129.90437366129046,Private room,3,1,2,Downtown,berlin,86.85081423422056,-55.26916562288537
+768,Beautiful apartment in berlin,281.22750518242196,Entire home/apt,4,2,1,Business District,berlin,36.25447936274294,21.647571014892492
+769,Beautiful apartment in berlin,217.07631355951276,Private room,2,3,1,Business District,berlin,11.136791925073709,-13.160319841592099
+770,Beautiful apartment in berlin,183.30859348707654,Private room,3,1,2,Historic Area,berlin,-16.356290803544226,-14.469072084046587
+771,Beautiful apartment in berlin,168.46184096306544,Shared room,5,3,2,Suburb,berlin,17.120305615079943,19.286075260653007
+772,Beautiful apartment in berlin,71.71138307142421,Entire home/apt,5,2,1,Suburb,berlin,18.15029941548451,-30.44935623163363
+773,Beautiful apartment in berlin,140.65720960009259,Private room,2,2,1,Suburb,berlin,-50.811931104421724,-90.00603672561519
+774,Beautiful apartment in berlin,196.11481943254935,Entire home/apt,3,3,2,Downtown,berlin,30.81754107608461,59.08345839624141
+775,Beautiful apartment in berlin,127.88810706919901,Entire home/apt,1,2,1,Historic Area,berlin,-53.203717680407266,104.62801638182486
+776,Beautiful apartment in berlin,168.02815008677726,Entire home/apt,1,1,2,Suburb,berlin,-1.8081317888353539,-7.561483615947822
+777,Beautiful apartment in berlin,99.83008807471931,Entire home/apt,1,2,2,Downtown,berlin,-43.22348772661579,53.81394721722259
+778,Beautiful apartment in berlin,95.61004637933371,Entire home/apt,3,1,2,Business District,berlin,-33.69581572864481,12.730781456292988
+779,Beautiful apartment in berlin,264.0614045700649,Entire home/apt,3,2,1,Suburb,berlin,20.497863599285367,-158.76128212664312
+780,Beautiful apartment in berlin,256.45619512552497,Private room,3,1,1,Business District,berlin,-78.39267934719595,-27.689521836910984
+781,Beautiful apartment in berlin,145.72316918375165,Private room,4,2,2,Suburb,berlin,-87.83373324163905,-176.45310017217457
+782,Beautiful apartment in berlin,111.09335318788538,Shared room,1,2,2,Historic Area,berlin,-66.48839828142414,58.276540139312885
+783,Beautiful apartment in berlin,102.88959604140864,Entire home/apt,1,3,2,Business District,berlin,-59.632743946590445,2.938129158456519
+784,Beautiful apartment in berlin,170.08106613459807,Private room,1,3,2,Historic Area,berlin,-54.38286575178589,-134.34064733530911
+785,Beautiful apartment in berlin,246.73495178218064,Private room,4,1,1,Downtown,berlin,49.307592638606366,15.188951548381738
+786,Beautiful apartment in berlin,115.05951033056678,Entire home/apt,4,3,2,Business District,berlin,-9.565565933181844,143.43336109007618
+787,Beautiful apartment in berlin,159.9576414960942,Private room,3,3,1,Downtown,berlin,-5.411495908031014,-57.42332468005745
+788,Beautiful apartment in berlin,157.43655258568828,Private room,1,1,2,Suburb,berlin,25.980149313997828,173.6527558438679
+789,Beautiful apartment in berlin,233.28372094241098,Entire home/apt,1,3,2,Suburb,berlin,41.23957831431258,165.37676642718026
+790,Beautiful apartment in berlin,164.033294172558,Private room,5,1,1,Suburb,berlin,-89.36849708038152,102.71154328433585
+791,Beautiful apartment in berlin,80.19505150059872,Private room,5,1,1,Downtown,berlin,64.21056044493051,112.96799201482395
+792,Beautiful apartment in berlin,187.62857476932643,Shared room,5,1,1,Suburb,berlin,87.91827250933952,-32.20367032805677
+793,Beautiful apartment in berlin,158.549887420577,Private room,4,1,1,Historic Area,berlin,-68.0746621970841,-35.085205693047556
+794,Beautiful apartment in berlin,106.6428297077002,Private room,3,2,1,Downtown,berlin,27.19450505824264,163.58304897611737
+795,Beautiful apartment in berlin,203.0034728246625,Private room,2,2,1,Downtown,berlin,-89.56552420782424,-48.16935016068885
+796,Beautiful apartment in berlin,134.3574342276662,Private room,1,1,2,Business District,berlin,-81.17469248857518,-145.12575993370444
+797,Beautiful apartment in berlin,166.6724777934522,Shared room,5,3,1,Suburb,berlin,-38.699816384510044,-125.02760825114458
+798,Beautiful apartment in berlin,157.22429984374978,Private room,1,1,2,Business District,berlin,62.35273519553414,75.74362746945195
+799,Beautiful apartment in berlin,135.06926184663425,Private room,1,1,1,Downtown,berlin,27.45016225879273,-42.12686336772802
+800,Beautiful apartment in berlin,109.41741368344123,Entire home/apt,1,3,1,Business District,berlin,-9.752232244981158,-108.23657770361064
+801,Beautiful apartment in berlin,177.97823014449696,Private room,3,1,1,Historic Area,berlin,-11.0522747515693,112.96300632590294
+802,Beautiful apartment in berlin,88.9894039530956,Entire home/apt,1,2,2,Suburb,berlin,-6.110356616437201,-4.077543357614786
+803,Beautiful apartment in berlin,196.4215652634856,Entire home/apt,3,1,2,Downtown,berlin,-34.01404059581932,24.350833717122356
+804,Beautiful apartment in berlin,107.30486483475943,Entire home/apt,2,2,1,Business District,berlin,67.98861317259258,-124.5782323259617
+805,Beautiful apartment in berlin,91.75764746016455,Entire home/apt,2,3,1,Suburb,berlin,12.216443615963513,-110.60848749026188
+806,Beautiful apartment in berlin,220.11724262070632,Entire home/apt,4,3,2,Historic Area,berlin,-2.8890065653464916,-134.69182668942992
+807,Beautiful apartment in berlin,154.6973839719564,Private room,1,3,1,Suburb,berlin,-6.2862114317212985,5.235407724395202
+808,Beautiful apartment in berlin,54.79031781558774,Private room,5,2,2,Business District,berlin,78.44876404162966,99.23652422181158
+809,Beautiful apartment in berlin,149.36061710092338,Entire home/apt,4,1,1,Historic Area,berlin,40.259147079542714,83.62268779733074
+810,Beautiful apartment in berlin,180.56476116063155,Private room,4,3,2,Downtown,berlin,-63.93338015101458,-85.95690461200371
+811,Beautiful apartment in berlin,181.93077613191227,Shared room,2,3,2,Historic Area,berlin,-11.345369410212285,126.55806764602949
+812,Beautiful apartment in berlin,111.3110121352837,Entire home/apt,5,3,1,Suburb,berlin,-38.0930021253858,-141.96209466945118
+813,Beautiful apartment in berlin,118.39618090685558,Entire home/apt,1,1,1,Downtown,berlin,87.63635839142927,-138.94201077007995
+814,Beautiful apartment in berlin,158.15840175602096,Entire home/apt,1,1,2,Suburb,berlin,-15.228772863627455,125.74954173750598
+815,Beautiful apartment in berlin,201.92611770548785,Private room,2,2,1,Downtown,berlin,-77.78338145463917,-92.00895797667711
+816,Beautiful apartment in berlin,84.24154307900284,Entire home/apt,3,2,1,Historic Area,berlin,-15.981839736695221,74.92170407043417
+817,Beautiful apartment in berlin,87.09505391104094,Shared room,2,1,1,Downtown,berlin,-32.156949490931645,-176.73134690819666
+818,Beautiful apartment in berlin,218.54007407925053,Entire home/apt,5,1,1,Suburb,berlin,17.924876474084613,-146.3036080971049
+819,Beautiful apartment in berlin,210.88220462429422,Entire home/apt,3,3,2,Business District,berlin,-49.30592845877463,39.34393514002193
+820,Beautiful apartment in berlin,102.88259576605766,Entire home/apt,5,3,2,Business District,berlin,-83.5247430541113,-114.33025624395438
+821,Beautiful apartment in berlin,130.62530035362636,Entire home/apt,1,2,2,Business District,berlin,-72.74153247139955,-169.84307292740561
+822,Beautiful apartment in berlin,255.3956048684804,Private room,3,3,2,Downtown,berlin,-39.03343388381423,-11.8991675940037
+823,Beautiful apartment in berlin,194.0089478226772,Entire home/apt,5,1,2,Business District,berlin,-27.30192632404063,-61.01262025973328
+824,Beautiful apartment in berlin,147.53238072053975,Entire home/apt,1,1,1,Business District,berlin,60.20109720805192,108.81249410993189
+825,Beautiful apartment in berlin,207.12666652446148,Entire home/apt,5,2,2,Suburb,berlin,-41.387456877410735,114.7784367971895
+826,Beautiful apartment in berlin,125.87581977078567,Private room,3,1,2,Historic Area,berlin,-84.3312503743117,41.19232363531154
+827,Beautiful apartment in berlin,157.8879446039415,Private room,1,2,1,Downtown,berlin,50.53202697651375,-74.5078513152771
+828,Beautiful apartment in berlin,134.50444562785384,Private room,5,3,2,Business District,berlin,66.40516261601329,-13.814405545517815
+829,Beautiful apartment in berlin,185.3814267651402,Shared room,4,2,1,Suburb,berlin,-1.3848772679049972,72.8121697576594
+830,Beautiful apartment in berlin,185.10606763691368,Entire home/apt,3,1,2,Downtown,berlin,-38.713098463835266,-155.04892086409137
+831,Beautiful apartment in berlin,161.15670119965287,Entire home/apt,3,3,1,Suburb,berlin,48.985178421314856,-60.30104820187498
+832,Beautiful apartment in berlin,175.2047837321713,Entire home/apt,3,1,2,Historic Area,berlin,-88.39828679724171,116.05309232730184
+833,Beautiful apartment in berlin,206.83744363830084,Entire home/apt,1,1,2,Business District,berlin,76.32508123942102,-33.8297247910736
+834,Beautiful apartment in berlin,173.3132858655456,Entire home/apt,3,3,2,Downtown,berlin,65.79569607791603,44.880484073567715
+835,Beautiful apartment in berlin,161.2775238889131,Private room,5,1,1,Downtown,berlin,8.069977791870429,-145.31962711130268
+836,Beautiful apartment in berlin,171.3357727730995,Private room,4,1,1,Business District,berlin,-40.035386176238056,99.73655106625876
+837,Beautiful apartment in berlin,210.61174329261524,Entire home/apt,5,3,2,Suburb,berlin,-84.08792110518041,-143.8324236225929
+838,Beautiful apartment in berlin,103.79320366861964,Entire home/apt,5,1,2,Historic Area,berlin,89.9682750354352,130.14909162099252
+839,Beautiful apartment in berlin,170.78958654527085,Private room,3,2,1,Downtown,berlin,47.17327014696312,-141.62362383971228
+840,Beautiful apartment in berlin,55.650930111018724,Shared room,4,1,1,Downtown,berlin,-29.03222235453149,140.7213947410836
+841,Beautiful apartment in berlin,135.85618896705301,Entire home/apt,4,1,2,Historic Area,berlin,-86.53104510501878,-49.042845278226565
+842,Beautiful apartment in berlin,244.25148060029005,Entire home/apt,4,3,1,Downtown,berlin,25.072511122938792,44.83106343875113
+843,Beautiful apartment in berlin,110.48078903988426,Shared room,4,2,1,Historic Area,berlin,87.64272103530519,124.75819858984477
+844,Beautiful apartment in berlin,68.4270220011158,Shared room,2,1,1,Business District,berlin,37.2730875538801,-176.31308844339603
+845,Beautiful apartment in berlin,102.7140512766874,Entire home/apt,4,3,1,Historic Area,berlin,-74.93140645743505,-84.35046189373034
+846,Beautiful apartment in berlin,185.62668997051463,Entire home/apt,3,1,1,Historic Area,berlin,-17.589893008759887,147.00179566530926
+847,Beautiful apartment in berlin,143.42624115227503,Entire home/apt,4,1,1,Suburb,berlin,-70.34697670903955,-40.25661818946767
+848,Beautiful apartment in berlin,99.68328960659511,Private room,5,1,1,Historic Area,berlin,74.18889892817057,74.29533328714484
+849,Beautiful apartment in berlin,210.39015153450464,Entire home/apt,2,2,1,Business District,berlin,-30.52539522853545,-129.59565978473913
+850,Beautiful apartment in berlin,171.363256010029,Private room,5,3,2,Downtown,berlin,42.00777528132079,64.21377650805462
+851,Beautiful apartment in berlin,92.16958750658083,Entire home/apt,3,2,1,Suburb,berlin,-74.75573555836081,-153.6620416106244
+852,Beautiful apartment in berlin,138.91742578128236,Private room,3,1,1,Historic Area,berlin,-66.88535475682089,78.23705031528016
+853,Beautiful apartment in berlin,256.63227658516564,Private room,4,2,1,Suburb,berlin,32.307779169123236,-63.43021642075966
+854,Beautiful apartment in berlin,134.5192575284176,Entire home/apt,3,1,1,Business District,berlin,61.82639070519045,-12.294843856824116
+855,Beautiful apartment in berlin,65.29795273452805,Entire home/apt,2,2,2,Business District,berlin,-53.73900786036979,-120.14633485185993
+856,Beautiful apartment in berlin,173.50445140732546,Entire home/apt,5,3,2,Downtown,berlin,-14.699295720528582,46.02564638431579
+857,Beautiful apartment in berlin,169.13120620145295,Private room,3,2,2,Business District,berlin,21.4950662465628,-58.47565363884951
+858,Beautiful apartment in berlin,216.6327597861391,Entire home/apt,3,3,1,Business District,berlin,53.32974106684907,-41.98499782223166
+859,Beautiful apartment in berlin,130.40885068392822,Private room,2,1,2,Historic Area,berlin,23.07538986827059,54.78945298348907
+860,Beautiful apartment in berlin,172.0842601583011,Private room,1,3,2,Business District,berlin,-72.8233342843362,-115.60980195988176
+861,Beautiful apartment in berlin,162.327205186146,Entire home/apt,1,1,2,Business District,berlin,7.707479100135117,126.72320168600771
+862,Beautiful apartment in berlin,149.68323880711708,Private room,2,2,1,Business District,berlin,69.22920266578262,86.14310600743948
+863,Beautiful apartment in berlin,166.183042219505,Private room,3,2,1,Downtown,berlin,66.24426978431714,27.982801129738533
+864,Beautiful apartment in berlin,180.09857504939274,Private room,2,3,2,Historic Area,berlin,15.302809395173028,-133.80009585031846
+865,Beautiful apartment in berlin,177.51594347125703,Entire home/apt,2,2,2,Historic Area,berlin,89.225317218751,67.35948998408853
+866,Beautiful apartment in berlin,195.90159243637805,Private room,1,2,1,Suburb,berlin,-71.07772997081602,-173.48422604777062
+867,Beautiful apartment in berlin,36.0237347669689,Entire home/apt,4,1,1,Business District,berlin,-3.852835669502497,109.58248855221979
+868,Beautiful apartment in berlin,75.22464446797508,Private room,3,2,2,Suburb,berlin,49.52225508349326,-70.63282914980691
+869,Beautiful apartment in berlin,160.66786432486396,Entire home/apt,5,1,1,Suburb,berlin,-64.61313873945134,-137.80384180907535
+870,Beautiful apartment in berlin,155.79312606449847,Private room,2,3,2,Business District,berlin,85.09495706691382,-120.78397653976916
+871,Beautiful apartment in berlin,99.16344542655901,Private room,1,2,1,Historic Area,berlin,-26.271621866943903,166.72838346302422
+872,Beautiful apartment in berlin,133.25599823677044,Entire home/apt,4,3,2,Business District,berlin,-26.974844283853642,98.57895042629906
+873,Beautiful apartment in berlin,108.67539637857178,Entire home/apt,3,2,2,Suburb,berlin,-51.62502579458289,-94.36608959889593
+874,Beautiful apartment in berlin,179.38459334264127,Entire home/apt,2,3,2,Downtown,berlin,-38.15685646801302,166.84784764666
+875,Beautiful apartment in berlin,105.42003123989957,Entire home/apt,1,3,2,Suburb,berlin,13.96600201315752,-129.55763856148434
+876,Beautiful apartment in berlin,160.73486248519364,Private room,2,1,2,Historic Area,berlin,-12.716227970828186,84.06979628451887
+877,Beautiful apartment in berlin,201.25436542868317,Private room,5,2,2,Downtown,berlin,-55.19192790118856,56.42626566684487
+878,Beautiful apartment in berlin,106.4526164733187,Entire home/apt,3,3,1,Suburb,berlin,55.64518925696447,115.73163805880762
+879,Beautiful apartment in berlin,82.97325262481542,Entire home/apt,3,1,1,Business District,berlin,-78.79692471766926,-42.588460557645874
+880,Beautiful apartment in berlin,111.93520485109858,Private room,3,3,2,Historic Area,berlin,60.23749401004892,-35.33923500812051
+881,Beautiful apartment in berlin,106.49893412516435,Entire home/apt,3,3,1,Downtown,berlin,-40.51102956337576,44.84412663940435
+882,Beautiful apartment in berlin,152.0164523865749,Shared room,1,3,1,Historic Area,berlin,-0.7374000427250849,-36.6459274925202
+883,Beautiful apartment in berlin,64.93240726987447,Entire home/apt,5,2,1,Suburb,berlin,-21.40838305408947,-165.11367862720374
+884,Beautiful apartment in berlin,230.30420338219972,Private room,2,2,2,Historic Area,berlin,12.708380410148536,82.69489145222656
+885,Beautiful apartment in berlin,87.1861517491392,Entire home/apt,1,3,2,Downtown,berlin,53.278199125231566,50.74058269984576
+886,Beautiful apartment in berlin,82.54166549246143,Entire home/apt,4,3,1,Business District,berlin,88.07756282544511,-27.463387407846824
+887,Beautiful apartment in berlin,153.06868388397245,Entire home/apt,3,3,1,Downtown,berlin,-34.909353782297714,-70.98135808315699
+888,Beautiful apartment in berlin,143.8511709505264,Private room,3,2,2,Historic Area,berlin,9.684794225436065,-64.5386982021474
+889,Beautiful apartment in berlin,218.5641852966961,Entire home/apt,2,3,2,Business District,berlin,-6.118641220500464,86.77030453624678
+890,Beautiful apartment in berlin,136.309858263326,Private room,3,3,1,Business District,berlin,89.80706867636172,82.4979164326354
+891,Beautiful apartment in berlin,135.74895703876078,Entire home/apt,3,3,1,Historic Area,berlin,55.604453489900806,114.81063132285004
+892,Beautiful apartment in berlin,182.38243135218215,Entire home/apt,2,3,1,Downtown,berlin,-18.524905455565303,94.38495416499921
+893,Beautiful apartment in berlin,197.37380322844888,Entire home/apt,5,2,1,Business District,berlin,-4.16176999062364,92.85991275818344
+894,Beautiful apartment in berlin,52.7615101574813,Entire home/apt,1,1,1,Business District,berlin,-45.7278130032132,-89.36163574004462
+895,Beautiful apartment in berlin,153.27337659198608,Entire home/apt,5,1,1,Historic Area,berlin,45.944517554788774,-143.41948034444502
+896,Beautiful apartment in berlin,257.7536933382819,Entire home/apt,2,3,1,Business District,berlin,62.138121548119585,94.2308157729662
+897,Beautiful apartment in berlin,118.8321651842498,Private room,3,1,1,Downtown,berlin,83.69762825212567,-144.49751292392895
+898,Beautiful apartment in berlin,157.51014346500128,Shared room,3,1,1,Business District,berlin,11.849201427203468,173.56010590619275
+899,Beautiful apartment in berlin,200.98574074840417,Private room,5,2,2,Suburb,berlin,30.722940402739113,135.0321362820025
+900,Beautiful apartment in berlin,174.31275371925378,Entire home/apt,4,3,2,Business District,berlin,-9.709410299497307,12.04617669162738
+901,Beautiful apartment in berlin,97.45834125272208,Entire home/apt,1,2,2,Suburb,berlin,19.643131860775867,-53.213916563221886
+902,Beautiful apartment in berlin,146.62962771756276,Entire home/apt,3,1,1,Downtown,berlin,-27.22517455677645,9.663492941074423
+903,Beautiful apartment in berlin,88.0050849229488,Entire home/apt,2,1,1,Suburb,berlin,42.784040973715065,84.34865991721347
+904,Beautiful apartment in berlin,96.5579843579587,Entire home/apt,5,3,2,Business District,berlin,-85.91393416421207,92.27879228182121
+905,Beautiful apartment in berlin,205.44284491023083,Entire home/apt,1,3,1,Business District,berlin,-84.87776705544296,-153.48024048602966
+906,Beautiful apartment in berlin,192.80980847057057,Entire home/apt,4,2,1,Historic Area,berlin,38.90176023358765,109.74747416213421
+907,Beautiful apartment in berlin,239.29575252870254,Entire home/apt,3,3,2,Historic Area,berlin,77.5229045625299,50.938949413855994
+908,Beautiful apartment in berlin,196.18842558493552,Entire home/apt,5,1,2,Business District,berlin,23.80480819856035,-165.39133899412698
+909,Beautiful apartment in berlin,142.9003433249665,Entire home/apt,3,2,2,Business District,berlin,40.77509382066543,-67.2619659070355
+910,Beautiful apartment in berlin,99.2915881928493,Entire home/apt,5,2,1,Business District,berlin,58.308172419270164,3.8308927299537174
+911,Beautiful apartment in berlin,219.8622240779028,Private room,4,3,2,Business District,berlin,-24.898632396555698,-112.15746280602902
+912,Beautiful apartment in berlin,181.29423410884652,Entire home/apt,2,3,2,Downtown,berlin,-70.53954163930649,-124.11340960516029
+913,Beautiful apartment in berlin,189.99007559157803,Entire home/apt,2,1,1,Business District,berlin,77.95661170501734,-174.85878074496165
+914,Beautiful apartment in berlin,178.66419314228816,Entire home/apt,1,2,2,Suburb,berlin,78.94270170043924,148.15822804245306
+915,Beautiful apartment in berlin,209.31557741258084,Entire home/apt,3,2,1,Historic Area,berlin,-10.46869999702578,-159.8011361891326
+916,Beautiful apartment in berlin,73.81281589463549,Private room,3,2,1,Suburb,berlin,-50.90946174096952,-48.23588827294955
+917,Beautiful apartment in berlin,89.30575217758218,Entire home/apt,3,2,1,Suburb,berlin,70.62378889859804,-105.92221058226362
+918,Beautiful apartment in berlin,106.40994197908691,Entire home/apt,2,1,1,Downtown,berlin,37.51680547534558,86.77191679465005
+919,Beautiful apartment in berlin,168.20500380530075,Private room,1,1,1,Suburb,berlin,-88.51889690154688,74.58647669335238
+920,Beautiful apartment in berlin,127.13576717001524,Entire home/apt,2,1,2,Suburb,berlin,-70.61045373736515,110.24006830631316
+921,Beautiful apartment in berlin,206.4116597186706,Private room,5,3,2,Suburb,berlin,86.97593569891401,42.050988448194516
+922,Beautiful apartment in berlin,149.1675651744371,Private room,3,1,1,Historic Area,berlin,-83.13692781453396,32.99513772000063
+923,Beautiful apartment in berlin,265.93624137395534,Entire home/apt,5,1,1,Downtown,berlin,-39.140098134548026,-33.4401424301216
+924,Beautiful apartment in berlin,235.68457093216279,Entire home/apt,4,1,2,Suburb,berlin,8.729342047104552,49.08913203919255
+925,Beautiful apartment in berlin,156.95772862670285,Private room,5,1,2,Suburb,berlin,-56.8159890830018,-138.5259894119689
+926,Beautiful apartment in berlin,82.08935873961714,Shared room,5,3,1,Downtown,berlin,-48.230264454667385,66.42462571278648
+927,Beautiful apartment in berlin,184.45155881391318,Private room,5,2,2,Business District,berlin,-26.46585241883961,-142.59680716928833
+928,Beautiful apartment in berlin,94.33543437560738,Entire home/apt,2,2,1,Suburb,berlin,-41.480231701868355,130.22636491175984
+929,Beautiful apartment in berlin,101.27495924317658,Entire home/apt,5,3,1,Historic Area,berlin,54.6041210256013,2.0458100977398885
+930,Beautiful apartment in berlin,130.2998748450824,Private room,3,1,2,Historic Area,berlin,0.04940521066886561,10.928485632830586
+931,Beautiful apartment in berlin,129.3525618622583,Entire home/apt,1,2,1,Business District,berlin,-39.84837343603012,30.5487367938849
+932,Beautiful apartment in berlin,177.63144254617592,Entire home/apt,4,2,1,Suburb,berlin,-33.64271397095429,99.37889963238854
+933,Beautiful apartment in berlin,166.36930952515172,Private room,3,2,2,Downtown,berlin,-82.82430727415435,-7.750576486019725
+934,Beautiful apartment in berlin,99.53927470591617,Entire home/apt,1,2,2,Business District,berlin,-81.10942628744239,-26.06829348696408
+935,Beautiful apartment in berlin,135.21445266697145,Private room,3,1,2,Historic Area,berlin,39.223361944599134,-76.1999555617552
+936,Beautiful apartment in berlin,82.0099191375419,Private room,5,2,1,Historic Area,berlin,-69.67604932719948,-133.90583374166712
+937,Beautiful apartment in berlin,170.09289193178452,Entire home/apt,4,3,2,Downtown,berlin,-4.356580557279273,-111.47668521262808
+938,Beautiful apartment in berlin,56.99124231191051,Private room,3,3,1,Business District,berlin,61.625815714043426,-179.80997627310035
+939,Beautiful apartment in berlin,138.26310914930622,Private room,4,2,1,Downtown,berlin,-23.678368969103786,132.99179320284026
+940,Beautiful apartment in berlin,117.69954459136704,Entire home/apt,2,1,1,Business District,berlin,-27.764599138072924,95.38502216359745
+941,Beautiful apartment in berlin,177.27386423197325,Entire home/apt,2,2,1,Business District,berlin,67.14868964165493,-101.2743256251757
+942,Beautiful apartment in berlin,109.55222860860528,Entire home/apt,5,2,2,Business District,berlin,65.67307139694105,-179.13956738561808
+943,Beautiful apartment in berlin,107.50092091236914,Private room,5,2,1,Suburb,berlin,68.42462426285107,-2.838130249665909
+944,Beautiful apartment in berlin,169.821321089215,Entire home/apt,2,3,2,Historic Area,berlin,12.944512823716593,-31.473648246574612
+945,Beautiful apartment in berlin,172.47972377741328,Entire home/apt,3,3,2,Historic Area,berlin,81.41476924318687,99.3623836831411
+946,Beautiful apartment in berlin,97.68114703620219,Entire home/apt,1,1,2,Historic Area,berlin,57.413510607127904,-34.957617588893584
+947,Beautiful apartment in berlin,179.43816844286695,Entire home/apt,1,2,2,Business District,berlin,-15.185803148573626,131.08061070855302
+948,Beautiful apartment in berlin,272.8361288561169,Entire home/apt,2,2,2,Business District,berlin,23.3199255492069,-145.49823753650898
+949,Beautiful apartment in berlin,126.42373845474685,Entire home/apt,1,2,2,Suburb,berlin,-68.07796510350425,-48.291088949082706
+950,Beautiful apartment in berlin,88.57643666392096,Entire home/apt,3,2,2,Historic Area,berlin,9.239793471153263,156.21872352074303
+951,Beautiful apartment in berlin,152.77224976029078,Entire home/apt,1,3,2,Historic Area,berlin,-42.63316496023164,-175.77733596232363
+952,Beautiful apartment in berlin,80.912523179476,Private room,1,1,2,Suburb,berlin,-38.9614992279536,-39.31580735750714
+953,Beautiful apartment in berlin,137.06315490856028,Private room,2,3,1,Historic Area,berlin,-67.37071807297353,-86.50682637604888
+954,Beautiful apartment in berlin,124.74774126582984,Entire home/apt,4,2,2,Downtown,berlin,-25.52413975669323,11.469860079508123
+955,Beautiful apartment in berlin,184.61360299624076,Private room,4,3,1,Downtown,berlin,-3.3497405461516223,-79.64395189969392
+956,Beautiful apartment in berlin,62.18398664320735,Entire home/apt,3,1,1,Suburb,berlin,18.06379941363535,133.16689636613006
+957,Beautiful apartment in berlin,71.05684821754468,Entire home/apt,4,2,1,Historic Area,berlin,-35.123519471524276,157.36977102717873
+958,Beautiful apartment in berlin,169.0882618111479,Entire home/apt,5,2,2,Suburb,berlin,52.604682175816464,125.6883469466186
+959,Beautiful apartment in berlin,177.1218109311543,Entire home/apt,2,3,2,Suburb,berlin,3.7727930886692462,-36.51557571793825
+960,Beautiful apartment in berlin,42.64429584225864,Entire home/apt,4,3,1,Suburb,berlin,24.849379612031527,176.3761555930315
+961,Beautiful apartment in berlin,226.04098424560777,Entire home/apt,1,3,2,Historic Area,berlin,-39.934150383864086,84.61307398470899
+962,Beautiful apartment in berlin,193.78293890240326,Entire home/apt,4,1,1,Suburb,berlin,56.54445822220765,-51.98078281369715
+963,Beautiful apartment in berlin,116.42214866385801,Entire home/apt,2,1,2,Historic Area,berlin,22.369401101868704,-146.2705843684338
+964,Beautiful apartment in berlin,154.77828659268886,Entire home/apt,1,1,2,Downtown,berlin,65.22277490084826,60.13670989742238
+965,Beautiful apartment in berlin,51.45658385236746,Shared room,1,2,1,Suburb,berlin,-61.208715791107,82.28427992346064
+966,Beautiful apartment in berlin,185.21073509569524,Entire home/apt,2,2,2,Suburb,berlin,-21.480611952420247,-135.91471216015404
+967,Beautiful apartment in berlin,107.68664890663902,Private room,3,3,2,Historic Area,berlin,-69.65708686969326,17.90508664665282
+968,Beautiful apartment in berlin,132.20246402436388,Entire home/apt,3,2,1,Downtown,berlin,-51.20508403720935,175.35167425937533
+969,Beautiful apartment in berlin,144.5057124301129,Entire home/apt,2,1,1,Historic Area,berlin,-18.981449192723403,-62.552843100310724
+970,Beautiful apartment in berlin,210.41224943674217,Shared room,2,2,2,Business District,berlin,71.02474337868736,-71.31779192416903
+971,Beautiful apartment in berlin,173.3665411346272,Private room,2,3,2,Historic Area,berlin,10.26732043294271,145.18877979346718
+972,Beautiful apartment in berlin,132.0228186298614,Entire home/apt,1,3,1,Downtown,berlin,-30.531900471433516,-137.73022392058
+973,Beautiful apartment in berlin,120.53657370722433,Entire home/apt,1,3,1,Downtown,berlin,44.44184931832663,156.06990121508414
+974,Beautiful apartment in berlin,161.27218127071262,Entire home/apt,2,3,1,Suburb,berlin,-86.45711288502574,100.61534169845618
+975,Beautiful apartment in berlin,145.72434822333355,Private room,1,2,1,Historic Area,berlin,-23.383401976319774,-39.297452784148874
+976,Beautiful apartment in berlin,137.90810875213936,Entire home/apt,5,3,2,Historic Area,berlin,18.149705386808122,-149.9228566732254
+977,Beautiful apartment in berlin,150.30003836923686,Private room,2,2,1,Business District,berlin,14.982714695196378,-173.0971651486376
+978,Beautiful apartment in berlin,136.47807343792968,Private room,1,3,1,Downtown,berlin,19.360418839648958,-44.70076928239891
+979,Beautiful apartment in berlin,71.73561198474277,Entire home/apt,3,3,1,Historic Area,berlin,-51.929862333396116,73.92729041166402
+980,Beautiful apartment in berlin,147.12257024408004,Private room,2,2,2,Business District,berlin,-29.32575246117382,-4.4894831511952304
+981,Beautiful apartment in berlin,148.91245177628042,Private room,2,1,1,Historic Area,berlin,77.6817813806328,85.91468141181241
+982,Beautiful apartment in berlin,156.65407235445278,Entire home/apt,2,1,2,Downtown,berlin,85.31559563160553,61.40550554139941
+983,Beautiful apartment in berlin,99.83096122890805,Entire home/apt,4,1,1,Suburb,berlin,-33.83309676025895,26.246588172611894
+984,Beautiful apartment in berlin,110.00501542413656,Private room,2,1,2,Historic Area,berlin,26.01066661357578,168.29966906094762
+985,Beautiful apartment in berlin,231.96054663058658,Entire home/apt,3,3,1,Downtown,berlin,-46.56657975535695,82.21839636724923
+986,Beautiful apartment in berlin,112.96991769120753,Private room,1,2,2,Downtown,berlin,-23.664839944731398,149.2608417053192
+987,Beautiful apartment in berlin,175.46072316149866,Entire home/apt,2,1,2,Downtown,berlin,52.62024542687348,-92.82219684478977
+988,Beautiful apartment in berlin,110.15667444986525,Entire home/apt,5,3,1,Business District,berlin,0.21217140115481925,76.91026563979244
+989,Beautiful apartment in berlin,55.44533711738832,Shared room,1,2,1,Business District,berlin,62.92619277147716,35.20903082945736
+990,Beautiful apartment in berlin,144.80501437994667,Entire home/apt,3,3,2,Suburb,berlin,23.173244218630245,152.74659486198715
+991,Beautiful apartment in berlin,180.63975906273456,Entire home/apt,4,1,1,Historic Area,berlin,23.20581332630674,3.763086344774365
+992,Beautiful apartment in berlin,133.31358180518973,Private room,3,2,1,Business District,berlin,-83.90159493339148,-79.3291035495054
+993,Beautiful apartment in berlin,50.189400122558695,Private room,4,2,2,Business District,berlin,44.940664663543714,-41.457974263724935
+994,Beautiful apartment in berlin,38.33639731176615,Entire home/apt,1,3,1,Business District,berlin,86.01597503108948,-101.22127004654598
+995,Beautiful apartment in berlin,207.6800904903426,Private room,4,3,1,Historic Area,berlin,-4.854859154390752,-100.80972022025279
+996,Beautiful apartment in berlin,149.28724948464372,Entire home/apt,1,2,1,Suburb,berlin,-61.45559730734901,-10.648229030402064
+997,Beautiful apartment in berlin,180.35764057502584,Private room,3,1,1,Suburb,berlin,85.85598084849707,141.32478070546966
+998,Beautiful apartment in berlin,161.58299176992048,Entire home/apt,3,1,2,Suburb,berlin,-37.77734253278406,-110.92703656994783
+999,Beautiful apartment in berlin,92.48057079413792,Entire home/apt,4,2,2,Historic Area,berlin,-16.344367967309324,-76.3667956353184

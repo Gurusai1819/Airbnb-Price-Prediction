@@ -1,0 +1,1001 @@
+id,name,price,room_type,accommodates,bedrooms,bathrooms,neighbourhood,city,latitude,longitude
+0,Beautiful apartment in tokyo,101.48502519529922,Entire home/apt,1,3,1,Downtown,tokyo,-79.02509047928427,-29.11816178321797
+1,Beautiful apartment in tokyo,186.99603801232752,Entire home/apt,3,1,2,Business District,tokyo,8.196169784870719,-28.272438558248723
+2,Beautiful apartment in tokyo,100.35387599849653,Entire home/apt,2,1,2,Historic Area,tokyo,34.487480538361794,-20.307432103145374
+3,Beautiful apartment in tokyo,173.12596197960391,Entire home/apt,3,3,1,Business District,tokyo,-46.01421156731094,-30.047577796578736
+4,Beautiful apartment in tokyo,154.52919617407483,Entire home/apt,1,1,2,Suburb,tokyo,43.15820179511485,-62.43643621481459
+5,Beautiful apartment in tokyo,187.63192672396184,Entire home/apt,2,3,1,Downtown,tokyo,81.11588129002956,-76.91780068027566
+6,Beautiful apartment in tokyo,119.50230447047221,Entire home/apt,4,2,1,Business District,tokyo,-65.32660031661489,137.5054835347588
+7,Beautiful apartment in tokyo,204.00720832600476,Entire home/apt,5,3,1,Suburb,tokyo,1.9852317555651524,-121.78535539127176
+8,Beautiful apartment in tokyo,142.94047089548314,Entire home/apt,4,2,1,Downtown,tokyo,-79.76844887731514,-114.81755294774186
+9,Beautiful apartment in tokyo,279.5847360654781,Entire home/apt,3,1,2,Downtown,tokyo,-52.801018698471196,25.818876153015253
+10,Beautiful apartment in tokyo,69.291183251758,Private room,4,1,1,Downtown,tokyo,-73.83251637700681,-56.282911321415384
+11,Beautiful apartment in tokyo,271.4467369038452,Private room,4,1,1,Historic Area,tokyo,-17.27880784556355,-28.249428655070204
+12,Beautiful apartment in tokyo,143.68170009719307,Private room,5,3,2,Business District,tokyo,57.74972226745638,110.35677884064586
+13,Beautiful apartment in tokyo,161.14010508594302,Entire home/apt,5,2,2,Downtown,tokyo,13.88348109392065,145.30718173575792
+14,Beautiful apartment in tokyo,119.78552841954254,Entire home/apt,4,2,1,Downtown,tokyo,-49.934729310222465,104.59932464035694
+15,Beautiful apartment in tokyo,71.5559353488306,Private room,5,1,2,Suburb,tokyo,-82.78008352276984,-95.42582521532944
+16,Beautiful apartment in tokyo,123.58016139898119,Entire home/apt,4,1,2,Business District,tokyo,9.611675151615529,172.78966425925807
+17,Beautiful apartment in tokyo,131.71565075637724,Private room,2,2,1,Suburb,tokyo,-66.09659130169722,-49.256459706205476
+18,Beautiful apartment in tokyo,159.14008563653707,Entire home/apt,4,3,2,Business District,tokyo,-28.307875074523693,-119.13585798073932
+19,Beautiful apartment in tokyo,206.05691725051759,Entire home/apt,1,1,2,Downtown,tokyo,1.8346066044490783,-0.18118603150557533
+20,Beautiful apartment in tokyo,159.53653633035574,Private room,5,3,2,Historic Area,tokyo,72.67185642351464,81.102877068581
+21,Beautiful apartment in tokyo,160.407088164132,Entire home/apt,5,1,2,Suburb,tokyo,-75.27180112403094,-150.02248272909335
+22,Beautiful apartment in tokyo,169.2183858258403,Entire home/apt,3,1,2,Historic Area,tokyo,30.3493666080295,48.34328926357722
+23,Beautiful apartment in tokyo,62.25349034418758,Entire home/apt,3,3,1,Historic Area,tokyo,-87.46536860912187,128.90805243357465
+24,Beautiful apartment in tokyo,66.87377489319537,Entire home/apt,1,3,2,Historic Area,tokyo,23.383539424853254,-85.75866623084843
+25,Beautiful apartment in tokyo,75.15055055678505,Entire home/apt,5,3,1,Business District,tokyo,9.275848079506858,69.5243563836147
+26,Beautiful apartment in tokyo,131.3363071002323,Entire home/apt,5,3,1,Business District,tokyo,56.13599161621218,-36.03289321424137
+27,Beautiful apartment in tokyo,56.41424401379798,Private room,3,2,2,Historic Area,tokyo,5.699245115606274,-30.911348469750607
+28,Beautiful apartment in tokyo,115.51062276354473,Private room,3,2,2,Downtown,tokyo,-26.52901204929526,-78.9069487647914
+29,Beautiful apartment in tokyo,81.58753775094921,Entire home/apt,4,1,2,Downtown,tokyo,-46.30484316091921,44.78176671836232
+30,Beautiful apartment in tokyo,174.38577130993409,Shared room,5,1,2,Historic Area,tokyo,-74.65504647922685,-50.040268909144345
+31,Beautiful apartment in tokyo,171.88278144541252,Entire home/apt,5,1,2,Suburb,tokyo,6.230281373357627,119.12508124616818
+32,Beautiful apartment in tokyo,134.96779801320173,Entire home/apt,4,2,2,Suburb,tokyo,69.89794679674233,166.64595229783112
+33,Beautiful apartment in tokyo,55.00195409165288,Private room,5,3,2,Business District,tokyo,2.6540089120240964,156.63156481473283
+34,Beautiful apartment in tokyo,138.14280452819122,Private room,1,1,2,Suburb,tokyo,43.03851434386061,-121.27378572252412
+35,Beautiful apartment in tokyo,166.43130576880515,Private room,3,2,2,Downtown,tokyo,-36.28171112083639,-174.89149200188982
+36,Beautiful apartment in tokyo,190.53633336195074,Entire home/apt,3,1,2,Historic Area,tokyo,-9.336445222541812,-22.151397196023225
+37,Beautiful apartment in tokyo,237.67023136564853,Entire home/apt,3,2,2,Suburb,tokyo,-31.571423379732344,82.3981347619872
+38,Beautiful apartment in tokyo,205.92490902108415,Private room,2,3,2,Historic Area,tokyo,-70.33209995611847,171.88389660058596
+39,Beautiful apartment in tokyo,158.23882645339648,Entire home/apt,1,2,1,Suburb,tokyo,-14.942051408969107,102.032028565958
+40,Beautiful apartment in tokyo,135.73793298463124,Private room,1,3,2,Business District,tokyo,47.57170173069895,28.99775587213435
+41,Beautiful apartment in tokyo,112.85329518543598,Entire home/apt,4,1,1,Downtown,tokyo,-18.90450008198691,-170.51295159736293
+42,Beautiful apartment in tokyo,217.7830947944964,Private room,2,3,1,Business District,tokyo,27.032259999288115,117.19464894264763
+43,Beautiful apartment in tokyo,158.32952898495535,Entire home/apt,5,2,2,Historic Area,tokyo,46.55078712915483,-116.227787785484
+44,Beautiful apartment in tokyo,181.52721043417262,Entire home/apt,1,1,1,Downtown,tokyo,-31.907479101061917,-159.98165489275544
+45,Beautiful apartment in tokyo,120.48901310353213,Entire home/apt,2,1,2,Downtown,tokyo,53.55262072898583,126.12918504753515
+46,Beautiful apartment in tokyo,87.95454672450961,Private room,2,2,2,Business District,tokyo,-28.993370945452263,23.85031243392251
+47,Beautiful apartment in tokyo,129.98311408636363,Private room,1,3,1,Suburb,tokyo,-43.90072911711791,-133.72142477023823
+48,Beautiful apartment in tokyo,134.85358670971868,Entire home/apt,4,2,2,Business District,tokyo,-49.95968980322429,-40.84464125733078
+49,Beautiful apartment in tokyo,159.5886216822069,Private room,2,3,1,Historic Area,tokyo,-54.01725376952893,-149.2049997987972
+50,Beautiful apartment in tokyo,113.12830555080123,Entire home/apt,3,3,1,Suburb,tokyo,42.68233310641142,49.68389049400872
+51,Beautiful apartment in tokyo,151.24849316909823,Entire home/apt,2,1,2,Business District,tokyo,69.75166699024518,-78.32618411663708
+52,Beautiful apartment in tokyo,208.88531771775092,Entire home/apt,5,3,1,Business District,tokyo,-48.48327464664794,131.79388729153487
+53,Beautiful apartment in tokyo,66.35191952314324,Entire home/apt,1,1,1,Suburb,tokyo,-74.65674639669228,-51.19342962491089
+54,Beautiful apartment in tokyo,44.15487040218258,Entire home/apt,5,2,2,Suburb,tokyo,-33.521944268081086,-1.931809312829614
+55,Beautiful apartment in tokyo,212.29569243092288,Entire home/apt,4,2,1,Suburb,tokyo,28.412503005844556,-157.13157689784896
+56,Beautiful apartment in tokyo,76.81867709838565,Private room,3,1,2,Business District,tokyo,-23.666383399313005,-80.78665800817086
+57,Beautiful apartment in tokyo,130.99640165537733,Private room,1,1,2,Suburb,tokyo,8.85177705801938,63.636217808615044
+58,Beautiful apartment in tokyo,180.42398406532436,Private room,2,3,2,Suburb,tokyo,43.97489382153515,85.05459639995041
+59,Beautiful apartment in tokyo,147.03869156646135,Entire home/apt,3,1,2,Suburb,tokyo,-16.473864392091272,-92.58413219595589
+60,Beautiful apartment in tokyo,146.33560604982125,Private room,2,2,1,Downtown,tokyo,89.94506964681509,1.3752355394548488
+61,Beautiful apartment in tokyo,153.61983239091492,Private room,4,1,2,Historic Area,tokyo,-36.369133157609554,114.31119787362184
+62,Beautiful apartment in tokyo,275.93570496472313,Entire home/apt,1,1,1,Suburb,tokyo,86.08470333707106,-43.23234207976009
+63,Beautiful apartment in tokyo,239.03124779586074,Private room,4,1,1,Historic Area,tokyo,-53.45466025803949,-131.84234375155586
+64,Beautiful apartment in tokyo,115.31373455658078,Entire home/apt,4,3,2,Suburb,tokyo,-70.03228621242783,-24.526659739511075
+65,Beautiful apartment in tokyo,202.54441204734349,Entire home/apt,4,1,2,Suburb,tokyo,45.14951251698622,36.226319555531234
+66,Beautiful apartment in tokyo,175.27538787958977,Entire home/apt,4,3,2,Downtown,tokyo,36.415738197215646,-177.33652985074337
+67,Beautiful apartment in tokyo,149.0242598624149,Entire home/apt,2,3,1,Downtown,tokyo,56.01048250364357,-54.515697594937606
+68,Beautiful apartment in tokyo,104.60655957612954,Private room,5,1,2,Suburb,tokyo,-28.15372408800512,38.67689552225929
+69,Beautiful apartment in tokyo,172.56840157227333,Entire home/apt,2,3,1,Suburb,tokyo,77.54537769353706,162.6883020160813
+70,Beautiful apartment in tokyo,134.69772674677913,Entire home/apt,3,1,2,Suburb,tokyo,-68.4933428928458,-32.9224563087607
+71,Beautiful apartment in tokyo,131.02199625354206,Private room,4,2,2,Historic Area,tokyo,-84.55012176039729,-121.32998442744253
+72,Beautiful apartment in tokyo,111.64643243405644,Private room,3,2,1,Suburb,tokyo,-35.89850067984513,12.318875268067188
+73,Beautiful apartment in tokyo,199.99117605312134,Private room,2,3,1,Historic Area,tokyo,53.518403412045075,-77.12915000411506
+74,Beautiful apartment in tokyo,111.6130990685309,Entire home/apt,4,2,2,Downtown,tokyo,31.136815309256676,-102.67941624667777
+75,Beautiful apartment in tokyo,111.91773805321182,Entire home/apt,2,1,2,Historic Area,tokyo,-11.482422439927845,32.54517325010232
+76,Beautiful apartment in tokyo,188.89688837901534,Private room,4,3,2,Suburb,tokyo,-43.87434944501962,149.71807236110612
+77,Beautiful apartment in tokyo,142.7834766098453,Entire home/apt,2,1,1,Downtown,tokyo,-79.3308983817641,120.6807135621429
+78,Beautiful apartment in tokyo,144.12907381070204,Entire home/apt,1,3,2,Business District,tokyo,-29.248995879454945,-114.37468600712671
+79,Beautiful apartment in tokyo,201.6446742045836,Entire home/apt,5,3,2,Downtown,tokyo,-7.196441804145067,95.71660500594828
+80,Beautiful apartment in tokyo,215.68503058959678,Entire home/apt,5,3,1,Business District,tokyo,33.66429085281695,-97.24729162558707
+81,Beautiful apartment in tokyo,43.60771390332391,Entire home/apt,4,3,2,Historic Area,tokyo,26.274951890357585,-75.34754615044108
+82,Beautiful apartment in tokyo,143.56128726078776,Entire home/apt,1,2,1,Downtown,tokyo,80.52208252773801,151.21854247805595
+83,Beautiful apartment in tokyo,79.48677359130016,Entire home/apt,3,2,1,Downtown,tokyo,-71.928734570485,147.9780542569576
+84,Beautiful apartment in tokyo,130.6603331071337,Entire home/apt,1,2,2,Downtown,tokyo,-29.458777881755452,-119.29292476374155
+85,Beautiful apartment in tokyo,149.66319219429488,Entire home/apt,4,3,2,Historic Area,tokyo,-3.3159452513583005,-156.8909318675467
+86,Beautiful apartment in tokyo,132.2572713462892,Entire home/apt,1,2,1,Suburb,tokyo,30.72524289371806,-74.47748283469845
+87,Beautiful apartment in tokyo,98.73622846651494,Private room,3,3,1,Historic Area,tokyo,-0.8186955405468552,29.439021519996686
+88,Beautiful apartment in tokyo,96.19966811426025,Private room,4,2,2,Downtown,tokyo,74.29648175041297,135.68100401387744
+89,Beautiful apartment in tokyo,186.3970694516125,Entire home/apt,5,3,1,Suburb,tokyo,19.56102220796643,-137.2185399958232
+90,Beautiful apartment in tokyo,226.7404903051929,Entire home/apt,1,2,1,Downtown,tokyo,-82.86022625558125,-30.61493920709293
+91,Beautiful apartment in tokyo,46.976153553325005,Entire home/apt,5,2,2,Downtown,tokyo,-69.54192556809582,-82.17007678061077
+92,Beautiful apartment in tokyo,133.61906669672422,Entire home/apt,5,2,1,Business District,tokyo,45.62920106650054,-174.62557179503364
+93,Beautiful apartment in tokyo,186.59820686971585,Entire home/apt,2,3,1,Downtown,tokyo,38.84178534233297,103.84065388547941
+94,Beautiful apartment in tokyo,148.36981197995757,Entire home/apt,3,3,1,Historic Area,tokyo,-62.37053967137307,112.7823167403638
+95,Beautiful apartment in tokyo,94.31566890472303,Private room,1,2,1,Historic Area,tokyo,-79.3964410081801,-100.35753776088609
+96,Beautiful apartment in tokyo,126.11052979682111,Private room,5,3,1,Historic Area,tokyo,14.169213979176334,-125.55350998546751
+97,Beautiful apartment in tokyo,165.10751187159292,Entire home/apt,5,1,1,Suburb,tokyo,24.43298976481202,-127.95809269600902
+98,Beautiful apartment in tokyo,134.6403945309822,Entire home/apt,3,2,2,Business District,tokyo,-65.64606524768972,-12.979011684856545
+99,Beautiful apartment in tokyo,147.601003304072,Private room,5,2,2,Business District,tokyo,-4.748522212653256,-91.26158852312287
+100,Beautiful apartment in tokyo,149.0419751209179,Entire home/apt,5,1,2,Downtown,tokyo,-34.950324758685674,4.088031295860333
+101,Beautiful apartment in tokyo,123.78591951708523,Private room,5,3,2,Downtown,tokyo,77.63501621463979,-41.45337462533769
+102,Beautiful apartment in tokyo,190.82845119855173,Entire home/apt,5,3,1,Business District,tokyo,-50.54403538990717,-104.07949023564315
+103,Beautiful apartment in tokyo,126.12542015794499,Private room,2,3,2,Suburb,tokyo,41.98693066259392,90.42904424063312
+104,Beautiful apartment in tokyo,99.72660038838791,Private room,2,2,1,Historic Area,tokyo,3.2641044019807595,-125.8689994791038
+105,Beautiful apartment in tokyo,261.4819716711599,Private room,4,2,2,Downtown,tokyo,-87.92621783531219,107.6048333353574
+106,Beautiful apartment in tokyo,146.11029552812914,Entire home/apt,1,2,1,Business District,tokyo,3.0597449782711834,22.120698128505182
+107,Beautiful apartment in tokyo,20.0,Entire home/apt,3,2,2,Suburb,tokyo,-72.09501301448974,119.5333713635199
+108,Beautiful apartment in tokyo,212.73724186688267,Entire home/apt,4,2,1,Historic Area,tokyo,28.631195248556097,-178.28674557483419
+109,Beautiful apartment in tokyo,212.57644346069495,Private room,2,3,2,Downtown,tokyo,11.794235468682999,89.70786685277386
+110,Beautiful apartment in tokyo,172.85877655785157,Entire home/apt,2,1,2,Historic Area,tokyo,-88.12309907997458,-161.4543864295985
+111,Beautiful apartment in tokyo,181.58176049103344,Entire home/apt,2,3,2,Historic Area,tokyo,-53.15529067506337,162.03553885361544
+112,Beautiful apartment in tokyo,257.98711563340686,Entire home/apt,4,3,2,Business District,tokyo,49.720509516964086,72.9862158205926
+113,Beautiful apartment in tokyo,101.85991180157512,Entire home/apt,2,2,2,Business District,tokyo,-40.36092942563619,-64.73797537631113
+114,Beautiful apartment in tokyo,156.6620026987406,Entire home/apt,4,1,1,Historic Area,tokyo,-0.12898779065042731,-64.85382257553013
+115,Beautiful apartment in tokyo,248.485133952556,Entire home/apt,2,1,2,Historic Area,tokyo,-33.84024940634693,130.13725669870507
+116,Beautiful apartment in tokyo,259.0784540484104,Entire home/apt,5,3,1,Downtown,tokyo,75.8748341515572,145.02244624295713
+117,Beautiful apartment in tokyo,131.69538435461314,Entire home/apt,5,1,2,Suburb,tokyo,6.583863201018147,140.96638117394775
+118,Beautiful apartment in tokyo,250.5075425044567,Private room,1,3,2,Suburb,tokyo,35.311232674083755,111.14650532387793
+119,Beautiful apartment in tokyo,190.13153506618085,Private room,2,3,2,Historic Area,tokyo,-74.97430115452056,114.85152750109427
+120,Beautiful apartment in tokyo,224.7607248934285,Private room,1,3,1,Business District,tokyo,-82.73952224410462,26.196445035921414
+121,Beautiful apartment in tokyo,188.49104515788932,Entire home/apt,4,3,2,Suburb,tokyo,-43.338924887916434,-169.83682093833548
+122,Beautiful apartment in tokyo,165.27231219301865,Private room,1,2,2,Historic Area,tokyo,-34.35582739434226,-148.76161845876183
+123,Beautiful apartment in tokyo,260.469356295146,Entire home/apt,2,1,1,Business District,tokyo,33.78249741238233,53.83916978623202
+124,Beautiful apartment in tokyo,123.56950178811287,Entire home/apt,4,2,1,Downtown,tokyo,12.44349048823942,-35.5805422822703
+125,Beautiful apartment in tokyo,245.11415701769857,Entire home/apt,4,2,1,Suburb,tokyo,-22.575670751702646,24.23146710297101
+126,Beautiful apartment in tokyo,253.03444668639594,Entire home/apt,5,2,1,Downtown,tokyo,27.741147152041947,-96.81205585603367
+127,Beautiful apartment in tokyo,218.15241606383756,Entire home/apt,4,3,2,Business District,tokyo,-60.558165479468315,53.79018251154912
+128,Beautiful apartment in tokyo,146.41355090944995,Shared room,4,3,1,Historic Area,tokyo,-78.57185493335294,-92.58136409039736
+129,Beautiful apartment in tokyo,162.2217673989509,Entire home/apt,1,2,1,Downtown,tokyo,63.81091661727609,-14.107392728872554
+130,Beautiful apartment in tokyo,86.25971923635618,Entire home/apt,4,2,2,Historic Area,tokyo,11.510303088397961,-7.660836147174479
+131,Beautiful apartment in tokyo,127.3710015028405,Entire home/apt,3,1,1,Suburb,tokyo,26.83714925473582,-116.03943725790269
+132,Beautiful apartment in tokyo,181.03558765525892,Entire home/apt,5,2,1,Downtown,tokyo,-34.696394865076655,135.4347814995503
+133,Beautiful apartment in tokyo,78.66438471166846,Entire home/apt,5,3,1,Suburb,tokyo,-23.04810760721405,9.295580258323213
+134,Beautiful apartment in tokyo,135.10443360009646,Entire home/apt,4,2,2,Suburb,tokyo,-75.17385951246438,132.04216005780455
+135,Beautiful apartment in tokyo,247.2414320784052,Private room,1,1,1,Suburb,tokyo,64.25787380431922,-85.48714962146735
+136,Beautiful apartment in tokyo,142.28179636130585,Entire home/apt,5,1,1,Suburb,tokyo,16.639101014208265,-117.95905963146939
+137,Beautiful apartment in tokyo,201.6814167743758,Entire home/apt,5,2,1,Suburb,tokyo,-74.94702062761068,-173.51400685675333
+138,Beautiful apartment in tokyo,178.32512275276093,Private room,3,1,2,Business District,tokyo,54.81532795050012,-146.20872249845738
+139,Beautiful apartment in tokyo,134.6155281746549,Private room,4,1,2,Downtown,tokyo,-10.059233486944592,-126.9105822408197
+140,Beautiful apartment in tokyo,142.24756705741842,Private room,5,3,1,Historic Area,tokyo,47.718243030602395,-151.61199754393095
+141,Beautiful apartment in tokyo,158.34326237208276,Private room,5,1,2,Historic Area,tokyo,-87.72842482395336,142.8765462511875
+142,Beautiful apartment in tokyo,47.44887557369512,Entire home/apt,5,1,1,Business District,tokyo,-84.82685454501792,148.11779085903498
+143,Beautiful apartment in tokyo,197.34874004377528,Entire home/apt,5,2,2,Historic Area,tokyo,-59.25906741921396,157.45056201901582
+144,Beautiful apartment in tokyo,144.08099624729348,Private room,1,3,2,Historic Area,tokyo,-52.03501989467763,165.54990116724076
+145,Beautiful apartment in tokyo,199.09585816344457,Private room,2,1,1,Historic Area,tokyo,47.5119954558248,-2.939398192822239
+146,Beautiful apartment in tokyo,169.41003067759783,Entire home/apt,3,2,1,Downtown,tokyo,37.20494952298766,10.808869256982092
+147,Beautiful apartment in tokyo,141.8720191262465,Entire home/apt,1,2,1,Historic Area,tokyo,20.89586144336907,-132.9010457135211
+148,Beautiful apartment in tokyo,159.87743140250745,Private room,3,2,2,Downtown,tokyo,69.274601367001,-130.6612664092591
+149,Beautiful apartment in tokyo,160.04554686642075,Entire home/apt,5,2,1,Historic Area,tokyo,-45.51321894185407,98.19231791618432
+150,Beautiful apartment in tokyo,223.8095049864902,Entire home/apt,3,2,2,Historic Area,tokyo,72.79288270280068,128.06247029102667
+151,Beautiful apartment in tokyo,153.13272463893287,Entire home/apt,4,2,2,Downtown,tokyo,73.70479246773283,102.49719502719319
+152,Beautiful apartment in tokyo,164.40827538210434,Private room,4,1,1,Business District,tokyo,-11.833243166364483,120.4473113981831
+153,Beautiful apartment in tokyo,86.90551086366126,Shared room,2,3,2,Historic Area,tokyo,-73.0104839243696,-80.43468644581208
+154,Beautiful apartment in tokyo,147.64782758507596,Entire home/apt,2,3,2,Suburb,tokyo,40.780783474114486,-12.216317645255202
+155,Beautiful apartment in tokyo,222.71550508982455,Entire home/apt,3,2,1,Suburb,tokyo,-29.352838923525752,-14.688221977660675
+156,Beautiful apartment in tokyo,171.4410503006074,Entire home/apt,1,2,2,Business District,tokyo,53.087313138611535,178.30202513102284
+157,Beautiful apartment in tokyo,95.94939651187198,Entire home/apt,1,3,2,Suburb,tokyo,-60.535748897315436,161.70408724167567
+158,Beautiful apartment in tokyo,101.30858320458975,Entire home/apt,5,1,1,Downtown,tokyo,7.112720443385754,35.45499831336218
+159,Beautiful apartment in tokyo,112.92522862946663,Entire home/apt,1,2,1,Historic Area,tokyo,1.453271457277964,-130.32967206935038
+160,Beautiful apartment in tokyo,199.98155217967417,Entire home/apt,2,3,1,Historic Area,tokyo,-71.94339169746956,-86.90542609295622
+161,Beautiful apartment in tokyo,193.82702561461514,Private room,1,3,2,Historic Area,tokyo,-24.600091378921476,-49.04584020657512
+162,Beautiful apartment in tokyo,20.0,Private room,5,2,2,Historic Area,tokyo,-74.74404357958895,134.35619748963467
+163,Beautiful apartment in tokyo,145.93071528579395,Entire home/apt,4,3,2,Suburb,tokyo,-6.34674428779546,-118.57231545718406
+164,Beautiful apartment in tokyo,157.38190501934582,Entire home/apt,1,1,1,Suburb,tokyo,61.72282055048271,-100.89111001388217
+165,Beautiful apartment in tokyo,101.89282355703428,Shared room,1,3,2,Suburb,tokyo,-41.3631426052563,-54.221510998862286
+166,Beautiful apartment in tokyo,130.4762501528055,Entire home/apt,2,2,2,Downtown,tokyo,47.675157693738754,153.68766791521807
+167,Beautiful apartment in tokyo,216.54992745648488,Private room,3,2,2,Suburb,tokyo,-56.98306518975786,1.3723526794993575
+168,Beautiful apartment in tokyo,170.4421605907252,Entire home/apt,4,3,1,Suburb,tokyo,31.27228694831726,52.860973175112434
+169,Beautiful apartment in tokyo,125.02086798440806,Private room,3,3,1,Historic Area,tokyo,74.79673198748091,-40.59961017473577
+170,Beautiful apartment in tokyo,140.634581919598,Private room,5,2,1,Suburb,tokyo,-31.692945318161435,-112.13204000095197
+171,Beautiful apartment in tokyo,138.60634355022185,Private room,5,1,2,Business District,tokyo,72.07409485595127,-99.79180653294715
+172,Beautiful apartment in tokyo,164.09775990927497,Private room,3,3,2,Business District,tokyo,0.9757667747510084,108.96163931371655
+173,Beautiful apartment in tokyo,78.51346718819961,Private room,2,1,1,Historic Area,tokyo,-32.97507603018165,141.6535337951418
+174,Beautiful apartment in tokyo,116.51223501050265,Entire home/apt,2,1,1,Suburb,tokyo,71.37148232007567,-2.4927638784678265
+175,Beautiful apartment in tokyo,201.76982249023717,Entire home/apt,2,2,2,Business District,tokyo,-84.23329198144893,-51.48197011466766
+176,Beautiful apartment in tokyo,146.37167565204047,Entire home/apt,4,2,1,Business District,tokyo,-84.95660677089413,110.82064914981447
+177,Beautiful apartment in tokyo,107.50458736199373,Private room,5,2,2,Downtown,tokyo,17.96932875713992,62.31411902913402
+178,Beautiful apartment in tokyo,109.56699791711432,Private room,5,1,1,Historic Area,tokyo,53.415129119442184,-165.28536810517207
+179,Beautiful apartment in tokyo,186.0421801065343,Entire home/apt,5,2,1,Business District,tokyo,45.27833533885914,-53.73327640218815
+180,Beautiful apartment in tokyo,124.10973673349419,Entire home/apt,4,2,1,Business District,tokyo,-75.69548939671101,65.58227216497505
+181,Beautiful apartment in tokyo,175.54516895432914,Private room,5,1,2,Historic Area,tokyo,81.0452148360404,26.5247353047518
+182,Beautiful apartment in tokyo,118.65828395542614,Entire home/apt,3,1,1,Suburb,tokyo,36.551436774752815,172.10423118464013
+183,Beautiful apartment in tokyo,93.50175536666727,Entire home/apt,1,1,2,Historic Area,tokyo,80.84016967099302,131.8015361611046
+184,Beautiful apartment in tokyo,162.22239792487264,Private room,4,1,1,Downtown,tokyo,-30.762403384661624,-158.49417393674605
+185,Beautiful apartment in tokyo,145.1309497043266,Entire home/apt,1,3,1,Downtown,tokyo,34.909043036907136,81.2768456420498
+186,Beautiful apartment in tokyo,184.2562169207653,Entire home/apt,3,2,2,Downtown,tokyo,64.78897441202736,-58.922419561027965
+187,Beautiful apartment in tokyo,194.20621605156998,Entire home/apt,2,3,2,Business District,tokyo,-21.516439832227206,65.54977311094072
+188,Beautiful apartment in tokyo,132.1016555623301,Entire home/apt,2,1,1,Suburb,tokyo,83.67478537834262,42.20085099290267
+189,Beautiful apartment in tokyo,167.4466913675557,Entire home/apt,2,1,2,Downtown,tokyo,-42.301297580302624,1.0980932928627851
+190,Beautiful apartment in tokyo,130.55951072703135,Entire home/apt,4,1,1,Historic Area,tokyo,-33.18954731618028,127.06183956223981
+191,Beautiful apartment in tokyo,181.6823482035694,Entire home/apt,2,1,2,Downtown,tokyo,75.65914379286696,75.12834965154042
+192,Beautiful apartment in tokyo,161.67077305536543,Entire home/apt,4,1,2,Business District,tokyo,84.53875437048657,140.23984122072233
+193,Beautiful apartment in tokyo,118.80817413186128,Entire home/apt,4,2,1,Downtown,tokyo,-38.664765305073054,-78.62265032290225
+194,Beautiful apartment in tokyo,114.6211054490743,Entire home/apt,1,3,1,Suburb,tokyo,-65.44979286428548,-54.674091145943265
+195,Beautiful apartment in tokyo,163.43339625519175,Shared room,2,3,2,Downtown,tokyo,46.62997374790757,43.90248593176878
+196,Beautiful apartment in tokyo,208.10955263262912,Entire home/apt,5,2,2,Suburb,tokyo,77.33974793408069,167.92719745022487
+197,Beautiful apartment in tokyo,195.06481056030128,Private room,2,2,1,Suburb,tokyo,18.128455866337433,-46.23044423861475
+198,Beautiful apartment in tokyo,102.84952980100475,Private room,2,2,2,Historic Area,tokyo,24.213411793124408,-168.37428597570317
+199,Beautiful apartment in tokyo,108.1078351988722,Entire home/apt,2,3,2,Suburb,tokyo,47.32980015101404,-19.48033604809558
+200,Beautiful apartment in tokyo,115.47611442167891,Private room,5,3,2,Business District,tokyo,-62.444732608546516,15.814642510448323
+201,Beautiful apartment in tokyo,120.17185352076736,Entire home/apt,5,1,2,Business District,tokyo,85.22440136905308,108.35546713183555
+202,Beautiful apartment in tokyo,59.16699482404478,Private room,4,3,1,Suburb,tokyo,-24.42071074885294,82.29617279879
+203,Beautiful apartment in tokyo,189.502160206486,Entire home/apt,5,3,1,Suburb,tokyo,23.083276669607272,167.27856505860103
+204,Beautiful apartment in tokyo,127.20586323139904,Private room,4,2,2,Downtown,tokyo,-5.64911631000129,101.76579380032786
+205,Beautiful apartment in tokyo,173.10371279487583,Entire home/apt,1,3,2,Downtown,tokyo,-5.727423642327906,-72.49376265556224
+206,Beautiful apartment in tokyo,134.21209958914528,Private room,4,1,1,Historic Area,tokyo,36.49398698154985,50.896911952861075
+207,Beautiful apartment in tokyo,148.85170498427746,Entire home/apt,2,3,2,Downtown,tokyo,89.0392137970058,62.00682962275883
+208,Beautiful apartment in tokyo,115.74070607947462,Private room,3,2,2,Business District,tokyo,28.630773089271273,179.28738533538825
+209,Beautiful apartment in tokyo,148.58711233508802,Entire home/apt,3,2,2,Downtown,tokyo,52.93064368309234,-130.05435195836006
+210,Beautiful apartment in tokyo,106.43770940927448,Private room,2,1,2,Historic Area,tokyo,-85.02910969279138,-111.12281903143555
+211,Beautiful apartment in tokyo,148.9580223614381,Entire home/apt,4,1,2,Historic Area,tokyo,55.8769264316673,-124.01508815687198
+212,Beautiful apartment in tokyo,222.8611537532978,Entire home/apt,2,3,1,Suburb,tokyo,-36.004341281706516,32.061641099746964
+213,Beautiful apartment in tokyo,176.0302359080502,Private room,5,1,2,Historic Area,tokyo,-67.19366789376032,-131.29161399575275
+214,Beautiful apartment in tokyo,164.55259505131815,Private room,4,1,2,Suburb,tokyo,-69.59986461941295,56.162775205632784
+215,Beautiful apartment in tokyo,84.01295909830029,Entire home/apt,2,2,2,Business District,tokyo,32.3774665505328,109.3586583111188
+216,Beautiful apartment in tokyo,178.3628201029,Private room,5,2,1,Business District,tokyo,89.571030487299,-24.194547285530234
+217,Beautiful apartment in tokyo,183.2226692179877,Private room,5,3,2,Downtown,tokyo,29.91511770712195,21.8466294802071
+218,Beautiful apartment in tokyo,163.4132854766101,Private room,4,3,2,Historic Area,tokyo,-42.77733298798037,148.5799499848647
+219,Beautiful apartment in tokyo,160.71412458690656,Entire home/apt,1,3,1,Business District,tokyo,-53.404925219470854,25.04373032790042
+220,Beautiful apartment in tokyo,142.99094031945714,Entire home/apt,1,3,1,Suburb,tokyo,4.6722778682473205,-104.90200126744773
+221,Beautiful apartment in tokyo,182.47012579112314,Private room,5,2,1,Historic Area,tokyo,-78.2929261168734,-56.450232560389736
+222,Beautiful apartment in tokyo,219.85052774932612,Entire home/apt,1,3,1,Historic Area,tokyo,-18.120450073106312,10.744489202208655
+223,Beautiful apartment in tokyo,166.52640864527078,Entire home/apt,5,3,2,Suburb,tokyo,29.92228272104174,-124.23683322374941
+224,Beautiful apartment in tokyo,101.41414103615365,Entire home/apt,1,1,2,Historic Area,tokyo,84.17920964552715,40.50714072847293
+225,Beautiful apartment in tokyo,105.23914279237223,Entire home/apt,5,3,2,Historic Area,tokyo,-13.382379393191059,179.72859307824928
+226,Beautiful apartment in tokyo,186.3119936635482,Private room,5,1,1,Business District,tokyo,-53.959690726684805,54.91258737874719
+227,Beautiful apartment in tokyo,101.82042974896396,Private room,5,2,2,Suburb,tokyo,57.12523260710117,-45.93198815480116
+228,Beautiful apartment in tokyo,160.05274936552848,Entire home/apt,5,3,1,Business District,tokyo,43.95591447491097,-60.57126299481749
+229,Beautiful apartment in tokyo,132.72286292912548,Entire home/apt,3,1,1,Suburb,tokyo,64.74669987685388,155.37719613861907
+230,Beautiful apartment in tokyo,96.3882023322347,Entire home/apt,1,3,2,Downtown,tokyo,-51.35062904227942,133.74514460831608
+231,Beautiful apartment in tokyo,191.61347942871038,Entire home/apt,5,1,1,Historic Area,tokyo,-17.13020474702968,-9.95089672844378
+232,Beautiful apartment in tokyo,185.3385193530948,Entire home/apt,2,3,1,Historic Area,tokyo,86.67979879014675,-52.770756779897695
+233,Beautiful apartment in tokyo,82.21753483659907,Private room,4,2,2,Business District,tokyo,-61.55238244025277,75.76714209472291
+234,Beautiful apartment in tokyo,174.0721731155914,Private room,2,2,2,Historic Area,tokyo,30.86114744797881,-66.77910880045819
+235,Beautiful apartment in tokyo,166.7629997474686,Entire home/apt,2,1,1,Historic Area,tokyo,-47.30679692149248,-137.01483638908542
+236,Beautiful apartment in tokyo,191.8728601179256,Private room,3,1,2,Business District,tokyo,0.02862113085797091,-68.34520357145051
+237,Beautiful apartment in tokyo,158.33909693278213,Entire home/apt,1,2,2,Business District,tokyo,54.091736243223835,-23.653446437807332
+238,Beautiful apartment in tokyo,221.34180708778257,Private room,3,3,1,Suburb,tokyo,-2.054510539952588,-88.05190464622507
+239,Beautiful apartment in tokyo,143.66695592346127,Entire home/apt,1,1,1,Downtown,tokyo,54.98670479614381,-101.94705869841974
+240,Beautiful apartment in tokyo,136.39528012579166,Private room,5,2,2,Business District,tokyo,-13.259717020737739,-177.7895414407088
+241,Beautiful apartment in tokyo,101.26045612010797,Entire home/apt,3,1,2,Suburb,tokyo,89.88352737660591,47.10340130545677
+242,Beautiful apartment in tokyo,103.30290462909957,Entire home/apt,4,2,1,Business District,tokyo,-11.550917840362175,41.2016192338028
+243,Beautiful apartment in tokyo,98.77575004922807,Entire home/apt,1,2,2,Suburb,tokyo,-63.11169384519125,-112.31091440253785
+244,Beautiful apartment in tokyo,160.9199822705386,Entire home/apt,3,1,1,Downtown,tokyo,-17.663487183135203,159.71402585202634
+245,Beautiful apartment in tokyo,136.5450340661766,Entire home/apt,4,1,1,Suburb,tokyo,43.666773235601426,-32.55447535028708
+246,Beautiful apartment in tokyo,166.53466133284277,Entire home/apt,2,2,2,Suburb,tokyo,62.62879639655313,-170.82740391252963
+247,Beautiful apartment in tokyo,89.53756227691981,Entire home/apt,5,3,2,Historic Area,tokyo,-7.181406148272771,-100.88210978465631
+248,Beautiful apartment in tokyo,107.2153899913136,Private room,5,2,2,Business District,tokyo,17.00583139051915,69.1442943376301
+249,Beautiful apartment in tokyo,106.37283116122452,Entire home/apt,2,3,2,Suburb,tokyo,62.08021220873226,-107.4168364281857
+250,Beautiful apartment in tokyo,258.46353675628416,Private room,3,3,2,Business District,tokyo,56.438312399697566,-160.5915148046198
+251,Beautiful apartment in tokyo,141.71593355443156,Entire home/apt,2,3,1,Suburb,tokyo,28.390302965003897,42.374239702082235
+252,Beautiful apartment in tokyo,146.68168391144735,Private room,4,1,2,Historic Area,tokyo,56.70487876515389,6.607724613905873
+253,Beautiful apartment in tokyo,146.12734963668635,Private room,1,2,1,Historic Area,tokyo,13.66393650635466,94.05570099544326
+254,Beautiful apartment in tokyo,227.64146600994212,Entire home/apt,3,2,2,Downtown,tokyo,-89.16332959344949,98.14729987589101
+255,Beautiful apartment in tokyo,69.33302991252683,Private room,1,3,1,Suburb,tokyo,-82.57197880759982,165.57669136358237
+256,Beautiful apartment in tokyo,147.00502378428683,Entire home/apt,2,3,2,Historic Area,tokyo,86.36551186287295,-159.47368415332605
+257,Beautiful apartment in tokyo,68.86429748270773,Private room,5,3,2,Business District,tokyo,-63.90143243951306,-165.96380886543778
+258,Beautiful apartment in tokyo,31.009285878481904,Entire home/apt,1,2,1,Suburb,tokyo,-17.187046411776706,175.3909372899579
+259,Beautiful apartment in tokyo,113.2880026154179,Entire home/apt,1,3,2,Suburb,tokyo,78.08602950179423,52.14523597090337
+260,Beautiful apartment in tokyo,170.60819232517514,Entire home/apt,5,2,2,Downtown,tokyo,-54.8928927480511,77.5333942803257
+261,Beautiful apartment in tokyo,110.11096369629047,Entire home/apt,1,2,1,Business District,tokyo,61.88244200397014,-145.26647289533935
+262,Beautiful apartment in tokyo,169.78825757625617,Entire home/apt,1,1,1,Downtown,tokyo,57.28816226872627,-154.8674312945987
+263,Beautiful apartment in tokyo,155.32381522524136,Private room,5,3,1,Suburb,tokyo,87.53933781924115,-122.30870618312244
+264,Beautiful apartment in tokyo,143.0467200765396,Entire home/apt,5,3,2,Downtown,tokyo,-39.297269943329695,-26.209582992910953
+265,Beautiful apartment in tokyo,213.2481779885829,Entire home/apt,2,3,1,Suburb,tokyo,-33.24143603157373,-140.33657421612875
+266,Beautiful apartment in tokyo,120.1981725076234,Entire home/apt,2,1,1,Suburb,tokyo,72.51804019040156,-19.319853441301944
+267,Beautiful apartment in tokyo,169.03277106801386,Entire home/apt,1,3,2,Downtown,tokyo,-47.865769343589676,22.152925116481214
+268,Beautiful apartment in tokyo,59.84566191274388,Entire home/apt,3,2,2,Downtown,tokyo,8.622172257679637,-179.88013156136114
+269,Beautiful apartment in tokyo,154.93897187755294,Private room,2,3,2,Suburb,tokyo,37.32209265439012,-138.8715729148881
+270,Beautiful apartment in tokyo,137.13919815776524,Entire home/apt,2,2,2,Downtown,tokyo,-41.060835852680576,-44.92973096356366
+271,Beautiful apartment in tokyo,90.88767990058,Entire home/apt,3,2,2,Downtown,tokyo,78.9143301800566,-160.80127462915195
+272,Beautiful apartment in tokyo,169.9249389364203,Entire home/apt,3,2,2,Suburb,tokyo,29.825558653305663,-131.92956960762956
+273,Beautiful apartment in tokyo,113.0524488049063,Entire home/apt,5,2,1,Business District,tokyo,-81.51492451143149,-96.55329943585639
+274,Beautiful apartment in tokyo,236.60922885887825,Private room,2,3,1,Downtown,tokyo,-65.56724437303549,-25.343490899647094
+275,Beautiful apartment in tokyo,28.309174732753675,Entire home/apt,4,1,2,Downtown,tokyo,-55.659317383518555,77.34139125721532
+276,Beautiful apartment in tokyo,162.4129270880842,Entire home/apt,4,1,1,Historic Area,tokyo,-45.90767448117906,-132.23209974269548
+277,Beautiful apartment in tokyo,152.1348637229222,Entire home/apt,1,2,1,Business District,tokyo,41.521926605298574,85.66508588735962
+278,Beautiful apartment in tokyo,135.9568122212518,Entire home/apt,2,3,1,Downtown,tokyo,-73.99165594401575,127.82186269819948
+279,Beautiful apartment in tokyo,123.5382149738494,Entire home/apt,4,1,1,Suburb,tokyo,-26.89295899029579,54.53235607868399
+280,Beautiful apartment in tokyo,153.43140999663777,Entire home/apt,2,3,2,Historic Area,tokyo,74.04899819904028,-164.2587496459928
+281,Beautiful apartment in tokyo,203.10956538135957,Private room,2,1,2,Historic Area,tokyo,10.200183540660731,-21.364672706121127
+282,Beautiful apartment in tokyo,66.3907245461934,Entire home/apt,4,2,1,Historic Area,tokyo,-42.21061850906357,57.62376058805992
+283,Beautiful apartment in tokyo,109.70065515949082,Entire home/apt,2,2,2,Downtown,tokyo,82.27013336645578,172.26472845863248
+284,Beautiful apartment in tokyo,97.48414328389298,Entire home/apt,3,2,1,Suburb,tokyo,-46.02313944563716,162.65101970492725
+285,Beautiful apartment in tokyo,95.13538651386533,Entire home/apt,1,1,1,Historic Area,tokyo,72.91793182817571,-37.54686440162925
+286,Beautiful apartment in tokyo,167.1374502717713,Entire home/apt,5,3,2,Business District,tokyo,40.638541250619994,41.73518600103333
+287,Beautiful apartment in tokyo,179.46686423669246,Private room,4,2,1,Historic Area,tokyo,43.2937866525815,140.6934530501706
+288,Beautiful apartment in tokyo,203.25514343660188,Private room,5,3,2,Historic Area,tokyo,47.68907731229089,119.17664905543074
+289,Beautiful apartment in tokyo,180.2548916314792,Entire home/apt,1,3,2,Business District,tokyo,1.1824761702976616,-7.408139719410087
+290,Beautiful apartment in tokyo,184.3070962120883,Entire home/apt,3,2,2,Historic Area,tokyo,56.624170680480375,-85.95312087901559
+291,Beautiful apartment in tokyo,79.40958896293387,Entire home/apt,3,1,2,Historic Area,tokyo,60.51475759544826,-130.64401915242013
+292,Beautiful apartment in tokyo,224.17816208129796,Entire home/apt,3,2,2,Business District,tokyo,-25.11239009829893,-4.327144170026685
+293,Beautiful apartment in tokyo,139.5121234622745,Private room,3,2,2,Downtown,tokyo,-17.937986721052454,80.22451512358407
+294,Beautiful apartment in tokyo,201.64980395481948,Private room,4,1,2,Business District,tokyo,69.97620933702464,169.11709675785573
+295,Beautiful apartment in tokyo,81.19164917910328,Private room,4,3,2,Downtown,tokyo,4.451266877314367,130.253365736312
+296,Beautiful apartment in tokyo,137.92900822408876,Entire home/apt,2,1,2,Downtown,tokyo,66.04982926953642,-106.47325611066181
+297,Beautiful apartment in tokyo,197.15079542838689,Entire home/apt,2,1,1,Downtown,tokyo,22.818503116405324,79.12012565608916
+298,Beautiful apartment in tokyo,151.3962221339738,Private room,1,2,2,Business District,tokyo,16.842196214827624,-75.92354861096504
+299,Beautiful apartment in tokyo,112.30150573547957,Private room,2,1,1,Business District,tokyo,-84.42342840998487,66.0501339960947
+300,Beautiful apartment in tokyo,215.4906667596062,Private room,1,1,2,Downtown,tokyo,-39.979008388665044,59.68996576587813
+301,Beautiful apartment in tokyo,91.42928039530055,Entire home/apt,1,1,1,Business District,tokyo,0.3703764424172675,-81.92498294680507
+302,Beautiful apartment in tokyo,148.97866288764942,Entire home/apt,1,3,2,Downtown,tokyo,15.71709098424617,-95.62009672177687
+303,Beautiful apartment in tokyo,182.00853554413226,Entire home/apt,3,3,2,Business District,tokyo,23.478215220132142,-142.5824054679867
+304,Beautiful apartment in tokyo,254.78451649801826,Entire home/apt,5,2,2,Suburb,tokyo,38.92010850209107,-161.8057307503344
+305,Beautiful apartment in tokyo,127.0822203627147,Entire home/apt,5,2,1,Business District,tokyo,28.122017812853727,129.04238118832956
+306,Beautiful apartment in tokyo,136.17743731700816,Private room,4,3,1,Business District,tokyo,62.74380733124406,-162.05421793138498
+307,Beautiful apartment in tokyo,127.76544333247625,Entire home/apt,1,1,2,Business District,tokyo,-36.81533828024759,-148.05318005095893
+308,Beautiful apartment in tokyo,161.92350794572738,Entire home/apt,3,2,1,Downtown,tokyo,25.48259741986064,-94.01326726744804
+309,Beautiful apartment in tokyo,179.39641339989325,Private room,2,2,2,Downtown,tokyo,-80.79128744467117,139.55699824641943
+310,Beautiful apartment in tokyo,204.66566893341593,Entire home/apt,2,1,1,Suburb,tokyo,-3.5657860820349754,-60.14147024801112
+311,Beautiful apartment in tokyo,187.8023887990405,Private room,4,1,1,Suburb,tokyo,-41.754066128659346,-110.95215931562682
+312,Beautiful apartment in tokyo,125.13129251748558,Entire home/apt,4,1,1,Historic Area,tokyo,-21.440313306954707,77.59997848623425
+313,Beautiful apartment in tokyo,190.6685511314712,Entire home/apt,1,1,2,Suburb,tokyo,-26.16070468230736,-65.13488824727314
+314,Beautiful apartment in tokyo,154.5772822022364,Shared room,1,1,1,Downtown,tokyo,-79.12247811252522,-59.98801029256934
+315,Beautiful apartment in tokyo,187.26261144091023,Private room,2,3,1,Suburb,tokyo,-6.0037558647524065,86.03157453787298
+316,Beautiful apartment in tokyo,190.11837164479405,Entire home/apt,2,1,2,Suburb,tokyo,89.0332718384796,-89.40498638100988
+317,Beautiful apartment in tokyo,231.50628730049135,Private room,2,2,2,Business District,tokyo,-36.19150976943295,142.83361717402522
+318,Beautiful apartment in tokyo,132.27046837485094,Entire home/apt,2,3,1,Suburb,tokyo,42.50627490028512,22.111804079404322
+319,Beautiful apartment in tokyo,122.72236986315565,Entire home/apt,5,2,1,Historic Area,tokyo,8.601900285678425,13.61941602206906
+320,Beautiful apartment in tokyo,172.35817065428603,Entire home/apt,1,1,2,Business District,tokyo,-31.459445904334736,-84.68919537616455
+321,Beautiful apartment in tokyo,209.12584588351567,Entire home/apt,1,2,2,Downtown,tokyo,-73.8707291293642,120.63396244677324
+322,Beautiful apartment in tokyo,152.90319150122176,Private room,2,1,2,Historic Area,tokyo,-51.145577862261774,26.189838313740495
+323,Beautiful apartment in tokyo,212.38561459299095,Private room,3,2,2,Downtown,tokyo,50.7336371082439,-124.01404275411866
+324,Beautiful apartment in tokyo,184.5029169904333,Shared room,2,2,2,Historic Area,tokyo,-39.77636806464383,-105.73263459188547
+325,Beautiful apartment in tokyo,139.93922610539545,Private room,4,1,1,Business District,tokyo,-64.02555316586643,-11.427872824568311
+326,Beautiful apartment in tokyo,178.1667751529453,Entire home/apt,3,2,2,Historic Area,tokyo,-30.36629871707885,100.67105606989986
+327,Beautiful apartment in tokyo,128.25866043661318,Private room,4,3,2,Historic Area,tokyo,15.127731400984231,158.14629850210565
+328,Beautiful apartment in tokyo,161.93000366330503,Shared room,3,2,1,Suburb,tokyo,36.623369572199834,58.859506935700836
+329,Beautiful apartment in tokyo,96.34204275843823,Private room,4,3,2,Downtown,tokyo,-20.274329345475593,2.2115698409873232
+330,Beautiful apartment in tokyo,146.59216847827813,Private room,2,3,2,Business District,tokyo,-0.33351172589718203,-89.7364880956711
+331,Beautiful apartment in tokyo,199.9844576972678,Private room,2,2,2,Historic Area,tokyo,-8.11499543397693,62.23246576406984
+332,Beautiful apartment in tokyo,188.3573450717871,Entire home/apt,3,3,1,Downtown,tokyo,-88.37939701378316,173.60631210726262
+333,Beautiful apartment in tokyo,181.04208740166692,Private room,4,3,2,Downtown,tokyo,-18.79191452594732,-8.55990880587538
+334,Beautiful apartment in tokyo,164.37398375074105,Private room,5,2,2,Suburb,tokyo,15.717565830974763,-121.62892359963766
+335,Beautiful apartment in tokyo,157.99230248563973,Shared room,3,1,2,Downtown,tokyo,12.590048954836988,-142.79739067649572
+336,Beautiful apartment in tokyo,86.64714489674665,Entire home/apt,3,1,2,Business District,tokyo,44.95816050016441,-83.06777426436669
+337,Beautiful apartment in tokyo,139.6957313480698,Entire home/apt,1,3,1,Suburb,tokyo,30.66766387836097,24.99912684764766
+338,Beautiful apartment in tokyo,159.1307891832698,Private room,3,3,1,Historic Area,tokyo,-40.174776519092326,160.84990839287838
+339,Beautiful apartment in tokyo,93.77982521298638,Entire home/apt,5,1,2,Business District,tokyo,-43.98413911938673,-72.3005700969072
+340,Beautiful apartment in tokyo,62.41220416050585,Private room,2,3,2,Business District,tokyo,-6.454476348581849,-70.0591783062224
+341,Beautiful apartment in tokyo,206.44163734717233,Entire home/apt,4,1,2,Business District,tokyo,41.93454018989786,-6.7753227196107275
+342,Beautiful apartment in tokyo,152.54192633049195,Entire home/apt,1,2,2,Suburb,tokyo,-73.11108481632641,150.67524063570795
+343,Beautiful apartment in tokyo,160.49896403788915,Entire home/apt,4,3,2,Downtown,tokyo,80.69878494650922,-29.140181787927872
+344,Beautiful apartment in tokyo,177.78134113974363,Entire home/apt,2,2,2,Business District,tokyo,7.7675622671577,-99.63741893006406
+345,Beautiful apartment in tokyo,100.89165247575346,Entire home/apt,3,1,2,Downtown,tokyo,-34.84648891196988,-121.27287060656232
+346,Beautiful apartment in tokyo,129.8252102968686,Entire home/apt,5,1,1,Downtown,tokyo,34.81042155865667,-15.474467061906608
+347,Beautiful apartment in tokyo,225.20338022600993,Entire home/apt,1,2,2,Business District,tokyo,-81.94935307624168,108.24387686285388
+348,Beautiful apartment in tokyo,125.56723016941334,Entire home/apt,5,3,1,Downtown,tokyo,-2.80855515904868,-75.11313429921974
+349,Beautiful apartment in tokyo,136.70723522765707,Entire home/apt,5,2,1,Suburb,tokyo,-2.5254634565143874,4.508150123031442
+350,Beautiful apartment in tokyo,116.52559174989096,Entire home/apt,5,2,2,Suburb,tokyo,-60.84444871631695,37.08297807211767
+351,Beautiful apartment in tokyo,112.95728867596696,Entire home/apt,5,3,1,Historic Area,tokyo,60.729806869538976,-17.83065180315694
+352,Beautiful apartment in tokyo,205.27406761710574,Private room,2,1,1,Downtown,tokyo,53.42618136244573,-110.99151311281582
+353,Beautiful apartment in tokyo,26.16592219849889,Entire home/apt,5,2,1,Downtown,tokyo,-62.50816899833238,151.82844405654794
+354,Beautiful apartment in tokyo,127.14930900739012,Entire home/apt,5,2,2,Historic Area,tokyo,-24.511087158592048,23.56172468441423
+355,Beautiful apartment in tokyo,161.2705071314996,Private room,2,1,1,Suburb,tokyo,-71.92267980644017,82.48837820899877
+356,Beautiful apartment in tokyo,234.8395549370144,Entire home/apt,4,2,1,Historic Area,tokyo,62.749576231055414,48.97548195765586
+357,Beautiful apartment in tokyo,93.23873220557788,Shared room,2,1,2,Historic Area,tokyo,-31.802381325244646,179.29728782192655
+358,Beautiful apartment in tokyo,84.71643264818792,Private room,3,3,2,Historic Area,tokyo,-10.923064585622512,-15.728351602083848
+359,Beautiful apartment in tokyo,106.99498393359676,Entire home/apt,2,1,1,Downtown,tokyo,-31.703048996298037,-27.009945612326362
+360,Beautiful apartment in tokyo,185.08526983947758,Entire home/apt,4,1,2,Downtown,tokyo,-34.19531703630882,-50.34964820759774
+361,Beautiful apartment in tokyo,156.2642731639345,Entire home/apt,3,2,2,Downtown,tokyo,44.51440567474603,-49.81375463750544
+362,Beautiful apartment in tokyo,77.86821644934096,Entire home/apt,3,1,1,Downtown,tokyo,44.56192215236817,-80.72272414179477
+363,Beautiful apartment in tokyo,154.97787987999834,Entire home/apt,1,1,1,Business District,tokyo,3.2018706865025024,173.02684505275693
+364,Beautiful apartment in tokyo,227.57188829446443,Entire home/apt,5,2,1,Historic Area,tokyo,28.371050878736582,133.4815323486883
+365,Beautiful apartment in tokyo,163.22402005365677,Private room,3,1,2,Historic Area,tokyo,2.0993755244321903,-65.99771821540217
+366,Beautiful apartment in tokyo,158.22789453143236,Entire home/apt,3,2,1,Downtown,tokyo,-84.8539422108513,-70.1175439260592
+367,Beautiful apartment in tokyo,161.23710597910872,Entire home/apt,4,3,1,Suburb,tokyo,-78.11884203661215,-142.72776461338026
+368,Beautiful apartment in tokyo,170.7251360281433,Private room,3,1,2,Business District,tokyo,-20.92669748769036,135.73110978341742
+369,Beautiful apartment in tokyo,86.64492192990808,Entire home/apt,4,3,2,Business District,tokyo,44.95434455311096,-46.1642217024218
+370,Beautiful apartment in tokyo,138.40379989431887,Entire home/apt,5,1,2,Suburb,tokyo,74.3807210641821,26.141541172246008
+371,Beautiful apartment in tokyo,141.01219334617963,Entire home/apt,1,1,2,Downtown,tokyo,-84.65250503758453,144.1359823971352
+372,Beautiful apartment in tokyo,125.82654900112499,Entire home/apt,1,3,1,Business District,tokyo,-23.754590516374748,-33.08376654928594
+373,Beautiful apartment in tokyo,184.30608043869353,Shared room,5,3,1,Business District,tokyo,-49.71916149904604,110.47249563222306
+374,Beautiful apartment in tokyo,118.30032683717428,Entire home/apt,5,2,1,Historic Area,tokyo,56.73695060978315,-25.09717455044745
+375,Beautiful apartment in tokyo,132.00157892879378,Entire home/apt,2,2,2,Historic Area,tokyo,62.27426603783539,72.33873804639097
+376,Beautiful apartment in tokyo,86.99136596729036,Entire home/apt,3,3,1,Downtown,tokyo,-52.84640381545886,-24.773613410814818
+377,Beautiful apartment in tokyo,168.91552798204293,Entire home/apt,3,1,2,Downtown,tokyo,37.948905618276996,-38.60671156031066
+378,Beautiful apartment in tokyo,197.09514808805105,Entire home/apt,3,2,2,Historic Area,tokyo,41.71608671425713,176.6553262422869
+379,Beautiful apartment in tokyo,131.9489741198857,Private room,4,1,2,Historic Area,tokyo,-58.12961457913734,40.445943121287
+380,Beautiful apartment in tokyo,190.36952053269516,Private room,2,2,1,Historic Area,tokyo,-11.934734938517565,-47.73917461572748
+381,Beautiful apartment in tokyo,142.65216122814022,Entire home/apt,3,2,2,Suburb,tokyo,21.66080497988392,-87.18498824874557
+382,Beautiful apartment in tokyo,23.627531497116323,Entire home/apt,4,2,1,Business District,tokyo,-85.3080107521322,-165.6841067173381
+383,Beautiful apartment in tokyo,147.42423326477635,Private room,4,3,1,Downtown,tokyo,-17.173470051741106,74.36388248954171
+384,Beautiful apartment in tokyo,141.22143954079783,Entire home/apt,1,1,1,Downtown,tokyo,-62.10751806942828,-46.023325849705685
+385,Beautiful apartment in tokyo,155.14977998808402,Entire home/apt,4,3,2,Suburb,tokyo,7.541370201759705,115.65149896035535
+386,Beautiful apartment in tokyo,162.6592717570296,Entire home/apt,5,2,1,Historic Area,tokyo,61.72516502297185,-49.007354175965276
+387,Beautiful apartment in tokyo,115.80392373252624,Entire home/apt,4,3,1,Business District,tokyo,4.455708952686706,-45.60149072698911
+388,Beautiful apartment in tokyo,223.56574888799724,Entire home/apt,5,3,2,Historic Area,tokyo,-83.52295268243688,100.50516230643223
+389,Beautiful apartment in tokyo,146.69192230972087,Private room,5,3,1,Downtown,tokyo,-84.66169579257759,-3.7920035690446525
+390,Beautiful apartment in tokyo,140.0168162906792,Private room,1,1,2,Suburb,tokyo,18.99056626274688,138.56211741650145
+391,Beautiful apartment in tokyo,187.22648041507014,Entire home/apt,1,3,1,Business District,tokyo,-30.963319465389752,32.448872413638725
+392,Beautiful apartment in tokyo,150.9269972644517,Entire home/apt,4,3,2,Business District,tokyo,13.079970624940671,-93.36786713482446
+393,Beautiful apartment in tokyo,278.29208296221987,Private room,1,3,2,Business District,tokyo,-60.54532039512223,24.57786754801205
+394,Beautiful apartment in tokyo,139.50461044460192,Entire home/apt,1,3,2,Business District,tokyo,49.83522351050013,-178.55939666350727
+395,Beautiful apartment in tokyo,167.59077254569482,Private room,3,3,2,Suburb,tokyo,64.9295470320422,-67.53694510126108
+396,Beautiful apartment in tokyo,112.54236725664694,Entire home/apt,4,3,2,Downtown,tokyo,70.06060837528085,-105.13715742078817
+397,Beautiful apartment in tokyo,193.5267771519126,Entire home/apt,4,3,1,Business District,tokyo,-35.26657401035676,55.507628017056476
+398,Beautiful apartment in tokyo,165.43591970969203,Entire home/apt,4,2,1,Business District,tokyo,28.932366172451708,-131.0261099400702
+399,Beautiful apartment in tokyo,133.05159745883319,Private room,1,3,1,Downtown,tokyo,-39.772370316553165,-75.56491916586968
+400,Beautiful apartment in tokyo,106.37809506991613,Entire home/apt,1,3,1,Historic Area,tokyo,47.29622774608413,-60.72892044357768
+401,Beautiful apartment in tokyo,84.5288850199338,Entire home/apt,5,1,2,Business District,tokyo,-68.30549959926176,-178.81443760900146
+402,Beautiful apartment in tokyo,170.93572794378971,Entire home/apt,2,2,2,Business District,tokyo,47.297666001809034,-163.1640354289799
+403,Beautiful apartment in tokyo,80.65602647364865,Private room,2,3,1,Historic Area,tokyo,-10.848845220563746,-67.99459392809183
+404,Beautiful apartment in tokyo,215.42370846000816,Private room,2,1,2,Downtown,tokyo,63.99890827839505,-99.9516768509116
+405,Beautiful apartment in tokyo,86.85773751158175,Shared room,3,3,1,Downtown,tokyo,43.00755479750637,-137.91357409854402
+406,Beautiful apartment in tokyo,141.08125401958637,Shared room,1,3,2,Business District,tokyo,-22.22646467463271,-124.50180371257514
+407,Beautiful apartment in tokyo,105.92293639630836,Entire home/apt,5,3,2,Downtown,tokyo,72.63705336488147,120.79330609683103
+408,Beautiful apartment in tokyo,151.63431172192884,Entire home/apt,5,3,1,Historic Area,tokyo,-38.999314930444136,65.99504718457294
+409,Beautiful apartment in tokyo,151.32535896876522,Entire home/apt,2,3,1,Suburb,tokyo,84.0579536584662,-5.717688839406065
+410,Beautiful apartment in tokyo,172.24014990097874,Entire home/apt,3,1,2,Historic Area,tokyo,48.096609112023174,147.19491944529574
+411,Beautiful apartment in tokyo,73.68605030825049,Private room,3,3,1,Historic Area,tokyo,88.32147322881406,-169.3609952610173
+412,Beautiful apartment in tokyo,111.81486704105214,Private room,2,1,1,Suburb,tokyo,-80.29716904827404,-55.82342306022497
+413,Beautiful apartment in tokyo,198.5273725576099,Entire home/apt,2,3,1,Historic Area,tokyo,-40.67351174211645,116.41813830146117
+414,Beautiful apartment in tokyo,182.92758010020054,Private room,1,1,1,Business District,tokyo,43.4275661726052,46.18403805071571
+415,Beautiful apartment in tokyo,25.0258735861824,Private room,3,2,2,Business District,tokyo,76.00494622506756,173.40747641711528
+416,Beautiful apartment in tokyo,168.8614793297423,Entire home/apt,5,3,2,Downtown,tokyo,-84.82125291849847,160.02537238375533
+417,Beautiful apartment in tokyo,98.37675120159487,Entire home/apt,2,2,2,Downtown,tokyo,-89.99832672439474,-118.82070321300586
+418,Beautiful apartment in tokyo,120.4088561647357,Entire home/apt,1,2,2,Historic Area,tokyo,-43.87632673387541,169.9153189904418
+419,Beautiful apartment in tokyo,138.6336206342832,Entire home/apt,5,2,1,Business District,tokyo,63.50016179368106,160.3925229506661
+420,Beautiful apartment in tokyo,227.86950788248333,Entire home/apt,3,3,1,Business District,tokyo,48.08755838578048,-45.500059773474334
+421,Beautiful apartment in tokyo,97.8651295408357,Entire home/apt,2,2,1,Suburb,tokyo,-28.750056809605738,173.836905008023
+422,Beautiful apartment in tokyo,79.80533242999229,Entire home/apt,2,1,2,Downtown,tokyo,-89.63797241782157,-167.09610516315814
+423,Beautiful apartment in tokyo,172.5159413390362,Shared room,1,3,2,Business District,tokyo,9.84703337167089,57.87019976878733
+424,Beautiful apartment in tokyo,148.5991188833,Entire home/apt,1,2,2,Historic Area,tokyo,-47.16801513882884,-84.18679046481284
+425,Beautiful apartment in tokyo,210.3501619376274,Entire home/apt,3,3,2,Business District,tokyo,44.20960712997186,-133.39328522568493
+426,Beautiful apartment in tokyo,132.35830470743213,Shared room,2,2,1,Downtown,tokyo,-9.657060411127318,27.912572979784784
+427,Beautiful apartment in tokyo,210.5408629595999,Entire home/apt,1,1,1,Historic Area,tokyo,32.148346148580075,-69.71388905333002
+428,Beautiful apartment in tokyo,150.81342988591393,Entire home/apt,2,3,1,Downtown,tokyo,63.41558937989225,60.057123772014364
+429,Beautiful apartment in tokyo,176.45575542818602,Private room,3,3,2,Business District,tokyo,6.436763913330594,14.393178761191308
+430,Beautiful apartment in tokyo,231.1971743508134,Entire home/apt,2,2,2,Business District,tokyo,-29.528002668907376,-38.6678156728826
+431,Beautiful apartment in tokyo,141.63760476304137,Private room,5,1,2,Business District,tokyo,48.517838282744805,-114.54402192663674
+432,Beautiful apartment in tokyo,202.23331178377035,Entire home/apt,2,3,2,Downtown,tokyo,-42.26629684118799,36.450071089983595
+433,Beautiful apartment in tokyo,119.3200714130996,Entire home/apt,4,2,2,Historic Area,tokyo,70.47338689915816,118.52302661119859
+434,Beautiful apartment in tokyo,161.37694769481206,Entire home/apt,4,1,2,Business District,tokyo,-77.14302358807156,36.001608663341244
+435,Beautiful apartment in tokyo,77.76704141583541,Entire home/apt,3,1,1,Business District,tokyo,60.38435539953804,39.78812007852687
+436,Beautiful apartment in tokyo,124.78400155103846,Private room,3,1,2,Business District,tokyo,-73.5199690912288,4.26145109319657
+437,Beautiful apartment in tokyo,97.09823705709277,Private room,3,1,2,Suburb,tokyo,-79.89534352623316,-40.23355776181501
+438,Beautiful apartment in tokyo,211.0376301627369,Private room,5,3,2,Suburb,tokyo,-24.613751277331033,-15.315105011923379
+439,Beautiful apartment in tokyo,236.93991804754344,Private room,5,3,1,Historic Area,tokyo,82.17888380546904,176.23503256322954
+440,Beautiful apartment in tokyo,132.26490278340296,Entire home/apt,2,1,1,Downtown,tokyo,87.02748975448839,89.88066075790442
+441,Beautiful apartment in tokyo,111.34809087994546,Private room,1,2,2,Business District,tokyo,-53.62730982609133,-24.998592967202
+442,Beautiful apartment in tokyo,84.3027751645015,Private room,4,2,1,Business District,tokyo,-63.24523998082809,-15.373296016372649
+443,Beautiful apartment in tokyo,163.22706880510336,Private room,4,1,1,Downtown,tokyo,-26.468400320140034,-0.13247721009278735
+444,Beautiful apartment in tokyo,119.88568226657947,Private room,4,1,1,Downtown,tokyo,-29.32436864140672,57.35310997637265
+445,Beautiful apartment in tokyo,122.56418293258662,Entire home/apt,2,2,2,Historic Area,tokyo,46.72671889283541,-12.2550356824147
+446,Beautiful apartment in tokyo,231.47943087159675,Entire home/apt,2,1,1,Downtown,tokyo,-10.080176265589287,67.02448263812761
+447,Beautiful apartment in tokyo,135.1800674226909,Private room,3,1,1,Business District,tokyo,50.37904543221239,-61.492389606774765
+448,Beautiful apartment in tokyo,179.3324785169335,Entire home/apt,1,3,1,Historic Area,tokyo,44.768357464508256,-32.16973247239537
+449,Beautiful apartment in tokyo,152.6480544957306,Entire home/apt,3,3,2,Suburb,tokyo,14.095877422666192,131.059124893385
+450,Beautiful apartment in tokyo,82.23972963297831,Private room,2,1,1,Historic Area,tokyo,60.03217795349792,-61.59396430744465
+451,Beautiful apartment in tokyo,57.75598135809473,Entire home/apt,5,1,2,Historic Area,tokyo,-54.78340562051272,167.1972239430006
+452,Beautiful apartment in tokyo,174.37610293478392,Entire home/apt,3,3,1,Historic Area,tokyo,-60.8741107811076,-117.89821908543854
+453,Beautiful apartment in tokyo,235.2055260433402,Entire home/apt,2,1,2,Downtown,tokyo,45.11704653048028,-92.99526634541783
+454,Beautiful apartment in tokyo,165.74937677102503,Private room,2,3,2,Business District,tokyo,-45.93652881204681,-13.075289728233173
+455,Beautiful apartment in tokyo,181.2045091592068,Entire home/apt,5,3,2,Downtown,tokyo,-89.49701091233077,107.06714137993305
+456,Beautiful apartment in tokyo,104.764684720726,Private room,5,2,2,Business District,tokyo,74.15283035601686,83.36717194620013
+457,Beautiful apartment in tokyo,200.74471710315044,Entire home/apt,5,3,2,Downtown,tokyo,22.128670445951315,-117.1922336588197
+458,Beautiful apartment in tokyo,200.12522274410193,Entire home/apt,1,2,1,Historic Area,tokyo,-9.911214358570675,-94.7933906515787
+459,Beautiful apartment in tokyo,115.19007638479106,Entire home/apt,2,2,1,Business District,tokyo,40.632571801626796,27.094676058301502
+460,Beautiful apartment in tokyo,177.27043869165638,Private room,5,3,1,Downtown,tokyo,-30.000288039248545,-73.74069169246694
+461,Beautiful apartment in tokyo,61.67910746635164,Entire home/apt,1,1,2,Historic Area,tokyo,81.65989027717518,-27.962883187342754
+462,Beautiful apartment in tokyo,186.19559833794932,Shared room,4,3,2,Suburb,tokyo,-77.64834798946603,-4.826096824669605
+463,Beautiful apartment in tokyo,121.37912071099771,Private room,4,2,2,Downtown,tokyo,25.370674319224975,33.928561926145676
+464,Beautiful apartment in tokyo,88.64354315449897,Private room,4,3,1,Downtown,tokyo,49.91210691502923,-89.62152320186446
+465,Beautiful apartment in tokyo,170.13199784960017,Private room,2,3,2,Suburb,tokyo,-5.557336579168307,-121.26954832021457
+466,Beautiful apartment in tokyo,61.41350174421774,Entire home/apt,1,2,2,Downtown,tokyo,45.89430391188645,-36.51718039415047
+467,Beautiful apartment in tokyo,167.12067903841617,Entire home/apt,1,3,2,Suburb,tokyo,76.84387161814249,-150.47055905198397
+468,Beautiful apartment in tokyo,93.38604352275519,Private room,4,3,2,Business District,tokyo,43.91890212227122,9.635461592728404
+469,Beautiful apartment in tokyo,82.68619383840704,Private room,3,2,1,Suburb,tokyo,-34.313963915464,122.25785732459076
+470,Beautiful apartment in tokyo,152.9926480689842,Private room,4,1,2,Historic Area,tokyo,11.132347449456446,-137.1687626042213
+471,Beautiful apartment in tokyo,141.3724371242566,Private room,2,2,2,Suburb,tokyo,74.08863321473217,-139.41700843336957
+472,Beautiful apartment in tokyo,222.83947255452534,Shared room,4,2,2,Business District,tokyo,-9.162409413151309,-151.12159240775324
+473,Beautiful apartment in tokyo,85.75993749386903,Entire home/apt,4,3,2,Suburb,tokyo,32.705729084828675,125.23006431428473
+474,Beautiful apartment in tokyo,218.75272455823546,Private room,1,2,1,Suburb,tokyo,-6.207349476802946,-150.94623782586132
+475,Beautiful apartment in tokyo,93.11776978653614,Private room,4,3,2,Business District,tokyo,-68.15805175073481,174.046332738385
+476,Beautiful apartment in tokyo,195.97212082125202,Private room,5,3,1,Downtown,tokyo,-79.45242554227046,-51.00073414339752
+477,Beautiful apartment in tokyo,205.3046261426687,Entire home/apt,5,3,1,Downtown,tokyo,81.40931273316369,-61.64562270870833
+478,Beautiful apartment in tokyo,166.07293929454627,Private room,3,2,2,Historic Area,tokyo,20.257519215797217,-147.01256924506228
+479,Beautiful apartment in tokyo,110.45230597307929,Private room,2,2,2,Historic Area,tokyo,-71.31331563795152,30.830836549830053
+480,Beautiful apartment in tokyo,73.8522764021776,Entire home/apt,2,3,1,Suburb,tokyo,64.33894052457086,30.917596447005025
+481,Beautiful apartment in tokyo,52.411175820240985,Private room,1,1,2,Downtown,tokyo,4.084764571946394,-2.2299021755486024
+482,Beautiful apartment in tokyo,242.61454770354425,Entire home/apt,2,1,2,Downtown,tokyo,48.94778020317719,-68.03274700228184
+483,Beautiful apartment in tokyo,135.1572553134015,Shared room,3,2,1,Suburb,tokyo,-67.18388478742528,-47.31087957644834
+484,Beautiful apartment in tokyo,94.76662261362424,Entire home/apt,5,3,1,Business District,tokyo,73.2438777293255,-64.61877827745431
+485,Beautiful apartment in tokyo,92.84196969799598,Entire home/apt,1,3,1,Downtown,tokyo,16.296379142764607,-26.587293019019313
+486,Beautiful apartment in tokyo,158.39311968033803,Entire home/apt,5,2,1,Historic Area,tokyo,42.88692253482739,-56.95628202675866
+487,Beautiful apartment in tokyo,130.25739481979542,Private room,3,1,1,Suburb,tokyo,-84.35165615696647,63.186235151489996
+488,Beautiful apartment in tokyo,54.03537105715159,Entire home/apt,1,2,1,Business District,tokyo,-33.245117964179435,-73.5168699549829
+489,Beautiful apartment in tokyo,193.22703347317247,Private room,4,2,2,Historic Area,tokyo,-41.8598254088259,-53.6982366619965
+490,Beautiful apartment in tokyo,166.74917777489622,Private room,2,3,2,Downtown,tokyo,80.92709915181675,-23.234441475906692
+491,Beautiful apartment in tokyo,241.99554995844417,Private room,3,2,2,Business District,tokyo,-56.639057601539506,-178.5737396624759
+492,Beautiful apartment in tokyo,207.03957237772693,Entire home/apt,1,1,2,Historic Area,tokyo,37.26931080853666,-2.8502732804788877
+493,Beautiful apartment in tokyo,20.0,Shared room,5,2,2,Suburb,tokyo,-82.30436320512726,-87.90487085054353
+494,Beautiful apartment in tokyo,220.84869869187816,Private room,1,3,2,Business District,tokyo,-54.41686457503706,-159.78583655117356
+495,Beautiful apartment in tokyo,210.37456246372687,Entire home/apt,4,1,2,Business District,tokyo,-29.0524762342165,147.96766755532616
+496,Beautiful apartment in tokyo,113.18136238219999,Entire home/apt,3,3,2,Suburb,tokyo,53.01105261745349,-63.92925580070448
+497,Beautiful apartment in tokyo,128.37121214384604,Entire home/apt,1,2,2,Downtown,tokyo,52.195784411124066,-26.609305077826463
+498,Beautiful apartment in tokyo,170.5862553620621,Private room,3,2,1,Downtown,tokyo,81.46833511376914,117.84353700176706
+499,Beautiful apartment in tokyo,99.2892495601586,Entire home/apt,3,2,1,Business District,tokyo,75.01815048003925,-119.95597052866088
+500,Beautiful apartment in tokyo,137.86355658935847,Entire home/apt,5,3,2,Business District,tokyo,-75.32737289189706,126.11117144928278
+501,Beautiful apartment in tokyo,200.00187229129568,Private room,2,2,2,Business District,tokyo,59.37618998604526,-93.01033869214403
+502,Beautiful apartment in tokyo,175.886395434504,Entire home/apt,4,1,1,Historic Area,tokyo,-8.788755682796975,32.05364098151418
+503,Beautiful apartment in tokyo,116.66076180191303,Private room,1,1,1,Business District,tokyo,65.859496331352,66.8442168598242
+504,Beautiful apartment in tokyo,201.13802783206125,Private room,2,3,1,Downtown,tokyo,-73.9284747243965,145.80502051239915
+505,Beautiful apartment in tokyo,165.14476312714655,Entire home/apt,5,3,2,Suburb,tokyo,58.09843827132042,38.7496780862875
+506,Beautiful apartment in tokyo,163.43527264734368,Private room,2,3,1,Suburb,tokyo,-61.26434657986063,-16.83655154999991
+507,Beautiful apartment in tokyo,124.2533818509398,Entire home/apt,3,2,1,Suburb,tokyo,-29.908506587518403,26.01696684303988
+508,Beautiful apartment in tokyo,149.6730728165569,Entire home/apt,3,1,1,Business District,tokyo,-84.8072879477961,-107.25031341352658
+509,Beautiful apartment in tokyo,111.29542591901136,Private room,4,1,2,Business District,tokyo,-67.72894412631507,68.06676029394623
+510,Beautiful apartment in tokyo,52.972420764817514,Entire home/apt,1,1,1,Suburb,tokyo,-9.769340625771122,-112.72294366180012
+511,Beautiful apartment in tokyo,136.0103917150508,Shared room,1,3,2,Historic Area,tokyo,57.30090041420465,20.609140348172474
+512,Beautiful apartment in tokyo,143.89238769526006,Entire home/apt,5,3,1,Historic Area,tokyo,49.26055884570897,53.13731808977602
+513,Beautiful apartment in tokyo,156.86443897438326,Entire home/apt,4,2,1,Historic Area,tokyo,-47.64640288026362,143.4899449467917
+514,Beautiful apartment in tokyo,210.60772991842475,Private room,1,3,2,Historic Area,tokyo,-62.695719167529425,-17.93166264805879
+515,Beautiful apartment in tokyo,117.3857577636645,Entire home/apt,3,1,1,Downtown,tokyo,-19.932576663281395,99.1199615721165
+516,Beautiful apartment in tokyo,131.612399824264,Private room,4,2,1,Suburb,tokyo,68.98830249831926,-119.68902421046045
+517,Beautiful apartment in tokyo,188.30887988106093,Entire home/apt,2,3,1,Downtown,tokyo,-73.54348665065943,-123.76926765582299
+518,Beautiful apartment in tokyo,112.37389427090773,Private room,4,3,2,Business District,tokyo,7.72452186198305,8.927284939174854
+519,Beautiful apartment in tokyo,157.6874764404239,Entire home/apt,4,1,2,Historic Area,tokyo,-74.01465370745245,34.68267543963708
+520,Beautiful apartment in tokyo,129.5858993217822,Entire home/apt,1,2,2,Historic Area,tokyo,-5.361818190436992,47.64277466384695
+521,Beautiful apartment in tokyo,137.81878086442867,Entire home/apt,5,3,1,Suburb,tokyo,-67.1775278110232,88.4426551285602
+522,Beautiful apartment in tokyo,187.90724446053386,Entire home/apt,5,3,2,Historic Area,tokyo,-75.53935170011434,-73.82466440596443
+523,Beautiful apartment in tokyo,131.32734720097798,Private room,1,2,1,Suburb,tokyo,-55.64712004855474,44.138779866883965
+524,Beautiful apartment in tokyo,189.53720036199172,Entire home/apt,1,2,1,Business District,tokyo,-44.053916513622084,-112.26991650972384
+525,Beautiful apartment in tokyo,52.3783445897421,Entire home/apt,1,3,1,Historic Area,tokyo,-40.27223175634354,-101.16082474035758
+526,Beautiful apartment in tokyo,78.51926630402694,Entire home/apt,5,3,1,Historic Area,tokyo,26.148230504519915,-155.76880018540274
+527,Beautiful apartment in tokyo,34.08999546255755,Private room,1,1,1,Downtown,tokyo,-80.10326238788137,88.92021100994293
+528,Beautiful apartment in tokyo,91.71146914165166,Private room,2,2,1,Suburb,tokyo,-75.45436921703445,2.51746933881023
+529,Beautiful apartment in tokyo,242.84218314245862,Entire home/apt,2,3,1,Suburb,tokyo,-56.03289093373192,-94.25314598415768
+530,Beautiful apartment in tokyo,149.12320456582736,Entire home/apt,3,3,1,Historic Area,tokyo,66.97135245265596,20.245581252104557
+531,Beautiful apartment in tokyo,113.93486247712715,Entire home/apt,2,3,2,Downtown,tokyo,23.148886691381904,-52.47352849183649
+532,Beautiful apartment in tokyo,189.14034124962117,Private room,4,3,2,Historic Area,tokyo,41.466538653832,121.39556770413662
+533,Beautiful apartment in tokyo,196.20055286285861,Entire home/apt,3,1,1,Suburb,tokyo,-23.33481199962135,10.133237086331036
+534,Beautiful apartment in tokyo,88.9576092968737,Entire home/apt,2,2,2,Suburb,tokyo,-51.620337167399846,-169.2681397726226
+535,Beautiful apartment in tokyo,274.9100058987056,Private room,4,3,2,Historic Area,tokyo,-83.1669550266757,174.63430308230602
+536,Beautiful apartment in tokyo,163.81654215005278,Private room,2,2,2,Business District,tokyo,-2.0635884050594058,-153.25252623506367
+537,Beautiful apartment in tokyo,170.11759942271706,Entire home/apt,4,2,1,Historic Area,tokyo,13.370573560916327,70.54494800402512
+538,Beautiful apartment in tokyo,174.86165756789308,Private room,1,3,2,Downtown,tokyo,71.46050298798812,-22.58789788706028
+539,Beautiful apartment in tokyo,174.75689350229865,Entire home/apt,4,3,1,Suburb,tokyo,68.77673617481892,-90.24558965276535
+540,Beautiful apartment in tokyo,118.92632976427612,Private room,1,3,2,Suburb,tokyo,-13.556671474994104,63.52496440664507
+541,Beautiful apartment in tokyo,255.6259645481401,Entire home/apt,4,1,2,Historic Area,tokyo,-13.755972779376819,-134.67695266620467
+542,Beautiful apartment in tokyo,135.74057766281703,Entire home/apt,4,3,2,Business District,tokyo,-60.99787859114994,128.968811444337
+543,Beautiful apartment in tokyo,197.8758888821663,Private room,2,2,1,Suburb,tokyo,-43.659182188333645,-89.77968507127243
+544,Beautiful apartment in tokyo,126.25326888893761,Entire home/apt,4,2,1,Historic Area,tokyo,76.61944373776046,-49.87668298177178
+545,Beautiful apartment in tokyo,117.38667484483427,Entire home/apt,2,1,1,Business District,tokyo,-64.61351803166362,47.75170906951067
+546,Beautiful apartment in tokyo,245.0932306625495,Entire home/apt,4,3,1,Historic Area,tokyo,84.36591841385729,-179.62944639646798
+547,Beautiful apartment in tokyo,144.58144816905798,Private room,5,3,1,Historic Area,tokyo,0.8529390387353573,-9.810498820007865
+548,Beautiful apartment in tokyo,148.29463995052276,Entire home/apt,3,1,1,Historic Area,tokyo,-7.810780541970402,141.92961174060167
+549,Beautiful apartment in tokyo,164.1808602752505,Private room,2,1,1,Suburb,tokyo,-58.56509147645619,64.94963085850907
+550,Beautiful apartment in tokyo,280.08852356604007,Entire home/apt,2,3,1,Business District,tokyo,29.077425086846546,-40.35586862209155
+551,Beautiful apartment in tokyo,258.43805839607137,Entire home/apt,1,3,1,Downtown,tokyo,-7.22780669479539,57.752794131966766
+552,Beautiful apartment in tokyo,214.18913041628866,Entire home/apt,5,2,2,Downtown,tokyo,-23.28064777562018,157.16499296520226
+553,Beautiful apartment in tokyo,292.6811291370225,Entire home/apt,1,3,2,Suburb,tokyo,-42.38708065464745,-112.390085939046
+554,Beautiful apartment in tokyo,102.77116400395457,Private room,5,3,1,Suburb,tokyo,-78.03237545732304,11.450883181920233
+555,Beautiful apartment in tokyo,182.7941995345695,Private room,5,2,2,Historic Area,tokyo,3.479060979197243,-95.49447076328569
+556,Beautiful apartment in tokyo,153.7911465490219,Entire home/apt,4,2,2,Historic Area,tokyo,-33.67650004944539,127.52087010145362
+557,Beautiful apartment in tokyo,61.545613398207166,Entire home/apt,1,2,1,Business District,tokyo,37.41573654049898,79.57809057656277
+558,Beautiful apartment in tokyo,173.15484653318876,Private room,3,2,1,Historic Area,tokyo,40.23402421484744,108.38733128981778
+559,Beautiful apartment in tokyo,125.45867600429754,Private room,5,1,2,Business District,tokyo,-30.220737923196644,159.48426689753978
+560,Beautiful apartment in tokyo,226.67504204901547,Private room,5,2,1,Historic Area,tokyo,30.44172304201696,-96.36884050241461
+561,Beautiful apartment in tokyo,130.24890677808156,Private room,2,1,2,Historic Area,tokyo,-43.43845674969103,-162.46109825433075
+562,Beautiful apartment in tokyo,127.40540153885786,Entire home/apt,4,2,1,Downtown,tokyo,40.891270723587525,-75.27466073918649
+563,Beautiful apartment in tokyo,226.65344129256522,Private room,3,2,2,Suburb,tokyo,-87.10611380186005,-36.30984889382273
+564,Beautiful apartment in tokyo,146.72730107889143,Entire home/apt,5,2,1,Business District,tokyo,-62.7104219426437,45.05753040223192
+565,Beautiful apartment in tokyo,208.1438846873578,Entire home/apt,2,3,2,Downtown,tokyo,-45.89844085666149,107.17364249125575
+566,Beautiful apartment in tokyo,171.21797199616495,Private room,1,1,2,Historic Area,tokyo,49.12838765757115,-54.07081630312217
+567,Beautiful apartment in tokyo,171.88857306517363,Private room,5,2,2,Downtown,tokyo,-78.05227444480647,-9.541084774705524
+568,Beautiful apartment in tokyo,137.7976313559797,Private room,2,3,2,Business District,tokyo,-56.149714131204426,102.76821575502913
+569,Beautiful apartment in tokyo,175.1105022853504,Entire home/apt,1,1,1,Suburb,tokyo,-25.447661009065072,-98.88165852164089
+570,Beautiful apartment in tokyo,143.42540940053874,Entire home/apt,4,1,2,Downtown,tokyo,-88.34850105247604,-101.83250594216454
+571,Beautiful apartment in tokyo,109.80982761718155,Entire home/apt,1,3,1,Business District,tokyo,47.181775567393544,32.123876338812124
+572,Beautiful apartment in tokyo,144.78728423417726,Private room,5,1,2,Historic Area,tokyo,10.818926940984213,-23.019541013567874
+573,Beautiful apartment in tokyo,214.39153943375288,Entire home/apt,3,3,1,Downtown,tokyo,72.12228966360311,161.60284909275663
+574,Beautiful apartment in tokyo,176.8004612795683,Private room,1,2,2,Suburb,tokyo,-84.41441414190982,-51.469004525551895
+575,Beautiful apartment in tokyo,188.4220365663383,Entire home/apt,3,3,1,Business District,tokyo,-41.149676922062355,93.44001726245983
+576,Beautiful apartment in tokyo,150.07336857210552,Private room,3,1,2,Suburb,tokyo,41.6252983386064,29.913387647052872
+577,Beautiful apartment in tokyo,53.11049219092523,Private room,1,1,2,Historic Area,tokyo,31.5268955008154,-160.35260689811653
+578,Beautiful apartment in tokyo,88.9285750790462,Entire home/apt,4,2,1,Suburb,tokyo,-46.24966069115258,-149.62120271659856
+579,Beautiful apartment in tokyo,135.54972232280664,Entire home/apt,1,3,2,Historic Area,tokyo,17.223792294251183,-106.86366425160352
+580,Beautiful apartment in tokyo,93.24688272413562,Private room,2,2,2,Historic Area,tokyo,52.87637755939568,-128.46505577435065
+581,Beautiful apartment in tokyo,123.7821218704614,Entire home/apt,3,3,2,Downtown,tokyo,-83.99147339976935,-61.42626372800065
+582,Beautiful apartment in tokyo,121.9722715142899,Private room,5,3,2,Historic Area,tokyo,39.17311143649468,28.436009759528474
+583,Beautiful apartment in tokyo,123.4795629936217,Private room,3,3,1,Suburb,tokyo,-44.6225282794844,36.850515482659034
+584,Beautiful apartment in tokyo,221.8584927652056,Entire home/apt,5,2,2,Downtown,tokyo,80.61323193614382,31.596402658586356
+585,Beautiful apartment in tokyo,147.3510862535235,Private room,2,2,1,Historic Area,tokyo,6.879639844999502,-137.66089153206454
+586,Beautiful apartment in tokyo,196.73350790502673,Entire home/apt,2,1,1,Business District,tokyo,-83.9904871263694,36.08114790977859
+587,Beautiful apartment in tokyo,158.1972472279013,Private room,2,2,1,Business District,tokyo,-17.382488619140048,-32.4911207313414
+588,Beautiful apartment in tokyo,220.78733038300564,Entire home/apt,1,3,1,Historic Area,tokyo,83.93613447950744,145.0989594909817
+589,Beautiful apartment in tokyo,201.0489802573813,Private room,3,3,2,Downtown,tokyo,41.46713878395843,148.31431059877002
+590,Beautiful apartment in tokyo,120.42420651647163,Entire home/apt,5,3,2,Downtown,tokyo,-35.913779336436804,96.54257760618219
+591,Beautiful apartment in tokyo,248.08147366490897,Entire home/apt,2,2,1,Downtown,tokyo,13.54811297649593,73.11857439572071
+592,Beautiful apartment in tokyo,127.27387964907918,Entire home/apt,2,1,2,Suburb,tokyo,17.838244011527323,-138.6170217657097
+593,Beautiful apartment in tokyo,160.00003329158304,Private room,5,2,2,Business District,tokyo,-85.79733105902216,-149.510083828789
+594,Beautiful apartment in tokyo,168.85134165151638,Entire home/apt,3,1,1,Historic Area,tokyo,-57.80999497514004,122.70012872907091
+595,Beautiful apartment in tokyo,174.41823801072488,Private room,3,2,1,Historic Area,tokyo,9.319848896201009,-26.27430607531616
+596,Beautiful apartment in tokyo,189.80899474881173,Entire home/apt,5,3,1,Business District,tokyo,-17.50453947167597,-17.509580927659414
+597,Beautiful apartment in tokyo,112.16077906261546,Private room,4,1,2,Suburb,tokyo,-55.79319338637106,125.20551240469092
+598,Beautiful apartment in tokyo,185.61676334066837,Private room,3,2,1,Downtown,tokyo,49.08037227555059,43.71514526188378
+599,Beautiful apartment in tokyo,179.05727785043365,Entire home/apt,5,3,1,Business District,tokyo,-1.9809214778227329,-115.41339327524196
+600,Beautiful apartment in tokyo,150.02360173945425,Entire home/apt,5,1,2,Historic Area,tokyo,-34.20483437396715,-104.03523756455021
+601,Beautiful apartment in tokyo,140.51282480229696,Entire home/apt,2,1,2,Suburb,tokyo,-60.89807764516573,-177.7042191474595
+602,Beautiful apartment in tokyo,109.59491772371459,Entire home/apt,5,3,2,Historic Area,tokyo,20.009405302493548,75.84123381896333
+603,Beautiful apartment in tokyo,174.01755810622265,Entire home/apt,1,3,2,Downtown,tokyo,29.927034479046753,-5.179802941985372
+604,Beautiful apartment in tokyo,116.9765240020852,Private room,2,2,2,Business District,tokyo,30.52749898387715,161.98700862133143
+605,Beautiful apartment in tokyo,161.8940385099824,Entire home/apt,2,2,2,Downtown,tokyo,-50.3482751480335,77.04460844937648
+606,Beautiful apartment in tokyo,144.93354885909548,Private room,3,3,2,Suburb,tokyo,17.16091330002338,-142.865042124036
+607,Beautiful apartment in tokyo,83.29196221253873,Private room,4,2,2,Business District,tokyo,72.97316367451694,-121.84507442186299
+608,Beautiful apartment in tokyo,103.32807430635035,Entire home/apt,3,3,1,Downtown,tokyo,-26.42623186266225,0.6208728419973397
+609,Beautiful apartment in tokyo,170.2387928886767,Private room,1,3,2,Downtown,tokyo,-52.061952124468064,152.9547007185837
+610,Beautiful apartment in tokyo,123.7840943015296,Entire home/apt,2,2,1,Downtown,tokyo,48.98691288373715,-90.98960764183865
+611,Beautiful apartment in tokyo,122.07899157562335,Private room,2,2,2,Suburb,tokyo,-58.16107077129875,117.2088726884781
+612,Beautiful apartment in tokyo,111.80262988778239,Entire home/apt,5,1,2,Downtown,tokyo,-44.32523032891945,-67.58192875115695
+613,Beautiful apartment in tokyo,113.4994238567757,Private room,4,1,1,Historic Area,tokyo,-71.88400902384676,-82.83701175991987
+614,Beautiful apartment in tokyo,232.13332589281737,Shared room,4,2,2,Business District,tokyo,-41.782623106559534,144.50138975897846
+615,Beautiful apartment in tokyo,94.00304314976916,Entire home/apt,5,2,1,Business District,tokyo,-16.139688081303888,-162.993026853845
+616,Beautiful apartment in tokyo,223.6451622832589,Private room,1,2,2,Downtown,tokyo,-78.4515848502616,57.86677394418382
+617,Beautiful apartment in tokyo,133.46343896008608,Entire home/apt,4,1,1,Suburb,tokyo,66.9076039615141,-164.4596948587597
+618,Beautiful apartment in tokyo,117.31227537110618,Entire home/apt,2,2,1,Historic Area,tokyo,2.4614625990034256,108.27496316576094
+619,Beautiful apartment in tokyo,169.19117819156347,Private room,1,1,2,Historic Area,tokyo,15.858653739935477,118.58556778398236
+620,Beautiful apartment in tokyo,152.65203921352236,Entire home/apt,3,1,1,Business District,tokyo,-23.168563841978212,141.60836687747434
+621,Beautiful apartment in tokyo,140.1250024565668,Private room,3,1,1,Business District,tokyo,30.570341319704127,-113.00757782613826
+622,Beautiful apartment in tokyo,160.99418152467354,Entire home/apt,1,1,2,Historic Area,tokyo,-12.279287546814459,-135.18066386649582
+623,Beautiful apartment in tokyo,151.8599098468134,Private room,2,3,2,Business District,tokyo,47.0364794170641,1.2726167609281163
+624,Beautiful apartment in tokyo,139.22011243300798,Entire home/apt,3,2,1,Downtown,tokyo,57.85238583277331,-82.21225623837985
+625,Beautiful apartment in tokyo,196.783718962537,Entire home/apt,2,2,2,Historic Area,tokyo,30.932840139574097,38.267090008943484
+626,Beautiful apartment in tokyo,77.65116422444198,Entire home/apt,5,3,1,Business District,tokyo,-1.5595885486385015,4.949024605472658
+627,Beautiful apartment in tokyo,104.26675884177934,Entire home/apt,4,2,1,Downtown,tokyo,50.80848310840099,-127.85324031884636
+628,Beautiful apartment in tokyo,110.58924163490425,Entire home/apt,1,1,1,Downtown,tokyo,-1.028643947127165,86.13737778663761
+629,Beautiful apartment in tokyo,97.10316689955455,Entire home/apt,4,3,2,Historic Area,tokyo,-69.92821721347762,109.36237626933496
+630,Beautiful apartment in tokyo,154.2963304666203,Entire home/apt,5,1,2,Downtown,tokyo,-69.05875981606088,166.69548806191722
+631,Beautiful apartment in tokyo,175.27097795372458,Entire home/apt,3,3,1,Historic Area,tokyo,80.74496513394021,-37.606004509989816
+632,Beautiful apartment in tokyo,51.87347527395393,Entire home/apt,2,1,1,Downtown,tokyo,-51.5586584775823,-58.41542322664044
+633,Beautiful apartment in tokyo,126.29734634820969,Entire home/apt,2,2,1,Historic Area,tokyo,56.86649838395573,-110.78544383282217
+634,Beautiful apartment in tokyo,133.91682097254417,Entire home/apt,5,2,2,Historic Area,tokyo,-45.59302669049486,-114.8885801246885
+635,Beautiful apartment in tokyo,135.70720219212848,Shared room,1,2,1,Historic Area,tokyo,-12.45958310577305,-64.42081726320528
+636,Beautiful apartment in tokyo,85.7456015066737,Entire home/apt,4,3,2,Historic Area,tokyo,27.890660177665936,173.4540128475365
+637,Beautiful apartment in tokyo,134.3339563586185,Entire home/apt,3,2,1,Downtown,tokyo,-61.403908878737255,-146.78687709930375
+638,Beautiful apartment in tokyo,104.44385540649475,Entire home/apt,1,3,1,Historic Area,tokyo,42.704367905497946,-86.62816725210594
+639,Beautiful apartment in tokyo,133.281144664934,Private room,5,1,1,Business District,tokyo,34.18433506017689,-149.04777712498503
+640,Beautiful apartment in tokyo,64.01862406672323,Entire home/apt,5,2,1,Downtown,tokyo,7.754920039040925,-81.49269861513449
+641,Beautiful apartment in tokyo,133.622028831551,Private room,2,1,2,Historic Area,tokyo,11.860156087637833,-146.7354842889462
+642,Beautiful apartment in tokyo,114.04832020187536,Entire home/apt,3,2,2,Downtown,tokyo,-70.96107716611374,2.9911920321701473
+643,Beautiful apartment in tokyo,136.87594761265558,Entire home/apt,1,1,2,Downtown,tokyo,-11.52915292167799,-22.191964732686102
+644,Beautiful apartment in tokyo,165.03963551572372,Private room,2,3,2,Downtown,tokyo,-74.41714883562757,-117.34188106083727
+645,Beautiful apartment in tokyo,147.76324697923897,Entire home/apt,3,2,2,Downtown,tokyo,-34.58460761396809,-117.06915824093299
+646,Beautiful apartment in tokyo,189.66976008877788,Entire home/apt,4,3,1,Historic Area,tokyo,72.05618539631402,45.39926653898141
+647,Beautiful apartment in tokyo,131.96167934018288,Private room,4,3,2,Downtown,tokyo,13.41601209986257,-40.63631796340442
+648,Beautiful apartment in tokyo,180.94424089325466,Private room,2,1,2,Business District,tokyo,43.68661886748268,-159.7698227760275
+649,Beautiful apartment in tokyo,206.2493553190082,Private room,1,2,2,Downtown,tokyo,13.29945612766062,151.26933591614448
+650,Beautiful apartment in tokyo,163.68798527319768,Private room,3,3,2,Downtown,tokyo,-55.037383558803164,-34.217105108471856
+651,Beautiful apartment in tokyo,148.96010847338943,Private room,4,1,1,Business District,tokyo,17.06549684038046,32.77711974840773
+652,Beautiful apartment in tokyo,170.71810420893942,Private room,4,1,1,Historic Area,tokyo,45.969853914994474,138.74830197061448
+653,Beautiful apartment in tokyo,165.45418087272287,Entire home/apt,1,1,1,Business District,tokyo,-65.08709948393505,-35.2227609814868
+654,Beautiful apartment in tokyo,200.06215040466293,Private room,2,2,2,Suburb,tokyo,57.04320781702526,115.43761418804974
+655,Beautiful apartment in tokyo,189.68997297549328,Private room,5,2,1,Business District,tokyo,9.970592216093252,149.31080085706196
+656,Beautiful apartment in tokyo,190.2913605212387,Entire home/apt,3,1,1,Historic Area,tokyo,-89.23046360961936,-117.33574188118675
+657,Beautiful apartment in tokyo,152.2012978780905,Entire home/apt,4,2,2,Business District,tokyo,3.5601275408358504,141.29728560119122
+658,Beautiful apartment in tokyo,167.0613316346242,Entire home/apt,5,1,2,Downtown,tokyo,-18.77913141537067,-136.86031918570387
+659,Beautiful apartment in tokyo,166.12631316279837,Private room,1,2,2,Historic Area,tokyo,-36.63962796780224,-80.95413262344012
+660,Beautiful apartment in tokyo,89.63102989461478,Entire home/apt,2,2,1,Suburb,tokyo,48.82629958521753,110.95612115408517
+661,Beautiful apartment in tokyo,203.4458009212656,Shared room,3,1,2,Historic Area,tokyo,71.90997905859317,144.24643738354018
+662,Beautiful apartment in tokyo,66.53547350277657,Entire home/apt,1,1,1,Downtown,tokyo,47.277556082119844,66.28996381430056
+663,Beautiful apartment in tokyo,185.60933288135186,Private room,2,2,1,Suburb,tokyo,62.41906468635719,-142.2626941719026
+664,Beautiful apartment in tokyo,163.34980484288542,Entire home/apt,1,1,1,Historic Area,tokyo,73.58056977801118,8.277219685710918
+665,Beautiful apartment in tokyo,135.78558861153974,Private room,4,1,1,Historic Area,tokyo,74.27327604776599,26.14827925791772
+666,Beautiful apartment in tokyo,169.55950794131257,Private room,4,1,1,Downtown,tokyo,-69.36513426058366,-78.53049719976327
+667,Beautiful apartment in tokyo,170.92846631147242,Private room,5,1,2,Business District,tokyo,-7.850612000310932,176.86649048414318
+668,Beautiful apartment in tokyo,84.61000466234619,Private room,1,2,1,Business District,tokyo,-89.94843460927615,-59.17393553061697
+669,Beautiful apartment in tokyo,220.80631410407528,Private room,4,3,1,Suburb,tokyo,1.1632652466610551,-104.30828305406668
+670,Beautiful apartment in tokyo,153.60690269258333,Entire home/apt,2,2,1,Downtown,tokyo,76.36390818188235,-140.3510296852624
+671,Beautiful apartment in tokyo,265.736615227046,Entire home/apt,5,1,1,Downtown,tokyo,-54.16158772832879,-43.73954608567033
+672,Beautiful apartment in tokyo,189.48855143183533,Private room,3,1,1,Business District,tokyo,25.161593177984344,69.34272899257923
+673,Beautiful apartment in tokyo,152.4698673457692,Entire home/apt,1,2,2,Business District,tokyo,25.988228355220855,-96.68984641470603
+674,Beautiful apartment in tokyo,115.49803570036912,Entire home/apt,4,1,1,Suburb,tokyo,-61.13628275620087,97.03591828689395
+675,Beautiful apartment in tokyo,144.45802314036357,Entire home/apt,2,2,1,Business District,tokyo,-47.065060922857135,-131.25554362017823
+676,Beautiful apartment in tokyo,157.49153642913325,Entire home/apt,1,3,1,Suburb,tokyo,-6.836078887156603,-21.431544847714548
+677,Beautiful apartment in tokyo,223.27150771638605,Entire home/apt,2,1,1,Historic Area,tokyo,-56.12231223821782,72.85454643817474
+678,Beautiful apartment in tokyo,211.33299171552648,Private room,5,3,2,Suburb,tokyo,15.298916134411627,-131.28861503245042
+679,Beautiful apartment in tokyo,172.57442412374732,Entire home/apt,4,3,1,Suburb,tokyo,-2.7824884159915655,35.223195598191865
+680,Beautiful apartment in tokyo,238.45955846183318,Entire home/apt,4,1,1,Suburb,tokyo,3.455672132227164,107.62290447008598
+681,Beautiful apartment in tokyo,49.19094351997239,Entire home/apt,5,1,1,Historic Area,tokyo,-65.79584049230006,34.39760266411437
+682,Beautiful apartment in tokyo,173.1393693264154,Private room,2,2,1,Business District,tokyo,3.1053285789558203,4.1270127579063
+683,Beautiful apartment in tokyo,212.78259592602174,Shared room,1,2,2,Suburb,tokyo,-81.09392561025493,121.78783915302262
+684,Beautiful apartment in tokyo,177.37188857077754,Private room,2,1,2,Business District,tokyo,68.6763536421027,174.75132600043798
+685,Beautiful apartment in tokyo,83.35960105882508,Entire home/apt,1,2,2,Suburb,tokyo,-28.215055654993364,-114.7273371521371
+686,Beautiful apartment in tokyo,219.4721566758897,Private room,5,3,1,Business District,tokyo,64.14071847042734,68.88468287791338
+687,Beautiful apartment in tokyo,188.0674281686717,Private room,3,3,2,Suburb,tokyo,36.29814637407189,-150.9632804377668
+688,Beautiful apartment in tokyo,167.150598010673,Private room,1,1,2,Business District,tokyo,47.91106607349258,-164.577231369379
+689,Beautiful apartment in tokyo,154.41789955780362,Private room,4,2,2,Downtown,tokyo,-33.381990982993905,-78.90517071683637
+690,Beautiful apartment in tokyo,249.68510340743774,Entire home/apt,4,1,2,Historic Area,tokyo,-49.00609082987007,169.53112386967672
+691,Beautiful apartment in tokyo,172.22587718664758,Entire home/apt,4,3,2,Suburb,tokyo,-16.786700308599322,18.790434492817553
+692,Beautiful apartment in tokyo,137.90401706314182,Entire home/apt,2,1,1,Historic Area,tokyo,-85.63934476569612,-83.42231617605196
+693,Beautiful apartment in tokyo,109.43107495522202,Entire home/apt,2,1,2,Suburb,tokyo,75.3760218363029,-132.26900529421485
+694,Beautiful apartment in tokyo,187.87645696043074,Private room,2,1,2,Downtown,tokyo,-20.337432126097582,151.26602508480102
+695,Beautiful apartment in tokyo,199.31166976378006,Private room,4,1,2,Downtown,tokyo,87.94018887184171,-49.548030526281366
+696,Beautiful apartment in tokyo,152.8257777241845,Private room,1,3,1,Historic Area,tokyo,47.06089574533431,-69.58898266068064
+697,Beautiful apartment in tokyo,122.11107600769616,Entire home/apt,4,1,1,Suburb,tokyo,-75.50729823612411,128.86683551964188
+698,Beautiful apartment in tokyo,216.5028299106025,Entire home/apt,1,1,2,Business District,tokyo,28.83389001166367,37.58501941591342
+699,Beautiful apartment in tokyo,105.62922911515838,Entire home/apt,2,2,1,Suburb,tokyo,-41.24895032916808,-119.29099980901421
+700,Beautiful apartment in tokyo,248.47226906659898,Entire home/apt,3,1,1,Business District,tokyo,-46.13064379535158,-28.256208653098184
+701,Beautiful apartment in tokyo,113.27330908259843,Entire home/apt,2,2,2,Historic Area,tokyo,-43.81871941742168,154.16318451805483
+702,Beautiful apartment in tokyo,86.08509930756662,Private room,5,1,1,Historic Area,tokyo,74.89350876470706,144.43328684316765
+703,Beautiful apartment in tokyo,92.48166513183169,Entire home/apt,1,2,2,Downtown,tokyo,-0.0035683071525198784,-154.7604746192481
+704,Beautiful apartment in tokyo,94.51395858533827,Shared room,3,1,2,Business District,tokyo,30.50476178608905,-83.29925060905602
+705,Beautiful apartment in tokyo,138.1701947981576,Entire home/apt,2,2,2,Suburb,tokyo,-39.42939135605388,-124.36581670950622
+706,Beautiful apartment in tokyo,126.59137421995783,Private room,3,1,1,Downtown,tokyo,4.13180193332127,12.172217133004153
+707,Beautiful apartment in tokyo,201.23199124153578,Entire home/apt,4,1,2,Historic Area,tokyo,-26.98197512198584,89.99399413091464
+708,Beautiful apartment in tokyo,194.10374076447403,Entire home/apt,1,2,2,Downtown,tokyo,-32.19497272864787,-73.60444398385167
+709,Beautiful apartment in tokyo,138.8244470492155,Private room,5,1,1,Suburb,tokyo,-45.545607365361796,92.87858785871583
+710,Beautiful apartment in tokyo,305.1692202882435,Private room,4,1,2,Suburb,tokyo,-16.378758271187905,60.73760630490051
+711,Beautiful apartment in tokyo,138.16194666075035,Entire home/apt,3,1,1,Historic Area,tokyo,28.805419913404123,82.15999538670604
+712,Beautiful apartment in tokyo,144.82418224685676,Entire home/apt,2,1,1,Downtown,tokyo,-50.03212030792038,161.36773678895514
+713,Beautiful apartment in tokyo,86.12910259338076,Entire home/apt,1,3,2,Business District,tokyo,83.779917637923,-27.139730116787007
+714,Beautiful apartment in tokyo,145.97298376875148,Private room,5,1,1,Business District,tokyo,-67.56989823654,-56.675511139867496
+715,Beautiful apartment in tokyo,164.87003456955497,Private room,2,3,2,Business District,tokyo,-3.562702610141457,66.18499492740756
+716,Beautiful apartment in tokyo,90.78895530530943,Entire home/apt,5,3,1,Suburb,tokyo,-74.6949210560371,110.72057093200448
+717,Beautiful apartment in tokyo,125.06542875951524,Entire home/apt,1,1,1,Downtown,tokyo,-85.9202422075782,-111.07969498466218
+718,Beautiful apartment in tokyo,166.35053649878063,Private room,3,2,1,Business District,tokyo,76.08191754570541,124.84785629331407
+719,Beautiful apartment in tokyo,123.7582260449615,Entire home/apt,5,2,1,Downtown,tokyo,55.869262911114134,-159.1731032403271
+720,Beautiful apartment in tokyo,113.29204138145272,Private room,1,1,2,Historic Area,tokyo,34.94796716260049,-177.69824925263296
+721,Beautiful apartment in tokyo,189.10665071019716,Entire home/apt,5,3,2,Business District,tokyo,65.73434636699005,-122.96622621377541
+722,Beautiful apartment in tokyo,85.8943094433468,Entire home/apt,2,2,1,Downtown,tokyo,54.51271613455114,172.32018731036368
+723,Beautiful apartment in tokyo,95.60388107031719,Entire home/apt,5,1,2,Suburb,tokyo,26.502789777550603,8.483535942399527
+724,Beautiful apartment in tokyo,158.868967029214,Entire home/apt,2,1,2,Historic Area,tokyo,62.52161863830645,-163.23573185492063
+725,Beautiful apartment in tokyo,192.30796313701418,Entire home/apt,2,3,2,Historic Area,tokyo,-19.655900377181055,178.98324625789667
+726,Beautiful apartment in tokyo,165.276198311331,Private room,1,2,2,Historic Area,tokyo,9.495329982322701,88.16805173772809
+727,Beautiful apartment in tokyo,138.80563723218947,Private room,4,1,2,Historic Area,tokyo,49.73591753615622,121.68182734243788
+728,Beautiful apartment in tokyo,134.73056903979537,Private room,5,2,2,Suburb,tokyo,-74.73635707565761,-103.34141046716996
+729,Beautiful apartment in tokyo,200.52209414132682,Private room,3,1,2,Suburb,tokyo,64.5561840892471,-142.03820367491124
+730,Beautiful apartment in tokyo,192.95007164853413,Entire home/apt,2,1,1,Business District,tokyo,-61.770517974611096,5.430579378348369
+731,Beautiful apartment in tokyo,152.49246259214527,Entire home/apt,4,1,2,Suburb,tokyo,65.61742552155704,97.9832463416073
+732,Beautiful apartment in tokyo,136.1190650431741,Private room,2,3,1,Suburb,tokyo,-33.96008310607314,49.60103483465912
+733,Beautiful apartment in tokyo,151.76360963226517,Entire home/apt,4,3,1,Historic Area,tokyo,-31.179087725540676,47.18135934654157
+734,Beautiful apartment in tokyo,113.64012757034627,Entire home/apt,4,3,1,Suburb,tokyo,-76.68923582345377,92.55459012779511
+735,Beautiful apartment in tokyo,142.49121743025498,Entire home/apt,3,2,2,Historic Area,tokyo,69.46193230123492,-98.27250280073568
+736,Beautiful apartment in tokyo,125.52316640047174,Entire home/apt,4,3,2,Downtown,tokyo,-58.588127569643476,58.146941451956195
+737,Beautiful apartment in tokyo,144.957759081077,Entire home/apt,3,3,1,Downtown,tokyo,23.408982366662755,-38.84015911127136
+738,Beautiful apartment in tokyo,127.31578651695492,Private room,1,2,1,Downtown,tokyo,25.914167865634013,-154.8887452846779
+739,Beautiful apartment in tokyo,176.1975936969,Private room,2,2,2,Downtown,tokyo,-39.39272938536374,-107.22866175238129
+740,Beautiful apartment in tokyo,190.9202699924718,Private room,3,2,2,Downtown,tokyo,87.41897234222478,105.84134611376129
+741,Beautiful apartment in tokyo,131.01420898926557,Private room,2,2,2,Downtown,tokyo,-78.45008074000472,142.5350513089645
+742,Beautiful apartment in tokyo,109.40601655666345,Private room,5,3,1,Downtown,tokyo,19.416961978473296,-78.18414784978431
+743,Beautiful apartment in tokyo,185.58108670920865,Entire home/apt,1,3,1,Historic Area,tokyo,-3.6820930577059556,-111.47006231795444
+744,Beautiful apartment in tokyo,159.23794063942205,Entire home/apt,5,2,2,Historic Area,tokyo,-45.812860713490565,-170.37917847173708
+745,Beautiful apartment in tokyo,131.66319607414889,Private room,5,3,2,Historic Area,tokyo,-60.56069196186964,161.17105989125224
+746,Beautiful apartment in tokyo,218.77759566816036,Entire home/apt,4,1,1,Historic Area,tokyo,42.675184468617545,66.18777301267482
+747,Beautiful apartment in tokyo,121.74828697667533,Entire home/apt,4,3,2,Suburb,tokyo,74.93667740661357,164.53083781553772
+748,Beautiful apartment in tokyo,50.35318421599119,Entire home/apt,5,1,2,Suburb,tokyo,-70.64167284814997,130.9857058693998
+749,Beautiful apartment in tokyo,114.6020314684001,Entire home/apt,4,2,1,Business District,tokyo,-55.083561820919016,-57.432026631453226
+750,Beautiful apartment in tokyo,230.91892384456565,Entire home/apt,2,2,1,Suburb,tokyo,87.52855451320175,-139.43410352801754
+751,Beautiful apartment in tokyo,134.11481344665964,Entire home/apt,4,3,1,Historic Area,tokyo,-87.29591863718257,-0.33955385035039853
+752,Beautiful apartment in tokyo,124.22803542820212,Entire home/apt,5,2,1,Historic Area,tokyo,1.4853545375261916,-170.34703278563845
+753,Beautiful apartment in tokyo,151.33015606267818,Private room,4,3,2,Downtown,tokyo,2.900313014726578,-126.03001386835814
+754,Beautiful apartment in tokyo,200.55315439464508,Entire home/apt,4,3,1,Downtown,tokyo,-42.630925473760705,-95.96425355456992
+755,Beautiful apartment in tokyo,145.85500046414208,Private room,3,3,2,Business District,tokyo,29.34519847985895,59.632774612011076
+756,Beautiful apartment in tokyo,179.56737909543202,Entire home/apt,3,3,2,Suburb,tokyo,80.08936315686245,3.555890623474596
+757,Beautiful apartment in tokyo,140.53668845315957,Entire home/apt,5,1,2,Historic Area,tokyo,-8.961492427816111,-71.12895979939279
+758,Beautiful apartment in tokyo,179.9605585573183,Entire home/apt,2,1,1,Suburb,tokyo,44.89551097221428,23.31662370888236
+759,Beautiful apartment in tokyo,159.01313969507558,Entire home/apt,1,2,1,Business District,tokyo,26.292646668862474,-134.92704640018778
+760,Beautiful apartment in tokyo,130.1004112555389,Private room,1,1,2,Downtown,tokyo,-4.870464562491321,92.05492565470053
+761,Beautiful apartment in tokyo,162.90459883006682,Private room,5,2,2,Historic Area,tokyo,-81.03378603542316,76.33264995118236
+762,Beautiful apartment in tokyo,122.87450461426332,Private room,2,2,1,Downtown,tokyo,43.514964892309536,-102.05903675500942
+763,Beautiful apartment in tokyo,81.09058240834472,Private room,2,3,2,Historic Area,tokyo,-24.614739518136673,38.30096007947043
+764,Beautiful apartment in tokyo,149.00561030739306,Entire home/apt,2,3,2,Downtown,tokyo,-49.59095608756423,1.1889375470056507
+765,Beautiful apartment in tokyo,85.53128210550753,Entire home/apt,3,3,2,Downtown,tokyo,80.68835696187068,-158.1061277340721
+766,Beautiful apartment in tokyo,179.87147677644438,Entire home/apt,5,3,2,Business District,tokyo,49.230498518489156,-79.8645899389916
+767,Beautiful apartment in tokyo,148.125461413759,Entire home/apt,1,3,2,Suburb,tokyo,83.20836270184856,179.81377344858686
+768,Beautiful apartment in tokyo,221.16459742119167,Entire home/apt,2,3,2,Downtown,tokyo,-43.88095221019379,-144.16716200010623
+769,Beautiful apartment in tokyo,133.48814444878766,Entire home/apt,5,1,2,Historic Area,tokyo,60.442798964019715,2.3080705279778613
+770,Beautiful apartment in tokyo,148.9986401578238,Entire home/apt,1,2,2,Suburb,tokyo,19.38985276715445,125.76015166124779
+771,Beautiful apartment in tokyo,76.51869744267434,Entire home/apt,3,2,1,Suburb,tokyo,86.67066407457952,-71.76532571814099
+772,Beautiful apartment in tokyo,94.7953344414727,Entire home/apt,4,3,1,Downtown,tokyo,80.33705021045833,-86.1448899622498
+773,Beautiful apartment in tokyo,66.06386188257368,Private room,1,1,2,Downtown,tokyo,85.13424808968642,140.68549860851653
+774,Beautiful apartment in tokyo,203.8746905573082,Private room,1,3,2,Downtown,tokyo,81.31817130118955,-70.2612190866337
+775,Beautiful apartment in tokyo,127.02228425029405,Private room,1,1,1,Suburb,tokyo,-88.62104395972098,54.537592051005106
+776,Beautiful apartment in tokyo,216.3539875696702,Private room,4,1,1,Business District,tokyo,43.395373827124104,86.51267435915372
+777,Beautiful apartment in tokyo,20.0,Entire home/apt,2,2,1,Downtown,tokyo,-41.05177898226448,103.9023897505578
+778,Beautiful apartment in tokyo,227.4037199272054,Entire home/apt,4,2,2,Suburb,tokyo,36.90487719945506,178.1134694305187
+779,Beautiful apartment in tokyo,146.59885546475607,Entire home/apt,1,1,1,Suburb,tokyo,86.51001622570357,109.14914509556411
+780,Beautiful apartment in tokyo,166.99236944826654,Private room,3,2,1,Historic Area,tokyo,-82.91530967422341,56.52437647951237
+781,Beautiful apartment in tokyo,96.85286349084156,Private room,1,1,2,Downtown,tokyo,12.057809839083092,142.3668807932305
+782,Beautiful apartment in tokyo,176.36449594186635,Entire home/apt,3,1,1,Business District,tokyo,42.29156846101847,146.0680688300211
+783,Beautiful apartment in tokyo,131.30429269723948,Entire home/apt,5,1,2,Historic Area,tokyo,-44.39541920133476,170.3399247574614
+784,Beautiful apartment in tokyo,90.30228889773835,Shared room,3,2,1,Downtown,tokyo,-49.47805132791436,99.52749521153498
+785,Beautiful apartment in tokyo,89.61668235490328,Entire home/apt,1,3,1,Historic Area,tokyo,-79.13780902766142,-109.82616098467287
+786,Beautiful apartment in tokyo,88.732478170885,Private room,4,2,1,Downtown,tokyo,-73.09442570974639,75.53019200543645
+787,Beautiful apartment in tokyo,169.0119797898415,Entire home/apt,1,3,1,Historic Area,tokyo,28.214983952705083,-152.95376100822534
+788,Beautiful apartment in tokyo,118.2184192069201,Entire home/apt,1,2,1,Business District,tokyo,0.9379114257511532,-65.53334595045834
+789,Beautiful apartment in tokyo,67.99531221450815,Private room,5,2,2,Historic Area,tokyo,-84.58699905324973,-138.30929628638995
+790,Beautiful apartment in tokyo,168.4649757018854,Private room,2,3,2,Historic Area,tokyo,84.53911657549784,161.9793384795144
+791,Beautiful apartment in tokyo,41.36352383986679,Private room,1,1,1,Historic Area,tokyo,28.08825650798491,-58.04851959922968
+792,Beautiful apartment in tokyo,216.4536048497048,Entire home/apt,5,3,2,Downtown,tokyo,2.784342422881508,76.75763271956993
+793,Beautiful apartment in tokyo,249.3205288136626,Entire home/apt,4,1,1,Downtown,tokyo,-40.90963740724381,25.67463688300583
+794,Beautiful apartment in tokyo,84.37881622366308,Private room,5,1,1,Business District,tokyo,28.457799265350587,-141.29589129943074
+795,Beautiful apartment in tokyo,202.62253158070217,Entire home/apt,5,2,1,Historic Area,tokyo,-24.44978468111171,22.08400123711587
+796,Beautiful apartment in tokyo,167.45490012027523,Entire home/apt,3,2,1,Suburb,tokyo,36.44894927924811,57.96847563295424
+797,Beautiful apartment in tokyo,124.998066172536,Private room,2,2,1,Historic Area,tokyo,32.862945655217544,137.34621263290666
+798,Beautiful apartment in tokyo,127.33137896850812,Entire home/apt,2,2,2,Suburb,tokyo,-73.30611687765672,-154.76916872910846
+799,Beautiful apartment in tokyo,182.72391564550537,Entire home/apt,4,2,2,Suburb,tokyo,73.66692749597851,-73.5717653651374
+800,Beautiful apartment in tokyo,148.00246011982708,Private room,5,3,2,Historic Area,tokyo,-2.344634711697367,69.24273980854048
+801,Beautiful apartment in tokyo,20.289542134657722,Shared room,4,3,2,Suburb,tokyo,-19.269910986020292,-167.64061108614771
+802,Beautiful apartment in tokyo,253.65072015017614,Entire home/apt,4,3,1,Suburb,tokyo,81.98318585318015,-106.72075577611048
+803,Beautiful apartment in tokyo,171.6587092992402,Entire home/apt,2,3,2,Historic Area,tokyo,-11.122329399981908,-101.27865729431947
+804,Beautiful apartment in tokyo,147.39946095914775,Private room,2,2,1,Downtown,tokyo,39.81976504255161,60.957508598486584
+805,Beautiful apartment in tokyo,114.07883801575781,Private room,2,3,1,Historic Area,tokyo,27.924565904970507,-77.05415538883892
+806,Beautiful apartment in tokyo,140.55197481667844,Private room,1,3,2,Business District,tokyo,-60.27478234504981,35.85443841365665
+807,Beautiful apartment in tokyo,213.45936294255955,Entire home/apt,5,1,2,Suburb,tokyo,88.40569927376467,167.5254408034706
+808,Beautiful apartment in tokyo,163.08092172731006,Entire home/apt,4,2,1,Business District,tokyo,-6.551221987640403,105.5674735204442
+809,Beautiful apartment in tokyo,168.76873122240025,Private room,5,3,1,Suburb,tokyo,-18.93913696488447,-60.15499032797781
+810,Beautiful apartment in tokyo,87.54146901765547,Private room,4,3,1,Downtown,tokyo,75.53042869558143,-9.936011217828849
+811,Beautiful apartment in tokyo,132.51848618866387,Private room,4,3,2,Suburb,tokyo,5.262900583879812,-107.75739524363897
+812,Beautiful apartment in tokyo,152.5525753371674,Entire home/apt,4,2,1,Historic Area,tokyo,36.91385314727623,-174.34079629075805
+813,Beautiful apartment in tokyo,184.8283171728771,Entire home/apt,4,3,1,Suburb,tokyo,62.32428850716195,-75.70245667505102
+814,Beautiful apartment in tokyo,129.20918950606728,Entire home/apt,3,1,1,Business District,tokyo,-47.6110087695867,-47.01289996622225
+815,Beautiful apartment in tokyo,196.3934382737607,Shared room,3,2,1,Historic Area,tokyo,-59.496014664984685,23.172182250651133
+816,Beautiful apartment in tokyo,92.7823395827279,Private room,1,1,2,Business District,tokyo,-77.66877499361892,159.8639937349427
+817,Beautiful apartment in tokyo,153.47681615434809,Entire home/apt,2,2,2,Downtown,tokyo,71.48399386429176,161.2267463058601
+818,Beautiful apartment in tokyo,145.1192560550773,Entire home/apt,4,3,1,Business District,tokyo,-53.93392294623323,-154.76461241065604
+819,Beautiful apartment in tokyo,74.22367693072053,Entire home/apt,5,2,2,Business District,tokyo,-34.6042720684091,41.27244463122133
+820,Beautiful apartment in tokyo,147.61459216620517,Entire home/apt,3,2,1,Business District,tokyo,-38.55475330578881,-164.7530456803718
+821,Beautiful apartment in tokyo,120.86977397169312,Private room,2,2,2,Historic Area,tokyo,-35.174162245968915,53.30918693365328
+822,Beautiful apartment in tokyo,220.68873637464634,Private room,1,1,2,Downtown,tokyo,30.251002829169323,-137.62689758094723
+823,Beautiful apartment in tokyo,129.48719820394564,Entire home/apt,2,2,2,Downtown,tokyo,81.7404405732969,160.70501700795614
+824,Beautiful apartment in tokyo,167.54352672963574,Entire home/apt,4,3,2,Downtown,tokyo,-30.69838152764273,131.161925714029
+825,Beautiful apartment in tokyo,88.44790085923296,Private room,2,2,1,Business District,tokyo,-16.623512161434576,-171.961621000782
+826,Beautiful apartment in tokyo,161.82844467066118,Entire home/apt,4,2,1,Historic Area,tokyo,48.80645713955002,101.56742080482826
+827,Beautiful apartment in tokyo,129.24768456952253,Entire home/apt,3,3,1,Historic Area,tokyo,-12.17917004621654,48.92296218141996
+828,Beautiful apartment in tokyo,111.18617580160118,Private room,3,3,2,Historic Area,tokyo,76.68769822668855,-1.6670913716235134
+829,Beautiful apartment in tokyo,291.6946115968721,Private room,4,1,2,Business District,tokyo,0.5792491341389763,36.94841523089585
+830,Beautiful apartment in tokyo,132.32754856250654,Private room,5,3,1,Downtown,tokyo,-27.40772596254923,64.17002176672952
+831,Beautiful apartment in tokyo,139.402553533803,Entire home/apt,3,3,2,Business District,tokyo,84.88304707216852,138.40469120178471
+832,Beautiful apartment in tokyo,195.09967263750687,Entire home/apt,5,3,2,Historic Area,tokyo,-13.359262308447612,96.24875797538834
+833,Beautiful apartment in tokyo,111.57866592369976,Entire home/apt,4,2,1,Business District,tokyo,-48.388523186152334,27.136014958796608
+834,Beautiful apartment in tokyo,170.1636138705435,Entire home/apt,4,1,2,Suburb,tokyo,-58.01385333788407,116.86163786820305
+835,Beautiful apartment in tokyo,175.51602062220903,Private room,3,3,1,Downtown,tokyo,89.13263864909862,175.29226434129606
+836,Beautiful apartment in tokyo,162.23502132308536,Entire home/apt,5,3,2,Downtown,tokyo,45.53778476319286,-71.93447247841391
+837,Beautiful apartment in tokyo,264.8169657964679,Private room,4,3,1,Historic Area,tokyo,-16.441236458067465,-137.36855015342346
+838,Beautiful apartment in tokyo,109.78654752356655,Entire home/apt,3,2,2,Business District,tokyo,58.745401713394216,83.32137385513192
+839,Beautiful apartment in tokyo,226.88003007869892,Entire home/apt,4,2,2,Historic Area,tokyo,8.425103312607305,172.29468020867392
+840,Beautiful apartment in tokyo,173.6070201212783,Shared room,2,1,2,Business District,tokyo,-32.86987674601095,-137.98586836711166
+841,Beautiful apartment in tokyo,195.47248065949677,Entire home/apt,2,1,2,Suburb,tokyo,43.8094455724727,-24.58538711703281
+842,Beautiful apartment in tokyo,167.06171858417136,Entire home/apt,3,2,2,Downtown,tokyo,44.26105299896733,-157.58364881314
+843,Beautiful apartment in tokyo,243.91386758720932,Entire home/apt,4,3,1,Downtown,tokyo,0.030461253144295597,99.55149939748429
+844,Beautiful apartment in tokyo,133.99610383639356,Entire home/apt,3,3,2,Business District,tokyo,-81.87149873601065,161.53513765816035
+845,Beautiful apartment in tokyo,174.86101192216842,Entire home/apt,1,1,1,Downtown,tokyo,-76.13595241673983,-0.3621043972800351
+846,Beautiful apartment in tokyo,215.27364702853384,Entire home/apt,3,3,1,Business District,tokyo,51.97490622022883,-32.57238698633191
+847,Beautiful apartment in tokyo,122.05786514643708,Private room,3,2,1,Historic Area,tokyo,58.22574767787839,146.77884837018757
+848,Beautiful apartment in tokyo,200.02183386483458,Private room,2,1,2,Suburb,tokyo,32.092154743892806,-131.98017984583802
+849,Beautiful apartment in tokyo,149.06808722028305,Entire home/apt,2,2,1,Business District,tokyo,61.03234357518295,140.97035213100918
+850,Beautiful apartment in tokyo,88.25581863328112,Entire home/apt,4,2,2,Suburb,tokyo,39.507744664370165,-38.83463899150772
+851,Beautiful apartment in tokyo,77.42052107250565,Private room,3,3,2,Historic Area,tokyo,71.44823169160489,21.38630844884304
+852,Beautiful apartment in tokyo,145.45900833123073,Entire home/apt,3,2,2,Historic Area,tokyo,-62.928310929609545,10.18515784619126
+853,Beautiful apartment in tokyo,199.5442560802174,Private room,4,2,1,Historic Area,tokyo,-20.20652490116278,41.75250278776022
+854,Beautiful apartment in tokyo,46.05152175162415,Private room,5,3,2,Business District,tokyo,-6.460057099652545,159.16439295270146
+855,Beautiful apartment in tokyo,160.0225019564423,Entire home/apt,4,2,2,Suburb,tokyo,-36.420516943521555,162.405731616256
+856,Beautiful apartment in tokyo,194.6188567442454,Private room,2,3,2,Suburb,tokyo,40.56596066689994,119.21337617892681
+857,Beautiful apartment in tokyo,86.1025057339401,Private room,2,2,1,Downtown,tokyo,74.23898628404524,-111.04413226639221
+858,Beautiful apartment in tokyo,118.30166871849987,Private room,3,3,1,Business District,tokyo,-15.753204131530268,-59.93412322015463
+859,Beautiful apartment in tokyo,178.6183470788825,Entire home/apt,2,3,1,Downtown,tokyo,79.477553627634,-4.383053908363905
+860,Beautiful apartment in tokyo,192.4268973670994,Entire home/apt,4,1,1,Downtown,tokyo,3.018403285930191,145.96593817266626
+861,Beautiful apartment in tokyo,230.20491110995175,Private room,3,2,2,Business District,tokyo,4.052812826889209,7.511336584636297
+862,Beautiful apartment in tokyo,120.682959934997,Entire home/apt,4,2,1,Downtown,tokyo,18.039517321996172,171.87683928076729
+863,Beautiful apartment in tokyo,109.22115727809106,Private room,4,1,2,Downtown,tokyo,-41.70040827852144,174.18282180091768
+864,Beautiful apartment in tokyo,232.63427323409724,Entire home/apt,3,3,1,Downtown,tokyo,-20.99510655569334,35.490333406673756
+865,Beautiful apartment in tokyo,112.25290669101238,Entire home/apt,5,3,2,Historic Area,tokyo,9.582741519389032,135.89832223721203
+866,Beautiful apartment in tokyo,175.36427538003193,Private room,2,1,1,Business District,tokyo,79.5569194031871,179.7201763286036
+867,Beautiful apartment in tokyo,259.15574282160617,Private room,1,1,1,Historic Area,tokyo,25.68466412193932,125.8979464876391
+868,Beautiful apartment in tokyo,187.63543468030923,Private room,1,3,1,Downtown,tokyo,-30.03901958003228,56.48796474705165
+869,Beautiful apartment in tokyo,189.16351084683646,Private room,1,3,2,Downtown,tokyo,-88.11565680302952,124.24806918737818
+870,Beautiful apartment in tokyo,213.9033052382714,Entire home/apt,2,1,2,Historic Area,tokyo,86.69981698738303,-150.24417775566442
+871,Beautiful apartment in tokyo,176.24337889426542,Entire home/apt,5,2,1,Downtown,tokyo,-1.2627795926888155,48.53567431074214
+872,Beautiful apartment in tokyo,189.403520080148,Private room,4,3,1,Business District,tokyo,78.92912849953879,-102.05206839539817
+873,Beautiful apartment in tokyo,132.87051929313515,Entire home/apt,3,1,1,Suburb,tokyo,8.882142090309515,-138.21708576575736
+874,Beautiful apartment in tokyo,207.99812334207053,Private room,5,2,1,Historic Area,tokyo,18.98367484001197,141.43365083811665
+875,Beautiful apartment in tokyo,170.6740807939781,Entire home/apt,1,2,1,Suburb,tokyo,38.14420606271497,50.272179752899376
+876,Beautiful apartment in tokyo,76.09654547037297,Entire home/apt,2,2,1,Suburb,tokyo,-32.224367940407,-92.32324346810746
+877,Beautiful apartment in tokyo,162.1471956175408,Entire home/apt,2,2,2,Suburb,tokyo,35.81711292150622,-40.758372813546515
+878,Beautiful apartment in tokyo,41.51759589077221,Entire home/apt,3,1,2,Historic Area,tokyo,4.822543773249066,170.37955632722105
+879,Beautiful apartment in tokyo,185.6956482829431,Private room,4,3,2,Downtown,tokyo,31.046390924851195,130.38553903666633
+880,Beautiful apartment in tokyo,138.3224228211809,Private room,5,2,2,Business District,tokyo,60.44998696377121,-174.39055361981426
+881,Beautiful apartment in tokyo,245.27763335718663,Private room,5,2,2,Downtown,tokyo,-56.83875655104289,172.72835824764394
+882,Beautiful apartment in tokyo,174.4815632345076,Entire home/apt,5,1,2,Business District,tokyo,20.43916386043675,-47.32938959527536
+883,Beautiful apartment in tokyo,196.20907955119674,Entire home/apt,4,2,1,Downtown,tokyo,-80.61996085022942,70.35053975493292
+884,Beautiful apartment in tokyo,97.53883749764906,Entire home/apt,4,1,1,Suburb,tokyo,-71.61928398917337,76.56356325930972
+885,Beautiful apartment in tokyo,184.22873625179238,Entire home/apt,4,1,1,Suburb,tokyo,31.42696243240566,148.20639685452988
+886,Beautiful apartment in tokyo,117.96709886986184,Entire home/apt,3,3,1,Business District,tokyo,-77.2312226745025,138.62191543330124
+887,Beautiful apartment in tokyo,204.52588373713343,Entire home/apt,2,2,1,Historic Area,tokyo,17.164400366515295,-78.57734707812207
+888,Beautiful apartment in tokyo,94.08238869997591,Entire home/apt,1,3,2,Downtown,tokyo,-50.39773224275062,51.67277218286313
+889,Beautiful apartment in tokyo,155.49036764284665,Entire home/apt,4,1,2,Suburb,tokyo,-35.26473086788536,-38.26604774555841
+890,Beautiful apartment in tokyo,92.10587840417057,Entire home/apt,2,2,2,Business District,tokyo,-66.66542961346325,9.195745125499116
+891,Beautiful apartment in tokyo,156.29049767426469,Entire home/apt,4,1,2,Downtown,tokyo,-45.23985248888893,19.68426915657807
+892,Beautiful apartment in tokyo,251.12434530002906,Entire home/apt,1,1,2,Business District,tokyo,57.832521267479024,-37.31635950082676
+893,Beautiful apartment in tokyo,186.06340401282637,Entire home/apt,4,1,1,Historic Area,tokyo,24.998113009174958,-12.998152641446381
+894,Beautiful apartment in tokyo,148.36857490453215,Private room,2,2,2,Historic Area,tokyo,80.95676304831386,-104.99678354843597
+895,Beautiful apartment in tokyo,26.89204383074768,Entire home/apt,3,1,2,Downtown,tokyo,-81.22592603632405,38.75269797412986
+896,Beautiful apartment in tokyo,123.21564409282168,Private room,1,1,2,Historic Area,tokyo,52.63415949313236,93.22553355939385
+897,Beautiful apartment in tokyo,173.73268228786725,Entire home/apt,2,2,1,Downtown,tokyo,35.83389299029642,-25.293166515621152
+898,Beautiful apartment in tokyo,124.4571162198808,Private room,5,3,1,Downtown,tokyo,-43.039385064443515,171.96483175346475
+899,Beautiful apartment in tokyo,221.357512398172,Entire home/apt,5,1,1,Historic Area,tokyo,41.25000650590522,-159.39849333187132
+900,Beautiful apartment in tokyo,153.57690812253017,Private room,5,3,1,Business District,tokyo,38.97873898463163,32.0978454289972
+901,Beautiful apartment in tokyo,203.9297558055937,Entire home/apt,3,3,1,Business District,tokyo,-7.317863449426113,30.096278439754343
+902,Beautiful apartment in tokyo,160.2450428988562,Private room,4,3,1,Downtown,tokyo,33.955131393667614,-166.9333397721302
+903,Beautiful apartment in tokyo,136.20089284466252,Entire home/apt,4,3,2,Suburb,tokyo,-9.975437457288251,-99.15473793681431
+904,Beautiful apartment in tokyo,126.43367482148037,Entire home/apt,4,3,2,Downtown,tokyo,-29.60179270958301,145.99533011384352
+905,Beautiful apartment in tokyo,99.39229808388606,Private room,3,3,2,Business District,tokyo,-6.031627139355095,16.025056059316967
+906,Beautiful apartment in tokyo,204.83065917310262,Entire home/apt,5,2,1,Downtown,tokyo,71.12330666870241,-22.901085011563026
+907,Beautiful apartment in tokyo,128.59940339728988,Private room,4,2,1,Business District,tokyo,-20.774917285160726,-30.42127960673801
+908,Beautiful apartment in tokyo,176.1148420808296,Entire home/apt,3,3,1,Historic Area,tokyo,-17.336128057800508,139.73789952723934
+909,Beautiful apartment in tokyo,123.71275083659768,Entire home/apt,3,2,1,Downtown,tokyo,19.512580971969044,-47.86877677622911
+910,Beautiful apartment in tokyo,95.84855477038408,Private room,2,2,2,Downtown,tokyo,45.539905578051844,129.3000704374528
+911,Beautiful apartment in tokyo,177.75704053127848,Entire home/apt,4,3,1,Historic Area,tokyo,42.231754856008166,-68.69066424859793
+912,Beautiful apartment in tokyo,112.6648051859552,Entire home/apt,5,3,1,Historic Area,tokyo,-86.4362285787317,11.34143442102362
+913,Beautiful apartment in tokyo,129.97563775664312,Private room,1,1,1,Suburb,tokyo,33.73475994339357,-128.22488296707283
+914,Beautiful apartment in tokyo,87.56557572857054,Private room,3,2,1,Historic Area,tokyo,-8.900271342193165,117.01091240764003
+915,Beautiful apartment in tokyo,125.34383742102656,Private room,2,3,1,Suburb,tokyo,4.336194159802346,84.950953561738
+916,Beautiful apartment in tokyo,151.20535841439474,Entire home/apt,1,2,2,Historic Area,tokyo,11.099400649736253,10.83350285091592
+917,Beautiful apartment in tokyo,135.6254509937735,Entire home/apt,3,2,1,Business District,tokyo,41.70953107948776,-170.6755293075698
+918,Beautiful apartment in tokyo,190.91133082298074,Entire home/apt,2,2,1,Downtown,tokyo,59.639937049496325,-6.747360531280549
+919,Beautiful apartment in tokyo,157.27603715327564,Entire home/apt,4,1,2,Historic Area,tokyo,26.326970033802482,-98.92924983891115
+920,Beautiful apartment in tokyo,304.36569055561716,Private room,2,3,1,Business District,tokyo,11.503299745080213,-31.185253484993012
+921,Beautiful apartment in tokyo,171.21252938344264,Entire home/apt,3,2,1,Historic Area,tokyo,-22.721534133713675,128.31353598911198
+922,Beautiful apartment in tokyo,63.22562324161774,Entire home/apt,4,3,2,Downtown,tokyo,-65.18192053824944,97.05718992626385
+923,Beautiful apartment in tokyo,139.35587920446775,Entire home/apt,5,2,2,Historic Area,tokyo,82.54398269607552,-92.89695257726501
+924,Beautiful apartment in tokyo,143.6875926125206,Private room,2,3,2,Historic Area,tokyo,-6.868387381444634,174.58323585319818
+925,Beautiful apartment in tokyo,119.31843808098579,Private room,1,3,2,Downtown,tokyo,11.918204009530783,145.15578226456842
+926,Beautiful apartment in tokyo,153.63054171181093,Private room,4,3,2,Historic Area,tokyo,45.193165098555085,10.322439528155911
+927,Beautiful apartment in tokyo,117.83014688998121,Entire home/apt,4,2,2,Downtown,tokyo,-77.68611270363076,10.854115303648797
+928,Beautiful apartment in tokyo,166.64098994715977,Private room,5,1,2,Suburb,tokyo,63.90198162067168,144.45574740118883
+929,Beautiful apartment in tokyo,54.56561436145883,Private room,2,3,2,Historic Area,tokyo,53.46463380163334,49.0121310381235
+930,Beautiful apartment in tokyo,207.20792358959574,Entire home/apt,1,1,2,Business District,tokyo,49.397144743771406,13.20782827059827
+931,Beautiful apartment in tokyo,71.08548119247948,Entire home/apt,5,3,2,Historic Area,tokyo,-86.04311278780649,89.69346852513456
+932,Beautiful apartment in tokyo,136.82222239917323,Entire home/apt,2,1,1,Downtown,tokyo,4.773393253874559,-95.36503850252917
+933,Beautiful apartment in tokyo,113.3646605451413,Entire home/apt,1,3,2,Downtown,tokyo,-80.23169326816137,136.21587109041582
+934,Beautiful apartment in tokyo,165.29600355237065,Private room,1,1,2,Business District,tokyo,9.157064192512422,11.309486546899564
+935,Beautiful apartment in tokyo,140.83794446323355,Entire home/apt,3,3,2,Business District,tokyo,39.32069872599405,37.25974618981232
+936,Beautiful apartment in tokyo,162.58253328398197,Entire home/apt,1,3,2,Downtown,tokyo,-68.06695495348387,-147.6202063482596
+937,Beautiful apartment in tokyo,205.55962057271387,Private room,2,1,2,Suburb,tokyo,35.07895898591195,-68.57677484559662
+938,Beautiful apartment in tokyo,188.4307718833481,Private room,5,3,1,Suburb,tokyo,-9.08408772264471,-26.37527879804597
+939,Beautiful apartment in tokyo,151.81536708707796,Private room,5,2,1,Downtown,tokyo,56.079527522007595,-30.992571563032982
+940,Beautiful apartment in tokyo,172.9753883319331,Entire home/apt,3,3,1,Suburb,tokyo,6.046009088454184,100.18237182424485
+941,Beautiful apartment in tokyo,248.00037594077963,Entire home/apt,2,3,2,Business District,tokyo,-29.49812354976322,-78.36393690359712
+942,Beautiful apartment in tokyo,190.21191473413376,Entire home/apt,1,2,2,Suburb,tokyo,-30.24151858373245,-114.44066555649624
+943,Beautiful apartment in tokyo,135.32310328563912,Entire home/apt,3,2,1,Business District,tokyo,71.54757360136512,29.742210526411156
+944,Beautiful apartment in tokyo,213.8932168695065,Entire home/apt,4,2,2,Historic Area,tokyo,-8.483114774676181,41.405349012149685
+945,Beautiful apartment in tokyo,169.56551604097217,Entire home/apt,2,1,2,Business District,tokyo,-16.964298508244227,-136.2300094489533
+946,Beautiful apartment in tokyo,101.86125743664675,Entire home/apt,3,2,1,Historic Area,tokyo,-82.82274798637519,-179.11133892504145
+947,Beautiful apartment in tokyo,140.963885490911,Entire home/apt,5,1,2,Business District,tokyo,-24.421571079227704,150.3536688078692
+948,Beautiful apartment in tokyo,76.38713182585136,Entire home/apt,3,2,2,Business District,tokyo,62.932869889996454,-151.33068103919973
+949,Beautiful apartment in tokyo,35.748994803396926,Private room,4,1,2,Suburb,tokyo,46.977778175869645,143.23209549912008
+950,Beautiful apartment in tokyo,102.54798543922169,Private room,2,2,2,Business District,tokyo,-50.23562349661204,-36.28264522089199
+951,Beautiful apartment in tokyo,156.12905343402366,Entire home/apt,3,2,2,Downtown,tokyo,-15.649807821569425,55.10012687822416
+952,Beautiful apartment in tokyo,156.27544372410938,Entire home/apt,1,3,2,Historic Area,tokyo,-54.6156583052852,-113.17871134569735
+953,Beautiful apartment in tokyo,79.42121574374686,Entire home/apt,2,2,2,Historic Area,tokyo,81.75902703024724,116.6101300178961
+954,Beautiful apartment in tokyo,31.061903637064916,Entire home/apt,3,3,1,Business District,tokyo,17.661218136396414,-115.13038071604525
+955,Beautiful apartment in tokyo,223.53812371603587,Entire home/apt,3,2,1,Downtown,tokyo,45.78386265873877,-40.856706606633594
+956,Beautiful apartment in tokyo,154.7646559580117,Private room,2,2,2,Business District,tokyo,38.48555694182022,-94.3107193869025
+957,Beautiful apartment in tokyo,227.78559889581243,Shared room,5,3,2,Business District,tokyo,67.26408541021505,121.50214476729724
+958,Beautiful apartment in tokyo,224.92955484178515,Private room,1,3,1,Suburb,tokyo,80.87900013818268,129.0008929135966
+959,Beautiful apartment in tokyo,186.73548337864977,Private room,2,1,1,Business District,tokyo,-84.1596887203696,-46.06959982671674
+960,Beautiful apartment in tokyo,152.95717908458963,Private room,1,3,1,Business District,tokyo,85.55421238199142,-69.3437504384615
+961,Beautiful apartment in tokyo,130.11745929022803,Entire home/apt,1,1,1,Suburb,tokyo,66.69764335905833,98.48353507025945
+962,Beautiful apartment in tokyo,185.92982616250185,Shared room,2,2,1,Suburb,tokyo,-21.069466434342672,136.26430985205042
+963,Beautiful apartment in tokyo,142.0071067082131,Entire home/apt,3,3,1,Downtown,tokyo,60.67246366027268,44.64719788106299
+964,Beautiful apartment in tokyo,120.51903687197567,Private room,5,3,1,Suburb,tokyo,42.580436819570906,153.8653232624772
+965,Beautiful apartment in tokyo,45.10476578555678,Entire home/apt,1,2,2,Historic Area,tokyo,52.76058780414451,-42.104227373969906
+966,Beautiful apartment in tokyo,145.84473457916974,Entire home/apt,1,2,1,Historic Area,tokyo,-50.27561408897004,-125.32089527374958
+967,Beautiful apartment in tokyo,204.8335443748065,Private room,3,2,1,Downtown,tokyo,26.741466348419763,-115.32852636586512
+968,Beautiful apartment in tokyo,212.96582899475254,Entire home/apt,2,2,1,Business District,tokyo,-85.33333902612765,61.139502826999205
+969,Beautiful apartment in tokyo,152.66393552824348,Entire home/apt,5,3,2,Downtown,tokyo,62.68124385951279,-33.29048769169805
+970,Beautiful apartment in tokyo,105.56448246966369,Entire home/apt,1,2,2,Suburb,tokyo,81.18773504564203,-123.72674459694562
+971,Beautiful apartment in tokyo,195.13719277594,Entire home/apt,1,2,2,Business District,tokyo,29.182219314351826,-74.79833223470116
+972,Beautiful apartment in tokyo,149.23172761766293,Shared room,2,3,1,Downtown,tokyo,2.2805375716803837,11.017825931789474
+973,Beautiful apartment in tokyo,131.71623326366958,Private room,3,1,1,Downtown,tokyo,40.63159608535281,-136.27970389363088
+974,Beautiful apartment in tokyo,77.20425402670972,Entire home/apt,4,3,1,Historic Area,tokyo,-31.254968119568943,-178.7607003800125
+975,Beautiful apartment in tokyo,255.1880738472897,Entire home/apt,3,1,2,Downtown,tokyo,22.749803246256846,150.22729709842054
+976,Beautiful apartment in tokyo,186.91992245302686,Private room,1,2,2,Business District,tokyo,39.41512907515997,-70.24997131988914
+977,Beautiful apartment in tokyo,192.312425428625,Entire home/apt,1,3,2,Downtown,tokyo,-64.31745933338624,-100.26066767652493
+978,Beautiful apartment in tokyo,106.85953681959472,Entire home/apt,5,2,2,Downtown,tokyo,-64.78775901061337,71.45309150214797
+979,Beautiful apartment in tokyo,153.9874833744249,Entire home/apt,3,3,2,Suburb,tokyo,38.90487198857525,127.22497998511619
+980,Beautiful apartment in tokyo,145.92530670202538,Private room,4,1,2,Downtown,tokyo,-12.279151050210729,47.62035624366871
+981,Beautiful apartment in tokyo,189.10473055097805,Entire home/apt,5,3,1,Business District,tokyo,70.05626972296201,-88.38620852452863
+982,Beautiful apartment in tokyo,217.98592280724029,Entire home/apt,4,2,2,Historic Area,tokyo,-33.85100121176923,130.18918440755112
+983,Beautiful apartment in tokyo,78.28922013215153,Entire home/apt,5,3,2,Historic Area,tokyo,-82.36246729524399,3.7537906057989403
+984,Beautiful apartment in tokyo,96.26612010084467,Entire home/apt,3,2,2,Historic Area,tokyo,26.977685261673543,-42.77131093431112
+985,Beautiful apartment in tokyo,182.28689251889526,Entire home/apt,1,3,2,Historic Area,tokyo,33.16306078846452,37.701403067870615
+986,Beautiful apartment in tokyo,124.59853202787764,Entire home/apt,4,1,1,Suburb,tokyo,9.646489616167855,72.2204005097939
+987,Beautiful apartment in tokyo,190.74370589373848,Entire home/apt,3,3,1,Business District,tokyo,32.999876225027634,33.778754681451204
+988,Beautiful apartment in tokyo,131.3470327808995,Entire home/apt,4,3,2,Suburb,tokyo,4.275782005391093,151.28836046021013
+989,Beautiful apartment in tokyo,87.56126846625017,Entire home/apt,3,3,1,Historic Area,tokyo,34.6739068978282,46.08641015965932
+990,Beautiful apartment in tokyo,62.03252556081857,Private room,5,3,1,Suburb,tokyo,-82.09126682006499,136.28905654520753
+991,Beautiful apartment in tokyo,174.20639600196148,Private room,3,1,1,Downtown,tokyo,-23.688473360216136,31.305036655394446
+992,Beautiful apartment in tokyo,175.43252717737096,Entire home/apt,5,2,1,Business District,tokyo,-52.05295476833677,-61.31535345715503
+993,Beautiful apartment in tokyo,198.51078711356087,Entire home/apt,1,3,1,Downtown,tokyo,-72.12129504990708,11.626854293950316
+994,Beautiful apartment in tokyo,166.39368031552291,Entire home/apt,5,3,1,Suburb,tokyo,-47.86332549010706,-148.91879172542306
+995,Beautiful apartment in tokyo,20.0,Private room,2,3,1,Downtown,tokyo,-55.56408875427813,-97.13713179751406
+996,Beautiful apartment in tokyo,175.17170539234553,Private room,1,1,2,Suburb,tokyo,85.16364990508748,95.84339839333802
+997,Beautiful apartment in tokyo,77.12712677457198,Entire home/apt,3,2,1,Suburb,tokyo,-38.42173481067671,58.13121984639338
+998,Beautiful apartment in tokyo,56.61410009201593,Private room,3,2,2,Business District,tokyo,-48.42738537351129,-120.05326420780992
+999,Beautiful apartment in tokyo,50.59226905392521,Private room,2,3,1,Business District,tokyo,60.27741112841872,-22.314536547090768

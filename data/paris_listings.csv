@@ -1,0 +1,1001 @@
+id,name,price,room_type,accommodates,bedrooms,bathrooms,neighbourhood,city,latitude,longitude
+0,Beautiful apartment in paris,165.31078398906752,Entire home/apt,5,1,2,Historic Area,paris,74.84258817845765,-29.206900898200615
+1,Beautiful apartment in paris,111.20259086126012,Private room,3,3,2,Historic Area,paris,-55.8936683828069,119.51195354958139
+2,Beautiful apartment in paris,119.696948253567,Entire home/apt,1,3,2,Suburb,paris,-81.28381924489156,-147.38291423807112
+3,Beautiful apartment in paris,269.10459396178874,Entire home/apt,5,1,2,Historic Area,paris,-31.05233840283644,-52.49891573270742
+4,Beautiful apartment in paris,116.11372478773282,Entire home/apt,5,3,1,Downtown,paris,40.85394200298717,162.72873978104627
+5,Beautiful apartment in paris,71.75626035692405,Private room,5,3,1,Historic Area,paris,76.18933554363889,71.6637285976523
+6,Beautiful apartment in paris,180.1786549104248,Entire home/apt,4,3,1,Historic Area,paris,24.711416426599186,91.77809933012054
+7,Beautiful apartment in paris,185.3525080962341,Entire home/apt,4,1,1,Suburb,paris,81.33093845399881,92.70190834397152
+8,Beautiful apartment in paris,193.9293746614685,Private room,4,1,2,Downtown,paris,-73.3732489303386,-158.19477006097998
+9,Beautiful apartment in paris,191.99257295630503,Entire home/apt,4,1,2,Downtown,paris,-79.06432867415639,-106.84526642624479
+10,Beautiful apartment in paris,157.28031839260424,Entire home/apt,3,2,1,Business District,paris,18.754551133859536,-3.1452278107637426
+11,Beautiful apartment in paris,157.80552658575846,Private room,5,3,2,Downtown,paris,83.90093804869588,-47.465916308864934
+12,Beautiful apartment in paris,196.97799314614093,Entire home/apt,3,2,1,Business District,paris,0.4898356118503244,-32.071574472172756
+13,Beautiful apartment in paris,230.42972569034197,Entire home/apt,4,2,1,Suburb,paris,-80.72725933092508,101.32105630524211
+14,Beautiful apartment in paris,86.96367599503185,Private room,3,3,2,Historic Area,paris,-50.18064190605789,-174.7154753756153
+15,Beautiful apartment in paris,119.58539770143896,Private room,5,1,2,Downtown,paris,-45.93727684516128,57.777093475645955
+16,Beautiful apartment in paris,181.39662066959727,Private room,5,2,2,Business District,paris,-29.185716755349006,-179.9603165513439
+17,Beautiful apartment in paris,162.74431995015516,Shared room,4,1,2,Downtown,paris,-82.15139095448173,-157.29893079255226
+18,Beautiful apartment in paris,60.47160278178791,Entire home/apt,5,1,2,Suburb,paris,72.88068608962493,-33.01699685845537
+19,Beautiful apartment in paris,121.3366207715925,Shared room,3,3,2,Business District,paris,2.801510049869151,122.74146712973572
+20,Beautiful apartment in paris,165.13420928954275,Shared room,2,2,2,Business District,paris,30.76754273173964,-127.80152439679424
+21,Beautiful apartment in paris,150.62977229651386,Private room,5,2,2,Business District,paris,-77.90888935889839,19.663707286300166
+22,Beautiful apartment in paris,132.05290273468572,Entire home/apt,3,1,1,Suburb,paris,-80.25921579534311,64.2618816576279
+23,Beautiful apartment in paris,267.2034025490728,Private room,3,3,1,Business District,paris,15.564198967298495,-97.3681616980222
+24,Beautiful apartment in paris,148.75543205205665,Entire home/apt,3,2,2,Historic Area,paris,69.71328189075746,4.438891897049871
+25,Beautiful apartment in paris,161.55244993013866,Private room,5,1,2,Suburb,paris,5.126760172718463,148.10662192974922
+26,Beautiful apartment in paris,156.64824480213213,Entire home/apt,2,1,1,Historic Area,paris,68.00745106261286,4.402269131591794
+27,Beautiful apartment in paris,160.5833364473743,Private room,4,1,1,Historic Area,paris,55.97842914994308,-123.36369775644673
+28,Beautiful apartment in paris,151.88632299097716,Private room,4,3,1,Suburb,paris,-76.34631855691427,46.01314680751611
+29,Beautiful apartment in paris,45.881710497295686,Entire home/apt,5,3,1,Downtown,paris,-53.64765461057582,33.19206480306505
+30,Beautiful apartment in paris,100.48975836721488,Private room,5,1,2,Historic Area,paris,28.387920447961648,-170.29628647267276
+31,Beautiful apartment in paris,134.2571341880068,Entire home/apt,1,1,1,Suburb,paris,-10.169751140992517,-147.386013930876
+32,Beautiful apartment in paris,190.63598305816447,Private room,2,3,1,Historic Area,paris,-37.6740335435543,-123.55871214923613
+33,Beautiful apartment in paris,135.03640999095842,Entire home/apt,3,1,1,Business District,paris,-14.64590591136377,-130.93593207772682
+34,Beautiful apartment in paris,108.43118858967695,Private room,3,1,1,Historic Area,paris,-9.86406367128582,-86.59232259806407
+35,Beautiful apartment in paris,197.21614910610816,Entire home/apt,4,3,2,Historic Area,paris,73.89940514788736,-16.522083635195543
+36,Beautiful apartment in paris,217.55466281413476,Entire home/apt,5,1,1,Historic Area,paris,-71.37750893310846,-46.182132756365604
+37,Beautiful apartment in paris,73.36364381167351,Entire home/apt,2,1,2,Business District,paris,-39.6484655746293,140.63396090565487
+38,Beautiful apartment in paris,154.84634264818163,Private room,4,1,2,Historic Area,paris,6.761666984888507,40.359387386281355
+39,Beautiful apartment in paris,20.0,Private room,2,3,2,Suburb,paris,35.69164679350649,135.4119659862635
+40,Beautiful apartment in paris,134.42899592471284,Entire home/apt,5,3,2,Historic Area,paris,23.51471201266385,9.73415697033559
+41,Beautiful apartment in paris,244.22171146106626,Entire home/apt,3,3,2,Suburb,paris,79.495692792731,-147.64663055183763
+42,Beautiful apartment in paris,154.59732016798716,Entire home/apt,1,2,1,Historic Area,paris,53.20960646750518,-13.216518336083453
+43,Beautiful apartment in paris,80.94608986407769,Private room,2,2,2,Historic Area,paris,10.27383155539745,115.93171686325138
+44,Beautiful apartment in paris,82.17737163409842,Private room,3,2,1,Historic Area,paris,-51.35711549876865,-110.12264381984109
+45,Beautiful apartment in paris,103.36819906697048,Entire home/apt,2,2,1,Downtown,paris,-8.842638347596832,-147.16285964904608
+46,Beautiful apartment in paris,116.41618673360031,Entire home/apt,2,3,2,Downtown,paris,34.80880395500593,-61.40349419822637
+47,Beautiful apartment in paris,55.36098611542867,Entire home/apt,2,1,2,Business District,paris,60.83319147049528,-39.99678096954975
+48,Beautiful apartment in paris,166.46307089110263,Private room,5,3,1,Suburb,paris,82.75252039602972,-69.74723649387441
+49,Beautiful apartment in paris,177.1935329489003,Entire home/apt,4,2,2,Business District,paris,18.981497904825176,-131.31331717515985
+50,Beautiful apartment in paris,132.48960535552885,Private room,2,3,2,Suburb,paris,4.845486114797836,-89.69765050018277
+51,Beautiful apartment in paris,252.2860322579496,Entire home/apt,5,1,2,Business District,paris,-86.8154538381933,65.62166565675972
+52,Beautiful apartment in paris,128.52629699188577,Entire home/apt,1,2,1,Business District,paris,-77.02216755296762,-41.065734134460996
+53,Beautiful apartment in paris,210.1399226446496,Entire home/apt,4,1,1,Historic Area,paris,-61.901100425267956,47.717800062680084
+54,Beautiful apartment in paris,80.61490256544528,Private room,5,1,2,Historic Area,paris,-80.14321238586695,13.069360770743685
+55,Beautiful apartment in paris,164.99726836250898,Private room,1,1,2,Historic Area,paris,-17.84461701511323,17.65905834876085
+56,Beautiful apartment in paris,172.50253187533283,Entire home/apt,4,2,2,Historic Area,paris,-29.361861875003008,-90.52215913879344
+57,Beautiful apartment in paris,114.47024535580542,Entire home/apt,5,3,1,Historic Area,paris,24.723748416310727,7.755491796545385
+58,Beautiful apartment in paris,158.36111340366492,Entire home/apt,1,2,2,Business District,paris,6.419719428012485,-171.50590300924736
+59,Beautiful apartment in paris,113.96179756558467,Private room,5,2,2,Suburb,paris,17.274736689814745,-24.57225276302657
+60,Beautiful apartment in paris,134.40423721837,Private room,1,3,2,Downtown,paris,-5.044103471222257,26.14421634836944
+61,Beautiful apartment in paris,135.85459855763773,Entire home/apt,2,3,2,Downtown,paris,-40.007313260233715,-114.48157631252066
+62,Beautiful apartment in paris,79.72886136732032,Entire home/apt,2,3,1,Suburb,paris,81.50855669036588,-87.63893775037751
+63,Beautiful apartment in paris,176.1444819223788,Private room,4,3,2,Downtown,paris,-74.44635124317499,-100.96883286637701
+64,Beautiful apartment in paris,179.5991574762088,Private room,1,1,2,Business District,paris,79.00037990375529,-154.5991361044473
+65,Beautiful apartment in paris,131.33221513895882,Entire home/apt,2,2,1,Suburb,paris,-33.977151564347764,-54.77136438956758
+66,Beautiful apartment in paris,162.10180202222762,Private room,4,2,2,Suburb,paris,2.2790601661135383,172.4276759226982
+67,Beautiful apartment in paris,104.01175255789843,Private room,3,2,2,Downtown,paris,-70.4083818910417,-52.603053673100376
+68,Beautiful apartment in paris,87.38396021841208,Entire home/apt,2,3,1,Downtown,paris,-77.23240769321833,-14.206816138688765
+69,Beautiful apartment in paris,130.00323628515136,Entire home/apt,2,2,2,Business District,paris,-12.681819230651485,55.11141034429508
+70,Beautiful apartment in paris,184.5510235161604,Entire home/apt,5,1,1,Historic Area,paris,43.505527748342075,53.45919042087857
+71,Beautiful apartment in paris,146.2285581944204,Private room,3,2,2,Suburb,paris,-41.51434004126119,161.9621928067047
+72,Beautiful apartment in paris,128.07541560412795,Private room,1,2,2,Historic Area,paris,11.222620008357609,128.7230905436851
+73,Beautiful apartment in paris,166.782752479873,Shared room,4,1,2,Downtown,paris,-39.8429387058927,105.82224735785479
+74,Beautiful apartment in paris,104.20672441322091,Entire home/apt,3,1,1,Suburb,paris,-20.049649039252657,162.58580128019184
+75,Beautiful apartment in paris,88.68701234107013,Private room,1,2,2,Historic Area,paris,73.16033732528845,-96.92446122605823
+76,Beautiful apartment in paris,132.36388858602245,Entire home/apt,2,3,1,Business District,paris,64.05113258908551,42.139510063845336
+77,Beautiful apartment in paris,107.49745771584941,Entire home/apt,4,3,1,Business District,paris,2.8831578151733765,139.3908360199763
+78,Beautiful apartment in paris,90.52258366768206,Private room,4,2,1,Business District,paris,-47.140987055025825,44.68973698011666
+79,Beautiful apartment in paris,195.19725233334918,Private room,3,2,1,Suburb,paris,-55.22689570805589,171.87137085847303
+80,Beautiful apartment in paris,260.15032313858524,Entire home/apt,5,2,1,Suburb,paris,81.73572354642857,-143.87302299370356
+81,Beautiful apartment in paris,72.26938134249725,Shared room,1,2,1,Suburb,paris,-53.511012628076244,-21.841018994447893
+82,Beautiful apartment in paris,129.20531253179422,Entire home/apt,3,3,2,Suburb,paris,55.47029596425705,171.85064684710903
+83,Beautiful apartment in paris,158.7230694375988,Entire home/apt,5,2,2,Suburb,paris,-23.58536228360329,-43.355509714826724
+84,Beautiful apartment in paris,63.969743404263696,Entire home/apt,5,1,2,Historic Area,paris,87.41877256048289,86.24029503574957
+85,Beautiful apartment in paris,138.8620298890946,Private room,5,3,2,Historic Area,paris,-23.73196673469819,-169.0549556116863
+86,Beautiful apartment in paris,142.49466452376566,Entire home/apt,4,3,1,Business District,paris,-26.7270075160693,70.1413612669127
+87,Beautiful apartment in paris,173.99804504298237,Entire home/apt,1,1,2,Historic Area,paris,24.74345319797216,156.46562370992825
+88,Beautiful apartment in paris,111.36342920181093,Entire home/apt,1,2,2,Historic Area,paris,83.07302519282746,-42.22573733159902
+89,Beautiful apartment in paris,121.77417651749565,Private room,3,2,1,Business District,paris,85.71772904335793,-172.3320583463054
+90,Beautiful apartment in paris,198.57354011108808,Entire home/apt,2,2,2,Business District,paris,37.29710636405734,-169.95247041762582
+91,Beautiful apartment in paris,170.9711811087304,Entire home/apt,3,2,1,Downtown,paris,45.829145814543665,141.12839005599204
+92,Beautiful apartment in paris,186.39868193291062,Private room,1,2,2,Business District,paris,11.412391675144974,80.10579855465426
+93,Beautiful apartment in paris,62.296072403537906,Private room,4,1,2,Historic Area,paris,46.03963304381975,-141.59290167843125
+94,Beautiful apartment in paris,116.583585096587,Entire home/apt,3,2,1,Suburb,paris,64.76033789468937,-160.34750026156922
+95,Beautiful apartment in paris,225.8132351120226,Entire home/apt,2,1,2,Business District,paris,-2.50284542489581,109.73713090157258
+96,Beautiful apartment in paris,145.8029824902366,Private room,3,1,2,Downtown,paris,21.575207309418545,111.54982780992924
+97,Beautiful apartment in paris,143.7137395725498,Entire home/apt,5,1,2,Historic Area,paris,6.71700514194859,-136.61213767486237
+98,Beautiful apartment in paris,145.88734179639584,Private room,2,2,2,Downtown,paris,11.244710435161906,-71.45265460009077
+99,Beautiful apartment in paris,228.49971753699776,Entire home/apt,5,2,1,Downtown,paris,70.20862377730936,100.80938324660025
+100,Beautiful apartment in paris,112.68939076733236,Entire home/apt,4,3,2,Historic Area,paris,-25.988970562997366,9.148345543442275
+101,Beautiful apartment in paris,183.5731242061401,Entire home/apt,1,3,1,Downtown,paris,-52.52687539188764,164.37054986110775
+102,Beautiful apartment in paris,163.19690296937696,Shared room,3,1,1,Historic Area,paris,-7.869580150746756,-6.817447675438217
+103,Beautiful apartment in paris,81.68953096994673,Private room,3,3,2,Downtown,paris,-52.54466571337227,63.704857523584536
+104,Beautiful apartment in paris,135.06932602628473,Private room,5,1,1,Suburb,paris,-0.2879233808365598,3.5220116669703145
+105,Beautiful apartment in paris,108.31044684736115,Entire home/apt,5,3,2,Business District,paris,72.63145896427056,159.46757844661647
+106,Beautiful apartment in paris,86.33763555540233,Private room,1,2,1,Suburb,paris,21.138033686846,-36.482726855660815
+107,Beautiful apartment in paris,209.82065946552308,Entire home/apt,3,2,1,Suburb,paris,63.977913594553996,-97.27327613570398
+108,Beautiful apartment in paris,89.00236577915926,Private room,1,1,1,Downtown,paris,-60.085634469207875,-62.411810298842454
+109,Beautiful apartment in paris,187.4652113035524,Entire home/apt,5,1,1,Business District,paris,72.15724665669183,126.9990734994825
+110,Beautiful apartment in paris,106.91926343102642,Private room,5,2,2,Business District,paris,18.321689593280837,-0.742117135631986
+111,Beautiful apartment in paris,217.87067958886,Private room,2,2,2,Business District,paris,-84.28323802671363,-52.469170739193956
+112,Beautiful apartment in paris,129.00935544452662,Entire home/apt,5,2,2,Downtown,paris,23.96141195130663,15.933607851413825
+113,Beautiful apartment in paris,166.7828787438924,Entire home/apt,5,3,2,Suburb,paris,81.25145212696523,-132.03730538033676
+114,Beautiful apartment in paris,121.68596174097082,Entire home/apt,1,3,1,Historic Area,paris,-75.74993991443483,-178.0706503347854
+115,Beautiful apartment in paris,41.64880809424017,Entire home/apt,2,3,2,Historic Area,paris,14.84210348452298,-78.98951387034333
+116,Beautiful apartment in paris,66.62294666558748,Entire home/apt,2,3,2,Historic Area,paris,74.78614851654865,37.802059122075235
+117,Beautiful apartment in paris,55.09694727094633,Private room,3,1,2,Business District,paris,-88.25486969981257,76.20507707809941
+118,Beautiful apartment in paris,162.69122335670087,Entire home/apt,4,1,1,Historic Area,paris,23.56432676384817,117.579947886708
+119,Beautiful apartment in paris,148.56688180648936,Private room,3,3,1,Suburb,paris,-4.517587470426719,153.5988813820091
+120,Beautiful apartment in paris,179.73398835718285,Entire home/apt,3,1,1,Historic Area,paris,-27.54192264325009,-31.63955509268351
+121,Beautiful apartment in paris,116.04059764355904,Entire home/apt,3,3,1,Business District,paris,22.956568190167687,86.58604784068365
+122,Beautiful apartment in paris,41.43513505658322,Entire home/apt,2,3,1,Business District,paris,-80.51362297426495,-153.1177451286975
+123,Beautiful apartment in paris,215.09597142240085,Entire home/apt,1,2,2,Historic Area,paris,45.551348331732044,-159.28920044205117
+124,Beautiful apartment in paris,199.49805273511,Private room,5,3,1,Business District,paris,-89.19369415445263,-135.07272288498362
+125,Beautiful apartment in paris,168.69539927323228,Entire home/apt,2,1,2,Historic Area,paris,-34.7515661173766,-18.515124780925532
+126,Beautiful apartment in paris,205.54373024365407,Private room,5,3,1,Business District,paris,0.712554783242112,-103.93868214045003
+127,Beautiful apartment in paris,144.9204419973695,Entire home/apt,5,2,1,Downtown,paris,-22.135994898020698,-76.7070209023863
+128,Beautiful apartment in paris,163.25884766418906,Shared room,4,1,1,Downtown,paris,-34.654331662995155,53.23686246442895
+129,Beautiful apartment in paris,114.81828154726027,Private room,3,2,1,Suburb,paris,59.5503261842573,-50.93201563097546
+130,Beautiful apartment in paris,96.46508586078872,Entire home/apt,4,3,1,Downtown,paris,78.26986336894362,20.653760778487964
+131,Beautiful apartment in paris,71.16593640737366,Entire home/apt,3,3,1,Historic Area,paris,67.26828328305996,-31.534647574826806
+132,Beautiful apartment in paris,112.36194463109948,Entire home/apt,2,3,2,Business District,paris,4.037636348999939,-119.17106801286496
+133,Beautiful apartment in paris,283.0985644833004,Private room,5,3,1,Suburb,paris,69.14955153482694,-153.35280350787812
+134,Beautiful apartment in paris,73.98633145912387,Entire home/apt,4,1,1,Historic Area,paris,75.75508173267787,-94.95666168844038
+135,Beautiful apartment in paris,103.11697098757338,Private room,2,3,2,Historic Area,paris,-16.337088531456843,-159.22783098322404
+136,Beautiful apartment in paris,155.6531014521817,Entire home/apt,2,2,1,Suburb,paris,-38.979745289019824,42.70030556033049
+137,Beautiful apartment in paris,269.87278548620657,Entire home/apt,3,1,1,Suburb,paris,-72.31226295360234,106.45833652779612
+138,Beautiful apartment in paris,97.51558738646084,Entire home/apt,5,1,2,Historic Area,paris,-3.7634542111387788,-57.6933234345357
+139,Beautiful apartment in paris,118.56850329927927,Entire home/apt,3,1,2,Business District,paris,80.33344567891945,-40.64002007315105
+140,Beautiful apartment in paris,183.57524712530576,Private room,3,2,1,Historic Area,paris,10.963355052666785,113.82878259335041
+141,Beautiful apartment in paris,180.74700908550307,Entire home/apt,2,2,1,Business District,paris,30.16117832151089,-99.8593515455183
+142,Beautiful apartment in paris,115.27392311009122,Private room,3,2,1,Suburb,paris,-69.68091267146744,-137.1023045298453
+143,Beautiful apartment in paris,108.30092568699999,Private room,1,2,1,Historic Area,paris,-64.16646045439387,0.4025222391911143
+144,Beautiful apartment in paris,172.3950267023743,Entire home/apt,5,3,1,Downtown,paris,-6.394812847258947,52.62846103196537
+145,Beautiful apartment in paris,134.80926010489523,Entire home/apt,3,3,1,Historic Area,paris,81.22766381707063,35.87559301673252
+146,Beautiful apartment in paris,164.3746180114408,Entire home/apt,3,2,2,Business District,paris,-25.058764513524793,76.99429629870508
+147,Beautiful apartment in paris,141.5328599479151,Private room,4,2,2,Historic Area,paris,67.94712743715604,-159.5695744177114
+148,Beautiful apartment in paris,167.56652872138005,Entire home/apt,5,3,2,Business District,paris,-68.34805318337193,-25.84741940698578
+149,Beautiful apartment in paris,172.74076496932395,Entire home/apt,5,3,2,Downtown,paris,21.06309724806782,-94.11461137955048
+150,Beautiful apartment in paris,52.611244573766996,Entire home/apt,3,2,1,Suburb,paris,18.110335843893267,93.28365343656867
+151,Beautiful apartment in paris,126.84910989580206,Entire home/apt,1,1,2,Downtown,paris,64.77745501264832,134.18297426172586
+152,Beautiful apartment in paris,166.6848773917321,Shared room,4,1,1,Business District,paris,-89.40299320711773,-78.71913330969065
+153,Beautiful apartment in paris,190.52893451604507,Private room,1,2,1,Suburb,paris,-55.81229990443701,-145.72149153501303
+154,Beautiful apartment in paris,133.40098151003548,Entire home/apt,3,1,2,Suburb,paris,-50.45622742269329,-88.76593368309715
+155,Beautiful apartment in paris,57.77249643642986,Private room,5,3,1,Historic Area,paris,80.99389585633273,-142.55694393878892
+156,Beautiful apartment in paris,212.4557912707173,Private room,5,1,2,Downtown,paris,-62.33514187141891,-63.92802019915665
+157,Beautiful apartment in paris,192.78257404225366,Entire home/apt,1,2,2,Business District,paris,-83.34677696029914,13.751488195857263
+158,Beautiful apartment in paris,155.27328441202226,Private room,2,1,2,Business District,paris,6.203069053525454,170.52514358335435
+159,Beautiful apartment in paris,126.77436171680952,Entire home/apt,3,1,2,Suburb,paris,5.140523238062698,-36.226708433510936
+160,Beautiful apartment in paris,180.01568957888537,Private room,5,1,2,Historic Area,paris,61.92845376621557,-100.7856274123364
+161,Beautiful apartment in paris,127.2524273701263,Private room,2,3,1,Business District,paris,80.79473703200438,-119.95137346649938
+162,Beautiful apartment in paris,193.80049751958194,Shared room,5,3,2,Historic Area,paris,6.93817958522358,-117.70568419007664
+163,Beautiful apartment in paris,239.83778206670388,Entire home/apt,5,3,1,Suburb,paris,77.39895283553798,-110.66483402587468
+164,Beautiful apartment in paris,125.61850909928641,Private room,2,2,1,Suburb,paris,40.52864723396934,94.41612811348091
+165,Beautiful apartment in paris,189.0220799066776,Entire home/apt,1,1,1,Suburb,paris,-42.379356960794695,-158.03002388432884
+166,Beautiful apartment in paris,117.24270125912281,Entire home/apt,3,3,1,Historic Area,paris,77.11572796990674,179.06497449949228
+167,Beautiful apartment in paris,201.36781397754686,Shared room,2,3,2,Business District,paris,30.139771712737456,8.167100819854
+168,Beautiful apartment in paris,137.6737113997897,Private room,2,1,1,Downtown,paris,-15.462732106325916,15.937881948297246
+169,Beautiful apartment in paris,222.39146660854917,Entire home/apt,5,2,2,Historic Area,paris,32.443575213047524,-51.27700366814227
+170,Beautiful apartment in paris,136.1166579681611,Private room,2,1,1,Suburb,paris,-17.763691006124844,68.49192938836336
+171,Beautiful apartment in paris,105.11419002508786,Entire home/apt,3,2,2,Downtown,paris,-69.44692176216734,-10.275717282912836
+172,Beautiful apartment in paris,133.2825967108232,Entire home/apt,1,1,2,Downtown,paris,39.41617449184196,-61.537937412762076
+173,Beautiful apartment in paris,138.84692807519326,Private room,1,3,2,Downtown,paris,58.33577019073388,-84.55017466510456
+174,Beautiful apartment in paris,161.81733514878312,Entire home/apt,1,3,2,Downtown,paris,41.18511582348978,153.2344344959734
+175,Beautiful apartment in paris,133.55644900246483,Entire home/apt,3,3,2,Downtown,paris,-48.75935980379822,-75.24377458112872
+176,Beautiful apartment in paris,162.27432789094235,Private room,5,2,1,Suburb,paris,82.19430242597033,-22.8984266052569
+177,Beautiful apartment in paris,163.15607010706032,Entire home/apt,3,1,1,Business District,paris,-85.45417889559194,-53.87709523807143
+178,Beautiful apartment in paris,128.62810091830696,Entire home/apt,2,2,1,Downtown,paris,-30.1166464723847,-148.97562212590705
+179,Beautiful apartment in paris,166.42020798202105,Entire home/apt,4,3,1,Business District,paris,-43.18336178371881,-113.06361798638383
+180,Beautiful apartment in paris,120.68793688651539,Private room,4,2,2,Business District,paris,-81.33727902932682,-111.77928888250247
+181,Beautiful apartment in paris,249.99070335071102,Private room,4,2,1,Historic Area,paris,-16.968655262039675,69.71382518027573
+182,Beautiful apartment in paris,164.95616946681707,Entire home/apt,1,2,1,Suburb,paris,22.16067122929941,-33.62925241230869
+183,Beautiful apartment in paris,180.61624370994448,Entire home/apt,3,1,1,Downtown,paris,68.85951542731823,101.50832270543708
+184,Beautiful apartment in paris,140.2328097835187,Private room,3,2,1,Business District,paris,88.14414891446461,75.2223327602965
+185,Beautiful apartment in paris,113.97018944002849,Private room,1,2,1,Historic Area,paris,55.45612555279166,-110.86208409742645
+186,Beautiful apartment in paris,191.80001957780559,Entire home/apt,2,2,2,Business District,paris,-5.6375066316915365,22.650091243236233
+187,Beautiful apartment in paris,166.4943162059896,Entire home/apt,4,3,2,Downtown,paris,40.26679667406552,87.44718457756903
+188,Beautiful apartment in paris,20.0,Shared room,4,3,1,Suburb,paris,61.85228194613532,47.89545245126027
+189,Beautiful apartment in paris,246.28243379370275,Entire home/apt,1,1,2,Suburb,paris,-6.244704644637352,36.00594291167312
+190,Beautiful apartment in paris,186.89125617266268,Entire home/apt,4,3,1,Downtown,paris,51.309798124589975,86.25991946427649
+191,Beautiful apartment in paris,130.94687045833862,Private room,5,1,2,Business District,paris,-3.122564703682187,-159.55893386772954
+192,Beautiful apartment in paris,180.28162125523508,Entire home/apt,3,3,2,Historic Area,paris,-20.43072164218991,83.31190105011581
+193,Beautiful apartment in paris,171.08219541080223,Entire home/apt,4,1,1,Suburb,paris,4.696350801077017,-81.84410526476579
+194,Beautiful apartment in paris,174.7641908188187,Private room,4,1,2,Suburb,paris,31.653852772886083,25.874011623367466
+195,Beautiful apartment in paris,106.47345670796777,Entire home/apt,5,1,1,Business District,paris,40.838770137347524,-92.77020190925731
+196,Beautiful apartment in paris,153.55778044402356,Entire home/apt,2,3,1,Business District,paris,-25.787471599420584,121.97432599446154
+197,Beautiful apartment in paris,165.10364473862018,Entire home/apt,2,2,2,Business District,paris,12.837645280086264,-6.998632451727843
+198,Beautiful apartment in paris,211.5954757782221,Private room,5,3,2,Historic Area,paris,73.77675733448046,51.45883632899407
+199,Beautiful apartment in paris,155.13029911888515,Private room,2,2,2,Business District,paris,85.73632201991515,105.86953565162213
+200,Beautiful apartment in paris,171.55966896989892,Entire home/apt,1,3,2,Historic Area,paris,-49.09534358688819,142.3134918256912
+201,Beautiful apartment in paris,104.48631387559774,Private room,5,2,1,Downtown,paris,-55.29039017159854,83.54235494496277
+202,Beautiful apartment in paris,153.36409965291634,Entire home/apt,3,3,1,Historic Area,paris,31.803414017156726,-126.44331257145393
+203,Beautiful apartment in paris,193.35357915733704,Entire home/apt,3,1,1,Business District,paris,-15.356900551780114,127.63165305088313
+204,Beautiful apartment in paris,115.79091364826775,Private room,3,1,1,Historic Area,paris,-85.63997908473533,42.68804971158221
+205,Beautiful apartment in paris,130.59535748594186,Entire home/apt,4,1,1,Historic Area,paris,-27.564863283488855,39.401913016898504
+206,Beautiful apartment in paris,101.80416671970518,Shared room,5,2,1,Historic Area,paris,55.21405382500538,151.68260152977177
+207,Beautiful apartment in paris,82.22917771542622,Private room,5,2,2,Suburb,paris,53.536847468972866,-90.42063996028207
+208,Beautiful apartment in paris,106.96263383992529,Entire home/apt,2,1,1,Business District,paris,-0.9566732130152644,-93.748457342148
+209,Beautiful apartment in paris,178.11610648188218,Private room,5,2,1,Historic Area,paris,-4.935971720243643,4.7496796901862695
+210,Beautiful apartment in paris,137.69452023661617,Entire home/apt,5,1,2,Business District,paris,14.311339638187945,90.31070395255142
+211,Beautiful apartment in paris,107.12852423201015,Private room,2,3,2,Downtown,paris,-50.50859209855632,-18.993345037736702
+212,Beautiful apartment in paris,258.95459214264736,Entire home/apt,5,2,1,Historic Area,paris,4.687852480371987,48.200900361264814
+213,Beautiful apartment in paris,114.91119267464373,Entire home/apt,5,2,1,Historic Area,paris,-88.01165518980329,-17.091099279821208
+214,Beautiful apartment in paris,181.22872508331855,Private room,1,3,2,Downtown,paris,-4.3992801390359375,39.739384975308724
+215,Beautiful apartment in paris,166.64862335408142,Private room,2,2,1,Business District,paris,-29.51081167489334,116.014428940936
+216,Beautiful apartment in paris,162.4089777310344,Entire home/apt,1,2,2,Downtown,paris,31.476529062658727,-115.02838940726761
+217,Beautiful apartment in paris,58.456140343890425,Entire home/apt,4,2,2,Downtown,paris,24.903645147472957,70.33627224215425
+218,Beautiful apartment in paris,213.5076030873849,Entire home/apt,2,3,2,Downtown,paris,-21.449541567094386,103.47326616174598
+219,Beautiful apartment in paris,165.97399416406273,Entire home/apt,5,1,1,Downtown,paris,-88.69086333385351,-19.039893306558326
+220,Beautiful apartment in paris,195.948241423381,Entire home/apt,5,1,1,Business District,paris,-44.59074670890712,-63.635912255572464
+221,Beautiful apartment in paris,206.93392145855998,Private room,1,3,2,Historic Area,paris,24.002613034049205,-175.12404338721524
+222,Beautiful apartment in paris,235.68351129223632,Entire home/apt,1,3,2,Downtown,paris,-76.97279825684919,106.95780804027368
+223,Beautiful apartment in paris,100.08243491932208,Private room,4,3,1,Downtown,paris,-70.62436406997651,-61.942082747044296
+224,Beautiful apartment in paris,114.06158179144612,Entire home/apt,4,1,1,Suburb,paris,26.466304422075694,-51.368591013101934
+225,Beautiful apartment in paris,120.89887349804724,Private room,5,3,1,Business District,paris,46.038132170872615,-59.03778128442758
+226,Beautiful apartment in paris,106.68568954728468,Entire home/apt,3,1,2,Downtown,paris,-32.12105255771182,-0.45384090755828765
+227,Beautiful apartment in paris,216.08392671499496,Private room,4,3,2,Suburb,paris,-1.858848207018866,72.89984635886776
+228,Beautiful apartment in paris,99.84007675484611,Entire home/apt,5,2,2,Downtown,paris,80.22804569705855,97.87072716018389
+229,Beautiful apartment in paris,131.0373422034629,Private room,4,1,1,Business District,paris,80.19784119167451,-38.674540654862994
+230,Beautiful apartment in paris,68.42515220764366,Entire home/apt,2,1,2,Suburb,paris,-34.649500596582584,58.716732616260856
+231,Beautiful apartment in paris,186.60180141666413,Entire home/apt,1,3,2,Suburb,paris,55.79781750307623,79.44633009767347
+232,Beautiful apartment in paris,143.61812901038,Entire home/apt,5,2,2,Business District,paris,16.909929505234587,-73.10976059614265
+233,Beautiful apartment in paris,194.165545476054,Entire home/apt,4,1,1,Suburb,paris,85.58720880306839,-145.21627096664642
+234,Beautiful apartment in paris,185.05006338594933,Private room,1,3,2,Suburb,paris,-4.029557452002635,142.0796594320065
+235,Beautiful apartment in paris,67.92791687852312,Entire home/apt,3,2,2,Downtown,paris,49.44723624280107,63.761749841373444
+236,Beautiful apartment in paris,159.2462643324552,Private room,4,1,1,Suburb,paris,48.264683330676775,53.31974719546491
+237,Beautiful apartment in paris,95.46417077324314,Entire home/apt,5,3,2,Historic Area,paris,-0.46208382604629605,-158.79509452368794
+238,Beautiful apartment in paris,157.05641755983774,Entire home/apt,2,2,1,Business District,paris,53.21342057351541,114.43430070141352
+239,Beautiful apartment in paris,120.69602967888085,Private room,1,1,1,Downtown,paris,-43.01274000474063,23.77949619097913
+240,Beautiful apartment in paris,241.68043292139586,Private room,1,1,2,Suburb,paris,-67.9944534677588,125.23839023432379
+241,Beautiful apartment in paris,283.17136887383253,Entire home/apt,2,2,1,Historic Area,paris,-13.47052596204307,170.84202614523412
+242,Beautiful apartment in paris,137.76095266376927,Private room,5,3,2,Downtown,paris,79.85351819404525,164.55611551688713
+243,Beautiful apartment in paris,154.94792970819094,Private room,3,3,1,Business District,paris,0.1340294764551686,128.19216470047468
+244,Beautiful apartment in paris,35.74610687836244,Private room,2,2,2,Suburb,paris,24.346644956446852,-176.0589454207072
+245,Beautiful apartment in paris,67.78543569081627,Entire home/apt,3,1,1,Business District,paris,22.349242063417563,138.86179496530434
+246,Beautiful apartment in paris,169.31006499708283,Private room,5,2,1,Business District,paris,-66.13688389148453,-152.97756702204762
+247,Beautiful apartment in paris,148.38170811940626,Entire home/apt,4,2,1,Suburb,paris,-19.746561172102147,126.42982926363618
+248,Beautiful apartment in paris,171.06445108993012,Private room,4,2,2,Suburb,paris,37.24901512593746,-79.13733529981549
+249,Beautiful apartment in paris,110.0986679977761,Entire home/apt,5,1,2,Downtown,paris,84.95821774453074,39.624601872012335
+250,Beautiful apartment in paris,165.13319889791802,Private room,3,2,2,Business District,paris,-59.75680710653529,-166.29543678604333
+251,Beautiful apartment in paris,23.525018601276315,Private room,2,2,1,Suburb,paris,-16.12045973895907,97.62541060256211
+252,Beautiful apartment in paris,119.53907051754614,Entire home/apt,5,1,1,Business District,paris,-72.88311603550872,-139.78579599613028
+253,Beautiful apartment in paris,173.32804841236577,Entire home/apt,5,1,2,Suburb,paris,-46.37223726313392,-32.15225819672213
+254,Beautiful apartment in paris,234.82838080420166,Private room,4,2,2,Business District,paris,-22.183318201292963,114.28056083710851
+255,Beautiful apartment in paris,144.15118716744647,Entire home/apt,2,3,1,Downtown,paris,7.315784631423071,70.32563874300067
+256,Beautiful apartment in paris,179.49139329673076,Entire home/apt,4,2,1,Business District,paris,-48.49796119696543,-177.82462913109592
+257,Beautiful apartment in paris,116.53170061851472,Entire home/apt,3,1,1,Suburb,paris,-49.03872098783657,-34.90835956468243
+258,Beautiful apartment in paris,172.17932211324714,Private room,3,1,2,Historic Area,paris,50.00939624523667,-164.9060938927771
+259,Beautiful apartment in paris,125.30442644315599,Private room,1,1,1,Downtown,paris,83.27549933043863,62.4599498946489
+260,Beautiful apartment in paris,247.7350524603899,Private room,5,3,2,Downtown,paris,-31.74966580473788,168.82145703119573
+261,Beautiful apartment in paris,133.55659208168942,Entire home/apt,2,1,1,Historic Area,paris,33.83856335442243,55.89405442827331
+262,Beautiful apartment in paris,141.5075687287073,Entire home/apt,2,3,2,Suburb,paris,-43.54551695557427,-99.22592479767992
+263,Beautiful apartment in paris,188.70773788529232,Entire home/apt,4,1,1,Downtown,paris,77.03140589381377,-52.116108456045566
+264,Beautiful apartment in paris,175.12227472517745,Shared room,4,1,1,Historic Area,paris,31.12242482977169,171.59420003704838
+265,Beautiful apartment in paris,131.72829414354524,Entire home/apt,2,2,2,Historic Area,paris,54.4818338347626,-99.34113166835398
+266,Beautiful apartment in paris,170.49126664680387,Entire home/apt,4,3,1,Business District,paris,-81.11627222415034,22.150466299599373
+267,Beautiful apartment in paris,97.26109131190887,Private room,1,2,1,Business District,paris,17.731074283312438,-35.836628874571886
+268,Beautiful apartment in paris,161.31612688034127,Private room,5,3,1,Suburb,paris,4.970219644508802,96.59350725415976
+269,Beautiful apartment in paris,177.46375128191335,Entire home/apt,1,1,2,Historic Area,paris,-37.260556755924235,132.26013791275938
+270,Beautiful apartment in paris,128.86634269558698,Entire home/apt,3,1,1,Business District,paris,-42.762602689682744,-57.298581233893174
+271,Beautiful apartment in paris,131.50395506919176,Entire home/apt,2,3,2,Suburb,paris,14.404464417054555,57.74269093177773
+272,Beautiful apartment in paris,118.52440046562445,Private room,1,2,1,Downtown,paris,37.167414301300525,17.65717110638184
+273,Beautiful apartment in paris,78.20605462532617,Entire home/apt,1,3,1,Business District,paris,-84.02890373366598,-79.759983580044
+274,Beautiful apartment in paris,170.76048630021324,Private room,4,3,2,Suburb,paris,12.13228474626679,-82.10131098731938
+275,Beautiful apartment in paris,126.24012749167511,Entire home/apt,4,3,2,Business District,paris,-59.317284789606845,13.907393111629432
+276,Beautiful apartment in paris,177.82191096800523,Private room,4,1,2,Downtown,paris,-64.7347083505019,-124.55896552837207
+277,Beautiful apartment in paris,140.87899346174362,Entire home/apt,3,3,2,Downtown,paris,22.16150785704322,111.89156273368974
+278,Beautiful apartment in paris,180.73978535059211,Entire home/apt,1,1,2,Business District,paris,-34.043378900854854,-155.15825788785529
+279,Beautiful apartment in paris,64.32093373755036,Private room,5,2,2,Downtown,paris,-10.641558035724472,-145.95318496500613
+280,Beautiful apartment in paris,92.69803386504216,Private room,4,1,1,Suburb,paris,-25.20021430084087,-56.79852878618367
+281,Beautiful apartment in paris,107.9048302190483,Private room,3,2,1,Business District,paris,26.700537627454267,-137.486967049032
+282,Beautiful apartment in paris,209.85270593406696,Private room,3,2,1,Business District,paris,-5.3784421080356,-8.747992348022706
+283,Beautiful apartment in paris,170.15574444085627,Entire home/apt,4,2,1,Downtown,paris,83.42255916683055,-36.116679440926674
+284,Beautiful apartment in paris,136.82443105208145,Entire home/apt,2,1,2,Suburb,paris,-26.57110336083624,79.85152651885812
+285,Beautiful apartment in paris,126.12027584298673,Entire home/apt,1,3,1,Business District,paris,43.25118124731034,163.08149587549934
+286,Beautiful apartment in paris,179.80509184048026,Private room,4,1,1,Business District,paris,-43.687337835051984,91.28109050608532
+287,Beautiful apartment in paris,120.54299407190143,Entire home/apt,5,2,1,Downtown,paris,1.5755566727064405,-115.39848136298244
+288,Beautiful apartment in paris,186.78004574967719,Entire home/apt,1,3,2,Downtown,paris,9.46255534235226,156.7876627671851
+289,Beautiful apartment in paris,139.2824144344897,Entire home/apt,3,1,2,Suburb,paris,-30.76032940870821,-38.83196428089582
+290,Beautiful apartment in paris,214.65120643246536,Private room,5,2,1,Suburb,paris,-5.079504795726763,-9.291830066311348
+291,Beautiful apartment in paris,102.76846310602484,Private room,1,2,2,Downtown,paris,-39.72984517827141,-28.232554546571208
+292,Beautiful apartment in paris,143.60128102035497,Private room,5,3,1,Suburb,paris,-88.91985929868324,-79.00307161642117
+293,Beautiful apartment in paris,104.05304519180788,Entire home/apt,3,1,2,Historic Area,paris,-51.18330570518183,142.21594360709423
+294,Beautiful apartment in paris,231.410108464602,Private room,4,3,1,Historic Area,paris,36.01155104877611,-60.394008277218205
+295,Beautiful apartment in paris,151.0428946907662,Entire home/apt,5,3,2,Downtown,paris,48.77334440736786,28.294729084636685
+296,Beautiful apartment in paris,99.63262864175292,Entire home/apt,4,3,1,Business District,paris,-39.56348391499441,-93.58790962524112
+297,Beautiful apartment in paris,104.8946912327541,Entire home/apt,3,3,1,Downtown,paris,-16.552260212747058,107.05513491726492
+298,Beautiful apartment in paris,175.70249596242508,Entire home/apt,3,1,2,Downtown,paris,-83.27418117505,98.71151743050717
+299,Beautiful apartment in paris,59.07468401631718,Private room,5,3,2,Downtown,paris,-47.328677802417495,-73.32763015906417
+300,Beautiful apartment in paris,141.08898054998312,Private room,5,2,2,Business District,paris,50.25947100701384,65.35946633164329
+301,Beautiful apartment in paris,107.37854751287232,Entire home/apt,3,2,2,Historic Area,paris,19.07752864771031,73.3944719141819
+302,Beautiful apartment in paris,142.0177719857456,Private room,5,2,1,Suburb,paris,-52.961306048213146,22.504109797715813
+303,Beautiful apartment in paris,155.06230494119876,Entire home/apt,5,3,1,Historic Area,paris,-43.66044087796221,36.21541761780125
+304,Beautiful apartment in paris,145.07758669824668,Entire home/apt,5,2,1,Suburb,paris,57.02436413812083,26.80366978468649
+305,Beautiful apartment in paris,136.6924300967527,Entire home/apt,5,1,1,Suburb,paris,-52.36484346991785,-150.52881456185557
+306,Beautiful apartment in paris,158.27912925514266,Entire home/apt,1,3,1,Downtown,paris,-29.85160934751638,61.295524096962595
+307,Beautiful apartment in paris,237.49519861458288,Entire home/apt,3,3,1,Downtown,paris,29.584564497835984,-10.880996458071138
+308,Beautiful apartment in paris,213.69430134104687,Private room,3,3,1,Suburb,paris,11.000229427454158,-22.155379005091135
+309,Beautiful apartment in paris,133.11415387910125,Private room,2,1,1,Business District,paris,-7.0433630579134245,129.5997187614483
+310,Beautiful apartment in paris,186.25081016895888,Private room,4,3,2,Business District,paris,71.95339637635396,-171.63838315399764
+311,Beautiful apartment in paris,183.80058153835847,Entire home/apt,2,3,1,Business District,paris,-50.4521167112907,-89.52662953484814
+312,Beautiful apartment in paris,131.04651472082176,Private room,5,2,2,Business District,paris,43.455580355339976,-136.29474005661132
+313,Beautiful apartment in paris,148.41157871983606,Private room,5,2,2,Downtown,paris,-61.368508688727,-167.27722394049871
+314,Beautiful apartment in paris,176.87580458082968,Shared room,1,3,2,Historic Area,paris,20.832090026786133,-80.75628083665887
+315,Beautiful apartment in paris,113.48293829126796,Entire home/apt,1,1,2,Historic Area,paris,66.71224141403638,175.85145820608398
+316,Beautiful apartment in paris,137.97017806099723,Shared room,1,2,1,Suburb,paris,-7.577678613935177,-82.71749764527344
+317,Beautiful apartment in paris,140.1159753637361,Private room,1,3,2,Business District,paris,40.37301129443921,58.9340951264777
+318,Beautiful apartment in paris,136.51600191377395,Private room,1,2,1,Downtown,paris,57.67080353981788,-137.41239958534027
+319,Beautiful apartment in paris,134.54829871477025,Entire home/apt,1,2,1,Downtown,paris,-65.51524352203151,36.66514681700278
+320,Beautiful apartment in paris,172.10918107013438,Entire home/apt,1,1,2,Downtown,paris,37.04884115077981,174.41333392979277
+321,Beautiful apartment in paris,151.32448756392876,Entire home/apt,1,3,1,Suburb,paris,75.57138431796173,-74.93849155423248
+322,Beautiful apartment in paris,181.96683021217115,Entire home/apt,1,2,1,Downtown,paris,13.746709773997964,125.3072218952098
+323,Beautiful apartment in paris,276.0063805010234,Entire home/apt,3,3,2,Suburb,paris,-56.497995984823916,179.12569693195275
+324,Beautiful apartment in paris,123.24861918859045,Shared room,1,1,2,Suburb,paris,-67.15034431399026,31.879471939467834
+325,Beautiful apartment in paris,160.8844152092459,Entire home/apt,4,1,1,Suburb,paris,-43.247640515985374,-68.61560384590727
+326,Beautiful apartment in paris,175.4290517150393,Entire home/apt,1,2,1,Suburb,paris,-71.36761157699713,62.47125356369622
+327,Beautiful apartment in paris,204.59682406850715,Entire home/apt,5,1,1,Downtown,paris,2.41093288530854,124.14535425670277
+328,Beautiful apartment in paris,171.7227545190719,Entire home/apt,5,2,1,Downtown,paris,-77.45315711278778,-118.31391253368781
+329,Beautiful apartment in paris,95.35746155623067,Entire home/apt,1,3,2,Historic Area,paris,-49.78716756547924,-17.094325017076812
+330,Beautiful apartment in paris,116.87910787452391,Entire home/apt,1,2,2,Downtown,paris,-10.816120095801423,-65.09242435541725
+331,Beautiful apartment in paris,157.32279768339754,Entire home/apt,5,2,2,Business District,paris,-4.6953449276361425,-77.99076109354324
+332,Beautiful apartment in paris,115.45706140812851,Private room,4,1,2,Business District,paris,11.7717273264536,129.89565386646217
+333,Beautiful apartment in paris,76.17855692659833,Entire home/apt,2,3,1,Suburb,paris,37.01069329513078,-28.20455754413814
+334,Beautiful apartment in paris,109.68076781296442,Private room,3,3,2,Suburb,paris,-81.49884486021584,-57.932516950591406
+335,Beautiful apartment in paris,109.95185248919755,Shared room,5,2,1,Suburb,paris,-75.48822860835901,37.26379491336493
+336,Beautiful apartment in paris,99.53147409103363,Entire home/apt,1,3,1,Historic Area,paris,-79.04535267513947,-101.01543133054274
+337,Beautiful apartment in paris,276.33760304013845,Private room,3,3,2,Suburb,paris,-13.832943216316139,-97.23834339549158
+338,Beautiful apartment in paris,165.76477154570952,Entire home/apt,1,2,1,Historic Area,paris,-82.46736992107182,7.303943113741667
+339,Beautiful apartment in paris,155.77844450888253,Entire home/apt,2,2,1,Suburb,paris,44.294628029638716,-32.66181768737371
+340,Beautiful apartment in paris,195.97529460221952,Entire home/apt,2,3,1,Business District,paris,-49.85996741307399,-73.80634178796319
+341,Beautiful apartment in paris,239.91446038158415,Entire home/apt,5,2,2,Suburb,paris,79.05824879219256,-160.5775923813232
+342,Beautiful apartment in paris,169.33355676440138,Shared room,3,1,1,Downtown,paris,-2.447324082519941,7.478725909867762
+343,Beautiful apartment in paris,200.87758690828113,Entire home/apt,3,3,1,Suburb,paris,-9.661364560403712,113.97931401638704
+344,Beautiful apartment in paris,124.89902540307716,Entire home/apt,2,2,1,Downtown,paris,50.496964675110036,126.49579390298084
+345,Beautiful apartment in paris,104.68459312476645,Entire home/apt,1,3,1,Downtown,paris,38.36771710073839,-95.24160729861111
+346,Beautiful apartment in paris,195.4591562096989,Entire home/apt,5,3,2,Downtown,paris,19.31562737066571,35.870833421095796
+347,Beautiful apartment in paris,194.50144934782116,Private room,4,1,2,Downtown,paris,78.3264071250666,128.11727140665852
+348,Beautiful apartment in paris,189.810219864259,Entire home/apt,2,1,1,Historic Area,paris,-13.99333302232614,-32.8586658205447
+349,Beautiful apartment in paris,156.27923903824168,Entire home/apt,2,3,1,Historic Area,paris,55.53570163901156,155.56925423071027
+350,Beautiful apartment in paris,111.02298116465539,Entire home/apt,5,1,1,Suburb,paris,-21.58326976575266,145.07227048663907
+351,Beautiful apartment in paris,125.97211448440052,Entire home/apt,1,2,2,Suburb,paris,60.902221373298886,-105.07179692922863
+352,Beautiful apartment in paris,207.75358369552782,Entire home/apt,3,3,2,Historic Area,paris,-43.29456678612565,-86.77266015592664
+353,Beautiful apartment in paris,120.45686007349549,Entire home/apt,2,1,1,Suburb,paris,-37.93192688951415,-115.0408804874512
+354,Beautiful apartment in paris,159.31263376808818,Entire home/apt,5,3,1,Suburb,paris,32.01651612314171,-109.42043347630718
+355,Beautiful apartment in paris,111.45524287526322,Private room,5,3,2,Historic Area,paris,-51.71160690867666,146.8303513824593
+356,Beautiful apartment in paris,140.44099938418256,Entire home/apt,5,2,1,Historic Area,paris,-48.75224633542282,155.2096473093443
+357,Beautiful apartment in paris,95.97286158011477,Private room,3,2,2,Suburb,paris,-35.05276277686535,-161.31699317335287
+358,Beautiful apartment in paris,146.26991589950623,Shared room,2,2,1,Historic Area,paris,32.20717853886765,33.69720804199372
+359,Beautiful apartment in paris,126.123115568194,Private room,5,1,1,Business District,paris,70.08985663618174,23.123362628725772
+360,Beautiful apartment in paris,64.67257169815036,Entire home/apt,3,1,1,Downtown,paris,31.422177202857597,-39.40284717919445
+361,Beautiful apartment in paris,182.74145856196185,Private room,1,1,1,Downtown,paris,59.00656398194255,47.411133416318535
+362,Beautiful apartment in paris,180.46573961623744,Private room,4,2,2,Business District,paris,7.840906145004553,161.05241718390602
+363,Beautiful apartment in paris,152.8065453306573,Private room,2,3,2,Business District,paris,-77.59382015787385,-118.70824222002739
+364,Beautiful apartment in paris,93.79182898138248,Entire home/apt,3,2,2,Suburb,paris,-71.91608192846988,-136.65207250207598
+365,Beautiful apartment in paris,94.48310356817485,Entire home/apt,4,1,1,Suburb,paris,9.790556106044775,-167.97939450156875
+366,Beautiful apartment in paris,266.52871467649146,Shared room,4,1,1,Downtown,paris,-30.99582564442027,-49.02000917754836
+367,Beautiful apartment in paris,20.0,Entire home/apt,3,1,2,Suburb,paris,-50.297746745350324,-58.453748251968236
+368,Beautiful apartment in paris,95.4686501244097,Entire home/apt,3,2,2,Downtown,paris,-6.073753085528253,-24.90491226288819
+369,Beautiful apartment in paris,257.47948790222614,Entire home/apt,3,1,1,Suburb,paris,29.969413362774276,1.1916111171416333
+370,Beautiful apartment in paris,273.1310569426129,Private room,5,2,2,Suburb,paris,-20.701449407545482,92.81663785096367
+371,Beautiful apartment in paris,234.9568560750466,Entire home/apt,1,3,1,Downtown,paris,54.4576062883215,-38.8391794352934
+372,Beautiful apartment in paris,176.59241486655574,Private room,5,2,2,Business District,paris,42.93418438285087,-60.97928062995592
+373,Beautiful apartment in paris,118.17920352230202,Entire home/apt,4,1,1,Business District,paris,42.28467878872203,117.6763752934657
+374,Beautiful apartment in paris,65.86790429973507,Entire home/apt,4,3,1,Suburb,paris,87.33414414192993,125.92680143531629
+375,Beautiful apartment in paris,170.30749760464644,Entire home/apt,4,1,2,Business District,paris,-36.85860407310573,-96.20425285439286
+376,Beautiful apartment in paris,111.84744352217646,Private room,3,3,2,Suburb,paris,26.050605541361136,-66.718143823929
+377,Beautiful apartment in paris,222.5811122196619,Entire home/apt,2,1,1,Historic Area,paris,63.98610122885643,117.04189352763177
+378,Beautiful apartment in paris,57.32526213130403,Entire home/apt,5,2,1,Historic Area,paris,14.314398104503965,-151.41303205280465
+379,Beautiful apartment in paris,160.02126634944975,Entire home/apt,2,1,2,Historic Area,paris,52.11039170077066,-62.69515905933436
+380,Beautiful apartment in paris,196.43722382887526,Entire home/apt,1,2,1,Business District,paris,-15.398606548815792,-18.593961465289965
+381,Beautiful apartment in paris,200.6330564350057,Private room,1,2,2,Business District,paris,16.28844221786484,-112.65421852779443
+382,Beautiful apartment in paris,191.68147965202098,Entire home/apt,5,3,1,Downtown,paris,-79.98004929522091,-115.23088922014865
+383,Beautiful apartment in paris,167.02306284897966,Entire home/apt,4,2,2,Business District,paris,87.43816904846642,-27.049659115129657
+384,Beautiful apartment in paris,156.38601868696898,Entire home/apt,1,2,1,Suburb,paris,54.00332666071512,91.62782090454806
+385,Beautiful apartment in paris,195.3987627809793,Entire home/apt,2,2,1,Downtown,paris,66.3856328936609,122.48387263714585
+386,Beautiful apartment in paris,167.03068318157239,Private room,2,3,1,Business District,paris,34.972970065730294,172.52463331302243
+387,Beautiful apartment in paris,168.64162029176782,Entire home/apt,3,1,1,Downtown,paris,-56.510994094434096,-153.36574196698115
+388,Beautiful apartment in paris,151.7188239830616,Entire home/apt,4,1,1,Business District,paris,-84.4148803647542,-101.99440758744264
+389,Beautiful apartment in paris,130.74479843186995,Entire home/apt,3,2,1,Suburb,paris,65.63818939248245,92.38674325831118
+390,Beautiful apartment in paris,82.50305585923499,Private room,5,2,1,Historic Area,paris,-18.660482327497846,14.615534180038253
+391,Beautiful apartment in paris,91.12912662843411,Entire home/apt,1,1,2,Historic Area,paris,-42.504322312814416,-62.03528137352944
+392,Beautiful apartment in paris,130.83983825810807,Entire home/apt,3,2,2,Suburb,paris,11.10113259101,-105.98772195099232
+393,Beautiful apartment in paris,143.97485347468694,Private room,3,1,1,Downtown,paris,-14.238265954370519,-79.0280814087187
+394,Beautiful apartment in paris,101.61552996026943,Private room,5,3,2,Historic Area,paris,27.299879223760257,-25.455977891657312
+395,Beautiful apartment in paris,97.87988653269578,Entire home/apt,2,2,2,Business District,paris,-2.9172180501875573,-116.22556097782821
+396,Beautiful apartment in paris,131.76958640511228,Entire home/apt,2,2,1,Business District,paris,35.50196527924871,167.12134411563022
+397,Beautiful apartment in paris,195.10291233963522,Entire home/apt,5,1,2,Downtown,paris,63.61618851164573,-141.26815994404524
+398,Beautiful apartment in paris,43.99389018542121,Private room,2,1,1,Downtown,paris,-54.79973802795797,174.80787641611886
+399,Beautiful apartment in paris,103.08353979816253,Shared room,5,3,2,Suburb,paris,-30.702081498212372,123.08158296024214
+400,Beautiful apartment in paris,158.07976593658626,Entire home/apt,2,2,2,Historic Area,paris,-11.373194417284992,-27.665417695053918
+401,Beautiful apartment in paris,214.33459248918075,Private room,5,1,2,Downtown,paris,83.17052064497489,86.33388037975567
+402,Beautiful apartment in paris,258.04155141575785,Entire home/apt,2,3,1,Historic Area,paris,-24.239949561452647,61.74548773069898
+403,Beautiful apartment in paris,132.89088210260616,Private room,3,1,2,Historic Area,paris,-21.40202707332668,-103.21670953838486
+404,Beautiful apartment in paris,132.1614468231045,Private room,3,1,1,Business District,paris,27.625054132721004,-57.93476899717929
+405,Beautiful apartment in paris,143.1151895651353,Private room,2,3,1,Downtown,paris,-14.544052219809132,4.724122609964837
+406,Beautiful apartment in paris,161.35552477621152,Entire home/apt,5,3,2,Suburb,paris,81.22027421512894,49.62390475958168
+407,Beautiful apartment in paris,147.7549935278311,Entire home/apt,3,3,1,Downtown,paris,71.00437688557989,15.442193288383748
+408,Beautiful apartment in paris,155.82776431418625,Private room,1,3,1,Historic Area,paris,2.4135799996211347,-9.724514037669422
+409,Beautiful apartment in paris,83.18215383646552,Entire home/apt,2,3,2,Business District,paris,26.05954211061298,-20.465181556235933
+410,Beautiful apartment in paris,66.90041492708335,Entire home/apt,1,3,1,Downtown,paris,-79.5544988609483,-0.6247802537935456
+411,Beautiful apartment in paris,185.7655100028197,Entire home/apt,1,2,2,Downtown,paris,35.231495045831664,-23.633452855450685
+412,Beautiful apartment in paris,140.360924976246,Entire home/apt,4,3,2,Downtown,paris,37.296157130825804,14.878827916457738
+413,Beautiful apartment in paris,191.67551366422907,Private room,1,2,1,Suburb,paris,-25.344126784222553,139.67470765680002
+414,Beautiful apartment in paris,161.18879885717405,Entire home/apt,1,1,2,Suburb,paris,-50.45708094745092,47.81855269966019
+415,Beautiful apartment in paris,78.34773894485983,Entire home/apt,4,1,2,Suburb,paris,74.71411232706302,80.14351499587445
+416,Beautiful apartment in paris,227.66115314380437,Entire home/apt,4,3,1,Suburb,paris,-13.19311785507702,35.09392814307955
+417,Beautiful apartment in paris,151.5678754230424,Private room,4,1,1,Business District,paris,27.667098864307917,51.48636566904082
+418,Beautiful apartment in paris,112.63761539959228,Private room,5,3,1,Business District,paris,-84.00081690427393,28.205938241344853
+419,Beautiful apartment in paris,123.28995914488249,Entire home/apt,4,3,1,Suburb,paris,-15.46791001616947,-170.32805200950366
+420,Beautiful apartment in paris,89.43262124429026,Entire home/apt,5,2,2,Historic Area,paris,57.10658598249839,179.85541759200714
+421,Beautiful apartment in paris,166.63545999616431,Entire home/apt,2,1,2,Suburb,paris,-20.236319927871293,-167.9006735233572
+422,Beautiful apartment in paris,144.44074657244468,Entire home/apt,5,3,2,Suburb,paris,18.569008824637834,-37.74671703588467
+423,Beautiful apartment in paris,250.93095264094262,Private room,2,1,2,Historic Area,paris,-52.2259559127829,-142.15835581238397
+424,Beautiful apartment in paris,175.99689775847776,Entire home/apt,4,2,2,Downtown,paris,-15.025383208879276,-145.1057578412643
+425,Beautiful apartment in paris,247.90187063970848,Entire home/apt,4,1,1,Historic Area,paris,76.9747892495736,105.66970260281408
+426,Beautiful apartment in paris,101.93707287852266,Entire home/apt,2,2,2,Historic Area,paris,11.96131494618669,-26.666719431092304
+427,Beautiful apartment in paris,133.45961475113864,Private room,3,2,2,Business District,paris,72.34766263672768,108.40993498755535
+428,Beautiful apartment in paris,194.5056700228202,Private room,5,2,2,Downtown,paris,72.36347390811778,-81.79687055490066
+429,Beautiful apartment in paris,179.445473529784,Private room,1,3,2,Historic Area,paris,79.94660407640632,-87.67339494975548
+430,Beautiful apartment in paris,149.21858213247316,Entire home/apt,4,3,1,Suburb,paris,71.17049881441895,-89.55670254679363
+431,Beautiful apartment in paris,96.17606268143382,Entire home/apt,5,1,1,Historic Area,paris,-89.40939677814589,41.81242550685093
+432,Beautiful apartment in paris,41.08624438129806,Private room,5,3,1,Business District,paris,78.12268048468744,113.399780344416
+433,Beautiful apartment in paris,139.0034148099281,Entire home/apt,4,3,2,Historic Area,paris,-65.25730096463225,-17.186036372913406
+434,Beautiful apartment in paris,141.13862693143736,Private room,2,1,2,Suburb,paris,-82.8132747999929,-43.470399369210355
+435,Beautiful apartment in paris,156.40238993002956,Entire home/apt,4,2,2,Downtown,paris,-80.0300637759505,170.48863951259375
+436,Beautiful apartment in paris,77.71931170481867,Entire home/apt,5,2,1,Business District,paris,-27.195084868241956,-137.96854703581005
+437,Beautiful apartment in paris,106.03571005676767,Entire home/apt,3,1,2,Downtown,paris,21.744735348382846,-4.812234463838706
+438,Beautiful apartment in paris,169.59280268955513,Private room,2,3,1,Business District,paris,-17.583984626580445,-32.944408854683616
+439,Beautiful apartment in paris,179.25199777190605,Entire home/apt,4,1,2,Suburb,paris,-85.4002287631117,-144.67442522871946
+440,Beautiful apartment in paris,160.0479975167168,Private room,1,1,1,Business District,paris,-4.233125848551353,-83.4478696482411
+441,Beautiful apartment in paris,132.67225630884244,Private room,4,3,1,Downtown,paris,-10.416466391331582,-169.76116347151967
+442,Beautiful apartment in paris,90.64677996894734,Private room,5,1,2,Downtown,paris,46.23286779029644,135.70354403386455
+443,Beautiful apartment in paris,197.69457468829228,Entire home/apt,5,3,2,Historic Area,paris,-39.6696782834211,38.82583043654441
+444,Beautiful apartment in paris,186.3487415419155,Entire home/apt,1,3,1,Downtown,paris,-50.84438871701391,113.40665923329027
+445,Beautiful apartment in paris,121.29284644067292,Shared room,2,1,1,Historic Area,paris,-43.93098761820728,7.759602865076317
+446,Beautiful apartment in paris,191.66089890194206,Entire home/apt,5,2,1,Downtown,paris,-35.326831926627364,35.82353859188197
+447,Beautiful apartment in paris,146.5460939191225,Entire home/apt,2,3,1,Historic Area,paris,17.849677206089964,72.30761201129937
+448,Beautiful apartment in paris,115.88387160434159,Entire home/apt,2,2,1,Suburb,paris,-5.1254126186256315,146.88418588711738
+449,Beautiful apartment in paris,196.33633157308194,Entire home/apt,4,3,2,Historic Area,paris,-29.358978267769572,-146.9693203826955
+450,Beautiful apartment in paris,155.00836299427544,Entire home/apt,2,2,1,Downtown,paris,-22.62345150893789,-60.85857789513831
+451,Beautiful apartment in paris,128.5946925863365,Private room,5,1,2,Suburb,paris,-23.233741171384295,75.24942865200018
+452,Beautiful apartment in paris,85.8844239060416,Private room,5,3,2,Business District,paris,85.03320504785714,165.00620268050142
+453,Beautiful apartment in paris,90.51427620578622,Entire home/apt,3,1,2,Downtown,paris,-48.06054215046854,173.09067425640194
+454,Beautiful apartment in paris,192.35038680809072,Private room,2,1,2,Historic Area,paris,57.25108084900654,49.71708328941446
+455,Beautiful apartment in paris,172.64567955631856,Entire home/apt,3,1,2,Business District,paris,37.47795076587367,-110.30454800824778
+456,Beautiful apartment in paris,91.51784019330088,Entire home/apt,4,3,1,Historic Area,paris,-88.9973989913609,-137.08479189097557
+457,Beautiful apartment in paris,90.56924590022709,Shared room,3,1,2,Business District,paris,88.77171926258782,160.57571194095317
+458,Beautiful apartment in paris,255.1267023271801,Entire home/apt,2,1,1,Suburb,paris,46.15908671404324,-23.7860317934973
+459,Beautiful apartment in paris,173.23126028390257,Private room,5,3,2,Downtown,paris,32.84092554314245,-109.86622802543347
+460,Beautiful apartment in paris,210.47711598056307,Entire home/apt,4,1,1,Suburb,paris,-17.041552618205287,156.2013056799364
+461,Beautiful apartment in paris,224.61274265877074,Private room,2,3,2,Downtown,paris,9.936556004572125,-142.3712622368477
+462,Beautiful apartment in paris,103.5914723790477,Entire home/apt,4,1,1,Business District,paris,-44.41123877985537,82.64559486854705
+463,Beautiful apartment in paris,237.1379466997463,Entire home/apt,1,2,1,Suburb,paris,-83.61298707377445,45.0946899156003
+464,Beautiful apartment in paris,96.1090817424564,Entire home/apt,2,1,1,Downtown,paris,60.48389852027512,-148.41552082287893
+465,Beautiful apartment in paris,186.46002231644374,Entire home/apt,1,2,2,Business District,paris,71.36720886261091,-58.050433569800816
+466,Beautiful apartment in paris,144.20098957546756,Entire home/apt,3,3,1,Suburb,paris,-60.75528540943682,-126.02495176559617
+467,Beautiful apartment in paris,186.17458369696988,Private room,2,2,2,Suburb,paris,51.670097252231926,37.61949331193807
+468,Beautiful apartment in paris,139.464607613042,Entire home/apt,1,3,2,Suburb,paris,43.407481191418555,-8.239308596125625
+469,Beautiful apartment in paris,177.4511317269214,Private room,5,1,1,Suburb,paris,-57.89249965150372,-178.46095512222325
+470,Beautiful apartment in paris,218.0950400324814,Entire home/apt,3,2,2,Historic Area,paris,-14.070815536537111,171.2558038622069
+471,Beautiful apartment in paris,205.98258376509287,Entire home/apt,2,1,2,Business District,paris,-13.903574249861393,-54.14952603976545
+472,Beautiful apartment in paris,146.90477662823258,Shared room,2,2,2,Historic Area,paris,46.79356649494474,-87.046418578662
+473,Beautiful apartment in paris,102.32144082310239,Shared room,5,3,2,Business District,paris,60.778963039689984,-99.92053591412304
+474,Beautiful apartment in paris,135.1223527769202,Entire home/apt,5,3,1,Business District,paris,-72.94047814955321,-122.82627737751558
+475,Beautiful apartment in paris,172.20852544020968,Private room,1,3,2,Business District,paris,11.334462282756519,179.68934743794352
+476,Beautiful apartment in paris,182.60006344038808,Entire home/apt,1,3,1,Downtown,paris,47.11472944719935,-73.76059156262225
+477,Beautiful apartment in paris,203.50098823919242,Entire home/apt,1,1,2,Business District,paris,51.51430693172853,-34.01514099925862
+478,Beautiful apartment in paris,113.44715544906934,Entire home/apt,4,1,1,Suburb,paris,-63.3611656025264,133.68812982411202
+479,Beautiful apartment in paris,103.38286839740125,Shared room,3,1,1,Historic Area,paris,4.590925767142934,51.079501275436144
+480,Beautiful apartment in paris,99.01094993902791,Shared room,2,1,2,Suburb,paris,64.36056714528652,-47.27001177170189
+481,Beautiful apartment in paris,140.14700253249066,Entire home/apt,3,1,2,Suburb,paris,-32.66665621464885,143.3982369325871
+482,Beautiful apartment in paris,160.71096545716367,Private room,5,3,2,Historic Area,paris,-13.478958195876515,89.90071279689607
+483,Beautiful apartment in paris,168.49786925931025,Private room,3,1,2,Suburb,paris,54.78453204053983,-97.95581728498813
+484,Beautiful apartment in paris,79.28114371920562,Entire home/apt,3,1,2,Downtown,paris,-73.92248618692278,51.746038055971354
+485,Beautiful apartment in paris,102.33180415360027,Private room,1,1,1,Suburb,paris,64.70879218001608,152.06345938526454
+486,Beautiful apartment in paris,114.8722529097441,Entire home/apt,5,3,1,Suburb,paris,-33.991790988454376,-1.2740837578514856
+487,Beautiful apartment in paris,237.88017460223642,Entire home/apt,3,3,1,Historic Area,paris,-89.73894301359711,84.10046501940019
+488,Beautiful apartment in paris,130.9451928634247,Private room,2,3,2,Suburb,paris,-47.85135388985551,169.5973478360973
+489,Beautiful apartment in paris,76.16327819059394,Entire home/apt,1,3,2,Historic Area,paris,-73.88988463880884,68.54909072227665
+490,Beautiful apartment in paris,169.07434950799222,Entire home/apt,3,1,2,Business District,paris,-73.37071674067606,-143.122071684211
+491,Beautiful apartment in paris,144.56896670242142,Entire home/apt,5,1,1,Business District,paris,34.71043214566646,-91.95856166473584
+492,Beautiful apartment in paris,91.25453994056839,Private room,2,2,2,Downtown,paris,-51.484259584968335,34.23471744335362
+493,Beautiful apartment in paris,126.31760679891693,Entire home/apt,5,1,1,Historic Area,paris,78.25362533585684,-80.79990646611381
+494,Beautiful apartment in paris,132.93093819265457,Entire home/apt,5,3,1,Historic Area,paris,2.960018386434726,164.71501394009033
+495,Beautiful apartment in paris,143.8434490099964,Private room,5,3,2,Historic Area,paris,-7.182313568114665,-34.07326775201744
+496,Beautiful apartment in paris,196.49854968639582,Entire home/apt,4,1,1,Downtown,paris,-11.828966720372705,-15.397053936348584
+497,Beautiful apartment in paris,178.02624251010602,Private room,2,2,1,Downtown,paris,34.66577514089373,72.57675364924222
+498,Beautiful apartment in paris,156.25164358147475,Entire home/apt,5,3,1,Suburb,paris,-8.592702745750486,8.729903283074691
+499,Beautiful apartment in paris,199.30543535406252,Entire home/apt,4,2,2,Historic Area,paris,-66.85193587946547,-42.42745192004341
+500,Beautiful apartment in paris,129.5096722699039,Entire home/apt,1,3,1,Downtown,paris,68.43099251533619,-152.41036494435164
+501,Beautiful apartment in paris,113.74346662812997,Entire home/apt,4,3,2,Business District,paris,-12.888837193381434,34.72041222283099
+502,Beautiful apartment in paris,165.43694736847635,Private room,1,1,2,Business District,paris,-76.67917637408955,132.32881108585246
+503,Beautiful apartment in paris,161.5770130344128,Entire home/apt,4,3,1,Historic Area,paris,5.285877749596992,66.87447903362022
+504,Beautiful apartment in paris,76.20463339436748,Private room,5,2,2,Business District,paris,26.522434522026614,-42.661796383097226
+505,Beautiful apartment in paris,224.66171814142444,Entire home/apt,4,2,1,Suburb,paris,-40.39515645160346,-134.01861673567342
+506,Beautiful apartment in paris,99.0626099692911,Private room,4,1,2,Suburb,paris,54.06127338129161,113.88174728552781
+507,Beautiful apartment in paris,176.47359940446978,Private room,5,3,2,Historic Area,paris,30.559652286725466,159.02941040323373
+508,Beautiful apartment in paris,177.6380838677206,Entire home/apt,1,2,2,Downtown,paris,27.06141046759801,-40.22172331334468
+509,Beautiful apartment in paris,20.0,Entire home/apt,5,1,2,Downtown,paris,-14.25150848379704,82.31118810626214
+510,Beautiful apartment in paris,161.3609451213617,Private room,2,2,2,Downtown,paris,83.1447542540318,-32.125161639327956
+511,Beautiful apartment in paris,231.87072596828557,Private room,4,1,2,Downtown,paris,-40.64594976913543,0.8160979867917888
+512,Beautiful apartment in paris,114.49358895823534,Entire home/apt,2,2,2,Historic Area,paris,13.986990182781469,121.13149702190748
+513,Beautiful apartment in paris,55.106392203092355,Entire home/apt,5,3,1,Suburb,paris,-34.370071654928836,-149.96723680398472
+514,Beautiful apartment in paris,144.14073843722974,Entire home/apt,5,2,1,Historic Area,paris,44.06485553487971,10.920725563213836
+515,Beautiful apartment in paris,173.3025624435273,Private room,3,2,1,Historic Area,paris,-81.39753290337813,-102.73670111835992
+516,Beautiful apartment in paris,145.63831789197812,Private room,2,1,2,Business District,paris,-81.73910378249114,-57.669859621525546
+517,Beautiful apartment in paris,102.48348549954781,Shared room,3,1,1,Suburb,paris,55.95497451338244,51.99437687121872
+518,Beautiful apartment in paris,98.48567987069944,Entire home/apt,2,1,2,Downtown,paris,-11.831731008539208,-170.1977715587346
+519,Beautiful apartment in paris,68.89172153959436,Entire home/apt,3,2,2,Suburb,paris,-28.58759017193597,33.77703563033859
+520,Beautiful apartment in paris,56.252380056291,Entire home/apt,3,1,2,Business District,paris,19.354835191560923,-77.96079379665011
+521,Beautiful apartment in paris,132.84732361001767,Entire home/apt,2,3,2,Historic Area,paris,36.341881896415245,61.01436989090598
+522,Beautiful apartment in paris,171.20156840665203,Entire home/apt,5,1,2,Suburb,paris,-53.78375756800681,-129.03071331130047
+523,Beautiful apartment in paris,157.95803975417218,Entire home/apt,1,1,2,Business District,paris,-56.62237654714832,84.89217737382432
+524,Beautiful apartment in paris,162.54454582941835,Private room,5,3,2,Historic Area,paris,82.46713459677866,52.43029911467215
+525,Beautiful apartment in paris,181.59140588848553,Entire home/apt,1,1,2,Downtown,paris,16.13957514922248,169.64705983692642
+526,Beautiful apartment in paris,215.41129900961386,Entire home/apt,2,1,1,Suburb,paris,-19.779034087031732,148.0447307729333
+527,Beautiful apartment in paris,151.38205894207962,Private room,4,2,2,Downtown,paris,54.25950504051116,-78.01096924810716
+528,Beautiful apartment in paris,167.23707961878685,Shared room,5,2,1,Downtown,paris,4.528612580025097,-170.1660338188427
+529,Beautiful apartment in paris,167.56993177836466,Entire home/apt,3,1,1,Business District,paris,-46.500694132575354,55.9326820002328
+530,Beautiful apartment in paris,157.36547024899028,Private room,5,3,2,Business District,paris,-52.78764498451671,37.039460041682105
+531,Beautiful apartment in paris,150.96169647506994,Entire home/apt,2,1,1,Historic Area,paris,-18.56533208943209,-170.1256432440794
+532,Beautiful apartment in paris,155.0156760681714,Entire home/apt,4,1,2,Downtown,paris,64.78125484677832,-135.83608948706663
+533,Beautiful apartment in paris,228.0760652723289,Private room,4,1,1,Business District,paris,-78.93937511203339,30.4926136329548
+534,Beautiful apartment in paris,221.62282438071497,Private room,5,2,2,Business District,paris,-50.66531986414263,148.2578150556571
+535,Beautiful apartment in paris,64.64411379239066,Private room,5,3,1,Downtown,paris,70.76732739346645,146.3400995448265
+536,Beautiful apartment in paris,160.93087534404998,Private room,5,3,2,Historic Area,paris,-68.08777758553491,-125.46538033965305
+537,Beautiful apartment in paris,150.34979732613616,Entire home/apt,2,3,1,Downtown,paris,23.332629287550304,-41.55337929411016
+538,Beautiful apartment in paris,213.0086162269963,Entire home/apt,1,2,2,Historic Area,paris,-51.56795373821548,-164.44696883321734
+539,Beautiful apartment in paris,148.21064436792778,Entire home/apt,1,2,2,Historic Area,paris,19.056032552139897,-11.062135309345535
+540,Beautiful apartment in paris,162.57453584889006,Entire home/apt,3,1,1,Business District,paris,-21.041249968038215,91.11004548235405
+541,Beautiful apartment in paris,117.50394544015373,Entire home/apt,2,2,1,Downtown,paris,-71.69815864242146,104.3901760916201
+542,Beautiful apartment in paris,190.67187059347145,Entire home/apt,4,1,1,Downtown,paris,14.845512159739144,-0.3637920252337494
+543,Beautiful apartment in paris,87.8041490090641,Private room,3,2,1,Business District,paris,32.947694475225475,-145.48691710504139
+544,Beautiful apartment in paris,134.73252892143964,Private room,4,1,2,Suburb,paris,32.44907141384451,-42.70896893463609
+545,Beautiful apartment in paris,97.28873569985409,Private room,4,2,1,Suburb,paris,24.66619363308773,155.55670559077117
+546,Beautiful apartment in paris,134.95442545976832,Entire home/apt,5,3,1,Downtown,paris,0.0404605683982453,-97.33947965290271
+547,Beautiful apartment in paris,122.55221104243401,Private room,4,1,2,Business District,paris,3.505071034678622,-64.88839803141846
+548,Beautiful apartment in paris,191.845373473235,Private room,4,2,2,Historic Area,paris,24.415219765432724,88.85778316670553
+549,Beautiful apartment in paris,139.05423244098841,Shared room,2,2,2,Historic Area,paris,34.24668511439539,84.08908399893772
+550,Beautiful apartment in paris,224.59093666901424,Entire home/apt,5,1,1,Downtown,paris,27.877812989649314,148.39282368897568
+551,Beautiful apartment in paris,137.95398574336204,Entire home/apt,5,2,1,Business District,paris,15.650201684421319,-40.27727134066484
+552,Beautiful apartment in paris,95.86187429734287,Private room,3,3,1,Downtown,paris,-61.94898273525869,5.255540594744815
+553,Beautiful apartment in paris,137.86474921439776,Private room,5,1,1,Downtown,paris,-52.089023071284885,-11.738713960628047
+554,Beautiful apartment in paris,173.84101160894446,Entire home/apt,1,1,2,Business District,paris,-43.1596762136373,153.9907815680831
+555,Beautiful apartment in paris,234.32749987229946,Entire home/apt,2,1,1,Downtown,paris,75.5390982757504,96.95901197686851
+556,Beautiful apartment in paris,117.75818262257751,Private room,3,1,1,Historic Area,paris,46.691116523453985,119.31904074018536
+557,Beautiful apartment in paris,232.9349578615452,Entire home/apt,1,1,2,Suburb,paris,9.516027516638076,-132.08462322141207
+558,Beautiful apartment in paris,140.50407779001827,Private room,4,3,2,Historic Area,paris,-44.62975286207157,105.06480943253757
+559,Beautiful apartment in paris,127.73977465614995,Entire home/apt,1,1,2,Suburb,paris,-70.03952581604919,-24.12764421930109
+560,Beautiful apartment in paris,188.78305621833985,Entire home/apt,3,3,1,Business District,paris,71.77666067639544,-171.59807418096705
+561,Beautiful apartment in paris,221.16788974024368,Entire home/apt,5,3,1,Downtown,paris,70.67988284812506,-158.36819301241755
+562,Beautiful apartment in paris,177.8562073647492,Entire home/apt,2,3,2,Suburb,paris,-70.07479277477552,64.04685830454403
+563,Beautiful apartment in paris,79.2546620954916,Entire home/apt,3,1,1,Business District,paris,53.49899989736929,-46.075521187450846
+564,Beautiful apartment in paris,166.65178421309903,Entire home/apt,1,3,1,Business District,paris,-9.603887524215722,132.52160636045295
+565,Beautiful apartment in paris,258.73319940570684,Entire home/apt,1,1,2,Business District,paris,-31.68595209050278,84.33832819531193
+566,Beautiful apartment in paris,36.113460930399356,Entire home/apt,3,3,2,Historic Area,paris,43.038816517567284,-172.19519579989375
+567,Beautiful apartment in paris,168.67094523972628,Entire home/apt,3,1,2,Historic Area,paris,20.579317390931507,67.2797922609607
+568,Beautiful apartment in paris,135.7717594816193,Entire home/apt,3,2,1,Suburb,paris,50.405419366800714,-110.75310981635175
+569,Beautiful apartment in paris,103.20805636707999,Private room,5,2,1,Suburb,paris,-76.62080508607133,-27.870275266591648
+570,Beautiful apartment in paris,201.6693077569361,Entire home/apt,3,3,1,Historic Area,paris,-32.654336407657844,44.90467276426659
+571,Beautiful apartment in paris,63.110323754644966,Entire home/apt,4,2,2,Suburb,paris,-32.522966924987564,134.1784228664494
+572,Beautiful apartment in paris,132.48957261885272,Entire home/apt,2,3,1,Suburb,paris,-30.644443388202212,-15.804760178901887
+573,Beautiful apartment in paris,200.0563776553303,Private room,2,3,1,Downtown,paris,0.4463770758849819,111.05656350880838
+574,Beautiful apartment in paris,194.34017905582448,Entire home/apt,4,3,2,Suburb,paris,-39.05751544542947,101.86763860822782
+575,Beautiful apartment in paris,179.8229436498709,Entire home/apt,1,2,1,Business District,paris,-10.010950184246454,-30.766135373547
+576,Beautiful apartment in paris,158.63888762596758,Entire home/apt,1,3,1,Downtown,paris,-23.800033239225158,0.35285883584504063
+577,Beautiful apartment in paris,143.8002111673895,Private room,1,2,2,Suburb,paris,42.353288643692025,72.17460361793272
+578,Beautiful apartment in paris,126.48994107093783,Private room,1,2,2,Downtown,paris,18.630143221509016,-168.7865635271017
+579,Beautiful apartment in paris,101.43406480769494,Entire home/apt,5,1,2,Business District,paris,27.65329781711678,140.6921089677286
+580,Beautiful apartment in paris,190.6629783435481,Entire home/apt,4,2,2,Suburb,paris,-52.094899065124004,97.13381739756966
+581,Beautiful apartment in paris,160.54807231384956,Entire home/apt,2,1,2,Downtown,paris,-31.409610241159918,-90.21028269516106
+582,Beautiful apartment in paris,192.14630497383882,Entire home/apt,4,3,1,Suburb,paris,-86.19021942982663,173.22478314803118
+583,Beautiful apartment in paris,110.93588528853869,Private room,2,3,2,Downtown,paris,-70.49255268722942,-115.41947306773724
+584,Beautiful apartment in paris,109.84634565213416,Entire home/apt,1,1,2,Downtown,paris,-42.29023824200028,149.07120253358465
+585,Beautiful apartment in paris,174.83098524578466,Entire home/apt,5,3,2,Business District,paris,-78.21653016563621,-63.189555003679985
+586,Beautiful apartment in paris,36.12623256162904,Entire home/apt,3,1,1,Business District,paris,18.473832063846444,94.73281565908889
+587,Beautiful apartment in paris,23.558811570895983,Private room,3,1,1,Suburb,paris,89.66342086628856,-15.704426430739773
+588,Beautiful apartment in paris,200.65735270131722,Private room,1,3,2,Historic Area,paris,-71.85326146823007,85.12825948200077
+589,Beautiful apartment in paris,114.64060564911384,Private room,1,1,1,Suburb,paris,57.82143828046773,-123.91810274182815
+590,Beautiful apartment in paris,159.6519037337494,Entire home/apt,4,1,1,Downtown,paris,-68.61307549227351,-82.9776749808662
+591,Beautiful apartment in paris,168.98243463906775,Entire home/apt,5,1,1,Business District,paris,30.5845233833585,-144.0511831900708
+592,Beautiful apartment in paris,201.7565431791931,Entire home/apt,5,3,2,Business District,paris,25.76836855062308,131.4518333176091
+593,Beautiful apartment in paris,128.0017322932209,Entire home/apt,4,3,1,Downtown,paris,72.48904826601589,-73.33452440298025
+594,Beautiful apartment in paris,130.73465891098328,Entire home/apt,5,3,1,Historic Area,paris,-69.48978953750778,70.01144258999884
+595,Beautiful apartment in paris,119.22977493925536,Entire home/apt,5,3,2,Business District,paris,-33.219996105258396,115.27963118695016
+596,Beautiful apartment in paris,181.05506938711045,Entire home/apt,3,3,2,Historic Area,paris,-73.65964313615657,144.5105650965645
+597,Beautiful apartment in paris,183.27472377104485,Shared room,5,2,1,Business District,paris,-16.67100135520191,-141.73303848778158
+598,Beautiful apartment in paris,213.91184615359546,Private room,1,2,2,Downtown,paris,74.08677124034008,141.4853760645405
+599,Beautiful apartment in paris,87.67492134484729,Entire home/apt,3,1,2,Suburb,paris,50.6741671911341,-108.98900001694099
+600,Beautiful apartment in paris,261.68812375488125,Entire home/apt,1,2,2,Suburb,paris,40.12201808015746,85.28472417274617
+601,Beautiful apartment in paris,134.37767866769926,Entire home/apt,1,3,2,Historic Area,paris,5.9449508752863665,82.38564697126003
+602,Beautiful apartment in paris,147.58213458373967,Entire home/apt,4,3,1,Suburb,paris,69.02743362039413,-176.9388689732565
+603,Beautiful apartment in paris,158.1713705617759,Entire home/apt,5,3,2,Downtown,paris,-9.1004763165609,-100.57539300830847
+604,Beautiful apartment in paris,104.46061084201153,Entire home/apt,5,1,2,Suburb,paris,-63.05657992188512,-2.912934720647769
+605,Beautiful apartment in paris,129.41903332357128,Private room,5,1,1,Historic Area,paris,60.765340161740255,-28.78750560121844
+606,Beautiful apartment in paris,223.03007338747307,Entire home/apt,5,1,2,Downtown,paris,-39.66510095068917,150.68645275845944
+607,Beautiful apartment in paris,223.80951392698228,Entire home/apt,3,1,1,Downtown,paris,-80.34596261559935,-50.493286979091664
+608,Beautiful apartment in paris,160.25550343884,Private room,2,1,2,Business District,paris,-67.31315447961755,157.31413734094644
+609,Beautiful apartment in paris,202.18935256217648,Entire home/apt,1,1,1,Business District,paris,19.630604914946673,-14.605445378688813
+610,Beautiful apartment in paris,170.54229130527085,Entire home/apt,2,2,2,Suburb,paris,19.27475350581105,167.16704279045967
+611,Beautiful apartment in paris,147.14247106664655,Entire home/apt,2,3,2,Historic Area,paris,-43.167029205233796,85.44773160895
+612,Beautiful apartment in paris,112.31204781269463,Private room,2,2,1,Downtown,paris,40.89242663027622,118.56045298757613
+613,Beautiful apartment in paris,106.92724211633646,Entire home/apt,3,1,1,Suburb,paris,49.255227971916185,-142.24432019435966
+614,Beautiful apartment in paris,112.11555072017359,Entire home/apt,2,3,1,Suburb,paris,75.69047270405127,31.0109159672524
+615,Beautiful apartment in paris,230.74285849340976,Private room,3,3,1,Business District,paris,15.28874976208266,-128.6278704614337
+616,Beautiful apartment in paris,193.66187836788075,Entire home/apt,4,3,1,Suburb,paris,50.2962055465631,-72.85643926164933
+617,Beautiful apartment in paris,222.0489485461972,Private room,4,2,2,Suburb,paris,45.55794235889408,44.48354622021651
+618,Beautiful apartment in paris,169.98396061777976,Private room,4,3,1,Business District,paris,-43.59437127590528,81.4412536898007
+619,Beautiful apartment in paris,105.97518089704593,Entire home/apt,3,1,2,Suburb,paris,-34.15933297122132,-165.8938384759497
+620,Beautiful apartment in paris,180.1660637925197,Private room,3,1,1,Suburb,paris,-3.8731687644831396,11.139743186051305
+621,Beautiful apartment in paris,213.48706607727956,Private room,1,2,1,Downtown,paris,-86.57298584473527,23.513035064359087
+622,Beautiful apartment in paris,181.98757270542274,Private room,2,2,2,Suburb,paris,-36.46840083160976,-151.62192104032758
+623,Beautiful apartment in paris,84.16047205408638,Entire home/apt,5,1,2,Business District,paris,-4.701082798037163,0.24769231227489286
+624,Beautiful apartment in paris,76.28785950847472,Private room,5,2,2,Business District,paris,-70.54752684939413,76.98322081793754
+625,Beautiful apartment in paris,181.81975833358376,Entire home/apt,2,3,2,Downtown,paris,-67.27034020047742,-160.83817744480885
+626,Beautiful apartment in paris,134.37401000791783,Private room,5,2,1,Business District,paris,-6.617387567278598,93.69639947662631
+627,Beautiful apartment in paris,165.61944707258323,Entire home/apt,5,3,2,Business District,paris,41.573705685467615,27.513541765489265
+628,Beautiful apartment in paris,113.82528951375366,Entire home/apt,5,3,1,Business District,paris,60.07480756572298,119.9617949778447
+629,Beautiful apartment in paris,156.3369810826477,Entire home/apt,3,3,1,Suburb,paris,8.336501550854749,-101.49747377253482
+630,Beautiful apartment in paris,94.98581166986654,Entire home/apt,3,3,1,Downtown,paris,-4.5451822415883925,119.97852631672265
+631,Beautiful apartment in paris,162.3561199552757,Entire home/apt,3,3,2,Historic Area,paris,-20.829497677244063,-145.95804890371153
+632,Beautiful apartment in paris,186.41721126654267,Entire home/apt,2,1,2,Downtown,paris,-55.26918136123088,-34.62130927991831
+633,Beautiful apartment in paris,189.18724042771305,Entire home/apt,4,1,2,Downtown,paris,-63.618839493414356,-108.18547505112655
+634,Beautiful apartment in paris,84.66568372096759,Entire home/apt,5,1,2,Downtown,paris,52.54136129912547,135.3674996247147
+635,Beautiful apartment in paris,173.44760010580111,Entire home/apt,1,3,2,Historic Area,paris,-6.298806201779485,73.77113386863857
+636,Beautiful apartment in paris,120.62061978112149,Entire home/apt,3,2,2,Historic Area,paris,52.25764418635583,-170.86976022213784
+637,Beautiful apartment in paris,226.34956976287938,Private room,1,2,1,Business District,paris,36.73494646211334,-176.5715919789758
+638,Beautiful apartment in paris,197.8044563261982,Private room,5,3,2,Suburb,paris,-55.09873541099181,-75.1502683865989
+639,Beautiful apartment in paris,151.29280234365478,Entire home/apt,4,2,1,Business District,paris,1.8553075580206269,-128.41807885899647
+640,Beautiful apartment in paris,259.1013581340336,Entire home/apt,1,3,1,Business District,paris,-10.077006523917476,46.90961192167049
+641,Beautiful apartment in paris,113.6152462097939,Private room,5,2,2,Historic Area,paris,-13.702768903674581,58.966896197721525
+642,Beautiful apartment in paris,147.15063849423476,Entire home/apt,5,3,2,Business District,paris,7.66278885668649,159.1023253180923
+643,Beautiful apartment in paris,177.0663276667443,Entire home/apt,3,2,2,Business District,paris,86.77474219357882,162.7343728365027
+644,Beautiful apartment in paris,251.7243524143296,Entire home/apt,4,2,2,Historic Area,paris,56.322107580734155,57.20281394808441
+645,Beautiful apartment in paris,223.18051967492698,Shared room,5,1,1,Downtown,paris,72.6682376934705,-177.95695937302486
+646,Beautiful apartment in paris,190.08700867524485,Entire home/apt,4,2,2,Downtown,paris,-84.66487502831325,-50.76075003493884
+647,Beautiful apartment in paris,106.12861930753796,Private room,3,2,2,Historic Area,paris,-64.73945397734893,4.730944769015821
+648,Beautiful apartment in paris,106.05558316130312,Entire home/apt,1,3,1,Suburb,paris,-74.74254115957856,-0.29528765695226866
+649,Beautiful apartment in paris,184.76930158368296,Private room,2,2,1,Business District,paris,-42.61841908825021,37.202626620801595
+650,Beautiful apartment in paris,87.3764251508833,Entire home/apt,2,2,2,Downtown,paris,-10.459351446002913,165.79853380971377
+651,Beautiful apartment in paris,166.01827199162238,Entire home/apt,2,2,1,Historic Area,paris,25.569584578060116,138.6693691038554
+652,Beautiful apartment in paris,190.21138497691263,Entire home/apt,4,2,2,Suburb,paris,0.14962793158836973,-140.79310795782422
+653,Beautiful apartment in paris,76.11443403413372,Private room,2,2,2,Business District,paris,72.57310468436515,-84.24705909837843
+654,Beautiful apartment in paris,182.39294640937015,Entire home/apt,1,1,1,Historic Area,paris,79.17407260089547,119.91939027106906
+655,Beautiful apartment in paris,194.79411402686432,Entire home/apt,5,2,1,Historic Area,paris,-60.566228784457394,116.7504871749145
+656,Beautiful apartment in paris,131.83594442853834,Private room,4,3,2,Historic Area,paris,63.5243256476613,-80.86653931619846
+657,Beautiful apartment in paris,142.16684325077267,Entire home/apt,1,3,2,Business District,paris,-3.2900032776058197,83.01169104700301
+658,Beautiful apartment in paris,60.618231836411425,Entire home/apt,4,2,2,Downtown,paris,-8.400695162870818,61.93345633842861
+659,Beautiful apartment in paris,144.51718009917167,Entire home/apt,4,2,1,Business District,paris,51.28908272722228,-9.531372610813861
+660,Beautiful apartment in paris,73.71855577121553,Entire home/apt,4,2,1,Business District,paris,-73.23470837192221,-107.47621703554944
+661,Beautiful apartment in paris,115.50225021041115,Entire home/apt,3,1,2,Downtown,paris,68.84876293544639,139.91154512187103
+662,Beautiful apartment in paris,129.8876566867013,Private room,5,3,2,Historic Area,paris,30.75540381857064,64.02642635046053
+663,Beautiful apartment in paris,92.20762061974935,Entire home/apt,2,1,1,Suburb,paris,67.54708937843961,-119.16254704378511
+664,Beautiful apartment in paris,87.65066519615328,Private room,3,1,2,Suburb,paris,89.0059639873721,73.72884414270987
+665,Beautiful apartment in paris,90.10604108014866,Entire home/apt,5,2,1,Downtown,paris,3.2408014243056016,86.91613904771276
+666,Beautiful apartment in paris,211.03560726085743,Entire home/apt,2,2,2,Downtown,paris,-73.21280437639278,139.27690264357466
+667,Beautiful apartment in paris,146.49762895195028,Entire home/apt,3,3,1,Historic Area,paris,-60.025704672440426,-99.77786811290342
+668,Beautiful apartment in paris,213.3168928449444,Private room,3,2,2,Suburb,paris,-31.748716340224213,175.95147794882638
+669,Beautiful apartment in paris,129.75719550392594,Entire home/apt,1,3,2,Suburb,paris,-71.36047041575227,-124.77836789030836
+670,Beautiful apartment in paris,130.83059185391775,Private room,3,1,2,Historic Area,paris,56.761528704798565,36.24800106944991
+671,Beautiful apartment in paris,128.82251257237564,Private room,4,3,1,Downtown,paris,-36.563786814101675,56.58354189845227
+672,Beautiful apartment in paris,20.0,Entire home/apt,3,3,2,Downtown,paris,85.65951384357575,-29.176957704290203
+673,Beautiful apartment in paris,175.32747175009365,Entire home/apt,4,3,2,Historic Area,paris,36.466457747734026,-8.986424842660853
+674,Beautiful apartment in paris,144.65362025451196,Entire home/apt,5,1,2,Downtown,paris,-58.782533353999625,140.72763481996947
+675,Beautiful apartment in paris,152.57020242948946,Private room,5,1,2,Business District,paris,-4.312323550090753,52.29872267956628
+676,Beautiful apartment in paris,45.445978770656254,Entire home/apt,4,2,2,Downtown,paris,-5.960840106002195,-1.0796550355129568
+677,Beautiful apartment in paris,148.56848087695386,Private room,1,2,2,Business District,paris,-1.3479014999459054,-133.79415752393112
+678,Beautiful apartment in paris,128.07241084233186,Entire home/apt,1,3,1,Suburb,paris,6.424410715728399,-177.35845491967154
+679,Beautiful apartment in paris,156.281115532752,Private room,5,3,1,Suburb,paris,-84.38884518280844,-135.01129746533996
+680,Beautiful apartment in paris,146.2035790551041,Entire home/apt,3,1,2,Downtown,paris,33.53420263385222,164.22644429154195
+681,Beautiful apartment in paris,125.73028044530402,Entire home/apt,5,1,2,Historic Area,paris,-2.3054804480802176,95.07124187687907
+682,Beautiful apartment in paris,178.15567635896616,Private room,5,1,1,Downtown,paris,52.373771796365816,168.16187790368923
+683,Beautiful apartment in paris,201.23482020531156,Private room,4,3,1,Historic Area,paris,56.762923186877515,-167.14486450505814
+684,Beautiful apartment in paris,129.61015558984997,Entire home/apt,1,3,2,Suburb,paris,-48.50367804149086,64.87934538911014
+685,Beautiful apartment in paris,77.5822035889635,Private room,4,1,1,Suburb,paris,-81.28386964318,-164.05433049476952
+686,Beautiful apartment in paris,80.87307803832492,Private room,5,3,2,Suburb,paris,36.58209410021807,101.54032879277634
+687,Beautiful apartment in paris,171.14125693631516,Entire home/apt,2,1,2,Historic Area,paris,85.99730192349739,-42.857937815330075
+688,Beautiful apartment in paris,214.79065879316244,Entire home/apt,3,2,1,Historic Area,paris,-9.601562415437812,-145.52447036166186
+689,Beautiful apartment in paris,59.320073526799504,Entire home/apt,5,1,2,Suburb,paris,-43.26969427315276,24.49679104350551
+690,Beautiful apartment in paris,99.10685292433769,Shared room,4,3,2,Downtown,paris,-61.79905897497343,-79.15672922350029
+691,Beautiful apartment in paris,133.37489952407412,Entire home/apt,2,3,2,Historic Area,paris,-38.25979246969469,57.44661907385466
+692,Beautiful apartment in paris,47.98852504573023,Entire home/apt,2,3,2,Business District,paris,-30.97448075313904,56.94291342496453
+693,Beautiful apartment in paris,145.16685891176044,Entire home/apt,5,3,1,Suburb,paris,-13.702546181796393,73.80269068347101
+694,Beautiful apartment in paris,168.1560399167517,Entire home/apt,1,1,1,Historic Area,paris,27.973282178625567,177.28742835999327
+695,Beautiful apartment in paris,173.98991619984852,Entire home/apt,2,1,1,Suburb,paris,-40.83064990555913,-40.78882441893407
+696,Beautiful apartment in paris,130.01072438704796,Entire home/apt,3,2,2,Business District,paris,-80.82418257563833,-12.486429185363676
+697,Beautiful apartment in paris,132.17669986998092,Entire home/apt,4,1,1,Downtown,paris,-22.80984991691048,109.66021236912269
+698,Beautiful apartment in paris,98.93662363443184,Shared room,4,2,1,Business District,paris,64.01333090863363,28.21320828787873
+699,Beautiful apartment in paris,61.436389214029845,Shared room,4,1,1,Downtown,paris,-0.2967280466609168,-166.58740415239214
+700,Beautiful apartment in paris,140.62457137347556,Entire home/apt,5,1,2,Downtown,paris,83.66107639417376,123.50826729354833
+701,Beautiful apartment in paris,170.417231537201,Entire home/apt,4,3,2,Historic Area,paris,0.6518755959717168,-161.46047450230526
+702,Beautiful apartment in paris,150.80092494064715,Private room,4,2,2,Downtown,paris,-40.338212954067394,-118.50475086295765
+703,Beautiful apartment in paris,205.45149472650547,Entire home/apt,3,3,2,Downtown,paris,-55.20348049586138,-143.25121188929262
+704,Beautiful apartment in paris,167.269359044539,Private room,1,3,2,Downtown,paris,35.01440942140374,-151.94623216279672
+705,Beautiful apartment in paris,182.97524146779443,Private room,5,1,1,Suburb,paris,6.548631439938546,-170.75344489030434
+706,Beautiful apartment in paris,158.38516834874707,Private room,5,1,1,Historic Area,paris,18.719807219179472,-160.19002296994773
+707,Beautiful apartment in paris,242.9579860062059,Entire home/apt,4,2,1,Historic Area,paris,45.92282208014359,-20.721891895628403
+708,Beautiful apartment in paris,125.5087600167077,Private room,3,2,2,Downtown,paris,40.662623567680726,-88.97318280625899
+709,Beautiful apartment in paris,183.93855783267242,Private room,2,1,1,Suburb,paris,-82.19460596971915,-134.44672196922525
+710,Beautiful apartment in paris,162.39016740071608,Private room,4,2,1,Downtown,paris,54.462942953105085,57.13399538154937
+711,Beautiful apartment in paris,186.90088754086992,Entire home/apt,4,1,2,Historic Area,paris,5.88659526930806,-98.59971217166694
+712,Beautiful apartment in paris,166.6754023377987,Private room,5,1,2,Historic Area,paris,-19.49246445334093,-173.1783040758686
+713,Beautiful apartment in paris,147.88039168780153,Entire home/apt,5,1,2,Historic Area,paris,6.753496728252671,-29.36887784376202
+714,Beautiful apartment in paris,168.91121393332648,Entire home/apt,4,2,2,Historic Area,paris,20.2412607223185,-68.24412288781016
+715,Beautiful apartment in paris,175.1676374241128,Entire home/apt,5,3,1,Suburb,paris,-63.088864222716545,-65.30240471526261
+716,Beautiful apartment in paris,181.6812638961571,Shared room,3,2,2,Business District,paris,-14.865228841239897,-19.70278985463787
+717,Beautiful apartment in paris,223.16432154219572,Private room,2,3,2,Business District,paris,-29.594482166126916,60.80901380433997
+718,Beautiful apartment in paris,159.684292336742,Private room,2,2,2,Suburb,paris,-26.926389932753082,41.93248321367784
+719,Beautiful apartment in paris,95.13127090535,Entire home/apt,2,3,1,Downtown,paris,-73.55971108668452,157.4141795239952
+720,Beautiful apartment in paris,158.22954102295395,Entire home/apt,4,3,1,Historic Area,paris,-61.228172159958525,6.377999868907722
+721,Beautiful apartment in paris,127.75404931900039,Private room,4,2,1,Historic Area,paris,-60.870227834480154,-9.874832498974001
+722,Beautiful apartment in paris,126.38413119882492,Entire home/apt,4,2,1,Historic Area,paris,-22.819546220103405,-103.17080332191709
+723,Beautiful apartment in paris,133.92900156985598,Private room,3,3,1,Suburb,paris,71.00847807746248,91.93726398533647
+724,Beautiful apartment in paris,104.86354492597113,Entire home/apt,2,1,2,Suburb,paris,-52.91507305423032,-129.3207205628575
+725,Beautiful apartment in paris,30.02961278026106,Private room,5,3,2,Historic Area,paris,-15.085348618535178,-3.192159664625734
+726,Beautiful apartment in paris,223.76014192018562,Private room,5,3,2,Historic Area,paris,-33.91030524615518,-28.32400858052
+727,Beautiful apartment in paris,125.5736859485653,Entire home/apt,1,1,1,Downtown,paris,51.72899625924086,56.98831622558515
+728,Beautiful apartment in paris,64.2767467707108,Entire home/apt,1,3,2,Business District,paris,-80.9772421822531,150.3437291843972
+729,Beautiful apartment in paris,158.9403536992815,Entire home/apt,5,1,1,Suburb,paris,-54.62218880353973,160.7744129393601
+730,Beautiful apartment in paris,180.78203584231176,Private room,2,1,1,Business District,paris,-52.08452237613701,-119.59226382126297
+731,Beautiful apartment in paris,141.0967874941048,Private room,4,2,2,Historic Area,paris,88.73330405638163,-85.74580142381585
+732,Beautiful apartment in paris,85.56941028174342,Private room,5,3,2,Business District,paris,12.739503233934641,112.1887151872944
+733,Beautiful apartment in paris,79.21929782039958,Entire home/apt,5,3,2,Business District,paris,-64.98751241096673,6.580714481709407
+734,Beautiful apartment in paris,264.0805484691846,Private room,1,1,2,Suburb,paris,-41.00415493021821,-16.90755539193654
+735,Beautiful apartment in paris,79.48152113791511,Private room,2,3,1,Suburb,paris,-59.792023057873635,75.8251628570541
+736,Beautiful apartment in paris,68.54995560704467,Entire home/apt,5,1,1,Downtown,paris,-67.57117746849936,36.69298293850983
+737,Beautiful apartment in paris,134.56189611444714,Shared room,4,3,1,Historic Area,paris,53.49276511342066,169.4570595916805
+738,Beautiful apartment in paris,191.09240607065755,Entire home/apt,4,3,2,Downtown,paris,-0.7645268411361315,30.230874823776105
+739,Beautiful apartment in paris,232.92486700991947,Entire home/apt,3,1,1,Suburb,paris,23.61782463278064,-12.249422514988822
+740,Beautiful apartment in paris,139.33507835265834,Entire home/apt,4,1,2,Downtown,paris,-30.374775541440712,15.414250348143241
+741,Beautiful apartment in paris,138.64478818332643,Entire home/apt,5,3,1,Business District,paris,9.665115492119298,111.07433401091038
+742,Beautiful apartment in paris,85.80170082844465,Private room,5,3,2,Business District,paris,-43.63757414573452,40.56302044267949
+743,Beautiful apartment in paris,204.41257414625235,Entire home/apt,4,1,1,Suburb,paris,-34.553470512917734,52.93731289921837
+744,Beautiful apartment in paris,146.5139319930849,Private room,1,2,2,Business District,paris,27.402829986011938,169.7179968131731
+745,Beautiful apartment in paris,148.14752345971445,Entire home/apt,2,2,2,Historic Area,paris,-62.936977334538554,42.62237439316465
+746,Beautiful apartment in paris,171.6719497885205,Entire home/apt,5,3,1,Suburb,paris,21.09993465014314,-43.097310599565674
+747,Beautiful apartment in paris,165.091799524718,Private room,4,3,2,Historic Area,paris,63.40226695616292,68.87736972460675
+748,Beautiful apartment in paris,142.9859266807523,Private room,4,3,1,Suburb,paris,-68.32381928746156,57.405382911832106
+749,Beautiful apartment in paris,216.04897917349683,Entire home/apt,5,1,2,Suburb,paris,71.54303050259622,-175.01485121770253
+750,Beautiful apartment in paris,69.81564272113428,Shared room,3,3,1,Business District,paris,-75.6997775461989,-11.761453157100078
+751,Beautiful apartment in paris,160.56469264375679,Private room,2,3,2,Suburb,paris,-27.196339147942858,87.44529703766375
+752,Beautiful apartment in paris,170.35846407176535,Entire home/apt,5,3,1,Suburb,paris,19.891676742839024,-0.34507522039356786
+753,Beautiful apartment in paris,129.38033805594858,Entire home/apt,4,2,1,Downtown,paris,10.694656821336636,100.66360893674016
+754,Beautiful apartment in paris,180.8224848736186,Entire home/apt,3,3,1,Business District,paris,-72.64960695100197,-17.681869286058827
+755,Beautiful apartment in paris,183.1544348990603,Private room,5,3,1,Historic Area,paris,53.804370201453565,173.99577514940484
+756,Beautiful apartment in paris,205.4907182615083,Entire home/apt,2,1,2,Suburb,paris,85.1675927661455,-74.55902788660008
+757,Beautiful apartment in paris,144.42201614340348,Entire home/apt,3,2,2,Historic Area,paris,-57.37890794692138,-146.83586106741353
+758,Beautiful apartment in paris,139.14256003231293,Entire home/apt,4,1,1,Downtown,paris,71.1235745667833,-25.19575158452497
+759,Beautiful apartment in paris,176.95972408212518,Entire home/apt,1,3,1,Suburb,paris,10.22569958011509,15.015248954610854
+760,Beautiful apartment in paris,140.12583831686922,Private room,2,3,2,Historic Area,paris,78.46807882415894,-54.32625659431386
+761,Beautiful apartment in paris,73.9328023768069,Private room,3,3,1,Business District,paris,-58.304527484983,-92.77878235753477
+762,Beautiful apartment in paris,193.12116861092215,Entire home/apt,5,3,1,Downtown,paris,52.563850772296405,61.94112889877604
+763,Beautiful apartment in paris,58.28574095480592,Entire home/apt,5,3,1,Downtown,paris,-79.23931641984039,-44.234964051749245
+764,Beautiful apartment in paris,170.083846445173,Entire home/apt,3,1,2,Historic Area,paris,68.97536042449076,47.29267047622929
+765,Beautiful apartment in paris,276.9246729530866,Private room,5,3,1,Suburb,paris,31.34869599593405,100.46572149555931
+766,Beautiful apartment in paris,176.6607376822047,Private room,3,3,2,Suburb,paris,-23.354138893962585,93.9609459936085
+767,Beautiful apartment in paris,115.29469593498357,Entire home/apt,2,2,2,Business District,paris,-55.71597177038697,-44.88864817115115
+768,Beautiful apartment in paris,127.43179133724391,Entire home/apt,5,2,2,Business District,paris,56.97595774209685,24.443362422062904
+769,Beautiful apartment in paris,168.53118830627383,Entire home/apt,2,3,1,Suburb,paris,18.58343785106608,-18.123039200612737
+770,Beautiful apartment in paris,148.9314119867023,Private room,4,3,1,Downtown,paris,-25.12514646935975,133.4898909754777
+771,Beautiful apartment in paris,187.81262646606456,Entire home/apt,4,3,1,Business District,paris,-10.10955153554707,136.35305272799974
+772,Beautiful apartment in paris,222.50418253622632,Entire home/apt,4,3,2,Business District,paris,58.77767809302779,-56.25303016030675
+773,Beautiful apartment in paris,215.7206044980502,Entire home/apt,4,3,1,Downtown,paris,-28.99310519576381,-146.97451876365693
+774,Beautiful apartment in paris,92.20926472073873,Entire home/apt,5,3,1,Suburb,paris,-73.86611794021283,-119.67030600335298
+775,Beautiful apartment in paris,150.79993850648464,Private room,3,1,2,Historic Area,paris,74.03079099662509,-47.87937283288184
+776,Beautiful apartment in paris,174.6400818461242,Entire home/apt,5,1,2,Business District,paris,-20.278126861553773,23.129983714676655
+777,Beautiful apartment in paris,225.84716025839523,Entire home/apt,5,1,2,Downtown,paris,-27.290247999261574,56.44332394719453
+778,Beautiful apartment in paris,167.95872343297458,Private room,2,2,1,Business District,paris,-53.20806860233091,-60.70642333703992
+779,Beautiful apartment in paris,115.81498566066026,Entire home/apt,3,3,1,Downtown,paris,71.5360628211022,60.29968306463488
+780,Beautiful apartment in paris,171.7521367467234,Entire home/apt,1,2,1,Business District,paris,-50.849039936189904,157.58639412255218
+781,Beautiful apartment in paris,240.96427004671523,Entire home/apt,1,2,2,Suburb,paris,24.601116240249056,54.725085780822155
+782,Beautiful apartment in paris,137.37992639904996,Private room,3,2,1,Downtown,paris,68.53770208945852,-122.91651740003354
+783,Beautiful apartment in paris,114.93318736948059,Entire home/apt,1,1,2,Historic Area,paris,-83.71554937142086,28.680808671945925
+784,Beautiful apartment in paris,148.37642148412328,Private room,3,3,1,Historic Area,paris,59.18250695403523,15.082386036113803
+785,Beautiful apartment in paris,117.45623176498975,Entire home/apt,2,3,1,Business District,paris,-16.092104095840597,133.45203992343147
+786,Beautiful apartment in paris,191.3494204755566,Entire home/apt,2,2,1,Historic Area,paris,28.43542354773814,-53.890900123329246
+787,Beautiful apartment in paris,117.82036489422333,Private room,5,1,1,Business District,paris,-22.967178619400286,-27.739580379595225
+788,Beautiful apartment in paris,214.6266482846395,Private room,1,2,1,Downtown,paris,35.19292614254891,35.51725997513773
+789,Beautiful apartment in paris,174.76431469446806,Entire home/apt,3,2,2,Downtown,paris,-44.226915379614155,8.793112227129171
+790,Beautiful apartment in paris,184.84988819812264,Private room,2,3,2,Historic Area,paris,-86.05250236162867,78.84597326586271
+791,Beautiful apartment in paris,184.4668828367234,Entire home/apt,5,1,1,Historic Area,paris,80.60175266183163,-165.45996327150152
+792,Beautiful apartment in paris,192.5934816787415,Private room,1,3,1,Suburb,paris,-87.0538024727851,22.865766914505542
+793,Beautiful apartment in paris,134.53135556239022,Entire home/apt,1,2,2,Downtown,paris,58.33787213403127,-136.1981185186049
+794,Beautiful apartment in paris,101.0966829244632,Entire home/apt,1,3,1,Historic Area,paris,-59.55523320195472,-66.52476269290031
+795,Beautiful apartment in paris,126.19206235473665,Entire home/apt,2,2,2,Historic Area,paris,-19.400358851634977,58.18567015166053
+796,Beautiful apartment in paris,196.31768861715065,Entire home/apt,2,1,1,Historic Area,paris,58.048627771090054,-123.33088778681602
+797,Beautiful apartment in paris,61.67594779237693,Entire home/apt,1,3,1,Business District,paris,-52.932212943777834,-68.81693921833362
+798,Beautiful apartment in paris,50.01997095265736,Entire home/apt,2,3,2,Suburb,paris,65.82736899450643,73.08233382071231
+799,Beautiful apartment in paris,161.22831375036225,Shared room,1,3,2,Downtown,paris,-0.4033909616577489,54.2898873096602
+800,Beautiful apartment in paris,192.21210050529785,Entire home/apt,4,3,1,Historic Area,paris,-24.09237671089022,-147.2257190844943
+801,Beautiful apartment in paris,198.9995331398917,Entire home/apt,2,3,2,Historic Area,paris,29.238794412540514,27.81665765723659
+802,Beautiful apartment in paris,102.46016686528675,Private room,3,1,2,Historic Area,paris,-28.549850043427647,-126.9883937092898
+803,Beautiful apartment in paris,91.0219036343737,Entire home/apt,2,1,1,Business District,paris,-27.488095380655736,-89.18230366278263
+804,Beautiful apartment in paris,115.6939687612664,Entire home/apt,1,3,1,Downtown,paris,42.03475036889458,-14.683939691119662
+805,Beautiful apartment in paris,130.36006570516025,Entire home/apt,3,2,1,Historic Area,paris,-34.23019958296059,-140.63514361265192
+806,Beautiful apartment in paris,133.23495794382768,Entire home/apt,5,2,1,Historic Area,paris,-53.86092329620348,177.71290845068404
+807,Beautiful apartment in paris,156.05890128062234,Private room,3,3,2,Business District,paris,55.376303039382975,-120.46695802055959
+808,Beautiful apartment in paris,220.2812560297573,Entire home/apt,3,3,1,Business District,paris,54.96678607090172,101.27254623429758
+809,Beautiful apartment in paris,146.9637047280583,Entire home/apt,2,1,1,Suburb,paris,-0.4345733327635344,118.74198420836103
+810,Beautiful apartment in paris,196.88249130985508,Entire home/apt,3,1,2,Suburb,paris,4.798010909331921,178.0070291625605
+811,Beautiful apartment in paris,182.7330338048249,Entire home/apt,3,3,2,Downtown,paris,35.29379263817495,-25.684841573183377
+812,Beautiful apartment in paris,114.487640766672,Entire home/apt,1,3,1,Suburb,paris,1.669372517238017,134.67402725016245
+813,Beautiful apartment in paris,182.15473194276166,Private room,2,2,1,Downtown,paris,-14.93280738553814,164.71419804606637
+814,Beautiful apartment in paris,178.71951825786425,Private room,1,1,2,Suburb,paris,89.08095479341424,-117.75810783791982
+815,Beautiful apartment in paris,149.97249212499273,Private room,2,3,1,Historic Area,paris,-63.42472298653939,-7.4030079385682654
+816,Beautiful apartment in paris,158.69160892090173,Entire home/apt,5,1,2,Suburb,paris,16.691036263174922,-158.39610521180842
+817,Beautiful apartment in paris,147.10948401823038,Entire home/apt,3,3,2,Historic Area,paris,69.45534469361885,43.46064432871256
+818,Beautiful apartment in paris,95.39858833318142,Shared room,2,3,2,Downtown,paris,33.698707412600655,29.306216468363885
+819,Beautiful apartment in paris,268.28378556356864,Entire home/apt,3,3,1,Suburb,paris,68.56619383588293,-106.51453752124903
+820,Beautiful apartment in paris,202.77509561162745,Shared room,3,3,1,Suburb,paris,-29.459750336158933,107.24499320188539
+821,Beautiful apartment in paris,176.3604582964211,Private room,4,2,2,Suburb,paris,-41.04126427315694,-166.58325980512564
+822,Beautiful apartment in paris,129.7375677357798,Private room,1,3,1,Historic Area,paris,63.22902964237886,110.24183668592053
+823,Beautiful apartment in paris,145.410300269851,Entire home/apt,2,2,2,Historic Area,paris,-19.05937628661711,-170.40769518100774
+824,Beautiful apartment in paris,91.42328373898854,Entire home/apt,5,2,1,Suburb,paris,37.742818150316026,56.45837236908608
+825,Beautiful apartment in paris,173.49694400264298,Private room,4,3,1,Downtown,paris,-63.40525588545943,-151.64297499063554
+826,Beautiful apartment in paris,166.80920295830464,Private room,1,1,2,Historic Area,paris,46.05086256780146,-89.55881304756373
+827,Beautiful apartment in paris,139.6721538720627,Entire home/apt,5,1,1,Business District,paris,8.81687682447648,79.88880575226091
+828,Beautiful apartment in paris,151.49577125656467,Private room,5,3,1,Downtown,paris,-41.64990481611704,-79.05427213486075
+829,Beautiful apartment in paris,135.07385420969098,Entire home/apt,3,3,1,Downtown,paris,-0.989286487397095,4.022585538384504
+830,Beautiful apartment in paris,125.2933045772179,Entire home/apt,1,3,2,Downtown,paris,35.44985265114663,149.48937702724118
+831,Beautiful apartment in paris,111.18063140532912,Private room,4,1,1,Historic Area,paris,-87.86044640747093,-162.13163254683178
+832,Beautiful apartment in paris,98.9591266344843,Entire home/apt,2,1,2,Suburb,paris,24.7440705865433,111.98872574484244
+833,Beautiful apartment in paris,114.90481042379331,Entire home/apt,2,3,1,Suburb,paris,7.486340089189397,-156.50208051534378
+834,Beautiful apartment in paris,118.74356386034191,Entire home/apt,4,1,1,Business District,paris,-50.34848980558813,-134.3538560387964
+835,Beautiful apartment in paris,204.4599713521613,Entire home/apt,3,2,1,Suburb,paris,45.53659331571541,-137.0451225998841
+836,Beautiful apartment in paris,119.06790089852358,Entire home/apt,3,1,2,Business District,paris,-35.37702276602379,177.87682195586143
+837,Beautiful apartment in paris,48.29432863600856,Entire home/apt,5,1,2,Business District,paris,-40.16503232161834,-115.13292504064798
+838,Beautiful apartment in paris,164.5846008695049,Entire home/apt,1,3,2,Suburb,paris,-5.180697180121911,142.83426465225654
+839,Beautiful apartment in paris,181.1804308766694,Private room,5,2,1,Business District,paris,31.706942116025658,176.73557866075953
+840,Beautiful apartment in paris,198.4382801073916,Private room,2,3,1,Downtown,paris,77.19227565772579,-41.83748265157274
+841,Beautiful apartment in paris,158.30820914436717,Entire home/apt,4,1,1,Downtown,paris,-64.55569623622128,47.17747567032677
+842,Beautiful apartment in paris,92.99455699048536,Entire home/apt,1,2,2,Downtown,paris,-18.635738264687944,100.47285135490051
+843,Beautiful apartment in paris,110.05351873262362,Entire home/apt,4,3,1,Historic Area,paris,-77.94187334772661,-38.647770538965034
+844,Beautiful apartment in paris,180.00820692299737,Private room,1,1,1,Business District,paris,46.53913454491365,-121.74690942078938
+845,Beautiful apartment in paris,222.95198900478084,Private room,2,2,2,Business District,paris,-9.408079857355077,-23.84541223467798
+846,Beautiful apartment in paris,92.85533327784714,Shared room,2,3,1,Downtown,paris,37.247244333873326,97.87955220106005
+847,Beautiful apartment in paris,160.5958896857703,Entire home/apt,1,2,2,Historic Area,paris,-32.00500368426829,101.07459458942509
+848,Beautiful apartment in paris,122.25297826452633,Private room,3,1,1,Suburb,paris,61.97710345313823,-97.0060348184712
+849,Beautiful apartment in paris,108.79649560275143,Entire home/apt,1,3,1,Downtown,paris,6.269054083220638,-117.01236963933124
+850,Beautiful apartment in paris,151.74984030043447,Private room,2,1,1,Historic Area,paris,79.84940792825793,151.4018527561259
+851,Beautiful apartment in paris,143.3176399198881,Entire home/apt,4,2,1,Suburb,paris,-75.81336495407385,-164.1603489990082
+852,Beautiful apartment in paris,48.76827229351068,Entire home/apt,5,1,1,Historic Area,paris,2.569828417573376,84.50585127543127
+853,Beautiful apartment in paris,160.07961473903623,Private room,4,2,2,Suburb,paris,47.961944279585765,-163.28830123916856
+854,Beautiful apartment in paris,166.4047854187598,Private room,2,3,1,Business District,paris,18.027476653250645,121.64401830995564
+855,Beautiful apartment in paris,187.36608686085137,Entire home/apt,4,1,1,Business District,paris,-85.82505472316831,145.94933280099673
+856,Beautiful apartment in paris,121.36472746739507,Entire home/apt,3,3,2,Historic Area,paris,85.02096210189853,-72.92911527752436
+857,Beautiful apartment in paris,70.60837429830681,Entire home/apt,3,3,2,Historic Area,paris,-36.312535246338285,-153.38316833398886
+858,Beautiful apartment in paris,128.93452151335364,Entire home/apt,1,3,2,Suburb,paris,-45.12998405405123,-6.953566914925716
+859,Beautiful apartment in paris,185.296308138646,Entire home/apt,4,3,1,Historic Area,paris,-2.5812223908156824,-72.55330677162834
+860,Beautiful apartment in paris,146.2067090007598,Shared room,4,1,2,Historic Area,paris,7.588459354202811,-29.83098858826355
+861,Beautiful apartment in paris,192.46536930912168,Entire home/apt,2,1,2,Suburb,paris,47.93186476616856,59.394763255924886
+862,Beautiful apartment in paris,84.95483868516959,Private room,1,3,2,Suburb,paris,-19.210741621381956,-104.46262705846189
+863,Beautiful apartment in paris,190.6048654866191,Private room,1,3,2,Business District,paris,-10.807132236801806,-51.49743497492892
+864,Beautiful apartment in paris,162.45226483053247,Private room,4,2,1,Downtown,paris,6.292784868089569,101.72249650536253
+865,Beautiful apartment in paris,132.25491101417032,Private room,5,3,2,Historic Area,paris,-19.010322046504683,51.75430198301581
+866,Beautiful apartment in paris,203.51765191714819,Private room,4,2,2,Suburb,paris,74.61865423820808,-62.540823185554075
+867,Beautiful apartment in paris,162.00120874427714,Entire home/apt,4,2,1,Business District,paris,63.2253539941654,59.14857609357429
+868,Beautiful apartment in paris,100.78966301686717,Entire home/apt,4,3,1,Downtown,paris,-8.104734885981898,95.51265224110796
+869,Beautiful apartment in paris,199.093701787684,Entire home/apt,3,1,2,Historic Area,paris,-89.96492477928291,33.29480914300348
+870,Beautiful apartment in paris,137.9142939597052,Entire home/apt,1,2,1,Business District,paris,72.16820919527052,-93.78114029963695
+871,Beautiful apartment in paris,151.84732250696302,Entire home/apt,3,1,2,Downtown,paris,-67.61941678089626,-179.9116954156825
+872,Beautiful apartment in paris,106.83532160011646,Private room,5,3,1,Historic Area,paris,-45.98776526507168,109.0256785157813
+873,Beautiful apartment in paris,147.41611711490015,Entire home/apt,2,3,1,Business District,paris,-62.57496881422833,116.14807991381917
+874,Beautiful apartment in paris,102.69690918697998,Entire home/apt,5,3,2,Historic Area,paris,-57.63319740341572,71.13762050197033
+875,Beautiful apartment in paris,141.39031023436814,Shared room,1,3,1,Downtown,paris,54.51795682017024,-152.43086470765903
+876,Beautiful apartment in paris,151.53398362577153,Entire home/apt,2,2,1,Suburb,paris,14.310259499866362,30.68002350289663
+877,Beautiful apartment in paris,180.28870538358873,Entire home/apt,5,2,2,Business District,paris,82.09712936256273,115.5674416577786
+878,Beautiful apartment in paris,79.66954989983779,Private room,1,1,2,Downtown,paris,-48.33836778173104,-39.71940476106036
+879,Beautiful apartment in paris,200.1499258454569,Private room,5,1,1,Historic Area,paris,-2.5857165363778734,-108.71973568070852
+880,Beautiful apartment in paris,201.71511197602166,Entire home/apt,2,2,1,Downtown,paris,85.9371064348446,31.545827006929443
+881,Beautiful apartment in paris,140.55054887301424,Private room,2,3,2,Downtown,paris,58.75983256945855,117.47038582831607
+882,Beautiful apartment in paris,156.45275219893833,Entire home/apt,5,1,1,Suburb,paris,41.15082224168839,-162.4068148654564
+883,Beautiful apartment in paris,165.32620216605974,Entire home/apt,3,2,2,Business District,paris,-55.98446375325745,34.902438177864866
+884,Beautiful apartment in paris,154.16846696487227,Entire home/apt,5,1,1,Downtown,paris,48.4929721637489,51.54256632216311
+885,Beautiful apartment in paris,180.1714693841629,Private room,5,2,1,Suburb,paris,-27.438277932734806,36.852134165380676
+886,Beautiful apartment in paris,130.63802445434777,Entire home/apt,5,3,2,Suburb,paris,5.496641468416385,54.012126325337476
+887,Beautiful apartment in paris,111.9935793391264,Private room,3,2,2,Suburb,paris,19.649018347117234,47.295110737495634
+888,Beautiful apartment in paris,171.40840171921684,Entire home/apt,4,1,1,Historic Area,paris,19.68546807436573,-133.05460140707436
+889,Beautiful apartment in paris,73.70793578958813,Private room,2,2,1,Suburb,paris,40.774224944432945,-95.42276029839047
+890,Beautiful apartment in paris,180.9522257135481,Private room,1,1,1,Suburb,paris,29.106376675597005,42.83784190404367
+891,Beautiful apartment in paris,186.1291549096225,Entire home/apt,2,1,1,Suburb,paris,-77.69324172409384,-173.6304619907625
+892,Beautiful apartment in paris,110.88537141606608,Entire home/apt,2,1,2,Suburb,paris,-7.6775353291606905,48.508026740367995
+893,Beautiful apartment in paris,221.10433523276492,Private room,4,3,1,Business District,paris,29.523889209596263,59.539184562611524
+894,Beautiful apartment in paris,132.44206060580342,Entire home/apt,2,3,1,Business District,paris,-36.72126321016884,-93.89708644980294
+895,Beautiful apartment in paris,128.13796046627323,Entire home/apt,2,2,2,Suburb,paris,-33.649796301049854,35.32781871113028
+896,Beautiful apartment in paris,117.3239375010918,Entire home/apt,3,2,2,Downtown,paris,-67.5778414041692,12.272421860555227
+897,Beautiful apartment in paris,172.4052117729018,Entire home/apt,3,1,2,Historic Area,paris,-14.649302524526036,-86.15104266487903
+898,Beautiful apartment in paris,130.43193423383786,Entire home/apt,3,3,1,Downtown,paris,87.62947817511144,-13.329355725088334
+899,Beautiful apartment in paris,78.143303839401,Entire home/apt,3,2,2,Downtown,paris,-38.64251496815327,147.46483058838533
+900,Beautiful apartment in paris,167.0809469501943,Private room,3,2,2,Suburb,paris,5.6586406834976515,-26.42299903444217
+901,Beautiful apartment in paris,135.43540314075995,Entire home/apt,1,3,1,Downtown,paris,43.78270550023518,46.74390367662059
+902,Beautiful apartment in paris,204.2963054843124,Entire home/apt,4,1,2,Business District,paris,-87.57049124083127,-167.27370442535008
+903,Beautiful apartment in paris,165.43836371195349,Private room,5,2,2,Business District,paris,72.0791207276938,-151.99195920404443
+904,Beautiful apartment in paris,163.3077410257217,Private room,3,1,1,Historic Area,paris,-20.420966749511066,-150.72909361080536
+905,Beautiful apartment in paris,200.72535144597379,Entire home/apt,4,3,2,Business District,paris,66.4408776079768,100.16667490552038
+906,Beautiful apartment in paris,158.00077409131228,Entire home/apt,5,3,1,Business District,paris,-82.98942139809395,-53.90751787075703
+907,Beautiful apartment in paris,189.10992838489835,Entire home/apt,2,2,2,Suburb,paris,-63.78056066453834,-98.05979218830718
+908,Beautiful apartment in paris,117.50764328287244,Entire home/apt,2,2,2,Business District,paris,-31.94469819403934,89.03684464262017
+909,Beautiful apartment in paris,232.30194957046444,Shared room,4,3,2,Downtown,paris,-27.816880848609827,-118.81437747977719
+910,Beautiful apartment in paris,163.77158112516895,Private room,1,1,1,Downtown,paris,62.60296014504297,-91.26269097469897
+911,Beautiful apartment in paris,89.91338401299478,Shared room,1,1,2,Business District,paris,-87.98379923011767,-24.864680422792503
+912,Beautiful apartment in paris,156.8928231134894,Private room,4,3,2,Historic Area,paris,25.40011976454231,-60.68229515473922
+913,Beautiful apartment in paris,159.33330596226332,Entire home/apt,1,2,2,Historic Area,paris,-66.36376148786096,30.741195973191935
+914,Beautiful apartment in paris,156.23977837479447,Private room,1,3,2,Historic Area,paris,58.17881712798891,-58.37737713305485
+915,Beautiful apartment in paris,35.0062024193396,Private room,2,2,1,Business District,paris,50.14318787242422,-38.53741109079891
+916,Beautiful apartment in paris,122.595827863865,Entire home/apt,1,1,2,Historic Area,paris,-0.01421506598389044,130.6391789698149
+917,Beautiful apartment in paris,80.85746093840255,Entire home/apt,1,2,2,Business District,paris,-51.71629940777247,138.4313182660809
+918,Beautiful apartment in paris,81.5821771485173,Entire home/apt,4,1,2,Downtown,paris,24.209170373800134,117.97602869282667
+919,Beautiful apartment in paris,158.32094863767466,Entire home/apt,1,3,2,Historic Area,paris,-61.87350282162379,131.33913577366775
+920,Beautiful apartment in paris,121.95798908532214,Private room,3,2,1,Historic Area,paris,-55.79571733332238,25.102320962082132
+921,Beautiful apartment in paris,131.813070936503,Private room,3,1,1,Historic Area,paris,22.804182400564386,52.64395731049822
+922,Beautiful apartment in paris,105.25311188948172,Shared room,4,2,1,Downtown,paris,88.42112029595239,20.58233995977858
+923,Beautiful apartment in paris,218.96559723898335,Private room,3,1,2,Business District,paris,70.39095070545832,102.81171025905121
+924,Beautiful apartment in paris,151.9940548551455,Private room,2,1,1,Downtown,paris,16.759324383061866,18.360174874119934
+925,Beautiful apartment in paris,73.84035037912021,Entire home/apt,4,3,1,Downtown,paris,6.936618378136274,-140.012292761719
+926,Beautiful apartment in paris,182.20241082108276,Entire home/apt,1,3,1,Suburb,paris,89.70927840145953,111.44884336446955
+927,Beautiful apartment in paris,132.87386313414754,Private room,3,2,2,Historic Area,paris,8.531486574100867,93.81066144391309
+928,Beautiful apartment in paris,209.68295306780456,Private room,2,1,2,Business District,paris,-14.379026047300087,115.30821430174512
+929,Beautiful apartment in paris,149.59434148898194,Private room,4,3,1,Business District,paris,73.71999643956147,-111.44539317968574
+930,Beautiful apartment in paris,115.20488795427269,Entire home/apt,4,2,2,Suburb,paris,-47.84682674352812,-82.21786102261186
+931,Beautiful apartment in paris,122.89767669987125,Private room,1,3,2,Suburb,paris,-72.4453217465744,-73.5293889851292
+932,Beautiful apartment in paris,129.88085766611042,Private room,5,2,2,Downtown,paris,24.136206185129453,2.908993026842495
+933,Beautiful apartment in paris,174.48781131812896,Entire home/apt,3,3,1,Suburb,paris,-72.74706592162518,-131.80424970115448
+934,Beautiful apartment in paris,110.74496750627485,Private room,2,3,2,Business District,paris,-22.83326334846717,-41.26256882104775
+935,Beautiful apartment in paris,212.18403296743477,Entire home/apt,4,1,2,Business District,paris,-13.75607059529031,-114.42306201154935
+936,Beautiful apartment in paris,168.4284848315746,Entire home/apt,3,1,1,Business District,paris,8.556852068861957,-84.68542330821488
+937,Beautiful apartment in paris,161.22010601964715,Private room,2,3,2,Downtown,paris,88.49871823463323,74.29954844103383
+938,Beautiful apartment in paris,153.6522908743116,Entire home/apt,2,1,2,Historic Area,paris,-50.22328980002746,127.73201627422122
+939,Beautiful apartment in paris,148.99491792529685,Entire home/apt,4,3,1,Historic Area,paris,-22.36385186875583,-171.75388802501382
+940,Beautiful apartment in paris,86.5237802457627,Private room,3,2,1,Downtown,paris,-66.19677760608155,23.722906807800143
+941,Beautiful apartment in paris,164.62666977827723,Private room,2,3,2,Business District,paris,19.370434685982246,-167.01848565758382
+942,Beautiful apartment in paris,246.28674550630308,Entire home/apt,4,3,2,Business District,paris,40.98117281541002,-149.31027179584189
+943,Beautiful apartment in paris,184.5910705070044,Private room,3,2,2,Downtown,paris,-3.226171817541811,73.83025246107925
+944,Beautiful apartment in paris,171.92279392964676,Entire home/apt,3,2,1,Downtown,paris,-45.750371707805215,84.81891834076197
+945,Beautiful apartment in paris,73.25168685289928,Shared room,4,1,1,Suburb,paris,21.759888452714577,113.03304234220758
+946,Beautiful apartment in paris,204.30673883729952,Private room,3,2,2,Downtown,paris,7.048390206392909,-9.273055762690234
+947,Beautiful apartment in paris,190.1251062329011,Entire home/apt,5,1,2,Historic Area,paris,-59.18656978733081,129.53069352582776
+948,Beautiful apartment in paris,208.37138854324132,Entire home/apt,2,3,2,Downtown,paris,-16.977257909616554,-119.93821500901524
+949,Beautiful apartment in paris,104.80716403121303,Entire home/apt,2,2,2,Business District,paris,-11.664523505664917,-90.10209109139905
+950,Beautiful apartment in paris,130.00662487713862,Entire home/apt,3,3,1,Business District,paris,86.87119567885793,-131.57922686329033
+951,Beautiful apartment in paris,75.7115297203041,Private room,4,1,2,Business District,paris,62.871449787993924,107.11341380947556
+952,Beautiful apartment in paris,71.49704539377663,Entire home/apt,1,2,1,Historic Area,paris,42.18674188924689,-97.67695738081719
+953,Beautiful apartment in paris,121.1540866581963,Entire home/apt,3,1,1,Historic Area,paris,69.97986459053055,-124.01595260701356
+954,Beautiful apartment in paris,173.38826871584683,Private room,1,1,1,Suburb,paris,42.3871930491687,44.31984753170025
+955,Beautiful apartment in paris,129.17903487342707,Entire home/apt,3,2,2,Downtown,paris,72.61233392263199,-152.25047051015721
+956,Beautiful apartment in paris,116.54264043672964,Entire home/apt,1,2,1,Suburb,paris,-80.18043932168857,-163.83590020073788
+957,Beautiful apartment in paris,166.97180880204309,Entire home/apt,3,1,1,Downtown,paris,-7.908082331955029,-141.5816465211148
+958,Beautiful apartment in paris,20.0,Private room,4,2,2,Downtown,paris,44.441700343530044,-179.91328176461965
+959,Beautiful apartment in paris,122.87932146949464,Private room,1,1,2,Historic Area,paris,14.99324338980243,70.91645551984527
+960,Beautiful apartment in paris,166.914951285491,Private room,5,3,1,Business District,paris,-58.4700904528584,22.40471581721232
+961,Beautiful apartment in paris,129.82862801170552,Entire home/apt,4,3,2,Downtown,paris,-28.711424424863836,-104.4449607464194
+962,Beautiful apartment in paris,214.9602339769637,Entire home/apt,3,2,1,Historic Area,paris,-32.80061249519557,-96.11821872806549
+963,Beautiful apartment in paris,116.93531506003234,Entire home/apt,1,2,2,Suburb,paris,-42.95755562681952,111.94869544921426
+964,Beautiful apartment in paris,120.39229543222214,Entire home/apt,2,3,1,Business District,paris,-28.235600367486107,0.6552417097081502
+965,Beautiful apartment in paris,100.69761648281676,Entire home/apt,4,1,1,Suburb,paris,2.67359192300178,71.47020854942627
+966,Beautiful apartment in paris,112.11510551281205,Entire home/apt,1,1,2,Suburb,paris,63.87642446098968,-17.008037541030404
+967,Beautiful apartment in paris,163.8505601497012,Entire home/apt,4,1,2,Historic Area,paris,43.565879230876135,-94.42151063251478
+968,Beautiful apartment in paris,190.40531399787514,Private room,1,2,2,Business District,paris,60.34494672292206,169.3450082458465
+969,Beautiful apartment in paris,257.7458934515796,Entire home/apt,2,1,1,Downtown,paris,69.04867402135554,23.633122815143082
+970,Beautiful apartment in paris,178.8708045793329,Entire home/apt,5,2,1,Suburb,paris,-15.092917902430699,-132.84651464355153
+971,Beautiful apartment in paris,91.10798400215208,Shared room,2,2,2,Downtown,paris,-27.715268875185508,-33.80758481379357
+972,Beautiful apartment in paris,212.08255534967716,Entire home/apt,3,2,1,Business District,paris,-79.62779129685087,-61.43853169911576
+973,Beautiful apartment in paris,174.35698724399668,Entire home/apt,4,3,2,Historic Area,paris,77.48849193775817,-102.92851130813231
+974,Beautiful apartment in paris,151.43466800686232,Shared room,5,1,1,Historic Area,paris,-78.15185677113409,156.0383961264934
+975,Beautiful apartment in paris,203.36542835541098,Shared room,4,2,1,Historic Area,paris,43.40439276668468,137.1311983655109
+976,Beautiful apartment in paris,268.39770292288233,Entire home/apt,1,1,2,Downtown,paris,-21.94050519619431,-108.30703805275809
+977,Beautiful apartment in paris,140.55043781655115,Private room,3,3,2,Downtown,paris,80.78053940985353,-53.22675994001398
+978,Beautiful apartment in paris,108.35157662398507,Entire home/apt,3,1,1,Business District,paris,-14.471636231856777,94.43354100149577
+979,Beautiful apartment in paris,216.37149783746312,Private room,4,3,1,Downtown,paris,56.98950324384896,-104.93782266952236
+980,Beautiful apartment in paris,282.815612589485,Private room,3,2,1,Historic Area,paris,-39.12213021053822,32.963350537528015
+981,Beautiful apartment in paris,157.2442333698549,Entire home/apt,4,2,1,Suburb,paris,-36.1640308961076,71.92581916493398
+982,Beautiful apartment in paris,151.54560483256637,Private room,1,3,2,Suburb,paris,17.193493778118153,55.4300372558759
+983,Beautiful apartment in paris,158.60586733654148,Private room,1,2,2,Suburb,paris,89.63687406734527,74.3071104991802
+984,Beautiful apartment in paris,172.46650164282715,Entire home/apt,4,1,2,Historic Area,paris,3.1630352362553253,74.41185205035467
+985,Beautiful apartment in paris,79.57639170251997,Private room,2,1,1,Downtown,paris,78.53555455079228,167.33013114561425
+986,Beautiful apartment in paris,165.2948987938684,Entire home/apt,2,3,1,Suburb,paris,51.524969084771016,-55.26039977268495
+987,Beautiful apartment in paris,163.67281328982227,Entire home/apt,1,1,1,Downtown,paris,53.255576551902294,136.29255277530223
+988,Beautiful apartment in paris,160.79645755094873,Shared room,5,2,1,Downtown,paris,-11.527201956822466,-172.14945749456155
+989,Beautiful apartment in paris,158.35023871137852,Entire home/apt,2,2,2,Historic Area,paris,-20.422394968895887,-76.24693320361804
+990,Beautiful apartment in paris,154.81386871997645,Entire home/apt,4,2,2,Downtown,paris,-55.454074543653235,-162.48391848031264
+991,Beautiful apartment in paris,44.93422755029553,Private room,1,1,2,Downtown,paris,83.50942805705765,54.43342558410248
+992,Beautiful apartment in paris,113.94779966902463,Shared room,3,2,1,Historic Area,paris,82.6908502398876,-143.71546653661696
+993,Beautiful apartment in paris,192.7929191121164,Private room,3,1,2,Business District,paris,44.4721921758329,124.45447091473665
+994,Beautiful apartment in paris,204.52244503955023,Entire home/apt,2,3,2,Suburb,paris,-36.67455902651949,52.77300616449352
+995,Beautiful apartment in paris,128.85678864165547,Entire home/apt,5,2,2,Suburb,paris,-45.867682738389206,-169.62645562070196
+996,Beautiful apartment in paris,102.17376639340272,Entire home/apt,2,3,2,Downtown,paris,87.94984362965332,77.3198515564643
+997,Beautiful apartment in paris,185.8482738615695,Entire home/apt,5,1,1,Business District,paris,-78.02229328052805,130.33258101250595
+998,Beautiful apartment in paris,163.64177804220358,Private room,2,1,1,Historic Area,paris,61.841572585435614,58.00356275837379
+999,Beautiful apartment in paris,143.89652337578684,Private room,3,3,2,Downtown,paris,-26.017559913154557,-169.0112822633884

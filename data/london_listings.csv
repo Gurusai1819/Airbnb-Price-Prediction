@@ -1,0 +1,1001 @@
+id,name,price,room_type,accommodates,bedrooms,bathrooms,neighbourhood,city,latitude,longitude
+0,Beautiful apartment in london,177.5976573997892,Entire home/apt,3,2,1,Suburb,london,89.88032210960077,122.42777748758067
+1,Beautiful apartment in london,167.13982109635793,Entire home/apt,3,1,2,Business District,london,-34.49608728618415,110.41731649610193
+2,Beautiful apartment in london,228.98665387639454,Entire home/apt,4,2,1,Business District,london,69.20937626289543,-174.04579825564443
+3,Beautiful apartment in london,128.9094410284391,Entire home/apt,4,2,2,Downtown,london,31.72207230728594,-112.74915665142055
+4,Beautiful apartment in london,152.40955814726087,Private room,4,3,1,Historic Area,london,-28.635046345423724,55.76590876241917
+5,Beautiful apartment in london,99.25155838411453,Entire home/apt,3,3,2,Downtown,london,7.836188107342252,-44.72663479057334
+6,Beautiful apartment in london,89.39891165977937,Entire home/apt,2,1,1,Suburb,london,61.296458390854866,173.69375438199853
+7,Beautiful apartment in london,166.24783505291904,Private room,3,3,1,Business District,london,69.00629364556414,59.54572534977146
+8,Beautiful apartment in london,113.79068670290738,Private room,1,2,1,Business District,london,-61.12910249889386,164.35760714251433
+9,Beautiful apartment in london,147.1157198551322,Entire home/apt,2,2,1,Business District,london,-28.87683458252947,-107.47926660751422
+10,Beautiful apartment in london,230.88746552621046,Private room,4,1,2,Business District,london,-29.6598275615571,131.0245301214083
+11,Beautiful apartment in london,227.99688511864105,Entire home/apt,5,1,1,Business District,london,-82.43193670632995,-64.31316990651888
+12,Beautiful apartment in london,261.202238934415,Private room,2,2,2,Business District,london,17.68279677334138,176.24333096561043
+13,Beautiful apartment in london,231.88262541995607,Private room,4,3,1,Suburb,london,63.867609538593825,-123.23207805366698
+14,Beautiful apartment in london,270.15090958927453,Private room,2,3,1,Business District,london,-21.316610191406795,5.882334781797567
+15,Beautiful apartment in london,171.82648339062806,Private room,2,1,2,Business District,london,43.20647009715185,105.42403218136388
+16,Beautiful apartment in london,104.84897086777082,Entire home/apt,3,1,1,Business District,london,22.98607444813318,-24.248706982547077
+17,Beautiful apartment in london,99.98037152572599,Private room,1,2,1,Suburb,london,-22.383227611259855,-11.489738332447189
+18,Beautiful apartment in london,219.816530372076,Entire home/apt,5,2,2,Business District,london,-64.60923609138652,175.08808638206676
+19,Beautiful apartment in london,152.581325140521,Entire home/apt,4,1,1,Suburb,london,37.67829349967411,-26.889065891584806
+20,Beautiful apartment in london,156.30657579230078,Entire home/apt,2,2,2,Downtown,london,63.82173040942328,37.465956215662885
+21,Beautiful apartment in london,122.54644560230932,Private room,5,1,1,Business District,london,33.45380863226853,-160.36572215694574
+22,Beautiful apartment in london,128.54130301753588,Private room,2,1,1,Historic Area,london,-86.78187287373275,123.19562887569361
+23,Beautiful apartment in london,169.18796448884626,Entire home/apt,1,3,1,Suburb,london,-51.078079009621575,53.340497632635646
+24,Beautiful apartment in london,97.23882549379817,Private room,5,1,2,Downtown,london,-77.49360272096426,-34.55276296938712
+25,Beautiful apartment in london,162.85692329040478,Private room,4,2,1,Suburb,london,12.669497923720812,-174.1789656163729
+26,Beautiful apartment in london,225.55400975675647,Entire home/apt,2,3,1,Suburb,london,46.165982191274225,33.000775413661415
+27,Beautiful apartment in london,43.318207917058956,Entire home/apt,1,3,1,Downtown,london,-70.09574632764131,-175.44318174570162
+28,Beautiful apartment in london,72.93440609614433,Private room,5,2,1,Business District,london,60.90080770680933,-179.56669899275354
+29,Beautiful apartment in london,183.7804980751529,Entire home/apt,2,2,1,Business District,london,9.991616111186971,41.79548237376767
+30,Beautiful apartment in london,218.19839368304315,Entire home/apt,2,2,1,Suburb,london,34.194422185510476,-111.95385575956047
+31,Beautiful apartment in london,125.5053634930159,Private room,4,1,1,Downtown,london,84.85233274955633,-110.92048210148569
+32,Beautiful apartment in london,50.087969247773074,Private room,1,3,1,Business District,london,-74.93742211541448,55.17776369978773
+33,Beautiful apartment in london,221.59620869703758,Private room,3,1,1,Suburb,london,72.22032413600206,-160.66901234182527
+34,Beautiful apartment in london,109.44674240427378,Private room,2,1,2,Historic Area,london,-67.30151472226632,-67.17399786915972
+35,Beautiful apartment in london,131.93768285361938,Entire home/apt,5,1,1,Downtown,london,-19.267414805397195,-126.20451522887313
+36,Beautiful apartment in london,165.95224361598883,Entire home/apt,4,1,2,Historic Area,london,63.25896533960059,28.86349312675219
+37,Beautiful apartment in london,116.67833140446214,Private room,4,3,2,Historic Area,london,73.12576261281629,58.23545570186249
+38,Beautiful apartment in london,106.19351364214026,Entire home/apt,2,3,2,Suburb,london,1.146901238126162,79.60890729565568
+39,Beautiful apartment in london,107.10999037179556,Private room,2,1,1,Downtown,london,16.938834889576526,-88.11676190931645
+40,Beautiful apartment in london,242.89642804638416,Entire home/apt,2,2,2,Business District,london,37.46652022774029,-147.87008941082976
+41,Beautiful apartment in london,207.98067942126406,Entire home/apt,3,3,2,Business District,london,59.89656032148855,-151.6738835009168
+42,Beautiful apartment in london,178.7258670308591,Entire home/apt,2,1,2,Suburb,london,-68.12798948322009,-26.58544255773944
+43,Beautiful apartment in london,40.678338713271685,Private room,1,2,1,Business District,london,55.812475481260975,160.50398726257743
+44,Beautiful apartment in london,178.90959475277933,Entire home/apt,5,2,2,Business District,london,-3.3702929079089756,-101.61754767107114
+45,Beautiful apartment in london,176.21001042047345,Entire home/apt,2,1,1,Historic Area,london,-8.887783480529578,-87.57302351704224
+46,Beautiful apartment in london,86.0933429907417,Entire home/apt,3,3,2,Historic Area,london,-13.698044640540317,-143.6800312418908
+47,Beautiful apartment in london,162.93550667369163,Private room,5,2,2,Downtown,london,1.6580853442876702,38.0052986018149
+48,Beautiful apartment in london,202.57462481293445,Entire home/apt,4,3,1,Historic Area,london,80.10909961102863,64.75423462098297
+49,Beautiful apartment in london,178.46829592968868,Entire home/apt,2,3,1,Business District,london,8.676679102587286,51.4552349378736
+50,Beautiful apartment in london,115.9915299149887,Entire home/apt,5,2,2,Downtown,london,81.57195688736505,130.00688749612124
+51,Beautiful apartment in london,150.66323215419865,Private room,4,1,2,Downtown,london,-57.54777648918469,-4.886699390614183
+52,Beautiful apartment in london,186.51784656005995,Entire home/apt,3,2,2,Suburb,london,40.34447618987397,-131.59546532385679
+53,Beautiful apartment in london,152.97260171088246,Entire home/apt,1,2,1,Historic Area,london,56.20311694957451,-75.81415294641144
+54,Beautiful apartment in london,212.71424445534475,Entire home/apt,2,3,1,Downtown,london,32.24318964027515,58.47479043168664
+55,Beautiful apartment in london,169.78407784200544,Entire home/apt,1,1,2,Business District,london,19.24601044077727,40.72391054696155
+56,Beautiful apartment in london,187.64613326439155,Private room,3,3,2,Downtown,london,11.666300595512809,11.161126707466508
+57,Beautiful apartment in london,191.070032349588,Entire home/apt,5,2,1,Downtown,london,64.96748686416527,65.86719072792738
+58,Beautiful apartment in london,96.66586483470685,Private room,5,1,1,Suburb,london,57.89638748961002,49.46070613438778
+59,Beautiful apartment in london,152.49930176783394,Shared room,3,1,2,Business District,london,-67.98803018749209,137.27696020738261
+60,Beautiful apartment in london,133.38227632405176,Entire home/apt,3,1,1,Business District,london,62.74577826555807,30.96589589218678
+61,Beautiful apartment in london,202.19229974035392,Private room,2,1,2,Historic Area,london,-15.467648500720358,100.29648913220035
+62,Beautiful apartment in london,173.16165233520124,Private room,4,1,1,Business District,london,-44.33457060075406,-90.46542385207157
+63,Beautiful apartment in london,140.5893768947205,Private room,1,2,2,Downtown,london,66.55834224250665,64.14573045206447
+64,Beautiful apartment in london,85.90742982786685,Entire home/apt,1,2,2,Business District,london,-12.23553606592651,144.78988261776328
+65,Beautiful apartment in london,70.15458339397294,Entire home/apt,5,2,2,Business District,london,55.505644231827006,-41.13636195606003
+66,Beautiful apartment in london,165.51713099724768,Entire home/apt,5,3,1,Downtown,london,-42.58734984794799,100.47750744191279
+67,Beautiful apartment in london,114.139366138327,Private room,2,1,2,Suburb,london,-89.29272214400079,80.92414843035675
+68,Beautiful apartment in london,183.30632340486164,Entire home/apt,3,1,2,Historic Area,london,-0.817345277470011,-158.5705691261439
+69,Beautiful apartment in london,67.84298674618869,Entire home/apt,1,2,1,Historic Area,london,-71.95891380428083,29.342991464666028
+70,Beautiful apartment in london,229.64755991044453,Entire home/apt,2,1,2,Suburb,london,45.78767199448373,-133.13183428771114
+71,Beautiful apartment in london,183.19320449658375,Entire home/apt,5,3,2,Downtown,london,-40.306475507506136,168.2349020030128
+72,Beautiful apartment in london,154.95925449888637,Entire home/apt,5,1,2,Historic Area,london,-10.143783611373834,112.10670097223624
+73,Beautiful apartment in london,234.1529468201366,Entire home/apt,1,1,1,Suburb,london,-74.33395828352023,-140.49943155103676
+74,Beautiful apartment in london,197.4208967110568,Entire home/apt,5,3,1,Suburb,london,-38.401335279494525,-136.16928084683576
+75,Beautiful apartment in london,126.24983806914781,Private room,5,2,1,Suburb,london,50.668243786542945,34.01058776854282
+76,Beautiful apartment in london,153.87881548891644,Entire home/apt,4,2,1,Historic Area,london,-62.7141758575825,-55.839897297654005
+77,Beautiful apartment in london,51.78628500926273,Private room,3,1,2,Historic Area,london,26.48872100285233,-167.43389073368067
+78,Beautiful apartment in london,203.20951552744253,Entire home/apt,5,3,1,Historic Area,london,75.1366535048102,14.990942819899118
+79,Beautiful apartment in london,135.2024161004139,Entire home/apt,4,2,1,Historic Area,london,32.37061675638965,-40.3757641130951
+80,Beautiful apartment in london,51.1387577380509,Private room,2,2,1,Business District,london,55.983904072600836,-143.61246274617264
+81,Beautiful apartment in london,90.90807152955043,Private room,5,2,2,Suburb,london,-70.38510672529516,108.69134121215376
+82,Beautiful apartment in london,193.5456024224705,Entire home/apt,2,1,2,Business District,london,-44.868271319630196,149.42763550037017
+83,Beautiful apartment in london,230.69013575180765,Shared room,5,3,2,Suburb,london,71.0169934033064,92.3738162450868
+84,Beautiful apartment in london,151.02127594590434,Private room,1,1,1,Historic Area,london,38.719010451256054,116.07203160585982
+85,Beautiful apartment in london,100.89743290035531,Shared room,4,2,2,Historic Area,london,25.119688747916015,-102.06339578419775
+86,Beautiful apartment in london,78.9625155160449,Entire home/apt,4,3,2,Business District,london,29.478012501906008,-85.11373766930365
+87,Beautiful apartment in london,220.7307309070554,Entire home/apt,1,1,1,Downtown,london,-15.443900225164185,-104.93008549229242
+88,Beautiful apartment in london,172.47338892236138,Private room,3,2,2,Historic Area,london,-81.97980630882242,95.42283529160301
+89,Beautiful apartment in london,133.49301896776268,Private room,4,2,1,Downtown,london,51.19947757273121,161.25014841641894
+90,Beautiful apartment in london,121.58641069622296,Entire home/apt,2,1,1,Suburb,london,32.16838251876369,78.06139442420493
+91,Beautiful apartment in london,183.59148188668144,Private room,4,2,2,Business District,london,-4.8951964597095525,137.32803535664016
+92,Beautiful apartment in london,182.21592470356802,Entire home/apt,3,2,1,Downtown,london,71.95673076628634,49.931674157942126
+93,Beautiful apartment in london,105.17077932720272,Entire home/apt,2,3,1,Downtown,london,-29.491260302682207,-40.44243579883235
+94,Beautiful apartment in london,92.88137545495289,Entire home/apt,2,2,1,Historic Area,london,-37.02208603837754,-26.72581862509014
+95,Beautiful apartment in london,95.40486521432527,Private room,1,1,1,Downtown,london,67.10333851429971,-152.88428441973426
+96,Beautiful apartment in london,126.58877097628218,Entire home/apt,5,3,1,Downtown,london,53.45777785661738,-168.6754097114306
+97,Beautiful apartment in london,115.51072732086217,Private room,1,1,1,Suburb,london,2.6963659167020495,70.37121750806787
+98,Beautiful apartment in london,230.9046009084783,Entire home/apt,5,2,2,Business District,london,-66.467746897587,-22.16559887597498
+99,Beautiful apartment in london,124.81096888702805,Private room,1,3,1,Historic Area,london,-51.28713513629056,18.79742449966662
+100,Beautiful apartment in london,87.51667760251351,Shared room,5,3,1,Historic Area,london,28.1210382735852,20.758049144069872
+101,Beautiful apartment in london,90.32512795502363,Private room,4,3,1,Downtown,london,-20.692577188725906,-80.1447072000115
+102,Beautiful apartment in london,140.80141994792024,Shared room,2,3,1,Suburb,london,60.565174499874814,-8.678696101383366
+103,Beautiful apartment in london,58.89379385105798,Entire home/apt,5,1,2,Downtown,london,80.99190167979674,-10.526320199627179
+104,Beautiful apartment in london,146.99396430688017,Entire home/apt,4,2,2,Downtown,london,55.01464654948529,-40.16620035797149
+105,Beautiful apartment in london,83.18952497592178,Entire home/apt,3,2,1,Historic Area,london,-22.04182386079971,115.44313802438535
+106,Beautiful apartment in london,207.93051833708506,Entire home/apt,1,3,2,Downtown,london,51.96355726165632,-17.58095867246547
+107,Beautiful apartment in london,155.82811746209725,Private room,3,2,1,Downtown,london,-26.740498775276983,37.31202882215561
+108,Beautiful apartment in london,256.0511800766222,Entire home/apt,4,1,1,Suburb,london,-59.9219842021859,142.3872433370974
+109,Beautiful apartment in london,138.58997102488948,Entire home/apt,3,2,1,Historic Area,london,-83.98922312414567,131.84410422921206
+110,Beautiful apartment in london,20.0,Entire home/apt,3,1,1,Business District,london,-20.57099170301639,140.55199336049947
+111,Beautiful apartment in london,222.8840600178102,Entire home/apt,4,1,2,Suburb,london,72.64067466551074,-82.79820127259497
+112,Beautiful apartment in london,175.0961579238534,Entire home/apt,2,2,2,Suburb,london,-46.98241420397823,-167.40630420909739
+113,Beautiful apartment in london,182.84539394803366,Private room,5,1,1,Suburb,london,-52.82763031263888,-86.01595203768149
+114,Beautiful apartment in london,99.87082051279754,Entire home/apt,1,1,1,Historic Area,london,84.56774134338727,-79.66535557654488
+115,Beautiful apartment in london,147.85759722023056,Entire home/apt,5,1,2,Downtown,london,-85.49925968689342,147.36971762098847
+116,Beautiful apartment in london,159.323043756783,Private room,1,1,2,Business District,london,51.440787070875786,53.727383821669434
+117,Beautiful apartment in london,138.10896911969508,Private room,5,3,1,Historic Area,london,-32.153407966643336,-150.58657454319766
+118,Beautiful apartment in london,63.2818587373263,Entire home/apt,3,2,2,Downtown,london,-83.25216776346132,-131.2637054360036
+119,Beautiful apartment in london,288.4346024129527,Private room,2,3,1,Suburb,london,75.20445723772505,-123.95659480488885
+120,Beautiful apartment in london,191.79146189141125,Entire home/apt,3,1,2,Historic Area,london,-64.86438056227495,46.95182934081234
+121,Beautiful apartment in london,171.0292023510198,Entire home/apt,2,2,2,Downtown,london,9.320271070625168,84.7490491825211
+122,Beautiful apartment in london,215.69428105069898,Entire home/apt,4,1,2,Business District,london,-40.6702426626814,129.47180780354262
+123,Beautiful apartment in london,182.20961055194206,Entire home/apt,1,2,2,Business District,london,-78.26529560675561,158.62915829024752
+124,Beautiful apartment in london,116.13985599601497,Private room,1,3,1,Downtown,london,-81.01395258059176,-107.38635934088096
+125,Beautiful apartment in london,212.4891378908845,Entire home/apt,4,2,1,Historic Area,london,-69.19979420945901,-68.48190549934233
+126,Beautiful apartment in london,192.61080032890075,Entire home/apt,5,1,2,Suburb,london,-77.15393749991159,-93.48376293186097
+127,Beautiful apartment in london,118.03570913429706,Private room,4,2,1,Downtown,london,46.90046079358612,-50.84583571219042
+128,Beautiful apartment in london,189.50073341425224,Entire home/apt,4,2,2,Suburb,london,-2.598083588982746,149.27943867254976
+129,Beautiful apartment in london,137.97149839119595,Entire home/apt,2,3,2,Business District,london,-28.279423557183655,27.040524098170152
+130,Beautiful apartment in london,160.42390998993065,Private room,4,1,1,Downtown,london,-14.693596176238714,85.74908303681968
+131,Beautiful apartment in london,179.98252334566132,Entire home/apt,1,2,1,Business District,london,77.21041240307218,-3.557074994358487
+132,Beautiful apartment in london,218.424885065248,Private room,3,3,1,Suburb,london,73.9353262928665,-169.61115119899517
+133,Beautiful apartment in london,117.70020074364729,Entire home/apt,2,2,2,Suburb,london,38.82176642206383,-156.88962504078685
+134,Beautiful apartment in london,168.24810903261317,Private room,2,1,1,Downtown,london,69.24282793590379,13.652291256438872
+135,Beautiful apartment in london,250.78631131155976,Entire home/apt,5,2,1,Downtown,london,-32.46335503422754,78.76405253520926
+136,Beautiful apartment in london,141.19762519865242,Private room,3,2,1,Downtown,london,-21.400321318509086,-102.48101008965666
+137,Beautiful apartment in london,159.82783888497912,Entire home/apt,2,2,1,Business District,london,20.468192733761043,79.88744663722946
+138,Beautiful apartment in london,250.7115237238994,Private room,4,2,2,Suburb,london,22.252670513507553,111.83967845406448
+139,Beautiful apartment in london,181.87387359745523,Entire home/apt,2,1,2,Suburb,london,-3.294029157778624,-31.716907789639976
+140,Beautiful apartment in london,76.30098604194421,Entire home/apt,2,3,2,Business District,london,-17.881587281168407,88.7109238238778
+141,Beautiful apartment in london,110.22611739228176,Entire home/apt,2,3,2,Downtown,london,87.51245608956512,-34.54921788175443
+142,Beautiful apartment in london,184.47896071827216,Private room,5,2,2,Historic Area,london,57.80225270119038,64.20622660380721
+143,Beautiful apartment in london,171.15024539452375,Private room,2,1,2,Downtown,london,-11.70356438015186,95.03893775503548
+144,Beautiful apartment in london,158.12899333694097,Entire home/apt,2,1,2,Historic Area,london,40.912645903122325,177.09358259091988
+145,Beautiful apartment in london,258.0612091583232,Entire home/apt,5,1,1,Historic Area,london,-41.47889521455729,-55.657201657105404
+146,Beautiful apartment in london,119.12564219208026,Private room,3,1,2,Business District,london,-71.96952127728062,-32.02531899313988
+147,Beautiful apartment in london,146.2793088283982,Entire home/apt,1,1,2,Suburb,london,-26.562415400506687,-120.37677861233831
+148,Beautiful apartment in london,51.84448952808822,Shared room,5,1,2,Suburb,london,-17.46489597778904,-106.53369897534952
+149,Beautiful apartment in london,208.0329944400486,Private room,5,2,2,Suburb,london,-87.02331757907926,69.62220093541598
+150,Beautiful apartment in london,110.057384946871,Private room,2,3,1,Suburb,london,56.66256029446129,150.13641245561138
+151,Beautiful apartment in london,202.85683844004646,Entire home/apt,2,3,2,Business District,london,-25.345187569947328,-37.9422174019534
+152,Beautiful apartment in london,197.60150657186506,Entire home/apt,1,2,2,Historic Area,london,14.475269840426463,-115.25599913920516
+153,Beautiful apartment in london,267.4549629393889,Private room,2,3,1,Suburb,london,-76.68662629122792,-77.36418022212214
+154,Beautiful apartment in london,182.4637788265606,Private room,4,1,2,Historic Area,london,-58.50057082489488,-16.18138626907009
+155,Beautiful apartment in london,132.19566878399456,Shared room,2,1,2,Business District,london,70.1448705589608,-75.36588142846738
+156,Beautiful apartment in london,172.6811479998546,Entire home/apt,2,3,2,Downtown,london,19.563755018904146,-95.91153007612814
+157,Beautiful apartment in london,112.0373576085706,Entire home/apt,4,1,2,Business District,london,81.0511290306874,84.95441595254863
+158,Beautiful apartment in london,165.95800887544544,Entire home/apt,1,1,2,Suburb,london,89.77500619043704,-177.17582835337566
+159,Beautiful apartment in london,139.95487472288139,Private room,4,3,2,Downtown,london,-23.06517924004301,14.122989841133915
+160,Beautiful apartment in london,146.48307751640644,Entire home/apt,5,2,2,Business District,london,-36.21544846501057,105.75605053071138
+161,Beautiful apartment in london,105.08167560362182,Entire home/apt,4,3,1,Business District,london,64.50408992863743,-84.15781692571144
+162,Beautiful apartment in london,165.02230298813882,Entire home/apt,3,3,1,Historic Area,london,89.75005686674174,37.184943820326254
+163,Beautiful apartment in london,191.21150128430344,Entire home/apt,5,3,2,Business District,london,23.335422161842317,60.8040380227024
+164,Beautiful apartment in london,67.39516026641364,Shared room,2,3,1,Downtown,london,53.12533005207402,55.8088907058324
+165,Beautiful apartment in london,115.57036733674313,Entire home/apt,5,2,2,Business District,london,50.714254586749405,-19.494131688461636
+166,Beautiful apartment in london,158.40235845901353,Entire home/apt,1,2,1,Suburb,london,-26.038852520481548,-55.23192436471949
+167,Beautiful apartment in london,32.6341679393293,Entire home/apt,1,1,2,Historic Area,london,13.368668446275692,120.93266629001283
+168,Beautiful apartment in london,237.01322168564593,Entire home/apt,4,1,1,Downtown,london,59.95024942755845,93.04054451995114
+169,Beautiful apartment in london,114.44445927234725,Entire home/apt,5,3,2,Downtown,london,33.86049772698999,-64.3481375709915
+170,Beautiful apartment in london,103.0956240620786,Entire home/apt,2,1,1,Business District,london,-86.19051348323312,-142.91309000080582
+171,Beautiful apartment in london,139.63288618716058,Private room,1,2,1,Suburb,london,-29.392979598443972,-154.1492836396311
+172,Beautiful apartment in london,156.86864193991119,Entire home/apt,2,1,2,Historic Area,london,-63.994374612971036,-146.06064795638304
+173,Beautiful apartment in london,112.17635510238313,Entire home/apt,3,1,2,Downtown,london,-48.06500182595296,29.832970029135396
+174,Beautiful apartment in london,199.02068329944635,Entire home/apt,1,1,1,Historic Area,london,72.98810594843863,-161.4016167015637
+175,Beautiful apartment in london,169.98532697206116,Private room,4,3,1,Business District,london,-83.35920799606173,-58.70632501294618
+176,Beautiful apartment in london,108.13790531973221,Entire home/apt,3,1,2,Suburb,london,-50.43587184685373,91.15189268912258
+177,Beautiful apartment in london,123.87974415388143,Private room,5,2,1,Business District,london,-34.277516597118336,-74.03466005446388
+178,Beautiful apartment in london,74.16151518048405,Entire home/apt,2,2,2,Historic Area,london,21.039132953951068,94.79090778484675
+179,Beautiful apartment in london,87.33295522325821,Private room,1,2,1,Business District,london,6.13830421545579,88.36813375453988
+180,Beautiful apartment in london,169.37991641061808,Entire home/apt,3,2,1,Historic Area,london,-50.711493086390504,-91.50223225204212
+181,Beautiful apartment in london,108.65677219650857,Private room,3,1,2,Downtown,london,-60.4366078998322,82.37598483338837
+182,Beautiful apartment in london,240.21422265245462,Entire home/apt,1,3,2,Downtown,london,-47.376353772698614,89.19958977795625
+183,Beautiful apartment in london,153.54616001545713,Entire home/apt,5,2,2,Business District,london,0.4553328062980029,-36.91658675987034
+184,Beautiful apartment in london,82.35882874480023,Private room,5,2,1,Downtown,london,-41.187998571983385,-104.24862585305344
+185,Beautiful apartment in london,92.83263569662188,Entire home/apt,4,3,1,Historic Area,london,80.56845028939,7.65749048107287
+186,Beautiful apartment in london,202.64848473407142,Private room,5,3,1,Downtown,london,-6.504260142807439,151.70313168007067
+187,Beautiful apartment in london,146.17431986954628,Entire home/apt,4,2,2,Suburb,london,-79.41671702196533,50.26202367554231
+188,Beautiful apartment in london,199.5997413278818,Private room,3,2,1,Suburb,london,41.267953050594,-117.74790085418597
+189,Beautiful apartment in london,131.6756009960967,Private room,1,3,1,Business District,london,-30.80784812238187,65.79249290406716
+190,Beautiful apartment in london,121.98839537482449,Shared room,5,2,2,Business District,london,27.628007770484558,-26.206910178539545
+191,Beautiful apartment in london,205.97236855171926,Private room,4,2,1,Business District,london,-39.673013305818245,32.95036704793429
+192,Beautiful apartment in london,107.07113114857037,Private room,3,1,1,Business District,london,12.733873511997572,84.26305260831884
+193,Beautiful apartment in london,174.4527066685181,Private room,5,3,2,Historic Area,london,48.98745086534365,5.381046545200121
+194,Beautiful apartment in london,139.4108194799316,Entire home/apt,2,1,2,Historic Area,london,77.0415735194197,113.0342308463911
+195,Beautiful apartment in london,193.93617066878875,Entire home/apt,3,1,2,Suburb,london,-42.99711400204613,79.97600855398599
+196,Beautiful apartment in london,240.92419937679,Private room,5,3,2,Historic Area,london,-29.72574882018339,41.42640240666384
+197,Beautiful apartment in london,130.39111583994955,Shared room,3,1,2,Downtown,london,-6.432044348530866,-125.71458630035346
+198,Beautiful apartment in london,122.6428930601772,Private room,1,2,2,Suburb,london,76.891470792478,120.9416799281646
+199,Beautiful apartment in london,183.29041945186776,Private room,1,1,2,Business District,london,72.24963422591827,156.92601071513377
+200,Beautiful apartment in london,95.89982023984659,Private room,1,3,2,Business District,london,-73.82190958188515,-130.69255542865386
+201,Beautiful apartment in london,230.82327289250176,Entire home/apt,2,2,2,Historic Area,london,-66.25263136431406,-4.233193403965004
+202,Beautiful apartment in london,222.30112750282365,Entire home/apt,1,2,1,Suburb,london,-0.8083480804851177,-86.80005289061839
+203,Beautiful apartment in london,100.04401804197848,Entire home/apt,2,2,2,Historic Area,london,-70.80853089502378,91.62839067320328
+204,Beautiful apartment in london,70.84375902965469,Entire home/apt,1,2,2,Historic Area,london,-27.795442797234458,79.78666896169199
+205,Beautiful apartment in london,91.97114235718911,Entire home/apt,3,1,1,Historic Area,london,-63.290631920854025,-129.28135659465647
+206,Beautiful apartment in london,92.73151800204411,Shared room,5,1,2,Suburb,london,24.487263923739448,135.7298176541894
+207,Beautiful apartment in london,190.08802821774884,Private room,5,2,1,Business District,london,80.9091777130491,-114.84969696791919
+208,Beautiful apartment in london,227.45851578897017,Entire home/apt,1,3,1,Downtown,london,89.41207865298867,107.01324923331867
+209,Beautiful apartment in london,189.5063106309412,Entire home/apt,5,2,2,Business District,london,-22.456596150555328,-15.487070533918256
+210,Beautiful apartment in london,138.19038916917714,Entire home/apt,1,1,1,Suburb,london,17.822274680630215,-61.82197431906556
+211,Beautiful apartment in london,167.1249233455207,Entire home/apt,1,2,2,Business District,london,64.12817763433463,-123.03386543728314
+212,Beautiful apartment in london,106.51109835974823,Entire home/apt,4,1,2,Business District,london,-68.85682689665089,-119.65886778721341
+213,Beautiful apartment in london,204.8604022782116,Entire home/apt,4,2,1,Downtown,london,34.1215939893537,58.2805996923241
+214,Beautiful apartment in london,171.60144699912664,Entire home/apt,4,3,1,Business District,london,-16.40814088948771,18.15493966096338
+215,Beautiful apartment in london,188.65988910082314,Entire home/apt,2,2,1,Business District,london,-52.893691149570465,-136.04924820555624
+216,Beautiful apartment in london,113.62321490701123,Private room,4,3,2,Business District,london,-17.504348625460437,-139.42877024220292
+217,Beautiful apartment in london,141.57014065656767,Entire home/apt,1,3,2,Historic Area,london,-76.32714834631497,-153.96819308179508
+218,Beautiful apartment in london,186.25365699906015,Entire home/apt,3,2,1,Suburb,london,35.173286746075036,87.75624505447587
+219,Beautiful apartment in london,222.17564497618073,Entire home/apt,4,3,2,Suburb,london,-44.506319625278444,76.27755068254413
+220,Beautiful apartment in london,119.59501202757076,Entire home/apt,4,3,2,Downtown,london,-33.94698389192196,-158.96484329235295
+221,Beautiful apartment in london,189.02259535854097,Private room,3,1,1,Historic Area,london,-68.20536631653671,21.69722721491027
+222,Beautiful apartment in london,114.3964101694858,Private room,1,1,1,Historic Area,london,65.63864050018051,-149.51658411263165
+223,Beautiful apartment in london,255.85968864133042,Entire home/apt,2,3,1,Business District,london,-1.1800297291070478,145.34847741921902
+224,Beautiful apartment in london,129.25876458637353,Private room,4,2,1,Suburb,london,12.986438001552045,146.5622709048477
+225,Beautiful apartment in london,182.17525870260556,Entire home/apt,3,3,1,Downtown,london,12.497882957073827,71.36387633272682
+226,Beautiful apartment in london,158.28048076168162,Private room,1,2,1,Historic Area,london,-16.11123938255848,153.42801171820201
+227,Beautiful apartment in london,280.2651560680247,Entire home/apt,5,1,1,Business District,london,-55.344615221134895,112.12309094892862
+228,Beautiful apartment in london,161.4950804012282,Entire home/apt,2,2,1,Downtown,london,44.12389472971199,118.27388733373778
+229,Beautiful apartment in london,124.24719885049359,Private room,3,3,1,Historic Area,london,-67.12987223561862,25.094826205175963
+230,Beautiful apartment in london,181.97532563065315,Private room,3,3,1,Downtown,london,-71.30271774981411,-69.81868864217668
+231,Beautiful apartment in london,180.86204333876864,Private room,3,3,2,Historic Area,london,37.826106767370604,-101.59231855808824
+232,Beautiful apartment in london,142.1265068120529,Entire home/apt,4,3,2,Downtown,london,-52.409336318642914,-62.20799206598549
+233,Beautiful apartment in london,95.26170678859458,Entire home/apt,5,3,1,Historic Area,london,-34.78090475649018,46.25835483206234
+234,Beautiful apartment in london,123.60005693048217,Shared room,2,2,2,Historic Area,london,-4.459055939686763,-117.84364710033638
+235,Beautiful apartment in london,194.07494740724596,Entire home/apt,1,3,2,Downtown,london,-9.116762988681685,-86.88951481056422
+236,Beautiful apartment in london,62.62755268830186,Entire home/apt,1,1,2,Historic Area,london,37.54424251169986,-11.498089393632796
+237,Beautiful apartment in london,137.59770503071434,Entire home/apt,5,3,2,Historic Area,london,22.217722819804976,-96.1019645311384
+238,Beautiful apartment in london,199.74319609083915,Entire home/apt,3,2,2,Historic Area,london,25.99130921073582,31.91172109778219
+239,Beautiful apartment in london,145.32518904999762,Entire home/apt,3,3,2,Downtown,london,38.52977951798232,152.34337024427873
+240,Beautiful apartment in london,258.68550697763715,Entire home/apt,3,3,1,Downtown,london,-37.32970906377624,89.31217165312552
+241,Beautiful apartment in london,62.767487985067376,Entire home/apt,3,2,1,Historic Area,london,-31.980003875914747,59.913581093608684
+242,Beautiful apartment in london,101.9316065540283,Private room,3,3,2,Historic Area,london,-11.160405378800263,29.77973135416036
+243,Beautiful apartment in london,34.2683098873606,Entire home/apt,5,2,2,Downtown,london,-34.65680885396531,-4.338752667456646
+244,Beautiful apartment in london,249.68452833726496,Entire home/apt,4,3,1,Business District,london,87.28881641475542,-112.83701053152251
+245,Beautiful apartment in london,102.75064246241848,Entire home/apt,2,1,2,Historic Area,london,56.52934675585735,142.09576395367162
+246,Beautiful apartment in london,50.65393441358336,Private room,3,3,2,Business District,london,-60.36215611391468,-90.52703927537893
+247,Beautiful apartment in london,119.40403427872828,Entire home/apt,4,2,2,Downtown,london,-88.99305194126349,-147.12880407186213
+248,Beautiful apartment in london,80.3595445905765,Private room,1,1,2,Historic Area,london,-82.29901171549179,90.00546452233027
+249,Beautiful apartment in london,119.76075548472986,Entire home/apt,5,2,2,Business District,london,-46.06857881227345,-116.7784076407801
+250,Beautiful apartment in london,152.06146254724518,Private room,4,3,1,Downtown,london,-69.42756854936582,-46.11744016517662
+251,Beautiful apartment in london,190.24605520235502,Entire home/apt,3,1,1,Business District,london,6.000860680662981,-169.8174258152473
+252,Beautiful apartment in london,141.26655299445312,Entire home/apt,3,2,2,Suburb,london,64.43914009092455,-130.6555406854387
+253,Beautiful apartment in london,151.2645349667338,Private room,3,1,1,Downtown,london,42.615039764380924,-117.64669292643165
+254,Beautiful apartment in london,120.92023884649348,Private room,4,1,2,Suburb,london,-51.19036864520572,-160.41235400993594
+255,Beautiful apartment in london,74.41508863751704,Entire home/apt,3,2,2,Downtown,london,-18.12613391535855,56.39650438422427
+256,Beautiful apartment in london,57.67298785170493,Entire home/apt,4,1,2,Downtown,london,1.4209577156299673,121.32280648912223
+257,Beautiful apartment in london,131.77571098318194,Entire home/apt,3,2,2,Historic Area,london,55.83705291060039,-45.606453708261256
+258,Beautiful apartment in london,154.2319889271607,Private room,1,1,2,Suburb,london,61.04188855910965,134.84753161855224
+259,Beautiful apartment in london,128.06927393868745,Entire home/apt,1,1,2,Suburb,london,73.74929614339968,-103.19523315835445
+260,Beautiful apartment in london,59.533650356932895,Entire home/apt,2,1,2,Suburb,london,1.6641450905175361,-62.85944751795378
+261,Beautiful apartment in london,160.07000466340858,Entire home/apt,3,3,2,Downtown,london,34.96945435845534,-125.73468250877937
+262,Beautiful apartment in london,231.4652441452157,Private room,3,3,2,Suburb,london,-69.87593317789131,43.40131035083951
+263,Beautiful apartment in london,144.26767432444262,Private room,4,2,1,Suburb,london,11.75201279171678,-28.846947286689527
+264,Beautiful apartment in london,121.02347112119587,Private room,4,1,2,Historic Area,london,-45.23547429519568,40.78200486308353
+265,Beautiful apartment in london,146.97529798782404,Entire home/apt,3,2,1,Business District,london,-12.290960695210003,94.20296594190609
+266,Beautiful apartment in london,94.78100777184406,Private room,2,3,1,Business District,london,24.129091495209494,16.453085771861453
+267,Beautiful apartment in london,91.55504353519257,Private room,3,3,2,Suburb,london,-43.742531186319404,45.94692776464365
+268,Beautiful apartment in london,172.57070440473183,Private room,4,3,1,Suburb,london,-80.60668959658301,156.69011318195987
+269,Beautiful apartment in london,199.5160764516166,Entire home/apt,3,3,2,Suburb,london,-88.15790584642365,-72.33684854081648
+270,Beautiful apartment in london,142.645082390279,Entire home/apt,4,2,2,Suburb,london,-86.01128360198612,-50.700982091776865
+271,Beautiful apartment in london,51.31174761921166,Private room,3,1,2,Business District,london,-88.49704724752146,78.37321021536127
+272,Beautiful apartment in london,167.66744632678754,Entire home/apt,5,2,2,Historic Area,london,-70.13608981958242,40.0699861399392
+273,Beautiful apartment in london,253.36910851687242,Entire home/apt,4,1,1,Downtown,london,-46.892031377376625,-115.72815436570266
+274,Beautiful apartment in london,137.80509182758576,Private room,2,3,1,Suburb,london,-50.180127447186145,-44.58696839622354
+275,Beautiful apartment in london,141.10771122982885,Private room,5,1,2,Suburb,london,87.62338695238142,-11.578315275102625
+276,Beautiful apartment in london,106.36832349430308,Shared room,3,3,1,Business District,london,-34.91890106239022,-29.019658331379844
+277,Beautiful apartment in london,174.06769989467048,Private room,4,2,1,Suburb,london,-67.06425899530817,-115.82106900406532
+278,Beautiful apartment in london,116.45082677526938,Entire home/apt,5,1,1,Historic Area,london,8.201257950196435,152.7948330423344
+279,Beautiful apartment in london,201.0750948834297,Entire home/apt,2,2,2,Historic Area,london,64.4323419715515,94.43475420983128
+280,Beautiful apartment in london,117.12097267574222,Entire home/apt,4,3,1,Suburb,london,32.05086782178154,-6.711900441173185
+281,Beautiful apartment in london,167.0895734059482,Entire home/apt,5,2,1,Business District,london,-36.70522395561895,64.82197019046117
+282,Beautiful apartment in london,147.68278769702198,Entire home/apt,5,3,1,Suburb,london,11.090908762461893,143.02176196878787
+283,Beautiful apartment in london,227.75558096546501,Entire home/apt,5,3,2,Suburb,london,38.674075356073644,-130.97730874983438
+284,Beautiful apartment in london,170.47396930990243,Entire home/apt,1,3,1,Business District,london,41.05880862619361,-89.86570174548804
+285,Beautiful apartment in london,219.35036595624604,Private room,3,2,1,Historic Area,london,29.976921953583997,15.372449012392224
+286,Beautiful apartment in london,155.43117503885833,Shared room,4,2,2,Downtown,london,66.74587645961122,107.64373368684909
+287,Beautiful apartment in london,141.46298497428592,Private room,4,1,1,Suburb,london,66.61898250193877,-166.94823764105016
+288,Beautiful apartment in london,148.09046152323876,Private room,4,1,2,Historic Area,london,14.208580693260586,174.2465340706898
+289,Beautiful apartment in london,111.42953993114037,Private room,5,2,2,Suburb,london,-12.625853559981792,-16.233622962337023
+290,Beautiful apartment in london,176.58343918519358,Shared room,3,2,2,Downtown,london,25.482653201717966,-50.67678937617973
+291,Beautiful apartment in london,115.48208295982568,Private room,2,2,2,Business District,london,57.27816024668337,-74.61920237768213
+292,Beautiful apartment in london,155.62315207589248,Private room,4,2,2,Historic Area,london,-88.98262112858674,-117.2315852456862
+293,Beautiful apartment in london,192.7600983231956,Private room,3,3,2,Downtown,london,88.55946162267321,104.96660721481004
+294,Beautiful apartment in london,229.17744548884693,Private room,3,3,1,Suburb,london,-57.079120980744136,163.94909930859473
+295,Beautiful apartment in london,158.1430041932495,Entire home/apt,1,3,2,Downtown,london,-5.355182581204289,-31.08788825565665
+296,Beautiful apartment in london,193.0603528033016,Entire home/apt,4,2,1,Historic Area,london,66.965352271716,162.87145011124426
+297,Beautiful apartment in london,187.0943875190407,Entire home/apt,5,3,1,Business District,london,-49.49272817204411,116.56714155661228
+298,Beautiful apartment in london,130.8811454589512,Entire home/apt,3,3,2,Suburb,london,-4.176859697931022,-6.821594108525403
+299,Beautiful apartment in london,255.39017272120887,Entire home/apt,3,1,1,Business District,london,-66.13520756738775,62.64942448540779
+300,Beautiful apartment in london,121.18788985605283,Entire home/apt,2,1,1,Business District,london,-18.88626143012533,-23.40569549863335
+301,Beautiful apartment in london,154.54973130747828,Entire home/apt,1,3,1,Downtown,london,-58.115618137259546,21.140426956518866
+302,Beautiful apartment in london,222.7059876699214,Entire home/apt,3,3,2,Downtown,london,-24.54700522119174,-159.10331867333863
+303,Beautiful apartment in london,221.47291213994117,Private room,3,3,1,Historic Area,london,-22.77644097731003,70.65485110819193
+304,Beautiful apartment in london,150.71601990178308,Entire home/apt,5,2,1,Historic Area,london,88.77074212769989,-160.98312798571078
+305,Beautiful apartment in london,199.5208373920314,Private room,5,1,2,Business District,london,89.06634527467901,114.15058089107384
+306,Beautiful apartment in london,138.80138317782223,Private room,2,1,1,Historic Area,london,-69.33846984108976,116.9808946058007
+307,Beautiful apartment in london,125.56605548504709,Entire home/apt,2,1,1,Business District,london,40.67438027910251,-94.65217647976274
+308,Beautiful apartment in london,89.36054634407802,Private room,2,3,1,Suburb,london,-80.68581365956179,-63.4813988271119
+309,Beautiful apartment in london,186.19406827396404,Entire home/apt,5,2,2,Business District,london,-84.56543723930605,-6.728263719014421
+310,Beautiful apartment in london,191.4610465634228,Entire home/apt,5,1,1,Historic Area,london,-71.03989903590642,34.79864649569333
+311,Beautiful apartment in london,121.60553522221691,Entire home/apt,1,1,1,Historic Area,london,83.78741826142812,-76.55268177288119
+312,Beautiful apartment in london,163.40500169926173,Entire home/apt,4,2,2,Business District,london,79.35543862104552,33.295105667493004
+313,Beautiful apartment in london,282.54942139359673,Entire home/apt,4,3,2,Downtown,london,-55.09299234947752,-72.79665363745241
+314,Beautiful apartment in london,207.33411500586823,Entire home/apt,1,3,2,Business District,london,-60.89897960033193,-160.02334041441816
+315,Beautiful apartment in london,104.92580287105693,Entire home/apt,4,1,1,Business District,london,-46.70368442712954,-179.09008206051277
+316,Beautiful apartment in london,200.07811398816938,Entire home/apt,5,1,2,Downtown,london,2.7984589335255805,-143.5856191493657
+317,Beautiful apartment in london,105.15691093746597,Entire home/apt,4,2,2,Suburb,london,12.54683376637378,105.21025205904658
+318,Beautiful apartment in london,20.0,Private room,5,1,2,Downtown,london,-50.11318252089948,166.11527245800136
+319,Beautiful apartment in london,148.97939283669356,Entire home/apt,1,2,1,Historic Area,london,46.192101856190135,-26.29216825876108
+320,Beautiful apartment in london,228.16007297964927,Entire home/apt,2,1,2,Downtown,london,-34.28042950752286,4.566223241979401
+321,Beautiful apartment in london,219.87239802184706,Entire home/apt,1,1,2,Historic Area,london,75.98363859529385,-127.1346591335666
+322,Beautiful apartment in london,168.86175845463274,Entire home/apt,4,1,2,Historic Area,london,28.210087162211508,18.371286964856523
+323,Beautiful apartment in london,122.91352933750528,Entire home/apt,5,3,2,Business District,london,-11.456785025349902,-127.92423527748834
+324,Beautiful apartment in london,174.32248419563234,Private room,4,2,2,Business District,london,52.184160306512155,40.03715923157881
+325,Beautiful apartment in london,136.54199148445446,Entire home/apt,4,2,1,Suburb,london,57.22463268839965,155.97312032910736
+326,Beautiful apartment in london,124.31721540153445,Private room,2,3,1,Historic Area,london,-37.71331099039014,-109.54852585090575
+327,Beautiful apartment in london,203.10011011527854,Private room,4,3,2,Business District,london,-28.85138210950482,95.2429385005567
+328,Beautiful apartment in london,123.69821101447035,Entire home/apt,2,3,2,Historic Area,london,78.47192767114862,-171.53912778540334
+329,Beautiful apartment in london,206.3618278238038,Entire home/apt,5,2,2,Suburb,london,-60.34661309461106,-44.82099312421644
+330,Beautiful apartment in london,120.39070190180935,Shared room,5,1,1,Historic Area,london,-82.41292494667184,-140.13053718101673
+331,Beautiful apartment in london,252.92459774114445,Private room,2,3,1,Suburb,london,-8.270041930281153,-53.1088410255482
+332,Beautiful apartment in london,67.96827798574404,Entire home/apt,1,3,1,Suburb,london,54.21778204385322,-117.52670893000194
+333,Beautiful apartment in london,102.16153341477161,Private room,5,3,1,Suburb,london,48.90025913593425,-45.610203555760535
+334,Beautiful apartment in london,142.23161329048386,Private room,1,1,2,Business District,london,75.51551320430985,-29.691789801289076
+335,Beautiful apartment in london,50.797804840596854,Entire home/apt,5,1,2,Downtown,london,5.976119586427245,-71.78719579886939
+336,Beautiful apartment in london,21.45069286224171,Private room,5,3,2,Downtown,london,-71.98835911802401,56.38390181032648
+337,Beautiful apartment in london,51.229619154469574,Entire home/apt,3,1,2,Business District,london,15.964015380482891,150.78673845320748
+338,Beautiful apartment in london,135.39553948444959,Entire home/apt,4,3,1,Historic Area,london,50.1112105835781,-35.78566532210195
+339,Beautiful apartment in london,136.66449950579434,Shared room,4,1,2,Business District,london,-73.20093835143125,-110.75646366899228
+340,Beautiful apartment in london,166.6499740616433,Private room,1,2,1,Historic Area,london,-58.921667802433845,-82.539807049446
+341,Beautiful apartment in london,140.1499259111829,Entire home/apt,4,2,1,Suburb,london,-87.78768099197924,127.44029645869284
+342,Beautiful apartment in london,164.97582322554246,Entire home/apt,1,1,2,Business District,london,16.857464300425875,25.79030037725323
+343,Beautiful apartment in london,127.48917927807989,Private room,5,2,1,Downtown,london,69.6121905502628,-16.196028369495394
+344,Beautiful apartment in london,185.74078787358405,Private room,3,2,1,Historic Area,london,30.719396880377914,-126.13078025678638
+345,Beautiful apartment in london,179.7155001586761,Private room,3,2,2,Business District,london,86.76721576637678,-18.0981690034385
+346,Beautiful apartment in london,133.66536900712404,Shared room,5,3,1,Business District,london,-78.65394255004291,-79.7428787913408
+347,Beautiful apartment in london,176.65057173361953,Private room,2,1,1,Historic Area,london,72.54019532726932,159.5387260272057
+348,Beautiful apartment in london,140.46770320256653,Entire home/apt,2,1,2,Suburb,london,56.53229172960252,138.26523938966324
+349,Beautiful apartment in london,73.88370423034473,Entire home/apt,4,1,1,Suburb,london,-33.436526310089114,-149.79508494184873
+350,Beautiful apartment in london,195.22483206913108,Entire home/apt,1,2,1,Suburb,london,85.23477933070532,5.995256134047452
+351,Beautiful apartment in london,104.65919767007853,Private room,3,3,2,Suburb,london,-38.171205329145295,-98.97899561471806
+352,Beautiful apartment in london,194.69119775708836,Private room,4,1,1,Historic Area,london,70.07485028907934,-32.12024777125538
+353,Beautiful apartment in london,166.20133860585116,Entire home/apt,5,2,2,Downtown,london,68.5347438733541,135.66527937052433
+354,Beautiful apartment in london,145.77388454914387,Entire home/apt,3,3,1,Business District,london,46.37837098853504,9.90522715987612
+355,Beautiful apartment in london,56.15033022744569,Entire home/apt,1,3,1,Business District,london,11.424685286313334,-59.68249438652646
+356,Beautiful apartment in london,226.9872778707222,Entire home/apt,1,1,2,Suburb,london,-68.39950506896015,-105.16019252220106
+357,Beautiful apartment in london,131.84430693229558,Entire home/apt,2,1,2,Historic Area,london,5.754912209369692,108.1169493863361
+358,Beautiful apartment in london,181.72817935777914,Entire home/apt,4,2,1,Downtown,london,-25.776673982111774,44.82648553116496
+359,Beautiful apartment in london,144.30129383146095,Entire home/apt,5,1,2,Downtown,london,52.59906596796333,-11.49643424655676
+360,Beautiful apartment in london,136.4282332218806,Entire home/apt,3,2,1,Business District,london,46.46325716943207,-101.7056326093279
+361,Beautiful apartment in london,159.64039191984946,Entire home/apt,1,3,2,Suburb,london,73.91025132706895,-59.67130530343272
+362,Beautiful apartment in london,151.32861417209236,Entire home/apt,3,3,1,Business District,london,-87.33057076229258,165.54363362586668
+363,Beautiful apartment in london,136.65036049121062,Private room,5,3,1,Business District,london,55.638579028148285,7.232377538100366
+364,Beautiful apartment in london,147.23427206939238,Entire home/apt,3,3,1,Downtown,london,78.92316956244039,-35.74825875242894
+365,Beautiful apartment in london,171.3532328135855,Private room,4,1,1,Historic Area,london,52.07408083946703,7.711935245396603
+366,Beautiful apartment in london,174.89095883791472,Private room,2,1,1,Downtown,london,-66.56499722333399,100.43586212385912
+367,Beautiful apartment in london,152.16786063719647,Entire home/apt,3,2,2,Business District,london,-75.3697611286402,-57.560782858967244
+368,Beautiful apartment in london,181.04684949072194,Entire home/apt,2,2,2,Suburb,london,-86.24785683461386,-115.66579646426081
+369,Beautiful apartment in london,128.79650977784567,Shared room,5,2,1,Suburb,london,23.174140649052788,30.577002602057206
+370,Beautiful apartment in london,261.24431904982276,Private room,2,2,1,Historic Area,london,23.341077334779712,59.47347725318417
+371,Beautiful apartment in london,224.27943040038903,Shared room,3,2,2,Historic Area,london,87.64446855927821,76.57848106507788
+372,Beautiful apartment in london,188.12214974158056,Private room,3,3,2,Historic Area,london,-18.35222866126277,137.5155326758067
+373,Beautiful apartment in london,52.920975308147476,Entire home/apt,1,3,2,Business District,london,-30.25686871845059,-46.37731655191931
+374,Beautiful apartment in london,180.3009569427491,Entire home/apt,3,3,2,Business District,london,22.39648689319064,-152.87223735759895
+375,Beautiful apartment in london,133.16814585689727,Entire home/apt,2,2,2,Historic Area,london,58.60956105136691,165.00549010713922
+376,Beautiful apartment in london,101.06596342953236,Entire home/apt,1,3,1,Suburb,london,78.61931091414033,-23.395706122508926
+377,Beautiful apartment in london,131.89519748475902,Entire home/apt,3,3,1,Suburb,london,54.56234991222695,44.37270348232727
+378,Beautiful apartment in london,106.60826330352901,Private room,3,3,2,Suburb,london,-13.198683489155144,59.869916326185205
+379,Beautiful apartment in london,175.34015468797529,Entire home/apt,5,3,2,Business District,london,24.28456235617155,16.744935132433284
+380,Beautiful apartment in london,230.79970312816138,Entire home/apt,1,1,2,Downtown,london,64.13387880890104,-106.10728929494276
+381,Beautiful apartment in london,191.3014395853391,Private room,5,2,2,Suburb,london,-1.6902561038868953,91.85149804181094
+382,Beautiful apartment in london,288.1262620394793,Private room,5,2,2,Suburb,london,-50.996404133029316,109.35071074946939
+383,Beautiful apartment in london,72.31937852122977,Entire home/apt,5,1,2,Suburb,london,-59.44978084538287,19.07121096627833
+384,Beautiful apartment in london,124.69826477654466,Private room,4,3,2,Historic Area,london,-89.97160597594979,-4.117982189457052
+385,Beautiful apartment in london,102.84874038288447,Private room,5,3,2,Business District,london,39.282839096631164,-138.98225407392528
+386,Beautiful apartment in london,211.4684157179929,Entire home/apt,2,3,2,Historic Area,london,-70.0025024077217,-149.77740186007782
+387,Beautiful apartment in london,138.9724821510731,Entire home/apt,3,2,1,Historic Area,london,-46.108962054730725,-57.75665559712965
+388,Beautiful apartment in london,159.4758098238627,Entire home/apt,4,2,2,Downtown,london,-36.38226032589719,-68.09538401373842
+389,Beautiful apartment in london,181.68427659865296,Entire home/apt,5,2,2,Historic Area,london,10.8683748246183,163.31632234677767
+390,Beautiful apartment in london,77.2605574731629,Entire home/apt,3,2,1,Downtown,london,-18.36769008676154,102.10418727963474
+391,Beautiful apartment in london,118.93255183975016,Shared room,1,2,1,Historic Area,london,31.441318564169123,57.57274629326159
+392,Beautiful apartment in london,199.8632976848957,Private room,1,1,1,Suburb,london,-79.98504132083352,6.353312046337834
+393,Beautiful apartment in london,122.59560497460402,Private room,3,2,2,Business District,london,-67.6909450324009,-119.74768893840552
+394,Beautiful apartment in london,64.3178515465654,Shared room,2,3,2,Historic Area,london,-0.14192936401198608,172.2444019863422
+395,Beautiful apartment in london,104.88685561578758,Private room,3,2,2,Downtown,london,-29.34633818757063,-44.98534863352438
+396,Beautiful apartment in london,135.68659731973673,Entire home/apt,3,1,2,Business District,london,-36.75359470475525,-141.50678311899188
+397,Beautiful apartment in london,158.3380259944714,Entire home/apt,4,3,1,Downtown,london,-77.93494577324591,-2.232397542331398
+398,Beautiful apartment in london,146.45933450247404,Private room,1,1,2,Suburb,london,71.22945145464027,134.63928418070998
+399,Beautiful apartment in london,119.28910790285128,Entire home/apt,1,3,2,Historic Area,london,34.527345502509135,139.4247606398386
+400,Beautiful apartment in london,196.96567194242346,Entire home/apt,5,2,1,Business District,london,-68.10873177246312,-176.05227021967897
+401,Beautiful apartment in london,143.54695317190456,Private room,3,1,2,Suburb,london,-78.29172760731468,139.06646811050388
+402,Beautiful apartment in london,160.4700680998962,Private room,3,3,2,Historic Area,london,85.47705601762374,-82.26568170005093
+403,Beautiful apartment in london,121.9522011305784,Entire home/apt,2,2,2,Historic Area,london,32.61105907911087,-165.9699489713677
+404,Beautiful apartment in london,225.44701321201063,Private room,1,3,2,Downtown,london,-14.85790720312653,125.20449733063475
+405,Beautiful apartment in london,130.41844473965696,Entire home/apt,2,1,1,Downtown,london,36.31158733604127,130.992032155755
+406,Beautiful apartment in london,153.73464332966304,Private room,4,1,1,Suburb,london,46.13972156642865,34.643188743246014
+407,Beautiful apartment in london,201.74997210634402,Entire home/apt,5,1,1,Downtown,london,50.39319642998029,26.796152626689008
+408,Beautiful apartment in london,164.00211305299797,Private room,2,1,1,Suburb,london,-3.9820849824496207,112.72329814371096
+409,Beautiful apartment in london,162.75448482187406,Entire home/apt,1,2,2,Suburb,london,-12.621103537527361,103.07143897570074
+410,Beautiful apartment in london,51.31722453016933,Private room,4,3,2,Suburb,london,-88.01494483159794,140.4379704393735
+411,Beautiful apartment in london,184.03175008469424,Entire home/apt,3,2,2,Downtown,london,76.78028072553084,18.98908113481326
+412,Beautiful apartment in london,152.7793470106745,Entire home/apt,4,1,1,Business District,london,18.595418110009746,168.35295338381115
+413,Beautiful apartment in london,177.0782551586275,Entire home/apt,2,3,1,Suburb,london,-53.43229130580574,178.61285913600182
+414,Beautiful apartment in london,159.16065241844183,Entire home/apt,1,1,1,Business District,london,75.52861549585859,-138.04394040049226
+415,Beautiful apartment in london,122.04212214385639,Entire home/apt,2,2,2,Historic Area,london,74.68774231865333,125.83575343948394
+416,Beautiful apartment in london,194.71535832747975,Entire home/apt,3,2,2,Downtown,london,88.05314958589727,-0.0639872105079462
+417,Beautiful apartment in london,159.9063305639958,Private room,3,2,1,Downtown,london,67.33018136501619,-40.47611821206044
+418,Beautiful apartment in london,85.5306754478545,Private room,1,3,1,Business District,london,89.60118980761166,40.70603155777741
+419,Beautiful apartment in london,215.4258578173081,Entire home/apt,5,3,2,Historic Area,london,-45.956486137810934,-159.85239938567747
+420,Beautiful apartment in london,78.47602178062641,Private room,4,1,2,Historic Area,london,61.604925335862134,2.3260027561487675
+421,Beautiful apartment in london,195.0464617125271,Entire home/apt,4,3,2,Suburb,london,58.145095583237605,133.52060520960003
+422,Beautiful apartment in london,224.34658859651034,Entire home/apt,3,3,1,Downtown,london,-48.43073534026792,-103.15385418997123
+423,Beautiful apartment in london,94.68522820183685,Entire home/apt,2,2,1,Historic Area,london,-72.28124117982166,-26.499637883006955
+424,Beautiful apartment in london,143.8619106631056,Entire home/apt,2,1,1,Historic Area,london,86.29569246196795,158.2131195773552
+425,Beautiful apartment in london,139.20258769329115,Entire home/apt,5,2,1,Suburb,london,-36.715580726290135,-25.717018389948976
+426,Beautiful apartment in london,141.45144224095557,Shared room,2,1,2,Suburb,london,66.76052228420508,-50.9876523603366
+427,Beautiful apartment in london,241.51191776165317,Entire home/apt,4,1,2,Business District,london,-89.2571121585713,-21.40680667558385
+428,Beautiful apartment in london,95.26405635414406,Entire home/apt,2,3,2,Downtown,london,-86.21553470047161,7.002995946320283
+429,Beautiful apartment in london,134.67164775605008,Entire home/apt,5,2,1,Historic Area,london,-6.143164434653684,47.51688388732879
+430,Beautiful apartment in london,225.16612494108756,Private room,4,3,2,Business District,london,-47.03135689168856,108.24940833002319
+431,Beautiful apartment in london,133.8525585830426,Private room,2,3,2,Downtown,london,34.17143101847357,-17.243205924846876
+432,Beautiful apartment in london,103.21101420667519,Private room,4,3,2,Business District,london,11.801578602231785,114.29313663245051
+433,Beautiful apartment in london,163.1507340884874,Private room,3,1,2,Downtown,london,-76.05255645891154,12.139438086749038
+434,Beautiful apartment in london,190.28202708535076,Private room,3,2,2,Downtown,london,-60.72690666317093,-58.147016267528045
+435,Beautiful apartment in london,130.35795149258513,Private room,3,2,1,Historic Area,london,-20.15113138948543,56.8622981229891
+436,Beautiful apartment in london,177.71841954037725,Entire home/apt,2,3,2,Downtown,london,-56.59126848802203,78.38001170765688
+437,Beautiful apartment in london,81.16924529627182,Private room,5,1,2,Suburb,london,52.600022503907155,20.897631226615516
+438,Beautiful apartment in london,83.94864582907027,Entire home/apt,4,2,1,Historic Area,london,-15.107357600409586,-159.61860967149957
+439,Beautiful apartment in london,127.99568598736863,Private room,1,2,1,Suburb,london,-73.18226396835013,-118.84216494210304
+440,Beautiful apartment in london,179.5008709995864,Private room,3,3,2,Business District,london,-2.8182775910175337,-77.29282047951784
+441,Beautiful apartment in london,188.0748990492543,Private room,3,1,2,Business District,london,-73.64912740894545,-78.25478185746248
+442,Beautiful apartment in london,90.89919762709684,Entire home/apt,1,3,2,Downtown,london,-66.79128502443291,62.43148808887341
+443,Beautiful apartment in london,186.22103523662898,Private room,1,2,2,Downtown,london,-46.87023023492305,-173.39448179749226
+444,Beautiful apartment in london,158.325352021739,Shared room,2,1,1,Suburb,london,64.71498694454817,92.04543973782717
+445,Beautiful apartment in london,106.0397652774341,Entire home/apt,4,3,2,Suburb,london,76.43025581993496,-84.47670906950405
+446,Beautiful apartment in london,83.29058239885008,Entire home/apt,3,2,1,Suburb,london,58.72639127977243,-68.39213536220313
+447,Beautiful apartment in london,161.49115774521627,Private room,5,3,2,Business District,london,-29.866100864787498,10.047538059812723
+448,Beautiful apartment in london,214.4781612082723,Shared room,2,3,2,Suburb,london,-40.9596406004103,-102.2667836619753
+449,Beautiful apartment in london,151.77612153889785,Entire home/apt,2,3,2,Historic Area,london,8.84802434224305,138.4096728871899
+450,Beautiful apartment in london,103.25395752968818,Entire home/apt,5,1,1,Historic Area,london,39.93356889596021,-149.2672394424365
+451,Beautiful apartment in london,56.59888564602868,Entire home/apt,5,2,2,Business District,london,88.80710186883147,-20.022349571616644
+452,Beautiful apartment in london,226.47454234443046,Entire home/apt,5,2,2,Suburb,london,-66.31727186179327,125.7920170037604
+453,Beautiful apartment in london,202.0925305159881,Private room,1,2,1,Suburb,london,-81.12744017571521,41.703801991644866
+454,Beautiful apartment in london,165.10384243858007,Private room,3,2,2,Downtown,london,34.984060019148785,-74.76137429665197
+455,Beautiful apartment in london,223.89969836327305,Private room,1,1,1,Historic Area,london,59.80064103070299,-28.526325200474133
+456,Beautiful apartment in london,161.19595498767973,Entire home/apt,3,3,2,Business District,london,62.34278037595618,74.40997692330527
+457,Beautiful apartment in london,123.44815246911584,Private room,1,2,1,Suburb,london,32.123438833888926,170.3738676110038
+458,Beautiful apartment in london,177.75661225251048,Entire home/apt,4,1,1,Downtown,london,81.72284474145368,141.52993861659604
+459,Beautiful apartment in london,108.51371618661042,Entire home/apt,3,3,1,Business District,london,1.9808574380256374,-56.72418898234436
+460,Beautiful apartment in london,100.21760910734096,Entire home/apt,2,1,2,Business District,london,74.48666370051825,179.35123654362872
+461,Beautiful apartment in london,188.58035548036344,Entire home/apt,3,1,1,Historic Area,london,84.20618465847414,-178.73832112881902
+462,Beautiful apartment in london,192.7879383782041,Entire home/apt,3,2,1,Suburb,london,62.48834226055939,-170.05328790897056
+463,Beautiful apartment in london,86.31308597562953,Entire home/apt,3,2,2,Business District,london,-34.24345861344829,116.58258546162978
+464,Beautiful apartment in london,88.16011587790719,Entire home/apt,4,3,1,Downtown,london,-54.68118278934685,-108.19343274010127
+465,Beautiful apartment in london,127.74751531834943,Entire home/apt,1,3,2,Downtown,london,8.66161169672732,-158.12306337735328
+466,Beautiful apartment in london,114.43475834101686,Private room,2,2,2,Business District,london,-8.457344931566084,-94.6266936348592
+467,Beautiful apartment in london,173.82443815826844,Entire home/apt,1,1,1,Downtown,london,67.99650159469192,-26.603944566890334
+468,Beautiful apartment in london,152.40249188827949,Private room,1,2,1,Business District,london,-71.99429920791233,83.00385735602572
+469,Beautiful apartment in london,208.24531288183027,Entire home/apt,5,3,2,Downtown,london,-43.60678896392665,44.76078955843397
+470,Beautiful apartment in london,165.86288626169917,Private room,4,1,1,Business District,london,45.323810013367535,-94.45636167824864
+471,Beautiful apartment in london,117.77115851641611,Private room,5,1,1,Business District,london,-72.90240390408381,1.17736131621038
+472,Beautiful apartment in london,55.44355690567771,Private room,4,1,1,Business District,london,-32.26240547609397,153.43707794348472
+473,Beautiful apartment in london,158.97279921385885,Private room,1,2,1,Downtown,london,-20.31202907028303,113.40279971415276
+474,Beautiful apartment in london,64.48359448818614,Entire home/apt,1,2,2,Business District,london,22.0668833812842,-63.65167746055438
+475,Beautiful apartment in london,117.1522381539582,Entire home/apt,4,3,2,Historic Area,london,-61.53612377051438,173.61524208805065
+476,Beautiful apartment in london,113.91366109516622,Entire home/apt,1,1,1,Business District,london,64.90880826294773,75.10334415664715
+477,Beautiful apartment in london,124.57864425582844,Entire home/apt,1,1,2,Suburb,london,-9.442397616070636,-157.51823195995857
+478,Beautiful apartment in london,84.19828700365711,Entire home/apt,2,2,1,Suburb,london,75.06390813850015,-167.34214321609008
+479,Beautiful apartment in london,113.73616959450251,Private room,5,3,1,Historic Area,london,-5.783415545892311,-119.3731383563892
+480,Beautiful apartment in london,207.29522892259,Entire home/apt,5,3,1,Business District,london,-40.49275339066799,82.02811249805285
+481,Beautiful apartment in london,207.15742437874664,Private room,5,1,1,Suburb,london,-64.47081083621852,-113.85398669672595
+482,Beautiful apartment in london,226.62498877329855,Private room,3,2,2,Business District,london,-89.32588295196874,4.135236915180059
+483,Beautiful apartment in london,150.5073262871887,Private room,2,1,1,Suburb,london,5.7883472972704055,-146.42635673490057
+484,Beautiful apartment in london,163.5609564449123,Private room,5,2,2,Downtown,london,-70.71179455315378,151.51901681887023
+485,Beautiful apartment in london,208.0305708846829,Private room,5,3,1,Downtown,london,-19.489002546387923,-56.174179109915684
+486,Beautiful apartment in london,76.46695215314413,Entire home/apt,2,1,2,Historic Area,london,16.068917022675606,146.92754036182708
+487,Beautiful apartment in london,190.28142533518508,Entire home/apt,1,1,2,Historic Area,london,-40.376538557513946,160.15523108779593
+488,Beautiful apartment in london,215.11723616978276,Shared room,5,1,2,Business District,london,-58.459627374099256,-177.7936869670749
+489,Beautiful apartment in london,105.5519836981188,Private room,1,3,2,Historic Area,london,49.44989206968148,-12.911332608456462
+490,Beautiful apartment in london,219.13195728018297,Private room,5,1,1,Business District,london,80.42241101069169,-171.12381994551856
+491,Beautiful apartment in london,252.88580401507915,Entire home/apt,4,3,2,Downtown,london,-71.92072478484612,147.1293958690461
+492,Beautiful apartment in london,188.89233352554143,Private room,3,2,1,Downtown,london,-61.993741610698585,6.626716104447297
+493,Beautiful apartment in london,179.72521843300618,Entire home/apt,5,3,2,Suburb,london,82.80227830548935,-153.02015542854116
+494,Beautiful apartment in london,94.01119754353707,Entire home/apt,4,2,2,Business District,london,-83.19884007379567,-140.30037782043593
+495,Beautiful apartment in london,203.4601964520462,Entire home/apt,2,3,2,Downtown,london,85.97382057908499,-41.93675118261393
+496,Beautiful apartment in london,98.72046736814434,Entire home/apt,4,3,1,Downtown,london,-89.16399304470202,158.48430943424023
+497,Beautiful apartment in london,168.48704013201817,Entire home/apt,2,1,2,Business District,london,67.26035801723964,69.44729456450912
+498,Beautiful apartment in london,173.55475536655123,Entire home/apt,5,3,1,Suburb,london,-34.68146742220509,132.34279182808768
+499,Beautiful apartment in london,20.0,Entire home/apt,2,1,1,Suburb,london,78.94599447191337,-48.075607317607336
+500,Beautiful apartment in london,170.29016917678754,Entire home/apt,4,2,1,Suburb,london,-32.949848045594614,-164.4430681620006
+501,Beautiful apartment in london,281.0737393239244,Private room,3,2,2,Suburb,london,27.775137876130074,170.75434939358905
+502,Beautiful apartment in london,45.40717888647643,Private room,1,1,2,Downtown,london,-75.5941374421314,-173.81772336154697
+503,Beautiful apartment in london,147.30540029934326,Entire home/apt,1,2,2,Business District,london,-46.38063393832698,161.15459510919203
+504,Beautiful apartment in london,52.64423116326904,Entire home/apt,3,3,2,Business District,london,49.26228236626514,-47.276127414307894
+505,Beautiful apartment in london,105.29292805974114,Private room,1,1,2,Downtown,london,5.16345366218755,-176.36745419212266
+506,Beautiful apartment in london,53.51115725898481,Entire home/apt,5,1,2,Downtown,london,77.03443112166806,68.09660342082299
+507,Beautiful apartment in london,157.97711634986086,Entire home/apt,5,1,2,Downtown,london,-12.824746498556223,172.9945094512875
+508,Beautiful apartment in london,189.68024016297971,Private room,4,2,1,Historic Area,london,66.56622584650614,167.62526022153332
+509,Beautiful apartment in london,170.4869316384546,Shared room,4,2,2,Business District,london,-9.188021253917242,-122.06267596712937
+510,Beautiful apartment in london,103.4908765271214,Entire home/apt,2,3,1,Business District,london,86.26469016635735,-114.75078981618421
+511,Beautiful apartment in london,119.53026217020363,Entire home/apt,4,3,1,Business District,london,82.77018865179781,23.594009263077623
+512,Beautiful apartment in london,163.61363430428196,Entire home/apt,5,1,2,Suburb,london,-30.75539299990554,49.4297375141968
+513,Beautiful apartment in london,105.05380049305397,Entire home/apt,4,3,2,Downtown,london,69.46626067502459,86.19044891971163
+514,Beautiful apartment in london,83.56024457421792,Entire home/apt,1,2,1,Downtown,london,62.57004735881685,-114.8218702300269
+515,Beautiful apartment in london,138.04364699490193,Entire home/apt,2,3,1,Downtown,london,-52.07752848103869,165.2425512351964
+516,Beautiful apartment in london,102.76458953637962,Entire home/apt,2,2,2,Historic Area,london,22.372272140988542,49.94613226412565
+517,Beautiful apartment in london,170.57789586268214,Shared room,5,3,1,Business District,london,-76.91718319383332,124.93689079339975
+518,Beautiful apartment in london,214.9348700158459,Private room,4,2,1,Downtown,london,60.60792970502308,14.423657502301836
+519,Beautiful apartment in london,279.8791701352882,Private room,1,2,1,Historic Area,london,-58.58174096937063,-30.86033486764228
+520,Beautiful apartment in london,166.9033456069825,Private room,4,3,1,Downtown,london,-77.25335375056238,171.78584637419857
+521,Beautiful apartment in london,182.29860814097685,Entire home/apt,3,3,2,Suburb,london,-17.960562803013985,29.563693495140967
+522,Beautiful apartment in london,120.03413283529362,Private room,4,2,2,Business District,london,13.845984947935818,132.07448980770442
+523,Beautiful apartment in london,123.13116128892275,Entire home/apt,5,1,1,Historic Area,london,63.88505254075878,163.18526269186435
+524,Beautiful apartment in london,214.20281232704696,Entire home/apt,4,3,1,Downtown,london,85.36365459391257,63.12766572311733
+525,Beautiful apartment in london,136.1836099926611,Private room,2,2,1,Business District,london,-10.891347737424539,17.61792426672298
+526,Beautiful apartment in london,153.64736893028913,Private room,1,3,2,Historic Area,london,-79.11955386265136,-178.73609367216577
+527,Beautiful apartment in london,211.14878350641672,Private room,5,3,2,Business District,london,44.84080422465672,-165.59292933395784
+528,Beautiful apartment in london,136.56864140567052,Entire home/apt,3,3,1,Business District,london,11.731186120308735,-107.69356222159811
+529,Beautiful apartment in london,225.02102188440742,Shared room,1,3,1,Suburb,london,-9.379557927996629,-113.0369645318417
+530,Beautiful apartment in london,178.65146680257024,Shared room,1,3,1,Business District,london,-34.33160181740586,-88.28683372805568
+531,Beautiful apartment in london,172.76990854891073,Entire home/apt,2,1,2,Historic Area,london,0.43173501183642315,-70.2235304288421
+532,Beautiful apartment in london,117.5905426466328,Entire home/apt,2,1,1,Business District,london,-29.037671197734433,-50.376422321737834
+533,Beautiful apartment in london,175.45629975250526,Entire home/apt,2,1,1,Historic Area,london,46.26213619452486,-28.606431575204454
+534,Beautiful apartment in london,128.54770260668766,Shared room,5,2,1,Business District,london,7.900865368675397,-144.40811815583473
+535,Beautiful apartment in london,173.47044280978525,Entire home/apt,4,1,1,Downtown,london,67.83259934774014,-164.74970449699848
+536,Beautiful apartment in london,144.90874671197855,Entire home/apt,1,1,1,Suburb,london,7.837904636899566,62.62000166628843
+537,Beautiful apartment in london,198.34047854920595,Entire home/apt,4,2,2,Downtown,london,-47.112765598812594,13.440536943507965
+538,Beautiful apartment in london,148.41144136016223,Entire home/apt,4,1,2,Suburb,london,63.196538801786005,-20.108087200756927
+539,Beautiful apartment in london,251.89287751183485,Private room,2,3,2,Historic Area,london,10.299428087407904,48.39837882060684
+540,Beautiful apartment in london,136.2226510802137,Entire home/apt,4,1,1,Suburb,london,-52.768613134158976,117.96458659327459
+541,Beautiful apartment in london,123.27126189882449,Shared room,1,1,2,Business District,london,22.231405792119986,-26.030552718166348
+542,Beautiful apartment in london,167.30568934006268,Private room,1,1,1,Business District,london,-25.610982310363042,50.80300741871258
+543,Beautiful apartment in london,203.89355279137368,Private room,3,3,2,Downtown,london,61.993010212571846,163.28600058065712
+544,Beautiful apartment in london,203.5049242413637,Entire home/apt,5,3,2,Suburb,london,-8.406047043622294,122.26481851016189
+545,Beautiful apartment in london,158.33907222012488,Entire home/apt,4,3,1,Historic Area,london,40.759444459335015,-26.639708219132586
+546,Beautiful apartment in london,166.95445804023925,Entire home/apt,5,3,1,Historic Area,london,-72.80348262547732,52.098061613307465
+547,Beautiful apartment in london,167.02690286862116,Entire home/apt,5,2,1,Business District,london,-18.715617665577682,-116.25446811026168
+548,Beautiful apartment in london,96.10635931859375,Entire home/apt,5,3,2,Historic Area,london,86.98345856503175,21.787986562232362
+549,Beautiful apartment in london,201.20367208830484,Shared room,5,3,1,Business District,london,55.5228521058867,173.2781848098394
+550,Beautiful apartment in london,87.10717839396663,Entire home/apt,1,3,2,Business District,london,-61.21065557395284,6.593441472908012
+551,Beautiful apartment in london,96.20006621076041,Entire home/apt,4,3,2,Business District,london,-40.00247109409408,153.94978770845302
+552,Beautiful apartment in london,152.75135422607326,Entire home/apt,3,2,2,Downtown,london,-30.633154405855002,-33.35942861882614
+553,Beautiful apartment in london,134.00701329272292,Entire home/apt,5,1,1,Downtown,london,27.065800889180224,179.58413778646724
+554,Beautiful apartment in london,189.80786996877248,Shared room,3,1,1,Business District,london,46.25905670813799,28.519212681920806
+555,Beautiful apartment in london,172.36763363350903,Entire home/apt,1,3,1,Business District,london,44.91478958542376,-164.78316207506356
+556,Beautiful apartment in london,156.91006935353462,Entire home/apt,1,3,2,Business District,london,1.7773301351525106,31.231726808899708
+557,Beautiful apartment in london,93.72330020139748,Private room,2,3,2,Historic Area,london,55.94769681086723,-81.15382955534521
+558,Beautiful apartment in london,151.3280052431701,Entire home/apt,5,1,1,Business District,london,-11.32594510365449,-168.3067240670779
+559,Beautiful apartment in london,147.3744265439292,Entire home/apt,2,1,2,Business District,london,-67.70149824679885,115.5071896900788
+560,Beautiful apartment in london,161.1093368451085,Entire home/apt,3,3,2,Suburb,london,11.599531497686385,-80.73733068692786
+561,Beautiful apartment in london,128.49809972861812,Entire home/apt,4,1,2,Suburb,london,81.4142492281992,106.75747945673947
+562,Beautiful apartment in london,176.14087689967715,Entire home/apt,2,2,1,Suburb,london,52.738857250652046,-76.24167013588789
+563,Beautiful apartment in london,132.67194811465666,Entire home/apt,1,3,2,Suburb,london,14.166116584603628,-110.04251260544126
+564,Beautiful apartment in london,171.4556732564556,Private room,5,3,2,Business District,london,26.425018862837447,170.6168066775939
+565,Beautiful apartment in london,189.80237870428755,Entire home/apt,3,2,1,Suburb,london,77.50116486640309,-49.807682008192955
+566,Beautiful apartment in london,123.2702250673813,Private room,1,2,1,Historic Area,london,-12.898297001707107,36.49543611953777
+567,Beautiful apartment in london,111.39207649092575,Private room,4,1,1,Historic Area,london,-30.34905499032527,39.59333741320975
+568,Beautiful apartment in london,173.81830782346697,Entire home/apt,5,2,1,Suburb,london,85.90348170008082,21.770453582460647
+569,Beautiful apartment in london,83.94501596427853,Entire home/apt,4,3,1,Downtown,london,65.41976403186001,149.29046766763724
+570,Beautiful apartment in london,205.5832377446031,Entire home/apt,4,1,1,Historic Area,london,-31.852154768651573,62.79878569207264
+571,Beautiful apartment in london,150.54813085584874,Private room,5,2,2,Historic Area,london,-6.5194924750339,-34.65611852222514
+572,Beautiful apartment in london,144.26207990508175,Private room,5,1,2,Suburb,london,-15.285936778596167,130.45693842873862
+573,Beautiful apartment in london,177.3007959175613,Private room,4,1,2,Suburb,london,-63.162777839141896,-114.81735631825282
+574,Beautiful apartment in london,174.19772602110484,Entire home/apt,3,1,2,Business District,london,82.40747828638663,15.925232739750271
+575,Beautiful apartment in london,150.32590374894536,Private room,5,1,1,Historic Area,london,-17.223762380443418,162.1981338997523
+576,Beautiful apartment in london,193.9308205300957,Entire home/apt,1,2,2,Suburb,london,67.55923487482343,45.14314675694857
+577,Beautiful apartment in london,116.38058473248739,Entire home/apt,2,3,1,Suburb,london,-55.915879017480286,114.10864217095542
+578,Beautiful apartment in london,185.61782466468128,Entire home/apt,3,3,1,Business District,london,8.616745914699564,55.28186119626943
+579,Beautiful apartment in london,96.06882641654624,Entire home/apt,5,2,2,Historic Area,london,-85.68695067763143,122.17351087364051
+580,Beautiful apartment in london,175.5324495532567,Entire home/apt,5,3,2,Suburb,london,47.55968709161553,160.0156367442877
+581,Beautiful apartment in london,133.60633517665215,Private room,3,1,1,Business District,london,14.56450168433011,-81.74817808821476
+582,Beautiful apartment in london,84.44569688154046,Private room,2,1,1,Suburb,london,22.60612502455548,-118.92201074758121
+583,Beautiful apartment in london,162.83214085721863,Private room,4,1,1,Downtown,london,-80.69024114016239,-5.7633298802856245
+584,Beautiful apartment in london,148.27867534246354,Entire home/apt,1,2,1,Downtown,london,-52.013100562449225,72.67047365671772
+585,Beautiful apartment in london,72.86372452589357,Private room,5,1,2,Suburb,london,-76.62044297635558,-98.2111488544022
+586,Beautiful apartment in london,44.31672287201347,Entire home/apt,2,1,1,Historic Area,london,-37.99542315531388,-178.52347784513987
+587,Beautiful apartment in london,142.38680832912524,Entire home/apt,1,2,2,Downtown,london,22.939021382787175,-56.543358298786075
+588,Beautiful apartment in london,230.91129803509136,Entire home/apt,3,1,1,Business District,london,11.913477177127533,168.78936076840387
+589,Beautiful apartment in london,166.05075041029554,Entire home/apt,5,1,1,Suburb,london,20.186967890410244,70.18828581810482
+590,Beautiful apartment in london,116.58483816427778,Entire home/apt,4,3,1,Business District,london,8.865228848020976,-35.52284018115938
+591,Beautiful apartment in london,204.09347578439284,Entire home/apt,3,2,2,Downtown,london,-40.85481677834532,-110.67260495513747
+592,Beautiful apartment in london,195.36118089372792,Entire home/apt,5,1,1,Historic Area,london,-45.98865047800346,-51.8077174482911
+593,Beautiful apartment in london,213.5789538994693,Private room,2,1,2,Business District,london,-65.32925696341538,-118.85780401155074
+594,Beautiful apartment in london,184.19488821713534,Entire home/apt,1,1,2,Downtown,london,62.83275748262858,-141.7299043273375
+595,Beautiful apartment in london,194.2951161555604,Shared room,1,1,2,Downtown,london,20.966284537424002,146.4272541261194
+596,Beautiful apartment in london,186.5554265506282,Private room,5,3,1,Downtown,london,-56.428017749269245,179.15412181517047
+597,Beautiful apartment in london,126.12475262917862,Entire home/apt,3,3,2,Business District,london,-58.102311632176885,-120.91880174551548
+598,Beautiful apartment in london,68.13596302982023,Private room,4,3,2,Downtown,london,67.14640827470461,-160.3718788038193
+599,Beautiful apartment in london,123.94323021034741,Entire home/apt,2,3,1,Suburb,london,43.691555477397486,-61.29680142736356
+600,Beautiful apartment in london,205.2468488500677,Private room,5,2,1,Downtown,london,28.691834382966846,-13.802694925890478
+601,Beautiful apartment in london,130.94945819527143,Entire home/apt,2,1,2,Suburb,london,-16.76446064292604,-106.26435105269239
+602,Beautiful apartment in london,142.7270474446322,Shared room,1,3,2,Historic Area,london,-42.84439842986684,-71.48703175251896
+603,Beautiful apartment in london,91.71075334267775,Private room,4,1,1,Suburb,london,86.30113736030827,-107.68653515100323
+604,Beautiful apartment in london,122.44552139203886,Private room,2,2,2,Historic Area,london,53.503123504104025,98.73380463568247
+605,Beautiful apartment in london,149.54554166082872,Private room,5,1,2,Historic Area,london,-35.67973983547024,76.52805956901386
+606,Beautiful apartment in london,174.62810889293766,Entire home/apt,4,1,2,Suburb,london,62.56166333012905,48.58254567395343
+607,Beautiful apartment in london,127.06695164121668,Entire home/apt,3,3,1,Historic Area,london,46.60775075064268,-40.60157145148628
+608,Beautiful apartment in london,123.57312871911505,Entire home/apt,5,3,2,Suburb,london,-36.525501021960295,147.25473887312495
+609,Beautiful apartment in london,192.10877825744342,Entire home/apt,2,2,1,Business District,london,-13.220486236504854,169.03171495260722
+610,Beautiful apartment in london,166.2633263219112,Entire home/apt,4,1,1,Historic Area,london,-56.528379829615204,-117.48984745485168
+611,Beautiful apartment in london,172.4336232596075,Private room,5,3,1,Suburb,london,-70.01056001194031,-99.71544909172391
+612,Beautiful apartment in london,226.41602930341855,Entire home/apt,4,3,2,Historic Area,london,40.097165911145424,9.227170080133078
+613,Beautiful apartment in london,124.74628057948213,Shared room,4,3,1,Downtown,london,-41.84786567630401,-147.1497950583917
+614,Beautiful apartment in london,147.54904147591824,Private room,4,2,2,Suburb,london,57.610685834325636,-22.87857642367939
+615,Beautiful apartment in london,177.55798872115733,Entire home/apt,2,1,1,Downtown,london,89.20956807259671,29.44485531997566
+616,Beautiful apartment in london,106.42463191709932,Private room,5,3,2,Historic Area,london,-76.20843349266323,7.946485609439918
+617,Beautiful apartment in london,161.45248691260593,Entire home/apt,1,1,2,Historic Area,london,-4.853677484933954,-60.87291009191061
+618,Beautiful apartment in london,151.109824862955,Private room,1,2,2,Business District,london,54.37126067594454,15.28049018779447
+619,Beautiful apartment in london,288.86497057845617,Entire home/apt,2,1,1,Suburb,london,52.01116137742204,165.16834353318524
+620,Beautiful apartment in london,154.99347508325368,Entire home/apt,2,3,2,Downtown,london,46.79948849957432,-105.83373445510462
+621,Beautiful apartment in london,207.8469882782166,Entire home/apt,4,1,2,Business District,london,-27.180911645656032,55.7392890218413
+622,Beautiful apartment in london,191.49716069234213,Entire home/apt,5,1,1,Historic Area,london,-8.306413976690578,-164.37719010382133
+623,Beautiful apartment in london,92.17191984295062,Entire home/apt,5,2,1,Historic Area,london,17.094304321464648,-156.09009438668343
+624,Beautiful apartment in london,72.55880810196501,Entire home/apt,3,2,2,Business District,london,85.3093050431863,18.6581607204906
+625,Beautiful apartment in london,162.3507302683147,Entire home/apt,3,1,1,Downtown,london,-31.041491231071277,-142.2218950819382
+626,Beautiful apartment in london,212.86673310734773,Private room,1,1,1,Historic Area,london,76.1658997890344,-171.95515616633136
+627,Beautiful apartment in london,164.39574097815873,Entire home/apt,3,1,1,Historic Area,london,-41.51575472751106,-118.25532084671201
+628,Beautiful apartment in london,153.94259020085872,Entire home/apt,3,2,2,Suburb,london,88.03340378526681,23.345701559846788
+629,Beautiful apartment in london,135.7956673525375,Private room,1,2,1,Business District,london,30.64746362896652,73.20274362681567
+630,Beautiful apartment in london,83.8019376701798,Private room,1,1,2,Historic Area,london,-6.567933535460824,-107.1077169091032
+631,Beautiful apartment in london,101.9739641205494,Shared room,3,2,1,Downtown,london,20.410277051448872,60.573397394942816
+632,Beautiful apartment in london,68.8843155580151,Entire home/apt,5,3,1,Suburb,london,-40.94438957276277,-114.30852080427744
+633,Beautiful apartment in london,94.84767004433743,Entire home/apt,3,2,2,Business District,london,-40.64870564793601,40.84467358725257
+634,Beautiful apartment in london,123.69958812853248,Entire home/apt,4,2,1,Downtown,london,-69.5601821081711,-31.694515237512405
+635,Beautiful apartment in london,188.8008010758493,Entire home/apt,4,2,1,Historic Area,london,-69.47094641302823,55.36782336010202
+636,Beautiful apartment in london,127.74663696022012,Private room,4,3,1,Business District,london,-27.41908653559596,178.218990892529
+637,Beautiful apartment in london,162.78128927748588,Entire home/apt,2,3,1,Business District,london,47.31398602134689,157.6141074837223
+638,Beautiful apartment in london,156.76146055883407,Shared room,4,3,2,Downtown,london,19.434810167669255,-178.4585671790027
+639,Beautiful apartment in london,174.9524417741487,Entire home/apt,5,1,2,Business District,london,-71.53477914041625,138.75795517043008
+640,Beautiful apartment in london,98.25925342413706,Shared room,2,1,2,Downtown,london,63.40257449566397,-156.06331373708406
+641,Beautiful apartment in london,202.9596857561774,Entire home/apt,2,3,2,Historic Area,london,18.24617285821195,163.0967710175442
+642,Beautiful apartment in london,79.64115075232036,Private room,4,1,2,Suburb,london,82.95400382126036,-78.5427555241135
+643,Beautiful apartment in london,127.60933988066964,Private room,3,1,2,Downtown,london,30.633384134017362,-42.46746105194245
+644,Beautiful apartment in london,148.95472961117108,Shared room,1,1,2,Suburb,london,-58.46852453324742,-147.01024613673798
+645,Beautiful apartment in london,188.00724240748735,Entire home/apt,3,3,1,Business District,london,-4.718994784591999,-139.58180700159255
+646,Beautiful apartment in london,218.96546677753767,Entire home/apt,3,2,2,Downtown,london,26.729567558496754,81.62660348255508
+647,Beautiful apartment in london,188.4015760064195,Private room,2,3,2,Historic Area,london,-84.91235381100401,159.95960486938498
+648,Beautiful apartment in london,220.79581787279295,Entire home/apt,2,3,2,Downtown,london,-87.31615245213457,39.869458183551416
+649,Beautiful apartment in london,108.54120352463477,Entire home/apt,2,1,1,Downtown,london,-66.70745989225777,77.70600558965197
+650,Beautiful apartment in london,209.5185240035605,Entire home/apt,5,1,2,Downtown,london,-44.700401691815266,94.30910805497524
+651,Beautiful apartment in london,200.93283649566504,Entire home/apt,5,2,2,Suburb,london,-12.681157766278403,-85.38686116094098
+652,Beautiful apartment in london,30.18624714871683,Entire home/apt,1,2,2,Suburb,london,-2.2607147232380953,-163.71733286872262
+653,Beautiful apartment in london,138.9767878052862,Entire home/apt,2,2,1,Business District,london,-65.15503039117857,-179.3258121890993
+654,Beautiful apartment in london,180.10187116908912,Entire home/apt,4,2,2,Business District,london,31.21048424084954,-53.76625813655329
+655,Beautiful apartment in london,124.22930672772807,Entire home/apt,2,3,1,Business District,london,17.304851105376272,-93.0728778482822
+656,Beautiful apartment in london,95.70874138518818,Entire home/apt,5,2,1,Business District,london,-36.99646220859116,-157.56561898229316
+657,Beautiful apartment in london,255.70876089709375,Entire home/apt,2,3,1,Downtown,london,-87.54122098164744,-115.36981470227997
+658,Beautiful apartment in london,155.55200754854533,Entire home/apt,5,1,1,Suburb,london,-76.02337523640767,-135.1803966235388
+659,Beautiful apartment in london,156.92027170770305,Private room,2,2,2,Suburb,london,-19.494940408048905,149.3562170222533
+660,Beautiful apartment in london,84.5502942562467,Shared room,4,1,1,Suburb,london,-62.2846167901769,-129.5038031546992
+661,Beautiful apartment in london,119.38195021018804,Shared room,1,1,1,Suburb,london,-22.172470893365244,13.553447035564517
+662,Beautiful apartment in london,105.10796853140485,Private room,4,3,2,Business District,london,23.072868811863927,33.51814384037925
+663,Beautiful apartment in london,203.94876150696516,Entire home/apt,5,2,1,Downtown,london,8.502737018271034,15.656204775108165
+664,Beautiful apartment in london,175.23168104630258,Private room,3,3,1,Suburb,london,-48.388341035269036,-144.33968368224433
+665,Beautiful apartment in london,121.47181535967353,Entire home/apt,4,1,1,Historic Area,london,-28.111951573424562,-65.23258976980156
+666,Beautiful apartment in london,178.02501193331074,Private room,2,2,1,Downtown,london,20.525615720757116,-161.54268031326484
+667,Beautiful apartment in london,137.32399271294614,Entire home/apt,1,1,1,Historic Area,london,64.95390504782077,-37.55883092532622
+668,Beautiful apartment in london,161.7245358989271,Private room,2,1,1,Downtown,london,45.578418972997895,-112.10438474222688
+669,Beautiful apartment in london,161.48819435928533,Entire home/apt,2,2,2,Downtown,london,9.612004830014683,22.187711982376726
+670,Beautiful apartment in london,171.01336052397994,Entire home/apt,4,2,2,Downtown,london,-24.787260303032483,69.41102178567618
+671,Beautiful apartment in london,164.9825961698373,Private room,1,2,2,Historic Area,london,-24.290770042475017,11.56314967369434
+672,Beautiful apartment in london,171.05248255824543,Entire home/apt,3,3,2,Suburb,london,68.29511584759129,-23.67478921989752
+673,Beautiful apartment in london,212.7904155242787,Entire home/apt,2,3,1,Suburb,london,-82.93615631270166,-40.55996849159072
+674,Beautiful apartment in london,182.0281376536762,Entire home/apt,1,1,1,Historic Area,london,87.83687599564698,123.00903651492138
+675,Beautiful apartment in london,133.154911863702,Entire home/apt,3,2,1,Suburb,london,29.587573953281208,-101.02749657650277
+676,Beautiful apartment in london,145.10236270074125,Entire home/apt,2,1,2,Business District,london,32.60478583303029,84.3186022303928
+677,Beautiful apartment in london,211.50852939985333,Private room,1,1,2,Suburb,london,-83.16038928514641,92.69363690644286
+678,Beautiful apartment in london,155.62112274741074,Entire home/apt,4,1,1,Business District,london,18.995269480428988,-29.087997382535576
+679,Beautiful apartment in london,131.299079132145,Entire home/apt,2,1,1,Business District,london,-2.7399491837195455,-72.97178427876983
+680,Beautiful apartment in london,118.4430828934982,Entire home/apt,2,1,2,Business District,london,-70.95979675906794,-10.60506502344893
+681,Beautiful apartment in london,163.65190540831236,Private room,1,2,2,Historic Area,london,-39.974038061515365,-146.44298667862853
+682,Beautiful apartment in london,107.25715987272119,Private room,2,3,2,Suburb,london,70.25660211845721,-163.4651883975276
+683,Beautiful apartment in london,214.2397711917153,Private room,3,2,2,Suburb,london,8.997914855871528,-139.82284819731896
+684,Beautiful apartment in london,98.10908231214601,Private room,2,2,1,Historic Area,london,-15.585016468696423,-112.62778867359859
+685,Beautiful apartment in london,223.90338627597106,Private room,5,2,2,Historic Area,london,-76.91721194865403,1.5036553216954758
+686,Beautiful apartment in london,135.73848420637756,Private room,3,3,2,Suburb,london,38.541874932415,125.68918901800396
+687,Beautiful apartment in london,96.16313231861722,Private room,1,3,1,Historic Area,london,36.513148211285866,-95.16876048011268
+688,Beautiful apartment in london,159.4587869282688,Entire home/apt,3,3,1,Historic Area,london,20.52784925506144,156.6583238688401
+689,Beautiful apartment in london,102.34804208928554,Private room,5,2,1,Business District,london,1.8472763197168547,163.76684721660126
+690,Beautiful apartment in london,151.71858805151302,Entire home/apt,5,3,2,Historic Area,london,-11.918807602672914,165.20565774427388
+691,Beautiful apartment in london,121.12282342003338,Private room,2,1,2,Business District,london,16.78879673783861,121.52258448347658
+692,Beautiful apartment in london,197.25366339345456,Private room,2,3,2,Downtown,london,-47.988818688886795,-49.022985312820595
+693,Beautiful apartment in london,156.8374804968816,Private room,4,2,2,Business District,london,79.42663155197658,-153.8337920390557
+694,Beautiful apartment in london,90.57495839627325,Private room,3,2,1,Business District,london,15.98301525244132,24.77474343593815
+695,Beautiful apartment in london,120.14817297869973,Entire home/apt,4,1,1,Historic Area,london,-33.985360016212226,21.125319817404147
+696,Beautiful apartment in london,185.24736247965646,Entire home/apt,5,3,2,Suburb,london,-9.057626840671688,125.9912761594544
+697,Beautiful apartment in london,214.35460518952377,Entire home/apt,2,3,2,Downtown,london,55.02326199784062,178.55677834059787
+698,Beautiful apartment in london,147.7362596266158,Private room,2,1,2,Downtown,london,-60.90910906854646,2.9366303616531297
+699,Beautiful apartment in london,97.78017190655481,Private room,2,2,1,Downtown,london,-37.28958795715313,-55.72654882567767
+700,Beautiful apartment in london,202.7018155425444,Private room,1,2,2,Suburb,london,32.311444092579976,-113.07538383974388
+701,Beautiful apartment in london,185.02818374466875,Private room,5,3,1,Downtown,london,-33.2119428331997,-178.27206306574652
+702,Beautiful apartment in london,215.32697921512744,Private room,2,3,2,Downtown,london,52.65030273506386,3.2809292959964864
+703,Beautiful apartment in london,164.51045592106533,Private room,5,3,1,Suburb,london,-66.51837230807504,19.986720012934484
+704,Beautiful apartment in london,123.97015421015536,Private room,2,3,1,Downtown,london,47.28351068182954,116.97785273426308
+705,Beautiful apartment in london,175.84442426977898,Private room,3,3,2,Historic Area,london,-77.69669132689808,1.6477084414082128
+706,Beautiful apartment in london,166.31646117207907,Private room,5,2,1,Historic Area,london,-87.73332971985094,149.92860551978038
+707,Beautiful apartment in london,121.25631540769827,Entire home/apt,4,2,1,Business District,london,71.68023338978918,46.11005156571679
+708,Beautiful apartment in london,159.93192919237032,Private room,1,2,2,Business District,london,14.641059047813755,122.52104575958992
+709,Beautiful apartment in london,140.24870555889768,Entire home/apt,4,2,1,Business District,london,-26.671158524373936,-126.61137546921104
+710,Beautiful apartment in london,187.17689224918402,Entire home/apt,5,1,2,Historic Area,london,-48.13296534650693,127.9210069088333
+711,Beautiful apartment in london,174.60034551577175,Private room,2,2,1,Historic Area,london,21.0394409869469,63.05178759978543
+712,Beautiful apartment in london,97.42043033594051,Entire home/apt,5,1,1,Historic Area,london,1.6203930366128816,-118.716108322201
+713,Beautiful apartment in london,92.37887103195047,Shared room,1,2,1,Business District,london,88.48759959539734,-111.68511906743609
+714,Beautiful apartment in london,145.50944132132233,Entire home/apt,5,3,1,Business District,london,86.97887759767423,153.5402228559197
+715,Beautiful apartment in london,151.64096426896577,Entire home/apt,2,3,2,Business District,london,24.304421905489733,-168.40247023786577
+716,Beautiful apartment in london,188.04883870459133,Entire home/apt,4,3,2,Business District,london,-10.283308900939701,-13.487420413545806
+717,Beautiful apartment in london,175.66519552809444,Entire home/apt,3,1,2,Business District,london,-1.5946255557608282,-67.14889562372343
+718,Beautiful apartment in london,222.9342821606371,Entire home/apt,4,2,1,Business District,london,32.846231922635155,59.42787839943409
+719,Beautiful apartment in london,126.64032678622851,Entire home/apt,2,2,1,Historic Area,london,-71.71658203763135,122.26657952483708
+720,Beautiful apartment in london,123.78569652863965,Entire home/apt,2,1,2,Suburb,london,-30.896626714070727,-50.26387623963495
+721,Beautiful apartment in london,102.00929971774781,Entire home/apt,1,1,2,Suburb,london,-76.4509966193513,-26.315248563778624
+722,Beautiful apartment in london,187.470355738754,Entire home/apt,5,1,2,Business District,london,-76.79506328695447,173.4904024205091
+723,Beautiful apartment in london,151.08760920079803,Private room,5,1,2,Suburb,london,-54.74893645903793,102.20994348451302
+724,Beautiful apartment in london,57.319824151917686,Entire home/apt,4,1,1,Suburb,london,-2.654414173219166,142.99348713544492
+725,Beautiful apartment in london,160.10826888539464,Private room,3,3,2,Historic Area,london,51.259377809302066,-22.04560056541331
+726,Beautiful apartment in london,163.29850839085356,Private room,3,2,1,Business District,london,-2.6107395901429413,-95.73256656571853
+727,Beautiful apartment in london,142.78265286260782,Entire home/apt,1,1,2,Business District,london,-29.614210099043447,-31.7291524608774
+728,Beautiful apartment in london,164.8327426479209,Private room,2,3,1,Suburb,london,-75.17646173938354,77.79309041934488
+729,Beautiful apartment in london,88.98821503871397,Private room,1,1,2,Business District,london,9.05319417296333,-140.60505425904745
+730,Beautiful apartment in london,232.05159170500136,Private room,5,3,2,Business District,london,-41.17165443302818,-82.63112197805683
+731,Beautiful apartment in london,169.01297130379615,Entire home/apt,2,1,1,Business District,london,20.688152025086538,-163.21107583382746
+732,Beautiful apartment in london,61.31505584606889,Private room,1,2,1,Business District,london,85.8937930438353,-24.354814198272635
+733,Beautiful apartment in london,149.70514503349455,Private room,4,1,2,Suburb,london,-69.96342213404097,117.88046495266076
+734,Beautiful apartment in london,170.33600998260573,Entire home/apt,5,1,1,Downtown,london,-51.817428230050815,-171.12107221271611
+735,Beautiful apartment in london,94.35339625384756,Entire home/apt,3,2,2,Suburb,london,-4.842983142112544,63.11646965057977
+736,Beautiful apartment in london,176.6815139506719,Entire home/apt,1,2,1,Historic Area,london,84.35048676226731,155.69851482494624
+737,Beautiful apartment in london,234.04628115043326,Private room,5,1,2,Downtown,london,48.92575972859922,-94.70596985597437
+738,Beautiful apartment in london,117.78154697252353,Entire home/apt,5,2,2,Downtown,london,71.68125476930942,69.70854266195332
+739,Beautiful apartment in london,171.4219347934972,Private room,3,2,2,Downtown,london,-29.931327274357272,171.03668439607213
+740,Beautiful apartment in london,160.42992994960986,Entire home/apt,3,3,2,Suburb,london,88.56692528014702,166.42010165488676
+741,Beautiful apartment in london,198.41449999061908,Private room,3,2,2,Historic Area,london,-71.49009310845167,-95.42549050950842
+742,Beautiful apartment in london,144.5579047687929,Entire home/apt,1,2,2,Suburb,london,-80.46487691170185,-143.88082084365527
+743,Beautiful apartment in london,96.66416868190655,Entire home/apt,3,1,2,Historic Area,london,64.00847286972507,-126.61828635747025
+744,Beautiful apartment in london,195.20911234873532,Entire home/apt,4,1,2,Suburb,london,76.90767663725751,72.73284065357117
+745,Beautiful apartment in london,99.63697046399282,Entire home/apt,5,3,1,Suburb,london,-73.69463564170168,81.2731951631792
+746,Beautiful apartment in london,240.44306889464724,Entire home/apt,3,1,1,Suburb,london,-69.58306318574853,62.725162186151636
+747,Beautiful apartment in london,178.03846745075836,Entire home/apt,5,2,1,Downtown,london,-84.02865160396071,-59.011780412794295
+748,Beautiful apartment in london,120.05536316923174,Entire home/apt,2,2,2,Suburb,london,-71.18863872430967,-118.88030168707603
+749,Beautiful apartment in london,205.4325806253129,Private room,2,2,2,Historic Area,london,-52.30443297594944,29.07399310281113
+750,Beautiful apartment in london,149.54054829845572,Private room,3,1,2,Historic Area,london,84.61379140380018,-5.87503952716807
+751,Beautiful apartment in london,138.92972195029884,Entire home/apt,5,2,1,Historic Area,london,30.214840003142484,82.38029296402925
+752,Beautiful apartment in london,115.95653119511175,Entire home/apt,2,2,1,Downtown,london,50.139544593337575,-21.110371673176274
+753,Beautiful apartment in london,56.09105002340813,Entire home/apt,3,3,1,Suburb,london,49.705092664473995,-58.089709912871385
+754,Beautiful apartment in london,180.21962851834135,Private room,5,3,1,Suburb,london,6.313274960258639,-74.34771215075482
+755,Beautiful apartment in london,68.59366190911965,Entire home/apt,3,3,1,Business District,london,53.54801598834308,-103.87068478209125
+756,Beautiful apartment in london,110.33528340743109,Entire home/apt,5,1,2,Downtown,london,17.24535583019454,-84.33130457280188
+757,Beautiful apartment in london,171.64222769251387,Entire home/apt,2,2,1,Historic Area,london,-33.38170243139563,-145.86104201612352
+758,Beautiful apartment in london,124.96617992522427,Private room,3,2,2,Historic Area,london,10.999819578312128,-55.13147606559977
+759,Beautiful apartment in london,157.85759353954742,Entire home/apt,2,2,2,Suburb,london,6.031545504212417,-166.83486754933506
+760,Beautiful apartment in london,89.31523430251735,Private room,3,3,2,Historic Area,london,58.22154967667771,-112.89101502012235
+761,Beautiful apartment in london,132.57703134310492,Entire home/apt,1,2,1,Suburb,london,86.71089912869863,88.83736006299449
+762,Beautiful apartment in london,158.16928524790941,Entire home/apt,2,2,1,Suburb,london,-16.012338224232508,-62.831164076415845
+763,Beautiful apartment in london,102.42637420321392,Entire home/apt,2,2,2,Business District,london,47.41032211944474,60.565326111843774
+764,Beautiful apartment in london,234.31817388709607,Entire home/apt,4,2,1,Downtown,london,-72.04265927313597,78.07830321501984
+765,Beautiful apartment in london,118.12880435596364,Entire home/apt,2,2,1,Suburb,london,49.82964650069195,29.22672338356088
+766,Beautiful apartment in london,218.92083940079527,Entire home/apt,5,1,2,Suburb,london,-23.14495584121822,165.13118689154345
+767,Beautiful apartment in london,141.60972276267668,Entire home/apt,3,2,2,Suburb,london,-82.9097706798564,-172.28164801567922
+768,Beautiful apartment in london,71.5762216959323,Entire home/apt,1,1,2,Business District,london,-24.6156878588081,85.91495421173119
+769,Beautiful apartment in london,93.15495957021736,Entire home/apt,5,2,2,Suburb,london,19.915695165896054,165.16319181854686
+770,Beautiful apartment in london,158.80396444656898,Shared room,5,1,2,Downtown,london,-68.53496981733602,130.41782256705812
+771,Beautiful apartment in london,201.6387876279212,Entire home/apt,5,2,1,Downtown,london,76.32620863744583,-119.55863095019521
+772,Beautiful apartment in london,238.48885663126816,Private room,5,2,2,Historic Area,london,-76.01896561088905,-62.34468974937644
+773,Beautiful apartment in london,156.41093642966473,Entire home/apt,1,2,1,Downtown,london,77.40120956996992,-117.91733764447245
+774,Beautiful apartment in london,91.13781262527093,Entire home/apt,4,2,1,Historic Area,london,37.28475322842357,36.47101097329346
+775,Beautiful apartment in london,163.92425402723728,Entire home/apt,2,3,2,Downtown,london,-30.65180842544335,76.3876735126172
+776,Beautiful apartment in london,108.73926633199235,Entire home/apt,5,2,2,Historic Area,london,-19.664937412363216,-65.85344302929904
+777,Beautiful apartment in london,169.6095810597276,Entire home/apt,2,1,1,Suburb,london,43.345685651893945,14.222366634346372
+778,Beautiful apartment in london,102.92627237972252,Entire home/apt,2,3,2,Business District,london,18.264798158617324,68.7314052256302
+779,Beautiful apartment in london,45.52148814150938,Private room,5,3,1,Business District,london,30.895725861890142,-28.317666020022585
+780,Beautiful apartment in london,215.8427829809949,Entire home/apt,4,2,2,Business District,london,-19.9503690275736,127.44559096396534
+781,Beautiful apartment in london,138.6791634327369,Entire home/apt,2,1,2,Suburb,london,-2.193573274632186,97.75797670361419
+782,Beautiful apartment in london,152.4830166908291,Entire home/apt,3,1,1,Business District,london,88.17614712682081,-156.72040421379455
+783,Beautiful apartment in london,199.83506871197608,Entire home/apt,2,3,1,Downtown,london,-51.49388331005081,43.60510767269844
+784,Beautiful apartment in london,243.94233546657273,Private room,5,1,2,Historic Area,london,-14.785886426016347,-95.28280165449014
+785,Beautiful apartment in london,186.00403260744784,Entire home/apt,1,2,2,Suburb,london,-37.471826236685885,20.706575280219113
+786,Beautiful apartment in london,155.15008081018055,Entire home/apt,2,2,2,Business District,london,47.72007187917296,164.47983934786782
+787,Beautiful apartment in london,173.143643805662,Entire home/apt,4,2,1,Downtown,london,47.52227261982972,136.46232163881007
+788,Beautiful apartment in london,135.26084783566813,Entire home/apt,3,2,2,Downtown,london,-37.35981702046874,-34.3740948785526
+789,Beautiful apartment in london,151.80571892448197,Private room,3,2,2,Suburb,london,-75.34974300606308,-75.05501099603278
+790,Beautiful apartment in london,157.2431818929592,Private room,1,3,2,Suburb,london,-87.94211819900327,-95.61393201302675
+791,Beautiful apartment in london,110.66873715984333,Entire home/apt,1,2,2,Business District,london,-13.058904016352614,11.705353112347211
+792,Beautiful apartment in london,151.05867934389383,Entire home/apt,2,2,1,Historic Area,london,-16.139233019561246,-138.87055682709973
+793,Beautiful apartment in london,168.3550926251965,Private room,5,3,1,Business District,london,87.91017815517532,17.73900292616949
+794,Beautiful apartment in london,175.8508448787775,Entire home/apt,4,3,1,Business District,london,-5.435626374417666,-179.51988978331488
+795,Beautiful apartment in london,171.86618912146574,Entire home/apt,3,3,2,Suburb,london,-43.84469347642428,-63.41413293149586
+796,Beautiful apartment in london,83.0487390962813,Private room,1,1,2,Business District,london,70.42129938566413,-100.82364702099075
+797,Beautiful apartment in london,211.46294712998284,Entire home/apt,4,1,2,Business District,london,-1.607769062355871,169.63876438588153
+798,Beautiful apartment in london,207.3140613726908,Entire home/apt,5,2,1,Historic Area,london,17.85161433790401,81.80723504519244
+799,Beautiful apartment in london,145.19257958906056,Entire home/apt,3,2,1,Downtown,london,-72.77963212292173,-54.124783033594426
+800,Beautiful apartment in london,172.7754347552717,Private room,3,2,1,Downtown,london,-21.075046680640668,-146.57576884897662
+801,Beautiful apartment in london,139.1723116445746,Entire home/apt,5,1,1,Historic Area,london,79.96026140528161,6.048214088624633
+802,Beautiful apartment in london,187.59788314057332,Shared room,3,2,2,Downtown,london,16.11096915157657,-103.15876272262477
+803,Beautiful apartment in london,109.28640769333151,Private room,5,2,1,Business District,london,-27.989666074356897,13.114636523408791
+804,Beautiful apartment in london,217.12302976454623,Entire home/apt,3,1,1,Historic Area,london,22.620092513686757,120.7304475044013
+805,Beautiful apartment in london,185.11038059089785,Entire home/apt,2,3,2,Historic Area,london,73.87399612406091,41.68531875649873
+806,Beautiful apartment in london,186.27168957844452,Entire home/apt,5,1,1,Suburb,london,-40.68169191493379,48.163831036200804
+807,Beautiful apartment in london,144.74735617870914,Entire home/apt,4,2,2,Downtown,london,0.9210093247213962,14.770904062612118
+808,Beautiful apartment in london,79.36907475336534,Private room,2,1,2,Suburb,london,82.56431770411595,153.8156277473073
+809,Beautiful apartment in london,194.1967350060385,Entire home/apt,4,3,2,Business District,london,-58.96869420627852,155.48496639141717
+810,Beautiful apartment in london,81.02193325487248,Entire home/apt,3,3,2,Historic Area,london,39.53950660740807,4.580352386478779
+811,Beautiful apartment in london,194.79863301122728,Private room,4,3,2,Business District,london,20.606581476536817,-69.9265846283384
+812,Beautiful apartment in london,111.39363915838884,Entire home/apt,2,3,1,Downtown,london,32.341523605314265,-14.548677883400188
+813,Beautiful apartment in london,70.64756729846981,Private room,5,3,1,Suburb,london,-26.780466479837457,-112.83915160957835
+814,Beautiful apartment in london,150.04998518567652,Private room,1,3,2,Downtown,london,-33.50171277292231,49.08395351451216
+815,Beautiful apartment in london,209.14002752692033,Entire home/apt,4,2,1,Business District,london,33.157740705906676,0.033240881603973094
+816,Beautiful apartment in london,101.71981257906566,Entire home/apt,1,2,2,Suburb,london,-51.20220868118184,-142.81182798721923
+817,Beautiful apartment in london,229.9517312197413,Private room,4,1,1,Downtown,london,-14.462145925379076,-108.84679879693847
+818,Beautiful apartment in london,182.83702719153374,Private room,4,2,1,Business District,london,-56.12856371047476,-7.332495768170361
+819,Beautiful apartment in london,157.83797611829382,Entire home/apt,5,3,1,Downtown,london,-88.50512859780065,139.53203665878902
+820,Beautiful apartment in london,128.21878718804436,Entire home/apt,3,2,1,Historic Area,london,84.6103248068525,23.90065942719508
+821,Beautiful apartment in london,131.70513241025947,Entire home/apt,2,1,1,Suburb,london,-12.29346384184457,65.35260007504948
+822,Beautiful apartment in london,171.5083614375445,Entire home/apt,2,3,1,Suburb,london,84.48293059556855,-57.9497220921925
+823,Beautiful apartment in london,192.30204292595306,Entire home/apt,2,2,1,Suburb,london,-64.7417664417913,25.708101495924325
+824,Beautiful apartment in london,120.32518911739558,Entire home/apt,3,2,2,Historic Area,london,15.726020302347493,-18.943263850295722
+825,Beautiful apartment in london,109.6743336357616,Entire home/apt,1,1,2,Suburb,london,-53.824674097576874,57.28676854433783
+826,Beautiful apartment in london,139.30865907890666,Entire home/apt,2,3,2,Historic Area,london,52.21334285338946,-161.79279621155627
+827,Beautiful apartment in london,219.6814337928672,Shared room,1,1,1,Suburb,london,51.06653797697555,-2.4119221539747002
+828,Beautiful apartment in london,89.15558298317663,Private room,3,3,1,Downtown,london,-69.73071317292388,-73.44265494817189
+829,Beautiful apartment in london,207.1238822371386,Entire home/apt,3,3,2,Downtown,london,74.17160151775005,-62.573377939952664
+830,Beautiful apartment in london,152.1139915796566,Entire home/apt,5,2,2,Downtown,london,-54.96666350341957,165.9302753609021
+831,Beautiful apartment in london,67.36304284206926,Entire home/apt,2,1,1,Downtown,london,20.335921486084857,-114.2298674239022
+832,Beautiful apartment in london,126.91837992171588,Entire home/apt,5,1,2,Historic Area,london,87.41405161578672,-67.95170907170511
+833,Beautiful apartment in london,180.48340364701363,Private room,2,1,2,Business District,london,68.8313762579455,3.5613272631138386
+834,Beautiful apartment in london,240.09069725203807,Entire home/apt,3,3,2,Business District,london,82.18150714101043,130.6897013338645
+835,Beautiful apartment in london,83.63136383092161,Shared room,3,1,2,Downtown,london,-28.3322211807385,-29.998770045706635
+836,Beautiful apartment in london,20.0,Entire home/apt,4,3,1,Business District,london,-70.9963844004966,87.79150111974155
+837,Beautiful apartment in london,84.52235922710317,Private room,4,1,2,Business District,london,-56.09756280789898,128.29467535732886
+838,Beautiful apartment in london,206.5207753933253,Entire home/apt,3,1,2,Suburb,london,0.08908111379048478,-68.39411190413438
+839,Beautiful apartment in london,60.312914646579,Entire home/apt,3,2,2,Historic Area,london,52.78134208919798,-38.60993392606443
+840,Beautiful apartment in london,224.86269454396935,Entire home/apt,1,1,2,Downtown,london,-62.972344046902464,-51.63975947219174
+841,Beautiful apartment in london,210.74044738809602,Private room,1,2,1,Business District,london,28.751675806936277,119.8280911024516
+842,Beautiful apartment in london,159.5518121031379,Private room,5,2,2,Business District,london,-31.756031272887867,-164.0351296967036
+843,Beautiful apartment in london,118.6817344826486,Private room,4,3,2,Downtown,london,-28.58362696941237,-68.96840802167519
+844,Beautiful apartment in london,152.76303129085716,Private room,4,1,2,Suburb,london,29.14519142842674,64.58708073424674
+845,Beautiful apartment in london,180.55436760700508,Private room,3,1,2,Downtown,london,-5.940104484020367,23.559659843523377
+846,Beautiful apartment in london,172.92382323626492,Entire home/apt,3,1,2,Suburb,london,56.1659927446789,-22.935830654270063
+847,Beautiful apartment in london,236.98296866350526,Entire home/apt,5,2,1,Business District,london,-61.934668260691126,14.381361799698368
+848,Beautiful apartment in london,136.99487750867516,Private room,4,1,2,Historic Area,london,52.19068855806694,-108.86954910180542
+849,Beautiful apartment in london,84.9578513188501,Private room,1,3,2,Suburb,london,-78.43765534966424,-24.942016221116262
+850,Beautiful apartment in london,76.13596464339375,Private room,2,3,1,Suburb,london,-55.070301555791104,0.6130743034856607
+851,Beautiful apartment in london,66.13543659704247,Entire home/apt,5,1,2,Downtown,london,28.106948610569773,144.4280839036566
+852,Beautiful apartment in london,159.81394612678028,Entire home/apt,2,2,1,Business District,london,63.88661817199281,-86.09934139056851
+853,Beautiful apartment in london,138.28156496387714,Private room,1,3,2,Historic Area,london,-44.51766700691717,132.41826077937571
+854,Beautiful apartment in london,151.63273014471358,Entire home/apt,1,3,1,Downtown,london,-31.10551095079567,51.9269042973535
+855,Beautiful apartment in london,123.14702295969084,Entire home/apt,2,2,1,Downtown,london,6.681734691613187,-172.67730081566364
+856,Beautiful apartment in london,94.49165706386614,Private room,5,3,2,Historic Area,london,-51.91689483192558,80.86728128378172
+857,Beautiful apartment in london,180.7167942313726,Private room,2,2,1,Business District,london,56.00812708575103,-167.20132408234016
+858,Beautiful apartment in london,26.846805007687408,Entire home/apt,5,3,2,Historic Area,london,49.25459610103695,179.0572056529727
+859,Beautiful apartment in london,109.92022161231318,Private room,5,2,1,Downtown,london,-63.847491846159315,134.14920756883123
+860,Beautiful apartment in london,189.32450799841956,Private room,3,3,1,Downtown,london,-6.510648273006225,-72.95625088558356
+861,Beautiful apartment in london,104.95807866484816,Private room,4,1,2,Suburb,london,49.46899799783185,-87.33195712918605
+862,Beautiful apartment in london,169.58377098992486,Private room,4,3,1,Historic Area,london,-29.280684401385336,-42.681210441980795
+863,Beautiful apartment in london,109.98704522317675,Entire home/apt,1,3,2,Historic Area,london,23.959228089191697,-51.77989248680052
+864,Beautiful apartment in london,127.20775630848564,Entire home/apt,3,1,1,Historic Area,london,-80.96163813763691,-45.958385381262815
+865,Beautiful apartment in london,178.7460257902399,Entire home/apt,4,1,1,Downtown,london,19.563976895277236,-65.42044339698705
+866,Beautiful apartment in london,86.10758414684337,Entire home/apt,5,1,2,Business District,london,-62.52246359989074,43.60802646539929
+867,Beautiful apartment in london,187.26391650381728,Entire home/apt,5,1,2,Downtown,london,59.50499852060125,-120.86508106057538
+868,Beautiful apartment in london,152.29602462238833,Entire home/apt,2,2,1,Suburb,london,-26.019096555513876,124.55326528056474
+869,Beautiful apartment in london,212.8219433689515,Entire home/apt,2,2,2,Downtown,london,-39.32030470892477,112.4648942512735
+870,Beautiful apartment in london,160.40749858233698,Entire home/apt,5,3,2,Downtown,london,61.36001580806729,-8.466045172102639
+871,Beautiful apartment in london,96.52566897603262,Entire home/apt,5,3,1,Downtown,london,-80.97407584707416,126.98278750027714
+872,Beautiful apartment in london,236.39972109706179,Private room,2,3,1,Suburb,london,-18.61041611981794,-91.02777478909442
+873,Beautiful apartment in london,100.70285275989212,Entire home/apt,4,2,2,Historic Area,london,-23.39936269649435,-173.6764359465719
+874,Beautiful apartment in london,138.64219579330288,Entire home/apt,1,3,1,Business District,london,-38.73593263508085,42.914853010736294
+875,Beautiful apartment in london,197.87044634808865,Entire home/apt,2,3,2,Business District,london,74.11577976026587,-15.152613492702471
+876,Beautiful apartment in london,56.003611265818094,Entire home/apt,4,2,2,Suburb,london,45.167110833010014,24.179236666513447
+877,Beautiful apartment in london,221.98344900569367,Private room,4,3,2,Historic Area,london,-78.49383044545102,143.7621872466251
+878,Beautiful apartment in london,92.45578538368432,Entire home/apt,4,2,2,Historic Area,london,38.643740898291725,169.17320648373965
+879,Beautiful apartment in london,127.25002900812139,Entire home/apt,3,2,2,Suburb,london,4.913843963182913,48.40313031201708
+880,Beautiful apartment in london,164.4428952098838,Entire home/apt,3,1,2,Downtown,london,72.15622099228426,95.06001234687784
+881,Beautiful apartment in london,147.91470719572996,Entire home/apt,4,1,1,Historic Area,london,-33.669788877295474,-149.82896394462085
+882,Beautiful apartment in london,189.45880292252266,Entire home/apt,5,2,2,Business District,london,13.34915992972492,-122.14238943905798
+883,Beautiful apartment in london,69.95962145144748,Entire home/apt,3,2,1,Suburb,london,0.13594945337747788,83.9537297830716
+884,Beautiful apartment in london,186.37256768863585,Entire home/apt,2,1,2,Business District,london,-1.8790368790309628,-24.708435700319313
+885,Beautiful apartment in london,190.3621193886765,Private room,3,3,1,Downtown,london,-7.901028086901732,-19.452502654413934
+886,Beautiful apartment in london,201.46129146229464,Private room,5,3,1,Suburb,london,-52.98669440418937,-68.90123461124281
+887,Beautiful apartment in london,70.51696140167948,Entire home/apt,1,3,1,Business District,london,46.0277860486307,38.64829805198775
+888,Beautiful apartment in london,76.55323830854888,Entire home/apt,3,2,2,Business District,london,-8.759514106928037,-113.34058365016706
+889,Beautiful apartment in london,132.88121751707442,Entire home/apt,4,1,1,Downtown,london,82.53292950046904,45.689860553002404
+890,Beautiful apartment in london,81.95871093486495,Entire home/apt,4,3,1,Suburb,london,-43.054483105300264,-117.43241143131371
+891,Beautiful apartment in london,59.801605029274825,Entire home/apt,4,1,2,Historic Area,london,32.893891132867395,-157.0226275045031
+892,Beautiful apartment in london,130.72679713894172,Private room,1,1,1,Historic Area,london,79.32907433503951,-61.071232068338034
+893,Beautiful apartment in london,161.70456807288824,Entire home/apt,5,2,1,Business District,london,29.422498142896657,-96.78947687645484
+894,Beautiful apartment in london,289.948976514733,Private room,2,3,2,Downtown,london,66.82912337113103,140.03698988027963
+895,Beautiful apartment in london,177.4337577022845,Entire home/apt,5,1,1,Business District,london,58.946572756261105,-160.21675660729443
+896,Beautiful apartment in london,237.61349999499095,Shared room,1,2,1,Downtown,london,-25.17881121197931,-116.41907067331577
+897,Beautiful apartment in london,147.79244568132114,Private room,4,2,2,Historic Area,london,18.02230918910938,17.539058009897786
+898,Beautiful apartment in london,177.97829964336466,Private room,5,2,1,Business District,london,-61.87295883395599,-6.815811294909508
+899,Beautiful apartment in london,142.69311522336127,Entire home/apt,2,3,1,Business District,london,6.394658885207917,-163.49327338510744
+900,Beautiful apartment in london,284.15616083584445,Private room,4,3,1,Downtown,london,-48.5240450734193,-177.389125914548
+901,Beautiful apartment in london,115.7204568235471,Private room,2,2,1,Suburb,london,43.87262669144022,175.70445910601399
+902,Beautiful apartment in london,122.50128499334046,Private room,3,3,2,Downtown,london,5.050515940582429,57.180492129181744
+903,Beautiful apartment in london,189.8270343828102,Entire home/apt,2,3,2,Suburb,london,-15.979074726301107,-48.45379287543955
+904,Beautiful apartment in london,160.3736451819663,Private room,4,1,2,Historic Area,london,-41.61652268994404,-10.644390841233133
+905,Beautiful apartment in london,128.7918998261442,Entire home/apt,3,2,2,Business District,london,89.76572673143164,-84.0419566364567
+906,Beautiful apartment in london,198.0188574369078,Entire home/apt,4,2,1,Business District,london,-77.09210624071211,-55.845437870444485
+907,Beautiful apartment in london,147.94264176344387,Private room,4,3,2,Downtown,london,-82.1590774969644,53.65600821655704
+908,Beautiful apartment in london,147.59016362763057,Entire home/apt,3,2,2,Downtown,london,-50.89366791110438,137.81224759225347
+909,Beautiful apartment in london,161.52911537644454,Entire home/apt,2,2,1,Historic Area,london,84.79304255300752,-113.71319169077344
+910,Beautiful apartment in london,63.29396552438308,Entire home/apt,1,2,1,Historic Area,london,86.2628702975972,122.53014193871473
+911,Beautiful apartment in london,70.33730041052819,Private room,1,3,1,Suburb,london,27.886992258984478,-136.23961337342314
+912,Beautiful apartment in london,204.3447806293404,Entire home/apt,1,3,2,Historic Area,london,68.41920009715284,-102.60279950817916
+913,Beautiful apartment in london,116.15191645412477,Entire home/apt,1,3,1,Historic Area,london,-51.48688844865683,-166.61689630212746
+914,Beautiful apartment in london,143.35243258951525,Entire home/apt,5,1,1,Historic Area,london,84.96757695179224,-129.30772964652022
+915,Beautiful apartment in london,230.62193180614634,Private room,1,2,1,Historic Area,london,-64.29872697487836,150.22913236705818
+916,Beautiful apartment in london,145.60662720352076,Entire home/apt,3,1,2,Suburb,london,-71.7974661273015,-14.602051217383718
+917,Beautiful apartment in london,139.49555929464194,Private room,1,3,2,Historic Area,london,-69.80192293549088,-152.04028975979273
+918,Beautiful apartment in london,194.80387947476447,Entire home/apt,4,1,2,Suburb,london,13.16302618906164,165.5016616940261
+919,Beautiful apartment in london,120.08675417235702,Private room,1,2,2,Downtown,london,50.57539212924942,136.43723079311405
+920,Beautiful apartment in london,210.14646146410198,Shared room,2,2,2,Business District,london,-23.999907982566043,91.68570751253083
+921,Beautiful apartment in london,193.777895971824,Entire home/apt,3,3,2,Downtown,london,86.02127780150278,156.0502051011208
+922,Beautiful apartment in london,241.51665976541685,Entire home/apt,3,3,2,Historic Area,london,-11.804375138700692,-100.7534084991249
+923,Beautiful apartment in london,115.48284783614005,Private room,5,1,1,Business District,london,-62.91926086082107,121.09294548363107
+924,Beautiful apartment in london,218.34873231012068,Entire home/apt,4,3,1,Historic Area,london,-6.125985326495396,68.39683068755022
+925,Beautiful apartment in london,177.70460535019632,Entire home/apt,3,1,1,Historic Area,london,32.22668977603918,133.1133298443678
+926,Beautiful apartment in london,83.73168081624891,Private room,2,2,2,Downtown,london,59.80064049078817,106.8881636673467
+927,Beautiful apartment in london,20.191178777767192,Shared room,1,2,2,Historic Area,london,-7.421707807813277,-55.26177725634301
+928,Beautiful apartment in london,110.09865589523352,Entire home/apt,3,2,1,Downtown,london,16.849228688850147,98.783473326212
+929,Beautiful apartment in london,164.61739036728764,Entire home/apt,2,2,1,Historic Area,london,-41.8779518114064,-85.51573092543948
+930,Beautiful apartment in london,171.86739663039037,Entire home/apt,1,2,2,Suburb,london,26.264974752992515,-61.70682130990026
+931,Beautiful apartment in london,147.04594673574675,Entire home/apt,5,1,2,Business District,london,87.47494991106186,-141.15394179972859
+932,Beautiful apartment in london,147.49353170384836,Private room,3,2,2,Downtown,london,-81.1703569341971,156.62758175296875
+933,Beautiful apartment in london,143.7003249949905,Private room,3,1,2,Downtown,london,69.5755207269302,-75.23878917589865
+934,Beautiful apartment in london,201.56085668691787,Private room,2,2,2,Business District,london,11.210850498154102,7.4240874617226496
+935,Beautiful apartment in london,78.18551508584642,Entire home/apt,4,1,2,Downtown,london,-44.622241278786014,-39.12017887217064
+936,Beautiful apartment in london,163.41449287671392,Entire home/apt,5,1,2,Business District,london,81.88014780166642,165.57412341006057
+937,Beautiful apartment in london,108.86243620684792,Entire home/apt,4,1,2,Suburb,london,-2.996225449398196,-59.38229846214634
+938,Beautiful apartment in london,104.67294674712828,Entire home/apt,3,3,1,Historic Area,london,-30.29575469879059,100.27649571216807
+939,Beautiful apartment in london,208.8115281953418,Private room,4,1,2,Suburb,london,-57.330426911248594,127.94981566722481
+940,Beautiful apartment in london,100.83684615400287,Entire home/apt,1,1,2,Historic Area,london,-45.998602153800825,-23.181660906852272
+941,Beautiful apartment in london,143.02408830500693,Private room,5,2,2,Business District,london,59.91282748645966,-43.858146796944766
+942,Beautiful apartment in london,247.92492009394974,Private room,4,1,1,Suburb,london,20.593801677089843,89.18849553574609
+943,Beautiful apartment in london,191.90384840408373,Shared room,1,1,1,Historic Area,london,74.38421150789688,148.64255291024426
+944,Beautiful apartment in london,127.25148435198109,Private room,2,3,2,Business District,london,-48.24567861159855,91.77542390600576
+945,Beautiful apartment in london,131.38134707970596,Private room,4,2,1,Historic Area,london,-68.19505670719774,-98.23450838692838
+946,Beautiful apartment in london,88.63985506708535,Entire home/apt,5,3,1,Downtown,london,-88.9042444243938,139.79078907757395
+947,Beautiful apartment in london,215.03226211330258,Entire home/apt,1,3,1,Downtown,london,1.4151667708788835,-40.470599722740076
+948,Beautiful apartment in london,200.5675903960534,Entire home/apt,4,3,2,Business District,london,89.69524746875786,27.442588240056352
+949,Beautiful apartment in london,184.33011369348907,Entire home/apt,2,1,2,Historic Area,london,35.09374838735501,119.31682294537597
+950,Beautiful apartment in london,189.84164724045692,Private room,4,3,2,Downtown,london,-34.488973446273704,-112.1778837358228
+951,Beautiful apartment in london,111.27376953012882,Private room,1,3,2,Suburb,london,67.8345449447109,102.42364884391912
+952,Beautiful apartment in london,72.60437786320747,Entire home/apt,4,2,2,Historic Area,london,50.71000787783274,34.6186072478439
+953,Beautiful apartment in london,178.02702126519046,Entire home/apt,5,2,2,Historic Area,london,-87.22527010622294,141.60299105793894
+954,Beautiful apartment in london,194.42789368106972,Entire home/apt,3,2,2,Downtown,london,57.034886497384036,-118.09065533632455
+955,Beautiful apartment in london,230.35233415634815,Private room,1,2,1,Downtown,london,-35.905183697070726,-28.55439466526576
+956,Beautiful apartment in london,139.95548968632855,Private room,1,3,2,Business District,london,-63.058776374951805,119.82351343206147
+957,Beautiful apartment in london,132.66243607098403,Private room,1,2,2,Historic Area,london,-49.26044884732658,-173.07658675556632
+958,Beautiful apartment in london,138.0369897665272,Entire home/apt,1,1,2,Suburb,london,-5.6556352124749765,-139.60750796436858
+959,Beautiful apartment in london,183.5371912716444,Entire home/apt,4,3,2,Downtown,london,-13.52377312775802,176.6034765924245
+960,Beautiful apartment in london,135.89553586623768,Private room,5,2,2,Historic Area,london,-38.00028611263919,-79.05809570747381
+961,Beautiful apartment in london,147.38804566183302,Private room,2,3,2,Downtown,london,-59.000702002734116,171.19554974062322
+962,Beautiful apartment in london,191.5526445619477,Entire home/apt,5,2,2,Business District,london,47.20154213559047,-114.28864163687739
+963,Beautiful apartment in london,118.7081922383132,Private room,1,3,2,Historic Area,london,88.21976107228508,-50.00600051735918
+964,Beautiful apartment in london,219.55769927108815,Entire home/apt,4,2,1,Historic Area,london,50.002484475544264,91.03300002128543
+965,Beautiful apartment in london,181.6544503663288,Private room,4,1,1,Business District,london,-36.73134581912258,56.80022660574426
+966,Beautiful apartment in london,57.118968532984226,Private room,1,2,2,Suburb,london,-45.934386945815994,29.204063974460013
+967,Beautiful apartment in london,124.23229017358176,Private room,4,3,2,Downtown,london,-50.82014230813112,10.76370328980272
+968,Beautiful apartment in london,48.782825089694555,Entire home/apt,1,3,1,Business District,london,-65.39488659197346,123.6385597193065
+969,Beautiful apartment in london,140.16603008565997,Entire home/apt,5,1,2,Historic Area,london,9.239498944614226,-95.41851737997862
+970,Beautiful apartment in london,125.08444479397322,Private room,3,3,2,Business District,london,18.972066951601946,-20.710466282333357
+971,Beautiful apartment in london,191.74273796000944,Private room,4,1,1,Historic Area,london,36.990478919364705,-124.03717482367537
+972,Beautiful apartment in london,105.9490825522333,Entire home/apt,1,3,2,Business District,london,32.43840676806023,34.53897446305356
+973,Beautiful apartment in london,169.38675009672448,Private room,1,3,2,Suburb,london,-37.380003968991154,-89.80400726232473
+974,Beautiful apartment in london,178.4423804734217,Entire home/apt,4,1,2,Historic Area,london,-30.544019028567618,-59.816856836381106
+975,Beautiful apartment in london,162.85974261140072,Shared room,2,3,1,Business District,london,32.67261637962082,-10.34974201552987
+976,Beautiful apartment in london,207.00617908862642,Private room,1,3,1,Suburb,london,-27.0994246589469,-170.36258914687397
+977,Beautiful apartment in london,253.41444254209378,Entire home/apt,4,1,2,Suburb,london,-51.72782586852365,-146.90234306849845
+978,Beautiful apartment in london,155.59709713495337,Entire home/apt,1,2,1,Downtown,london,-22.61949233458688,66.93451945495906
+979,Beautiful apartment in london,170.2589758445184,Entire home/apt,2,1,1,Historic Area,london,-41.02485163596402,-25.570806941697384
+980,Beautiful apartment in london,105.98615230839448,Entire home/apt,3,3,1,Downtown,london,-74.103710180656,131.32447991996236
+981,Beautiful apartment in london,99.02382929883788,Entire home/apt,2,2,2,Suburb,london,59.42500240979763,70.0819213119118
+982,Beautiful apartment in london,201.6914825166364,Private room,5,2,1,Downtown,london,63.56005004826653,-177.08366100696392
+983,Beautiful apartment in london,195.0762753051679,Private room,4,2,1,Downtown,london,-50.444945969961694,42.01643907616855
+984,Beautiful apartment in london,98.51900629143684,Entire home/apt,2,1,1,Business District,london,-78.34100408546368,-146.25904821850207
+985,Beautiful apartment in london,84.58897287452636,Entire home/apt,3,2,2,Downtown,london,42.9889387232123,101.13594472457794
+986,Beautiful apartment in london,117.56315976597051,Entire home/apt,1,2,1,Suburb,london,-51.92484734458554,176.94276778026074
+987,Beautiful apartment in london,142.93110152829448,Entire home/apt,4,2,1,Downtown,london,-19.18161190136516,11.231565926944143
+988,Beautiful apartment in london,129.54367957583779,Entire home/apt,2,3,2,Historic Area,london,-78.455654597271,65.80062006988692
+989,Beautiful apartment in london,158.02574341661264,Private room,3,1,1,Business District,london,-49.27147474348167,-94.56690207788944
+990,Beautiful apartment in london,195.85312561863026,Private room,2,1,1,Suburb,london,52.72241009933444,-22.464812248634303
+991,Beautiful apartment in london,173.1052189377469,Entire home/apt,5,3,1,Downtown,london,54.79136044473634,128.19431960509814
+992,Beautiful apartment in london,176.80604988420617,Private room,4,2,2,Historic Area,london,-52.724731520212124,-119.72773881134955
+993,Beautiful apartment in london,27.42318027955612,Private room,1,3,2,Suburb,london,-29.535507880795883,-84.40718197904565
+994,Beautiful apartment in london,69.30484899404587,Entire home/apt,3,3,1,Downtown,london,-65.83708456312615,-19.643876897029145
+995,Beautiful apartment in london,110.17715961769711,Private room,2,2,1,Business District,london,-76.64892654871397,76.409601063845
+996,Beautiful apartment in london,118.43031759202468,Private room,4,2,1,Downtown,london,88.5909086007137,-44.68177627355743
+997,Beautiful apartment in london,191.99139174696168,Entire home/apt,2,1,1,Suburb,london,28.00691122407106,153.98362072188138
+998,Beautiful apartment in london,106.05492842659342,Entire home/apt,4,2,1,Suburb,london,7.577371655697377,-145.99546154326111
+999,Beautiful apartment in london,183.34638306786843,Private room,5,3,1,Suburb,london,47.789730072953915,-46.51048888385489

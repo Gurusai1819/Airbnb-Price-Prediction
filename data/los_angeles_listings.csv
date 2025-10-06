@@ -1,0 +1,1001 @@
+id,name,price,room_type,accommodates,bedrooms,bathrooms,neighbourhood,city,latitude,longitude
+0,Beautiful apartment in los_angeles,123.61322145660746,Private room,5,1,1,Business District,los_angeles,70.67608916347953,-2.1521679331785037
+1,Beautiful apartment in los_angeles,92.2177445353476,Shared room,1,2,1,Suburb,los_angeles,14.283702907163374,90.81081221834552
+2,Beautiful apartment in los_angeles,178.76232660570187,Private room,4,2,1,Business District,los_angeles,-71.48419509525218,-110.97707877284131
+3,Beautiful apartment in los_angeles,111.12761213356092,Entire home/apt,2,1,2,Historic Area,los_angeles,-34.04473456812807,-47.89330489063383
+4,Beautiful apartment in los_angeles,173.92131004172282,Entire home/apt,5,1,1,Downtown,los_angeles,-76.30949223010475,139.8591174778362
+5,Beautiful apartment in los_angeles,88.33401318158425,Entire home/apt,2,2,1,Suburb,los_angeles,10.103388020486136,156.857236570272
+6,Beautiful apartment in los_angeles,195.4609460541269,Private room,4,1,1,Business District,los_angeles,-58.81172465232186,151.8224957961018
+7,Beautiful apartment in los_angeles,86.17587366667541,Entire home/apt,2,1,1,Suburb,los_angeles,64.28072700451912,114.5898159122745
+8,Beautiful apartment in los_angeles,32.92347953044634,Entire home/apt,3,3,1,Suburb,los_angeles,13.91652476216997,67.76491629524111
+9,Beautiful apartment in los_angeles,211.86312925816136,Entire home/apt,3,2,2,Downtown,los_angeles,-79.31238445240295,148.92404184988692
+10,Beautiful apartment in los_angeles,107.20530981344143,Entire home/apt,4,2,1,Downtown,los_angeles,-35.84238054762259,77.1053730597501
+11,Beautiful apartment in los_angeles,237.84645290997042,Private room,2,3,1,Downtown,los_angeles,20.940780102502828,163.41704954117773
+12,Beautiful apartment in los_angeles,178.22959506040348,Private room,4,3,2,Historic Area,los_angeles,-29.610302725110913,-171.07620046672017
+13,Beautiful apartment in los_angeles,189.51316591906266,Private room,5,2,1,Business District,los_angeles,2.371800346912025,151.79115092204773
+14,Beautiful apartment in los_angeles,202.27362502330362,Entire home/apt,2,2,2,Historic Area,los_angeles,73.68521304289243,20.066593010174927
+15,Beautiful apartment in los_angeles,155.63396731245348,Private room,3,1,2,Business District,los_angeles,-26.9935253088699,-139.752809344635
+16,Beautiful apartment in los_angeles,156.20277089192695,Entire home/apt,1,1,1,Historic Area,los_angeles,-29.542884755438166,-102.63194289457391
+17,Beautiful apartment in los_angeles,214.06700120971544,Entire home/apt,3,2,2,Historic Area,los_angeles,57.55623143628577,126.7773422093689
+18,Beautiful apartment in los_angeles,155.5679247849049,Entire home/apt,2,1,2,Downtown,los_angeles,-32.623825874981414,2.202103744745756
+19,Beautiful apartment in los_angeles,113.5911576601695,Entire home/apt,2,1,1,Historic Area,los_angeles,-75.96749805472939,173.81438045828514
+20,Beautiful apartment in los_angeles,179.28792800811118,Entire home/apt,2,1,1,Downtown,los_angeles,-57.42990823725092,-137.68880057821042
+21,Beautiful apartment in los_angeles,44.31782928075239,Entire home/apt,2,3,2,Business District,los_angeles,80.7840451433342,-31.49875299595351
+22,Beautiful apartment in los_angeles,215.97794007801068,Private room,5,2,2,Downtown,los_angeles,77.99270266398983,-60.525200490926366
+23,Beautiful apartment in los_angeles,217.02195679825456,Private room,1,2,1,Suburb,los_angeles,-49.5338236599334,5.808756983371836
+24,Beautiful apartment in los_angeles,209.90833340615393,Entire home/apt,3,2,1,Suburb,los_angeles,9.63033715776345,48.03761479309867
+25,Beautiful apartment in los_angeles,207.9885981188847,Entire home/apt,5,1,1,Historic Area,los_angeles,-65.27374192385949,58.18660897739559
+26,Beautiful apartment in los_angeles,145.79123373294385,Entire home/apt,4,1,1,Suburb,los_angeles,31.44197313207644,-179.5334832317599
+27,Beautiful apartment in los_angeles,144.66588077534888,Entire home/apt,2,3,1,Business District,los_angeles,-56.64495671823408,-147.97424383863554
+28,Beautiful apartment in los_angeles,88.5179955114572,Entire home/apt,3,3,2,Historic Area,los_angeles,-81.0377238741113,-167.37701988385732
+29,Beautiful apartment in los_angeles,237.4020625855524,Entire home/apt,4,2,2,Downtown,los_angeles,58.48142529758388,131.25569270337985
+30,Beautiful apartment in los_angeles,125.74909134868611,Private room,1,3,2,Historic Area,los_angeles,-31.427931109747377,-67.21478886252399
+31,Beautiful apartment in los_angeles,166.99426548759405,Entire home/apt,3,3,2,Historic Area,los_angeles,-70.46596735918254,-47.85716092450886
+32,Beautiful apartment in los_angeles,162.7022641477389,Entire home/apt,5,1,1,Suburb,los_angeles,60.10271115520055,-17.866350379190635
+33,Beautiful apartment in los_angeles,82.97904091979217,Private room,4,2,2,Historic Area,los_angeles,47.2315459583067,125.74958301128726
+34,Beautiful apartment in los_angeles,62.76624879383972,Private room,3,2,2,Business District,los_angeles,33.076521077754265,-174.90014605363143
+35,Beautiful apartment in los_angeles,150.27933104336742,Entire home/apt,5,3,2,Historic Area,los_angeles,74.02476777201525,-137.29742122325385
+36,Beautiful apartment in los_angeles,127.31219411942455,Entire home/apt,2,1,1,Downtown,los_angeles,-1.9393043632856717,66.65872397072414
+37,Beautiful apartment in los_angeles,145.52815703783324,Private room,3,3,1,Downtown,los_angeles,-66.94983043437641,167.00130817473496
+38,Beautiful apartment in los_angeles,203.2707815101616,Private room,2,3,1,Suburb,los_angeles,-78.95764621887848,51.40311166692274
+39,Beautiful apartment in los_angeles,161.24720752685113,Entire home/apt,4,2,1,Historic Area,los_angeles,-32.68061676726145,-85.99555135169165
+40,Beautiful apartment in los_angeles,187.92612703823653,Private room,4,1,2,Downtown,los_angeles,-74.37045057526508,7.151194363182242
+41,Beautiful apartment in los_angeles,172.26640810877888,Entire home/apt,4,3,2,Historic Area,los_angeles,6.39169926247537,170.99297120931635
+42,Beautiful apartment in los_angeles,134.18329033800842,Private room,2,3,2,Historic Area,los_angeles,-87.39017679183158,10.107556764404734
+43,Beautiful apartment in los_angeles,99.9098416403468,Entire home/apt,2,1,2,Downtown,los_angeles,-10.122605728312337,-45.537253297847144
+44,Beautiful apartment in los_angeles,163.2358934056734,Entire home/apt,5,3,2,Historic Area,los_angeles,-57.87714782635462,-41.96680025806069
+45,Beautiful apartment in los_angeles,154.19463096730456,Private room,3,2,2,Suburb,los_angeles,-23.711752103911536,168.13206309302302
+46,Beautiful apartment in los_angeles,195.75781687523735,Private room,5,3,2,Suburb,los_angeles,31.506133458724037,78.80994962341407
+47,Beautiful apartment in los_angeles,142.45499651387536,Entire home/apt,2,2,2,Downtown,los_angeles,-26.82652121087372,67.38222802393699
+48,Beautiful apartment in los_angeles,135.13292274422386,Entire home/apt,3,2,1,Business District,los_angeles,-28.558820303961255,-96.46044419133115
+49,Beautiful apartment in los_angeles,138.52503081092001,Entire home/apt,4,2,2,Business District,los_angeles,88.33513191111035,21.414469594886782
+50,Beautiful apartment in los_angeles,104.06366824972771,Entire home/apt,5,2,2,Historic Area,los_angeles,39.38665009073151,-51.57172853196715
+51,Beautiful apartment in los_angeles,222.34549724102288,Entire home/apt,5,2,1,Suburb,los_angeles,2.4951081330092393,-93.52745069257806
+52,Beautiful apartment in los_angeles,206.98143773078806,Private room,5,2,2,Downtown,los_angeles,14.287617179564307,142.3988229650776
+53,Beautiful apartment in los_angeles,89.34850855209766,Entire home/apt,2,3,2,Suburb,los_angeles,21.632873673385973,-42.06390884545917
+54,Beautiful apartment in los_angeles,190.19740709862748,Private room,3,1,1,Business District,los_angeles,-85.57642819064846,-78.1966215102968
+55,Beautiful apartment in los_angeles,57.749746803381726,Private room,4,3,1,Business District,los_angeles,-75.55237370545544,155.41934277901248
+56,Beautiful apartment in los_angeles,199.26446165555112,Entire home/apt,2,1,2,Historic Area,los_angeles,26.854083244197327,-108.95529727579486
+57,Beautiful apartment in los_angeles,115.18247744461623,Private room,4,3,1,Downtown,los_angeles,-24.395605407303535,88.38172249794815
+58,Beautiful apartment in los_angeles,167.99502788391257,Shared room,1,1,1,Historic Area,los_angeles,-80.02007275825349,54.98897200713458
+59,Beautiful apartment in los_angeles,53.5245155229164,Entire home/apt,1,3,1,Suburb,los_angeles,-36.4476157107073,151.3743942140228
+60,Beautiful apartment in los_angeles,90.06478841610249,Private room,4,2,1,Suburb,los_angeles,-66.54898432414977,119.53696952422018
+61,Beautiful apartment in los_angeles,173.43514836247047,Private room,1,1,2,Business District,los_angeles,74.93649160073784,73.90627845827092
+62,Beautiful apartment in los_angeles,114.95459083086098,Entire home/apt,3,3,1,Historic Area,los_angeles,-53.473429340439296,-66.75420214904557
+63,Beautiful apartment in los_angeles,108.00185648139006,Entire home/apt,3,2,1,Suburb,los_angeles,-64.13558446907055,-1.5951559426022754
+64,Beautiful apartment in los_angeles,219.79308487260488,Private room,2,3,2,Suburb,los_angeles,22.71038707595099,160.01847408498475
+65,Beautiful apartment in los_angeles,260.54796056364376,Entire home/apt,4,1,1,Suburb,los_angeles,3.9441474498298845,-171.64705299066233
+66,Beautiful apartment in los_angeles,196.85069684097417,Private room,2,3,1,Downtown,los_angeles,13.66784172644256,105.959456575214
+67,Beautiful apartment in los_angeles,95.40597141324682,Private room,3,3,1,Business District,los_angeles,-11.529333352743265,-89.34827383660344
+68,Beautiful apartment in los_angeles,238.17596664088498,Entire home/apt,3,2,2,Historic Area,los_angeles,-5.90952403221668,-113.39390041423499
+69,Beautiful apartment in los_angeles,71.92838701758089,Entire home/apt,3,2,1,Suburb,los_angeles,50.1835600524833,-96.39913880796496
+70,Beautiful apartment in los_angeles,134.77542729623372,Entire home/apt,5,2,1,Downtown,los_angeles,-50.41400673137987,-158.48964306113504
+71,Beautiful apartment in los_angeles,152.73888834936866,Entire home/apt,1,1,1,Suburb,los_angeles,-18.624725490377855,177.11273674302043
+72,Beautiful apartment in los_angeles,246.20189219193742,Private room,2,2,1,Suburb,los_angeles,82.40856928703087,133.15289156105217
+73,Beautiful apartment in los_angeles,195.63295687758625,Entire home/apt,2,1,1,Business District,los_angeles,-55.802573786511864,7.580148707601836
+74,Beautiful apartment in los_angeles,126.81211526002402,Entire home/apt,3,2,1,Downtown,los_angeles,-37.120752892463926,77.43714428055307
+75,Beautiful apartment in los_angeles,102.75218646101251,Entire home/apt,5,2,2,Suburb,los_angeles,-55.5179536285217,20.37433065246276
+76,Beautiful apartment in los_angeles,200.10963269016273,Private room,2,2,1,Business District,los_angeles,-86.31081065553559,112.16842000229963
+77,Beautiful apartment in los_angeles,123.33205213898222,Entire home/apt,2,2,2,Downtown,los_angeles,-41.43061349249933,124.11546896052408
+78,Beautiful apartment in los_angeles,160.83700439324875,Shared room,5,1,2,Suburb,los_angeles,-81.63585972679695,-96.19544586484754
+79,Beautiful apartment in los_angeles,81.51117553704421,Private room,3,1,2,Historic Area,los_angeles,-62.156677246806,-14.490802565911537
+80,Beautiful apartment in los_angeles,178.46289276121001,Private room,5,1,2,Business District,los_angeles,-24.717227387829368,48.54518430824555
+81,Beautiful apartment in los_angeles,174.43475728737394,Entire home/apt,1,2,1,Suburb,los_angeles,-86.27018092758752,172.238699018979
+82,Beautiful apartment in los_angeles,87.91899691709142,Entire home/apt,2,2,1,Suburb,los_angeles,45.532181867528976,65.76817647461928
+83,Beautiful apartment in los_angeles,201.581155643582,Entire home/apt,1,2,1,Downtown,los_angeles,53.206022478518435,143.1486038678966
+84,Beautiful apartment in los_angeles,177.7372904121391,Entire home/apt,2,1,1,Historic Area,los_angeles,-15.945515564694674,124.60033835535154
+85,Beautiful apartment in los_angeles,187.0012126390049,Private room,1,3,1,Business District,los_angeles,87.23987628736847,29.542702924283077
+86,Beautiful apartment in los_angeles,131.06606536249348,Entire home/apt,2,3,1,Downtown,los_angeles,32.218904665385836,141.71592962228004
+87,Beautiful apartment in los_angeles,158.94782056432211,Entire home/apt,3,3,2,Suburb,los_angeles,43.869914636534816,-44.128177982915616
+88,Beautiful apartment in los_angeles,153.16894344326622,Private room,4,1,1,Business District,los_angeles,-55.38592374009598,-43.45792903860789
+89,Beautiful apartment in los_angeles,142.5914797622885,Entire home/apt,5,3,1,Suburb,los_angeles,60.7387721079084,101.1476315673608
+90,Beautiful apartment in los_angeles,158.52516390829228,Entire home/apt,2,1,2,Suburb,los_angeles,80.10835164387112,-131.56428037139605
+91,Beautiful apartment in los_angeles,212.82214868981913,Entire home/apt,5,1,1,Historic Area,los_angeles,-47.46417001671748,-69.90292171496918
+92,Beautiful apartment in los_angeles,203.74753193519632,Private room,2,2,2,Suburb,los_angeles,33.56357298954842,39.08608231440323
+93,Beautiful apartment in los_angeles,90.90696612655717,Entire home/apt,4,2,1,Business District,los_angeles,44.44938875939965,-28.77638440789849
+94,Beautiful apartment in los_angeles,199.270090845347,Private room,3,1,1,Suburb,los_angeles,-35.06954907428117,158.66053555976225
+95,Beautiful apartment in los_angeles,209.5571686374018,Entire home/apt,3,3,2,Business District,los_angeles,-4.498379536986647,165.06218506288917
+96,Beautiful apartment in los_angeles,142.44111633238168,Entire home/apt,5,1,1,Historic Area,los_angeles,-72.44296315546967,0.9292711729640928
+97,Beautiful apartment in los_angeles,175.42235518988883,Private room,4,1,1,Suburb,los_angeles,-58.84293528728857,14.062280531645257
+98,Beautiful apartment in los_angeles,174.70008336515087,Private room,5,3,2,Downtown,los_angeles,-78.91730574350495,80.8657530565576
+99,Beautiful apartment in los_angeles,107.50166916628494,Entire home/apt,3,2,1,Business District,los_angeles,10.829788298152877,-15.384626915697538
+100,Beautiful apartment in los_angeles,130.9021856235836,Private room,1,1,1,Suburb,los_angeles,22.547321509908485,-111.56455154142836
+101,Beautiful apartment in los_angeles,187.54051194258037,Entire home/apt,5,2,1,Downtown,los_angeles,74.90152501807194,88.90890070425507
+102,Beautiful apartment in los_angeles,125.20888815842744,Private room,2,2,1,Business District,los_angeles,7.59326591224827,85.60292016707939
+103,Beautiful apartment in los_angeles,198.77497796311536,Private room,3,2,2,Downtown,los_angeles,-43.08995325454201,-91.8068027789594
+104,Beautiful apartment in los_angeles,215.24862204248808,Entire home/apt,2,1,2,Suburb,los_angeles,-79.29476161359861,119.8499471211627
+105,Beautiful apartment in los_angeles,207.18359209902354,Private room,4,3,2,Historic Area,los_angeles,69.29154949515063,40.91371071125789
+106,Beautiful apartment in los_angeles,248.99023015847285,Entire home/apt,3,3,2,Historic Area,los_angeles,-3.805545864950389,-94.93142028646844
+107,Beautiful apartment in los_angeles,145.46338588544438,Private room,3,2,2,Downtown,los_angeles,42.71795809961782,54.73409190073352
+108,Beautiful apartment in los_angeles,158.86005369845316,Shared room,5,2,1,Suburb,los_angeles,-87.36311725279398,-95.90057053539813
+109,Beautiful apartment in los_angeles,166.033152388132,Entire home/apt,5,3,1,Suburb,los_angeles,-2.134993920404824,-84.5161365311936
+110,Beautiful apartment in los_angeles,146.9801037504631,Entire home/apt,2,2,2,Business District,los_angeles,-31.369927830030257,125.28335044913621
+111,Beautiful apartment in los_angeles,177.1089487050822,Private room,5,3,2,Suburb,los_angeles,-84.54037092951117,154.6169649263348
+112,Beautiful apartment in los_angeles,64.43979854940055,Entire home/apt,1,3,1,Historic Area,los_angeles,49.6211052730425,-87.522242991044
+113,Beautiful apartment in los_angeles,160.24526943462595,Private room,3,1,2,Suburb,los_angeles,2.322297520850384,154.09837335066686
+114,Beautiful apartment in los_angeles,81.1281675058552,Entire home/apt,4,2,2,Business District,los_angeles,-30.027556261596438,-94.03241525915274
+115,Beautiful apartment in los_angeles,101.86883611962111,Private room,3,2,1,Business District,los_angeles,55.04372710333186,-137.78374840466915
+116,Beautiful apartment in los_angeles,186.64449055149566,Entire home/apt,2,1,1,Suburb,los_angeles,-9.553778666970032,-159.03940389434598
+117,Beautiful apartment in los_angeles,140.044188077549,Entire home/apt,5,3,2,Suburb,los_angeles,-89.37036785370577,-92.839233300252
+118,Beautiful apartment in los_angeles,184.8807237357903,Private room,3,2,2,Business District,los_angeles,80.00057376689858,-41.311245356195286
+119,Beautiful apartment in los_angeles,138.9611698199435,Private room,5,1,1,Business District,los_angeles,-43.977106716770614,153.9174168393497
+120,Beautiful apartment in los_angeles,205.32031581955778,Entire home/apt,2,3,2,Downtown,los_angeles,59.50359397140144,-92.82312010582967
+121,Beautiful apartment in los_angeles,138.04596471893484,Entire home/apt,5,1,2,Historic Area,los_angeles,56.954769134629146,-48.43247581767841
+122,Beautiful apartment in los_angeles,52.25407552184383,Private room,4,1,1,Historic Area,los_angeles,-60.772692355068365,84.29611490768593
+123,Beautiful apartment in los_angeles,161.26962910056355,Private room,2,1,2,Downtown,los_angeles,-4.6795173813402045,-71.25332832457865
+124,Beautiful apartment in los_angeles,41.557007714872455,Private room,3,1,2,Downtown,los_angeles,-82.76418387027127,66.37253460464899
+125,Beautiful apartment in los_angeles,77.36395487337963,Private room,3,3,2,Historic Area,los_angeles,-26.18069888007684,-24.451985070539138
+126,Beautiful apartment in los_angeles,105.8526735500715,Entire home/apt,4,1,1,Business District,los_angeles,41.5761918065316,-109.27981704269799
+127,Beautiful apartment in los_angeles,99.61452611149063,Private room,1,3,1,Historic Area,los_angeles,-47.32749538013563,84.26120434888901
+128,Beautiful apartment in los_angeles,122.74745977918573,Private room,5,1,1,Business District,los_angeles,-68.91697246638421,-170.2660199915937
+129,Beautiful apartment in los_angeles,97.89660882344471,Entire home/apt,3,1,2,Historic Area,los_angeles,1.282239168301615,-74.7594629737276
+130,Beautiful apartment in los_angeles,79.70236682071636,Entire home/apt,4,2,2,Business District,los_angeles,6.657549187253778,-51.77464589938367
+131,Beautiful apartment in los_angeles,227.09178724203872,Entire home/apt,5,2,2,Historic Area,los_angeles,31.649207637808445,-15.041428204451023
+132,Beautiful apartment in los_angeles,116.0927726804052,Private room,2,2,1,Downtown,los_angeles,46.64479442446634,64.75292351141016
+133,Beautiful apartment in los_angeles,38.46161734263012,Private room,4,2,2,Suburb,los_angeles,35.245715627637935,-14.614202093026734
+134,Beautiful apartment in los_angeles,131.95408134953715,Private room,2,1,1,Suburb,los_angeles,62.17419749307311,33.95668042303785
+135,Beautiful apartment in los_angeles,93.76344709862231,Entire home/apt,2,1,2,Suburb,los_angeles,-49.876836429232824,34.48046823041423
+136,Beautiful apartment in los_angeles,105.75161863535932,Private room,2,3,2,Business District,los_angeles,12.558014318969299,-45.62220603743722
+137,Beautiful apartment in los_angeles,185.51712406762425,Private room,5,1,1,Suburb,los_angeles,-25.182835664161473,156.22965567169143
+138,Beautiful apartment in los_angeles,127.59211906073911,Entire home/apt,1,3,2,Historic Area,los_angeles,83.1802242602956,164.1073791155194
+139,Beautiful apartment in los_angeles,92.37016993910574,Entire home/apt,2,1,2,Suburb,los_angeles,-10.749685785331721,29.466318274007705
+140,Beautiful apartment in los_angeles,172.31267549786224,Private room,3,1,1,Business District,los_angeles,82.74850796404021,-154.1912830936445
+141,Beautiful apartment in los_angeles,207.49704153045428,Private room,5,3,2,Business District,los_angeles,48.43181773063907,-3.1940768678631457
+142,Beautiful apartment in los_angeles,176.84360813199226,Entire home/apt,5,2,2,Business District,los_angeles,39.323495172365824,-113.60904235415741
+143,Beautiful apartment in los_angeles,27.32222141747873,Entire home/apt,2,1,2,Historic Area,los_angeles,-1.5185318540711563,-6.042772125754681
+144,Beautiful apartment in los_angeles,94.2505248801493,Entire home/apt,3,2,2,Business District,los_angeles,-10.191935833991622,-112.14606438052495
+145,Beautiful apartment in los_angeles,152.37242653181025,Entire home/apt,4,3,1,Historic Area,los_angeles,4.778673753313242,73.38788843359836
+146,Beautiful apartment in los_angeles,137.78502973679923,Entire home/apt,5,1,2,Business District,los_angeles,-37.146048673148414,-151.0455167761167
+147,Beautiful apartment in los_angeles,133.63624230304018,Entire home/apt,2,3,1,Downtown,los_angeles,72.81178917092402,163.1894675025327
+148,Beautiful apartment in los_angeles,100.8621653579583,Private room,2,1,2,Business District,los_angeles,52.97951794776594,-109.66467980399302
+149,Beautiful apartment in los_angeles,79.72079584612801,Private room,1,3,2,Suburb,los_angeles,54.2512537785079,57.836280977728364
+150,Beautiful apartment in los_angeles,250.38908589065102,Entire home/apt,1,3,2,Suburb,los_angeles,-12.032352819101504,150.1064462626162
+151,Beautiful apartment in los_angeles,151.3555476569456,Private room,4,2,1,Downtown,los_angeles,-77.20398931604093,-90.76092696573751
+152,Beautiful apartment in los_angeles,182.10608944337088,Private room,4,2,2,Business District,los_angeles,32.95391722673014,156.34688365336677
+153,Beautiful apartment in los_angeles,150.31255867919046,Entire home/apt,4,2,2,Suburb,los_angeles,-22.605554885145878,-40.077120362301855
+154,Beautiful apartment in los_angeles,152.31743493189947,Entire home/apt,4,1,1,Suburb,los_angeles,66.67745624114858,165.79109421093244
+155,Beautiful apartment in los_angeles,146.89483000953564,Private room,2,3,1,Historic Area,los_angeles,50.460918920975416,169.6909889284292
+156,Beautiful apartment in los_angeles,93.9777070462784,Private room,2,2,2,Historic Area,los_angeles,-63.840934441843906,-112.29123417507368
+157,Beautiful apartment in los_angeles,74.27552709828763,Entire home/apt,2,1,1,Business District,los_angeles,18.30883149693257,119.19144129517957
+158,Beautiful apartment in los_angeles,169.31126868724934,Entire home/apt,3,2,1,Downtown,los_angeles,34.598506666893186,-110.36843537992189
+159,Beautiful apartment in los_angeles,159.39212036355832,Private room,4,1,2,Business District,los_angeles,12.264764368385059,-98.48137668081063
+160,Beautiful apartment in los_angeles,196.91404492298537,Entire home/apt,3,3,1,Historic Area,los_angeles,2.5275917079470247,-149.71445855157663
+161,Beautiful apartment in los_angeles,186.76804133210132,Private room,5,3,2,Historic Area,los_angeles,-48.98464649893057,-123.64669926065594
+162,Beautiful apartment in los_angeles,109.57439036251645,Private room,5,3,1,Business District,los_angeles,-47.53676800418681,47.59882856895885
+163,Beautiful apartment in los_angeles,206.62956544609358,Entire home/apt,2,1,1,Business District,los_angeles,48.241464955659836,-18.269017181356872
+164,Beautiful apartment in los_angeles,188.25135975772588,Entire home/apt,5,3,2,Business District,los_angeles,-86.63583859855972,104.73992538078062
+165,Beautiful apartment in los_angeles,184.54207849286675,Entire home/apt,2,1,2,Business District,los_angeles,50.20381128700373,-60.48114666241604
+166,Beautiful apartment in los_angeles,262.4663395989404,Entire home/apt,4,1,2,Downtown,los_angeles,4.823772577045034,168.7048442283812
+167,Beautiful apartment in los_angeles,252.1979381254094,Entire home/apt,3,1,1,Suburb,los_angeles,78.52007742927049,-162.04588530502514
+168,Beautiful apartment in los_angeles,184.4956883277443,Private room,2,3,2,Business District,los_angeles,89.51787859012614,-157.34305641512105
+169,Beautiful apartment in los_angeles,178.2598602918765,Entire home/apt,1,3,2,Suburb,los_angeles,29.427221719613044,72.49496357452898
+170,Beautiful apartment in los_angeles,204.082759088484,Entire home/apt,1,3,2,Historic Area,los_angeles,-15.79370500437534,139.5139985902295
+171,Beautiful apartment in los_angeles,120.80231151648144,Private room,4,1,1,Suburb,los_angeles,-4.484536459075002,106.38006898829377
+172,Beautiful apartment in los_angeles,121.5085371204475,Private room,3,3,2,Business District,los_angeles,-53.24122302272862,-3.6658483679110816
+173,Beautiful apartment in los_angeles,183.67107035459566,Private room,2,1,2,Suburb,los_angeles,-72.13782168153341,-82.9291099301928
+174,Beautiful apartment in los_angeles,107.17619554362139,Entire home/apt,4,3,1,Business District,los_angeles,14.177410794384315,-175.15744945030264
+175,Beautiful apartment in los_angeles,179.63847427616275,Entire home/apt,3,1,2,Business District,los_angeles,54.989117633988116,3.4025234111192333
+176,Beautiful apartment in los_angeles,157.8416083268095,Entire home/apt,1,2,2,Historic Area,los_angeles,-42.88202680874162,-8.77096896866044
+177,Beautiful apartment in los_angeles,107.19049477039405,Entire home/apt,2,3,2,Business District,los_angeles,-14.462494155837035,-56.07147619071365
+178,Beautiful apartment in los_angeles,151.29332551441496,Private room,3,3,2,Historic Area,los_angeles,9.859259119856532,28.106203670094573
+179,Beautiful apartment in los_angeles,215.2540796069208,Entire home/apt,5,1,1,Downtown,los_angeles,73.4216075946103,82.37329105725837
+180,Beautiful apartment in los_angeles,154.11852253269188,Private room,2,1,2,Business District,los_angeles,-65.0463790208299,72.31976504216729
+181,Beautiful apartment in los_angeles,154.32738238089885,Entire home/apt,5,1,2,Historic Area,los_angeles,-47.361029628660724,-85.22897695768242
+182,Beautiful apartment in los_angeles,166.4492639452298,Entire home/apt,4,2,2,Historic Area,los_angeles,75.33548132144125,30.709327901253545
+183,Beautiful apartment in los_angeles,172.95942614458045,Private room,3,3,2,Business District,los_angeles,-82.88359323215548,-126.44118770976058
+184,Beautiful apartment in los_angeles,133.45797669594035,Entire home/apt,3,1,2,Suburb,los_angeles,28.100814130774552,-136.22333620019234
+185,Beautiful apartment in los_angeles,167.5130523983524,Entire home/apt,3,2,1,Historic Area,los_angeles,25.11465897923128,102.90810105328245
+186,Beautiful apartment in los_angeles,97.54648202046334,Entire home/apt,3,2,2,Downtown,los_angeles,-21.014201946138485,69.74852475439292
+187,Beautiful apartment in los_angeles,110.0464471583056,Shared room,2,1,2,Suburb,los_angeles,-5.730357778718741,96.4544042273863
+188,Beautiful apartment in los_angeles,116.44254459621885,Entire home/apt,5,3,2,Suburb,los_angeles,63.88523126650102,-125.1135812864805
+189,Beautiful apartment in los_angeles,173.4881344817054,Entire home/apt,5,1,1,Business District,los_angeles,-60.30322859757976,149.26269217336556
+190,Beautiful apartment in los_angeles,158.01164137781385,Private room,4,1,2,Historic Area,los_angeles,-48.31785390979312,-132.07981923995084
+191,Beautiful apartment in los_angeles,143.28202113780236,Private room,4,1,1,Downtown,los_angeles,2.223074059180277,133.21330855118237
+192,Beautiful apartment in los_angeles,184.53849947926435,Private room,3,2,2,Historic Area,los_angeles,-16.245823859994573,-53.14345512986475
+193,Beautiful apartment in los_angeles,168.9431041371168,Entire home/apt,1,2,2,Downtown,los_angeles,13.387049558133043,-142.04372650770983
+194,Beautiful apartment in los_angeles,135.5011610008564,Shared room,1,3,1,Historic Area,los_angeles,75.75105349688323,-76.76317419641067
+195,Beautiful apartment in los_angeles,98.2384578590094,Private room,3,2,2,Business District,los_angeles,75.0783631928106,-114.67871488300212
+196,Beautiful apartment in los_angeles,109.01455993866236,Entire home/apt,5,1,2,Downtown,los_angeles,-48.59669885130148,-3.358901270982898
+197,Beautiful apartment in los_angeles,76.65952673035541,Entire home/apt,4,2,1,Business District,los_angeles,-35.61396968720872,161.90832529431668
+198,Beautiful apartment in los_angeles,157.02847750754128,Private room,2,3,2,Historic Area,los_angeles,-60.82763736653462,-61.966381830293344
+199,Beautiful apartment in los_angeles,106.8930608773164,Private room,1,1,2,Downtown,los_angeles,77.00226686350675,40.35563484556096
+200,Beautiful apartment in los_angeles,125.23385090080646,Private room,4,1,2,Downtown,los_angeles,-18.384456564324864,141.01951526638692
+201,Beautiful apartment in los_angeles,143.6204659685568,Private room,1,2,1,Historic Area,los_angeles,-9.053073920938104,46.82661469064351
+202,Beautiful apartment in los_angeles,202.19975956653428,Entire home/apt,5,2,1,Business District,los_angeles,54.47534053994272,-49.60830928688483
+203,Beautiful apartment in los_angeles,196.43952991584098,Entire home/apt,5,3,2,Downtown,los_angeles,2.335225105852544,176.70208578331653
+204,Beautiful apartment in los_angeles,147.2645764373013,Entire home/apt,3,1,2,Downtown,los_angeles,-68.44401320012781,-112.53110348140788
+205,Beautiful apartment in los_angeles,213.27517447001497,Entire home/apt,3,3,1,Downtown,los_angeles,-11.187232300314605,8.372165362382873
+206,Beautiful apartment in los_angeles,49.382574533956955,Entire home/apt,1,2,2,Historic Area,los_angeles,23.49432779015372,106.81397954524704
+207,Beautiful apartment in los_angeles,243.86102748832565,Entire home/apt,1,1,2,Suburb,los_angeles,39.457635796266544,-179.76640695219925
+208,Beautiful apartment in los_angeles,184.62498571522926,Private room,4,2,1,Historic Area,los_angeles,26.163333500920913,72.73557077127734
+209,Beautiful apartment in los_angeles,155.14016425099646,Entire home/apt,3,1,1,Business District,los_angeles,-68.54747053817461,-84.0603971858621
+210,Beautiful apartment in los_angeles,105.43201596239685,Entire home/apt,5,3,1,Suburb,los_angeles,-35.217985470872705,-118.89837983092423
+211,Beautiful apartment in los_angeles,128.09663169347678,Private room,4,1,2,Downtown,los_angeles,42.04163609337874,-81.28999318741508
+212,Beautiful apartment in los_angeles,180.46754477890207,Private room,4,2,2,Downtown,los_angeles,68.43423498049344,168.05391330232226
+213,Beautiful apartment in los_angeles,181.6039691765707,Entire home/apt,2,1,1,Suburb,los_angeles,-81.50644528879324,141.0966933262868
+214,Beautiful apartment in los_angeles,183.41966852953934,Private room,5,3,2,Downtown,los_angeles,-82.39876054740411,-103.0483956730671
+215,Beautiful apartment in los_angeles,113.57516328167698,Private room,4,2,2,Downtown,los_angeles,25.81281528103122,-137.87036167735997
+216,Beautiful apartment in los_angeles,103.5076143492395,Entire home/apt,2,3,2,Historic Area,los_angeles,8.648307749390568,-48.90506237479167
+217,Beautiful apartment in los_angeles,159.76026221762532,Entire home/apt,3,1,2,Historic Area,los_angeles,-62.03897090681148,33.24113283602645
+218,Beautiful apartment in los_angeles,188.49269788857367,Entire home/apt,5,1,1,Business District,los_angeles,8.69248470545287,132.17206628920343
+219,Beautiful apartment in los_angeles,150.15924247524293,Private room,3,1,2,Downtown,los_angeles,85.40772183015315,167.79244501442798
+220,Beautiful apartment in los_angeles,224.07421234425834,Entire home/apt,2,1,1,Business District,los_angeles,23.562039671392498,90.41521254231554
+221,Beautiful apartment in los_angeles,151.65687310950557,Entire home/apt,5,2,2,Business District,los_angeles,-9.154591911050645,35.64259657259609
+222,Beautiful apartment in los_angeles,149.9645678083507,Private room,1,1,1,Suburb,los_angeles,58.95584782912357,-128.7604705928339
+223,Beautiful apartment in los_angeles,183.52799955963346,Entire home/apt,1,2,1,Suburb,los_angeles,-51.69195258261272,-153.34978450560803
+224,Beautiful apartment in los_angeles,210.96150687960193,Entire home/apt,1,2,2,Downtown,los_angeles,-15.42124245115562,34.56967627051239
+225,Beautiful apartment in los_angeles,82.53723700977275,Entire home/apt,4,2,1,Suburb,los_angeles,4.998220525952533,14.063078076093745
+226,Beautiful apartment in los_angeles,94.09941459822008,Entire home/apt,1,1,2,Business District,los_angeles,0.817180569135985,124.5917187842768
+227,Beautiful apartment in los_angeles,134.3369281127981,Private room,4,1,2,Historic Area,los_angeles,75.77504445800744,-63.86189369216261
+228,Beautiful apartment in los_angeles,307.9470892294332,Private room,4,3,1,Suburb,los_angeles,-37.319740695598355,-165.71129135406835
+229,Beautiful apartment in los_angeles,136.9265718729534,Entire home/apt,2,1,1,Business District,los_angeles,-79.82933026866847,-27.46502312722805
+230,Beautiful apartment in los_angeles,143.91085284947155,Entire home/apt,1,1,1,Suburb,los_angeles,74.94789681247354,168.90562941758617
+231,Beautiful apartment in los_angeles,180.9175964903959,Entire home/apt,5,1,1,Downtown,los_angeles,-50.927821715098325,106.40696577714829
+232,Beautiful apartment in los_angeles,198.84644514067372,Shared room,4,2,2,Suburb,los_angeles,-21.774964684192668,-167.84201748878166
+233,Beautiful apartment in los_angeles,158.4892558227378,Private room,2,3,2,Historic Area,los_angeles,5.560492413253883,134.88440540334312
+234,Beautiful apartment in los_angeles,208.2173747520128,Entire home/apt,4,1,1,Downtown,los_angeles,85.65848469867842,-10.191783736325732
+235,Beautiful apartment in los_angeles,90.301440848704,Entire home/apt,5,3,1,Suburb,los_angeles,6.348319493147656,-48.683508545535915
+236,Beautiful apartment in los_angeles,111.69557876286375,Entire home/apt,5,2,1,Historic Area,los_angeles,-9.406204821273775,-55.17376531099504
+237,Beautiful apartment in los_angeles,208.12434752898196,Entire home/apt,1,3,2,Business District,los_angeles,15.05492631317641,34.2519310939912
+238,Beautiful apartment in los_angeles,150.54715573917372,Shared room,4,3,1,Suburb,los_angeles,84.7454687850848,11.015790638674503
+239,Beautiful apartment in los_angeles,86.87746974956676,Private room,5,3,2,Suburb,los_angeles,57.23002777615929,56.38580790057469
+240,Beautiful apartment in los_angeles,83.87310341913962,Private room,3,3,2,Business District,los_angeles,-59.58573546385402,26.510927414416784
+241,Beautiful apartment in los_angeles,109.45295973276475,Entire home/apt,5,3,1,Business District,los_angeles,54.58680268275762,-128.17995305698133
+242,Beautiful apartment in los_angeles,150.1062771078958,Entire home/apt,5,2,2,Suburb,los_angeles,61.39783076469993,-87.39503684700544
+243,Beautiful apartment in los_angeles,173.36897848633942,Entire home/apt,4,1,2,Historic Area,los_angeles,34.32493871252393,122.7706459566603
+244,Beautiful apartment in los_angeles,133.54700000279303,Entire home/apt,5,3,2,Business District,los_angeles,28.302022650107574,58.77306529042676
+245,Beautiful apartment in los_angeles,169.24995946197595,Entire home/apt,2,2,1,Business District,los_angeles,-10.642139847395242,-18.575774850693193
+246,Beautiful apartment in los_angeles,128.14667566531924,Entire home/apt,5,2,1,Historic Area,los_angeles,25.50516968150167,-114.26348453980847
+247,Beautiful apartment in los_angeles,211.19601008084587,Entire home/apt,3,1,2,Suburb,los_angeles,42.7634949874064,-177.2312270481677
+248,Beautiful apartment in los_angeles,277.5920047286178,Entire home/apt,5,2,1,Downtown,los_angeles,-67.89235534662618,-67.7205348520975
+249,Beautiful apartment in los_angeles,130.3693633957788,Private room,1,1,2,Suburb,los_angeles,-43.68060716698158,-160.25509550639924
+250,Beautiful apartment in los_angeles,173.9966405399473,Private room,4,3,1,Suburb,los_angeles,-55.065261786067076,-6.377712088516176
+251,Beautiful apartment in los_angeles,169.9205412075056,Entire home/apt,3,2,2,Downtown,los_angeles,61.41813064308258,115.84852299295505
+252,Beautiful apartment in los_angeles,156.93477131299628,Entire home/apt,2,2,1,Suburb,los_angeles,32.400466475718176,-77.25648190237297
+253,Beautiful apartment in los_angeles,182.66254726706455,Entire home/apt,5,2,1,Suburb,los_angeles,-8.859862876468227,125.19149815981785
+254,Beautiful apartment in los_angeles,173.94105944899135,Private room,5,3,2,Business District,los_angeles,58.69003508792426,73.64318259117218
+255,Beautiful apartment in los_angeles,126.44732148075526,Shared room,2,1,1,Historic Area,los_angeles,39.02064119865193,-134.90556143224848
+256,Beautiful apartment in los_angeles,215.8272886311344,Private room,5,1,2,Suburb,los_angeles,74.44675467815344,52.042280857049974
+257,Beautiful apartment in los_angeles,160.0833123743388,Private room,1,2,1,Downtown,los_angeles,-76.17474070237516,-125.39526937000446
+258,Beautiful apartment in los_angeles,130.75997900848182,Entire home/apt,3,2,1,Downtown,los_angeles,1.6483286774223416,55.72473129897074
+259,Beautiful apartment in los_angeles,272.16012619237006,Entire home/apt,5,3,1,Business District,los_angeles,37.21462264372593,-128.6227854978818
+260,Beautiful apartment in los_angeles,144.18933114222,Entire home/apt,2,3,1,Suburb,los_angeles,-52.65122637512776,-38.69590823439623
+261,Beautiful apartment in los_angeles,162.74719207118747,Private room,2,1,2,Suburb,los_angeles,-31.117278245154473,23.973937285749713
+262,Beautiful apartment in los_angeles,158.77201722901683,Entire home/apt,3,2,2,Suburb,los_angeles,-14.584274762431207,-161.86529828738097
+263,Beautiful apartment in los_angeles,143.5052694524396,Private room,1,2,2,Suburb,los_angeles,52.97861128870605,-124.80899585237015
+264,Beautiful apartment in los_angeles,172.43323525220077,Private room,3,2,2,Downtown,los_angeles,-1.156283809704874,-64.65282298119128
+265,Beautiful apartment in los_angeles,107.75000454541875,Entire home/apt,5,2,1,Downtown,los_angeles,-1.283394087397923,-13.564769122129917
+266,Beautiful apartment in los_angeles,179.82716932615287,Private room,1,3,1,Business District,los_angeles,-12.44022866061384,129.05542581171636
+267,Beautiful apartment in los_angeles,62.08229858037852,Entire home/apt,1,3,2,Suburb,los_angeles,-48.85396392666323,-112.58168819256642
+268,Beautiful apartment in los_angeles,85.09651243714355,Private room,2,1,2,Downtown,los_angeles,76.15287641029764,-54.910457819090766
+269,Beautiful apartment in los_angeles,241.28622735842578,Private room,1,2,2,Suburb,los_angeles,-32.795798281798426,-8.720554939134985
+270,Beautiful apartment in los_angeles,87.19099866391068,Entire home/apt,5,3,2,Historic Area,los_angeles,12.1438189385821,-73.51971984382725
+271,Beautiful apartment in los_angeles,52.002057398156964,Entire home/apt,5,2,1,Historic Area,los_angeles,-63.21964760598483,45.2692003395135
+272,Beautiful apartment in los_angeles,88.42919154669062,Entire home/apt,5,1,2,Downtown,los_angeles,-11.836189422171515,-87.62312348065076
+273,Beautiful apartment in los_angeles,237.0028634598367,Private room,4,2,1,Historic Area,los_angeles,72.68463291045919,98.04615160076759
+274,Beautiful apartment in los_angeles,60.40691298636425,Entire home/apt,1,3,1,Historic Area,los_angeles,89.18374293190658,1.8554741464259905
+275,Beautiful apartment in los_angeles,102.20929087042245,Private room,1,3,1,Downtown,los_angeles,-24.88466578797592,-148.93024195400034
+276,Beautiful apartment in los_angeles,77.09037578415065,Entire home/apt,5,1,1,Business District,los_angeles,-62.28170166341961,45.71960228350474
+277,Beautiful apartment in los_angeles,136.29354014549958,Private room,2,1,1,Historic Area,los_angeles,-33.39872518852888,24.927661367552645
+278,Beautiful apartment in los_angeles,128.19895509096318,Shared room,1,2,1,Suburb,los_angeles,-31.096481690336496,-58.104952485597835
+279,Beautiful apartment in los_angeles,125.96217466364833,Private room,4,2,1,Historic Area,los_angeles,26.011582970817173,-175.9834517799523
+280,Beautiful apartment in los_angeles,242.80668997025683,Entire home/apt,1,3,2,Business District,los_angeles,-0.6917895909791554,-107.7474448172259
+281,Beautiful apartment in los_angeles,90.04623411812258,Entire home/apt,3,3,2,Business District,los_angeles,48.32275108781349,-33.944569602353084
+282,Beautiful apartment in los_angeles,144.89061101414447,Entire home/apt,4,3,1,Business District,los_angeles,36.23459120954661,-108.03094783441293
+283,Beautiful apartment in los_angeles,166.93006231603673,Entire home/apt,2,1,2,Business District,los_angeles,-44.76442969345567,27.89680353828402
+284,Beautiful apartment in los_angeles,100.9895368963928,Entire home/apt,4,1,1,Business District,los_angeles,51.16602417944006,76.43696181345246
+285,Beautiful apartment in los_angeles,174.32949906233011,Entire home/apt,4,1,2,Historic Area,los_angeles,62.54313604466688,128.16635643030082
+286,Beautiful apartment in los_angeles,130.0094752723346,Private room,1,2,2,Historic Area,los_angeles,17.710234155720315,52.913742726149536
+287,Beautiful apartment in los_angeles,168.7154533094928,Entire home/apt,4,1,2,Historic Area,los_angeles,76.98018766474371,68.04331965173256
+288,Beautiful apartment in los_angeles,144.60003742371734,Private room,5,2,2,Historic Area,los_angeles,50.93066209221905,39.03907148298882
+289,Beautiful apartment in los_angeles,47.473438721684786,Entire home/apt,4,2,2,Business District,los_angeles,17.171263237175822,174.7749807405733
+290,Beautiful apartment in los_angeles,215.30493563828708,Entire home/apt,1,2,2,Business District,los_angeles,73.10987951639942,-86.03979513123305
+291,Beautiful apartment in los_angeles,253.52291576770358,Entire home/apt,5,1,2,Suburb,los_angeles,18.064526443297012,-84.14687501540699
+292,Beautiful apartment in los_angeles,141.16229090325933,Entire home/apt,2,3,2,Historic Area,los_angeles,3.8144029207212355,-134.51988908813053
+293,Beautiful apartment in los_angeles,105.1023974066698,Entire home/apt,3,1,1,Business District,los_angeles,-25.873498726001515,-5.15364268696834
+294,Beautiful apartment in los_angeles,225.3006360587844,Private room,4,1,1,Suburb,los_angeles,68.91539950700016,-145.3817866928681
+295,Beautiful apartment in los_angeles,244.51914514337358,Shared room,5,1,1,Suburb,los_angeles,-67.90910924289211,-82.74722511668266
+296,Beautiful apartment in los_angeles,141.56022942050012,Entire home/apt,5,2,2,Downtown,los_angeles,-4.769511440857855,-6.234865642299042
+297,Beautiful apartment in los_angeles,139.06596923897428,Entire home/apt,2,3,1,Historic Area,los_angeles,6.734399737503935,164.73442173480623
+298,Beautiful apartment in los_angeles,146.00444511642505,Entire home/apt,2,1,1,Business District,los_angeles,9.854839218559832,166.97267778246027
+299,Beautiful apartment in los_angeles,66.27255553773476,Private room,3,1,2,Historic Area,los_angeles,27.340169487343772,87.7464842891601
+300,Beautiful apartment in los_angeles,135.4437060653386,Private room,3,2,1,Suburb,los_angeles,1.0432123656868129,-39.869941832753426
+301,Beautiful apartment in los_angeles,235.74709437746225,Private room,1,1,1,Historic Area,los_angeles,-43.77273342481313,131.4580584155566
+302,Beautiful apartment in los_angeles,141.56556696147197,Entire home/apt,3,1,2,Downtown,los_angeles,64.24999130510997,135.16408868675052
+303,Beautiful apartment in los_angeles,97.99827360638974,Entire home/apt,3,2,2,Downtown,los_angeles,28.354559010395093,147.67105708675882
+304,Beautiful apartment in los_angeles,174.834280965224,Entire home/apt,5,1,1,Business District,los_angeles,64.4738064678551,50.40901735747667
+305,Beautiful apartment in los_angeles,116.64006007529439,Private room,4,3,2,Business District,los_angeles,-40.31217162353219,-107.35459358116304
+306,Beautiful apartment in los_angeles,146.67739381660365,Entire home/apt,4,2,2,Business District,los_angeles,24.6702410825079,-147.2109218025546
+307,Beautiful apartment in los_angeles,86.55756097263604,Private room,3,3,1,Business District,los_angeles,38.551274113751106,149.31918145444678
+308,Beautiful apartment in los_angeles,98.16879194066341,Entire home/apt,1,1,2,Historic Area,los_angeles,-20.987071133789073,-160.00340107622293
+309,Beautiful apartment in los_angeles,186.88296274317963,Entire home/apt,1,2,1,Historic Area,los_angeles,56.20394127724222,-73.47957860232185
+310,Beautiful apartment in los_angeles,155.7933389700544,Entire home/apt,4,2,2,Suburb,los_angeles,-89.54842052838659,-4.693763866414656
+311,Beautiful apartment in los_angeles,111.19713065785919,Private room,2,1,2,Suburb,los_angeles,17.08555503855989,-172.0883905655487
+312,Beautiful apartment in los_angeles,155.97675651524514,Entire home/apt,5,3,1,Business District,los_angeles,20.442324663383488,146.48841312416778
+313,Beautiful apartment in los_angeles,119.64266456363706,Shared room,3,1,2,Historic Area,los_angeles,6.091756746954374,-76.6364418459954
+314,Beautiful apartment in los_angeles,110.81199153149153,Entire home/apt,5,2,2,Business District,los_angeles,23.408727645500903,-169.73827238859292
+315,Beautiful apartment in los_angeles,208.2017198624153,Entire home/apt,3,2,1,Suburb,los_angeles,-59.89916573581136,177.69239900154662
+316,Beautiful apartment in los_angeles,189.1438776594386,Entire home/apt,3,2,2,Historic Area,los_angeles,33.26066672442764,-67.89845490569448
+317,Beautiful apartment in los_angeles,148.93635751844525,Private room,4,1,2,Business District,los_angeles,-29.557986689400252,135.63536669473422
+318,Beautiful apartment in los_angeles,157.21686686248518,Entire home/apt,5,1,2,Downtown,los_angeles,-8.630326336334804,-16.749196588482874
+319,Beautiful apartment in los_angeles,149.58009913328283,Entire home/apt,5,1,2,Suburb,los_angeles,-30.04031448067164,58.725324379799645
+320,Beautiful apartment in los_angeles,174.35046295867696,Entire home/apt,2,3,1,Downtown,los_angeles,-4.691483370092627,-93.20754616655229
+321,Beautiful apartment in los_angeles,110.02491707721529,Entire home/apt,2,3,2,Downtown,los_angeles,21.882460772114598,1.0351177117279065
+322,Beautiful apartment in los_angeles,193.12523666843217,Private room,5,3,2,Historic Area,los_angeles,60.90182476119918,-87.24557072699028
+323,Beautiful apartment in los_angeles,167.67829189454062,Entire home/apt,2,2,2,Downtown,los_angeles,-2.9816896247602216,162.39019725543727
+324,Beautiful apartment in los_angeles,136.84718310552242,Private room,2,3,2,Downtown,los_angeles,-31.819711031351417,-158.05965153015134
+325,Beautiful apartment in los_angeles,125.6110984245729,Private room,3,2,2,Business District,los_angeles,-2.1704617934308175,-81.11738609825493
+326,Beautiful apartment in los_angeles,192.0565470883404,Private room,4,3,1,Historic Area,los_angeles,33.98465953269279,141.51919555795632
+327,Beautiful apartment in los_angeles,142.4756841924947,Entire home/apt,3,3,2,Business District,los_angeles,-27.593870989356788,-7.187055297377839
+328,Beautiful apartment in los_angeles,115.05534520850813,Entire home/apt,2,2,1,Business District,los_angeles,-15.42922654978689,36.03028028550119
+329,Beautiful apartment in los_angeles,130.77151165128382,Private room,3,1,1,Business District,los_angeles,11.311167061572561,54.60961373843131
+330,Beautiful apartment in los_angeles,188.460232444458,Private room,3,3,1,Historic Area,los_angeles,-37.078332511076994,-154.46609576151718
+331,Beautiful apartment in los_angeles,69.472339937698,Entire home/apt,1,2,1,Suburb,los_angeles,-52.36476128200048,-173.6140532729094
+332,Beautiful apartment in los_angeles,132.22955472097638,Entire home/apt,3,1,2,Historic Area,los_angeles,-64.72938890461285,157.62277861607038
+333,Beautiful apartment in los_angeles,203.5291334837882,Private room,3,1,1,Business District,los_angeles,-26.530203037306627,-82.25897569312293
+334,Beautiful apartment in los_angeles,141.5891613948371,Entire home/apt,4,1,2,Suburb,los_angeles,-81.29827684114973,-43.08728024320962
+335,Beautiful apartment in los_angeles,163.64083661389205,Private room,5,2,2,Downtown,los_angeles,15.02685480771028,65.55354146047785
+336,Beautiful apartment in los_angeles,204.33844822685973,Entire home/apt,1,3,1,Suburb,los_angeles,-58.33631412044559,-94.93060425382035
+337,Beautiful apartment in los_angeles,194.6164826698585,Entire home/apt,1,3,1,Historic Area,los_angeles,-22.06893738059229,83.90569326030658
+338,Beautiful apartment in los_angeles,127.99706134800391,Entire home/apt,1,3,2,Business District,los_angeles,-41.53989322829294,-15.03281442122281
+339,Beautiful apartment in los_angeles,143.48032238980818,Entire home/apt,1,1,1,Downtown,los_angeles,23.470193941514893,128.37952990346076
+340,Beautiful apartment in los_angeles,195.23819508645067,Entire home/apt,4,3,2,Downtown,los_angeles,63.06221906403593,-79.72537112442635
+341,Beautiful apartment in los_angeles,196.97347436419494,Private room,5,2,1,Business District,los_angeles,23.994187737902095,-106.62390703321253
+342,Beautiful apartment in los_angeles,145.59749373425294,Private room,4,3,2,Downtown,los_angeles,7.650887161210889,119.40780739495392
+343,Beautiful apartment in los_angeles,147.32271738537867,Private room,1,3,2,Downtown,los_angeles,30.435073077967587,-62.52261660257987
+344,Beautiful apartment in los_angeles,163.38418472669258,Private room,5,3,1,Downtown,los_angeles,-84.60168520316402,-31.727287439818213
+345,Beautiful apartment in los_angeles,218.34503450086464,Entire home/apt,4,3,1,Historic Area,los_angeles,-67.88796102681845,105.7348197676775
+346,Beautiful apartment in los_angeles,203.37830603289783,Entire home/apt,5,2,1,Suburb,los_angeles,-72.91309752521204,48.80755345484698
+347,Beautiful apartment in los_angeles,184.6693351899509,Private room,4,3,1,Historic Area,los_angeles,-72.32451016521888,-20.978679444383147
+348,Beautiful apartment in los_angeles,96.06653619680542,Entire home/apt,5,1,2,Downtown,los_angeles,-43.11293126462136,-90.03941679435913
+349,Beautiful apartment in los_angeles,136.25832967258717,Entire home/apt,4,3,1,Historic Area,los_angeles,5.76940686897693,95.11234878663515
+350,Beautiful apartment in los_angeles,138.88566631550486,Shared room,1,1,2,Downtown,los_angeles,-69.35731584178552,-115.04482758357946
+351,Beautiful apartment in los_angeles,220.92425163017364,Entire home/apt,1,1,2,Historic Area,los_angeles,78.32092341409006,154.18065621111413
+352,Beautiful apartment in los_angeles,138.0567804410181,Private room,1,1,2,Suburb,los_angeles,63.766224477794765,-125.886215115721
+353,Beautiful apartment in los_angeles,212.67214115388066,Private room,4,2,2,Business District,los_angeles,84.89598368993677,109.77612910102658
+354,Beautiful apartment in los_angeles,121.46506647344579,Entire home/apt,5,1,1,Suburb,los_angeles,-82.3499918840717,-27.270407977871827
+355,Beautiful apartment in los_angeles,125.45580211696205,Entire home/apt,5,1,1,Historic Area,los_angeles,63.25244047607694,-113.03775614393567
+356,Beautiful apartment in los_angeles,174.07270529065704,Shared room,2,3,2,Historic Area,los_angeles,54.672133579468095,-35.14358223476236
+357,Beautiful apartment in los_angeles,228.40733527858785,Entire home/apt,3,2,2,Suburb,los_angeles,72.37905562844287,-100.24134616802391
+358,Beautiful apartment in los_angeles,139.41114353660615,Entire home/apt,1,2,1,Historic Area,los_angeles,5.02995017876556,-131.04228569909495
+359,Beautiful apartment in los_angeles,21.861606906940096,Entire home/apt,1,2,1,Business District,los_angeles,51.82003273962121,-93.90405638499895
+360,Beautiful apartment in los_angeles,71.79082988305565,Private room,1,1,2,Business District,los_angeles,-80.76836171832257,132.26345011377094
+361,Beautiful apartment in los_angeles,164.8980778082228,Private room,2,1,2,Suburb,los_angeles,-76.341997892882,-141.8607405072633
+362,Beautiful apartment in los_angeles,76.2601986609116,Private room,2,1,2,Downtown,los_angeles,-68.66419662907411,170.11425159644068
+363,Beautiful apartment in los_angeles,106.72185868017937,Private room,2,3,1,Business District,los_angeles,74.66199539367744,-178.20055667243633
+364,Beautiful apartment in los_angeles,150.61709753191286,Private room,1,1,1,Historic Area,los_angeles,-78.9895171100792,56.96573558084751
+365,Beautiful apartment in los_angeles,27.531637712676954,Entire home/apt,5,2,1,Downtown,los_angeles,-71.97308519416003,128.34431454171096
+366,Beautiful apartment in los_angeles,131.01371053372728,Private room,1,3,2,Business District,los_angeles,77.47387247331486,156.22475332563516
+367,Beautiful apartment in los_angeles,91.75957210698654,Entire home/apt,2,3,1,Downtown,los_angeles,-70.66933527018993,-128.16518635556838
+368,Beautiful apartment in los_angeles,75.04101410496247,Entire home/apt,2,2,2,Historic Area,los_angeles,66.5561337705673,71.35505872284241
+369,Beautiful apartment in los_angeles,109.89077803909699,Private room,3,1,1,Suburb,los_angeles,52.06874185121154,-141.35428218396697
+370,Beautiful apartment in los_angeles,96.53955374652844,Entire home/apt,4,3,2,Suburb,los_angeles,-82.74924206421224,-53.05986220520391
+371,Beautiful apartment in los_angeles,173.47401089961514,Private room,3,2,1,Historic Area,los_angeles,-86.0674685598666,83.49348870251771
+372,Beautiful apartment in los_angeles,209.8263393341442,Entire home/apt,3,1,2,Suburb,los_angeles,6.189909032446778,-55.449638581295915
+373,Beautiful apartment in los_angeles,131.77865741944686,Private room,1,3,2,Historic Area,los_angeles,89.49157267801812,-67.18509781881558
+374,Beautiful apartment in los_angeles,120.1937110476582,Entire home/apt,4,3,2,Suburb,los_angeles,68.18942881781757,-138.22033723113304
+375,Beautiful apartment in los_angeles,129.28974994210506,Entire home/apt,4,3,1,Business District,los_angeles,-34.195421993168765,-156.08228604188832
+376,Beautiful apartment in los_angeles,94.59064460307688,Entire home/apt,1,3,1,Suburb,los_angeles,-20.464337859227385,-138.49992313856745
+377,Beautiful apartment in los_angeles,85.56290521901609,Entire home/apt,5,3,2,Downtown,los_angeles,-20.17692067714181,135.17091898028076
+378,Beautiful apartment in los_angeles,67.72227735533313,Entire home/apt,1,1,2,Suburb,los_angeles,42.15218686290265,-175.9685308628669
+379,Beautiful apartment in los_angeles,83.52395208409132,Private room,5,2,2,Suburb,los_angeles,-28.596104520770965,69.43171303270407
+380,Beautiful apartment in los_angeles,231.59955035563144,Private room,5,3,2,Suburb,los_angeles,-63.39652895245307,96.70472275978722
+381,Beautiful apartment in los_angeles,115.4789482318271,Entire home/apt,4,2,2,Suburb,los_angeles,44.47933354503908,24.4397894858744
+382,Beautiful apartment in los_angeles,20.0,Entire home/apt,1,2,2,Business District,los_angeles,-7.557188715881168,83.07913002593347
+383,Beautiful apartment in los_angeles,120.64715307594966,Entire home/apt,1,2,2,Historic Area,los_angeles,-76.17982973643595,54.8170808490361
+384,Beautiful apartment in los_angeles,70.47927316195893,Entire home/apt,4,1,2,Business District,los_angeles,52.20940832857093,-15.998943925910652
+385,Beautiful apartment in los_angeles,152.97424699985814,Private room,3,2,2,Business District,los_angeles,15.356027511041262,-42.224245964543854
+386,Beautiful apartment in los_angeles,147.58231723814976,Entire home/apt,1,2,1,Downtown,los_angeles,-1.9135214516188341,158.87951582586248
+387,Beautiful apartment in los_angeles,152.79428188460273,Private room,2,2,2,Historic Area,los_angeles,31.201770086510365,169.89767732536848
+388,Beautiful apartment in los_angeles,147.96369606274075,Entire home/apt,2,3,2,Historic Area,los_angeles,0.9661829076659245,54.45770530501068
+389,Beautiful apartment in los_angeles,131.36448476901253,Entire home/apt,1,3,2,Downtown,los_angeles,26.71562663792986,-108.97241763655018
+390,Beautiful apartment in los_angeles,77.20519392300068,Private room,5,2,2,Historic Area,los_angeles,66.14793816575789,-18.756301522396512
+391,Beautiful apartment in los_angeles,146.2672964014288,Entire home/apt,4,1,1,Suburb,los_angeles,20.432586260002566,-1.246503570261467
+392,Beautiful apartment in los_angeles,200.9462294567847,Private room,5,3,2,Historic Area,los_angeles,28.728089613769484,92.86921888583817
+393,Beautiful apartment in los_angeles,240.6836541897602,Private room,2,3,2,Downtown,los_angeles,20.494092495721446,60.399767276034936
+394,Beautiful apartment in los_angeles,138.10043363469967,Private room,2,2,2,Downtown,los_angeles,5.612359973993392,5.333194594042254
+395,Beautiful apartment in los_angeles,143.51950273581573,Entire home/apt,4,2,2,Downtown,los_angeles,-59.04496602441512,64.93124080337651
+396,Beautiful apartment in los_angeles,175.02135895444468,Private room,2,1,2,Downtown,los_angeles,-29.578024159404222,-171.33953517584138
+397,Beautiful apartment in los_angeles,224.66207797360522,Private room,3,3,1,Business District,los_angeles,34.759614124462004,99.58871587837098
+398,Beautiful apartment in los_angeles,125.68516947477264,Entire home/apt,2,2,2,Historic Area,los_angeles,-13.414300793680113,-103.81239575750004
+399,Beautiful apartment in los_angeles,184.6325658475169,Entire home/apt,5,3,2,Business District,los_angeles,-16.896777856015817,56.307290242013664
+400,Beautiful apartment in los_angeles,108.85903672378058,Entire home/apt,5,2,2,Downtown,los_angeles,46.668471143500426,-138.9696292306767
+401,Beautiful apartment in los_angeles,166.49244951327515,Entire home/apt,3,2,1,Downtown,los_angeles,-88.99760508774098,-138.79409906710748
+402,Beautiful apartment in los_angeles,198.53020883091853,Shared room,5,1,1,Business District,los_angeles,32.219006444160925,-167.1632482187873
+403,Beautiful apartment in los_angeles,85.45696967261017,Entire home/apt,5,3,1,Suburb,los_angeles,-1.9392281117972487,147.6838116552642
+404,Beautiful apartment in los_angeles,123.74276389908911,Private room,5,3,1,Historic Area,los_angeles,-22.18273537565662,37.641152769052326
+405,Beautiful apartment in los_angeles,197.73915483475008,Entire home/apt,1,2,2,Business District,los_angeles,-28.70340991675387,-49.693702957506616
+406,Beautiful apartment in los_angeles,180.80806152573973,Entire home/apt,3,1,2,Historic Area,los_angeles,-58.88241084326948,103.59998676695113
+407,Beautiful apartment in los_angeles,201.79730701574275,Shared room,3,1,1,Downtown,los_angeles,-29.834625105251448,45.38959222487958
+408,Beautiful apartment in los_angeles,192.42198232270334,Entire home/apt,2,1,1,Downtown,los_angeles,-19.544675020132885,43.22898644865853
+409,Beautiful apartment in los_angeles,132.94482360416472,Entire home/apt,3,3,2,Downtown,los_angeles,-11.259194503529727,-4.664594029317556
+410,Beautiful apartment in los_angeles,259.95950741973456,Private room,4,2,1,Historic Area,los_angeles,31.01411496195496,-177.14635967944488
+411,Beautiful apartment in los_angeles,156.84549953766972,Private room,3,2,2,Historic Area,los_angeles,-8.357216503859107,-86.95349768702165
+412,Beautiful apartment in los_angeles,20.0,Private room,4,1,1,Business District,los_angeles,53.33117476020311,-140.73238994397013
+413,Beautiful apartment in los_angeles,135.88268138113503,Private room,5,1,1,Downtown,los_angeles,25.152839528107407,58.46754684699937
+414,Beautiful apartment in los_angeles,126.54143715003357,Private room,4,1,1,Business District,los_angeles,-55.87252569106392,-90.49650415668081
+415,Beautiful apartment in los_angeles,189.7624583683639,Entire home/apt,1,3,1,Suburb,los_angeles,-40.108828901307575,-17.9400009415655
+416,Beautiful apartment in los_angeles,127.44073424009348,Private room,5,2,1,Downtown,los_angeles,-75.73514644055062,-52.765092615642146
+417,Beautiful apartment in los_angeles,204.94849979095687,Shared room,4,1,1,Downtown,los_angeles,80.229915886198,-128.44845434686897
+418,Beautiful apartment in los_angeles,177.90496862033538,Entire home/apt,5,1,2,Suburb,los_angeles,69.57908662126798,165.01328383777894
+419,Beautiful apartment in los_angeles,99.99547692649699,Entire home/apt,1,2,2,Business District,los_angeles,-74.73667941883132,156.03095218579773
+420,Beautiful apartment in los_angeles,142.98133321942876,Entire home/apt,5,3,2,Historic Area,los_angeles,13.333682852542807,-149.5410530268094
+421,Beautiful apartment in los_angeles,111.22332778622997,Private room,5,3,2,Downtown,los_angeles,82.87232739494735,117.85152727007875
+422,Beautiful apartment in los_angeles,159.23793234268348,Entire home/apt,3,3,1,Historic Area,los_angeles,44.48570219030802,-4.185474222105654
+423,Beautiful apartment in los_angeles,110.92545663824394,Private room,2,2,2,Downtown,los_angeles,-1.4738050852789257,98.54491844910649
+424,Beautiful apartment in los_angeles,153.7217615254531,Entire home/apt,4,3,1,Downtown,los_angeles,-46.60146199680573,-125.58343287104391
+425,Beautiful apartment in los_angeles,136.38471245047944,Private room,2,1,1,Historic Area,los_angeles,-39.773326485366795,-132.38131040008426
+426,Beautiful apartment in los_angeles,142.3888372660088,Entire home/apt,1,3,1,Downtown,los_angeles,42.52283184084493,140.6727003222735
+427,Beautiful apartment in los_angeles,252.54701898990493,Entire home/apt,1,2,2,Suburb,los_angeles,50.5035491838924,143.2150170627819
+428,Beautiful apartment in los_angeles,131.97573866463978,Private room,5,3,1,Business District,los_angeles,5.16479838325786,-12.271621408700838
+429,Beautiful apartment in los_angeles,53.27834561914048,Entire home/apt,2,2,1,Suburb,los_angeles,-68.22923372699314,133.25680714136325
+430,Beautiful apartment in los_angeles,200.7913072367174,Entire home/apt,4,2,1,Business District,los_angeles,78.09630725278703,60.285222541306865
+431,Beautiful apartment in los_angeles,200.3977950901004,Entire home/apt,4,3,1,Suburb,los_angeles,62.05729222201228,-113.39649266004288
+432,Beautiful apartment in los_angeles,51.0529913101587,Entire home/apt,5,1,2,Suburb,los_angeles,-64.7030197750639,-61.576464714426464
+433,Beautiful apartment in los_angeles,114.95501893959664,Entire home/apt,4,2,1,Business District,los_angeles,-79.7890349468066,-131.01816581687885
+434,Beautiful apartment in los_angeles,171.79052784232616,Shared room,3,3,2,Downtown,los_angeles,6.45618289495205,98.62152081513591
+435,Beautiful apartment in los_angeles,176.21016306085335,Private room,2,2,1,Historic Area,los_angeles,-38.854328808685324,174.69026089046992
+436,Beautiful apartment in los_angeles,149.76381182736398,Private room,1,3,2,Historic Area,los_angeles,-39.01505230537777,16.696197563764173
+437,Beautiful apartment in los_angeles,150.8912689466642,Entire home/apt,4,1,2,Historic Area,los_angeles,-74.30011330492589,56.111189081361374
+438,Beautiful apartment in los_angeles,103.07060634584077,Entire home/apt,4,2,2,Downtown,los_angeles,81.60945034884975,88.59332452810918
+439,Beautiful apartment in los_angeles,30.007564327215647,Entire home/apt,4,1,2,Suburb,los_angeles,59.42996273877202,-99.26672312502345
+440,Beautiful apartment in los_angeles,252.47536590917684,Private room,5,1,2,Suburb,los_angeles,-69.50977346233498,-59.039550851963696
+441,Beautiful apartment in los_angeles,101.56663611466429,Entire home/apt,1,1,2,Suburb,los_angeles,67.78777817714945,-31.564363923275494
+442,Beautiful apartment in los_angeles,158.8252845032241,Private room,2,1,2,Downtown,los_angeles,32.93209007336466,34.05179237236996
+443,Beautiful apartment in los_angeles,142.05760021703318,Entire home/apt,4,1,1,Business District,los_angeles,-31.42059627085044,126.17732813355923
+444,Beautiful apartment in los_angeles,194.8598776136773,Entire home/apt,3,3,1,Downtown,los_angeles,66.82509979472371,-88.48672394763379
+445,Beautiful apartment in los_angeles,155.7448606741079,Entire home/apt,5,1,2,Historic Area,los_angeles,17.64399380075251,-10.480031737995972
+446,Beautiful apartment in los_angeles,157.6720476546,Private room,2,3,2,Suburb,los_angeles,62.760571980189496,90.55220803369622
+447,Beautiful apartment in los_angeles,20.0,Entire home/apt,4,1,2,Downtown,los_angeles,-5.53177359229457,-148.54140017833527
+448,Beautiful apartment in los_angeles,108.33304637288734,Entire home/apt,2,1,1,Downtown,los_angeles,0.11718722912894464,4.641644997424265
+449,Beautiful apartment in los_angeles,187.23165232994987,Private room,5,2,1,Downtown,los_angeles,-37.6181947060279,-128.02330678833897
+450,Beautiful apartment in los_angeles,182.73341125359647,Private room,3,3,1,Business District,los_angeles,-20.215315449952513,14.093602821845764
+451,Beautiful apartment in los_angeles,102.41735881913942,Entire home/apt,4,1,2,Suburb,los_angeles,12.195372443079847,96.41619407355728
+452,Beautiful apartment in los_angeles,71.0985708639439,Entire home/apt,3,1,2,Downtown,los_angeles,80.47066026755112,-94.69893202382168
+453,Beautiful apartment in los_angeles,156.32896533614652,Entire home/apt,5,1,2,Downtown,los_angeles,18.021196794264256,125.81224037449374
+454,Beautiful apartment in los_angeles,20.0,Entire home/apt,3,3,1,Historic Area,los_angeles,-63.471925479529155,-59.470520370569986
+455,Beautiful apartment in los_angeles,92.56628738311187,Private room,5,3,2,Suburb,los_angeles,-88.74068661423239,-111.31744911920275
+456,Beautiful apartment in los_angeles,238.00805375776554,Entire home/apt,3,3,2,Downtown,los_angeles,63.1778139915624,-12.483577774493256
+457,Beautiful apartment in los_angeles,222.25336644368844,Private room,2,2,2,Downtown,los_angeles,-24.421423794092448,135.38702955787386
+458,Beautiful apartment in los_angeles,174.36246793825725,Entire home/apt,2,2,1,Downtown,los_angeles,-33.30613086483008,-155.18409797732295
+459,Beautiful apartment in los_angeles,165.3668157240628,Entire home/apt,5,1,2,Downtown,los_angeles,54.13160212962873,-62.074272162007674
+460,Beautiful apartment in los_angeles,52.49146077378005,Shared room,2,3,2,Suburb,los_angeles,80.16557383617038,55.13874082888074
+461,Beautiful apartment in los_angeles,112.96663816754418,Entire home/apt,3,3,1,Downtown,los_angeles,44.648115903352135,-51.270887269589224
+462,Beautiful apartment in los_angeles,135.2415701017112,Private room,3,2,1,Business District,los_angeles,-58.707483675942186,-154.50336189625838
+463,Beautiful apartment in los_angeles,114.02931252494056,Private room,4,1,1,Downtown,los_angeles,-19.55190715361239,-60.48037123902945
+464,Beautiful apartment in los_angeles,132.48783325460678,Entire home/apt,5,3,1,Business District,los_angeles,46.69173943825331,115.5453790091509
+465,Beautiful apartment in los_angeles,214.96122121731472,Entire home/apt,2,3,2,Suburb,los_angeles,73.2466466407032,168.49350810180937
+466,Beautiful apartment in los_angeles,122.90884693643387,Entire home/apt,5,1,2,Downtown,los_angeles,89.74801151093882,-165.67948893682137
+467,Beautiful apartment in los_angeles,132.95304097216172,Private room,2,2,2,Historic Area,los_angeles,2.080963284873448,24.942174348624945
+468,Beautiful apartment in los_angeles,186.97656433418757,Entire home/apt,4,2,1,Business District,los_angeles,58.05446730155097,-142.0907641103347
+469,Beautiful apartment in los_angeles,79.02621406985983,Entire home/apt,3,3,1,Business District,los_angeles,-81.60630430007086,64.94275049616212
+470,Beautiful apartment in los_angeles,107.98977105805767,Entire home/apt,3,1,1,Downtown,los_angeles,-38.551545044105765,-177.15879863710165
+471,Beautiful apartment in los_angeles,113.11387061215785,Private room,1,1,1,Historic Area,los_angeles,-23.127587397451933,-174.69301474534564
+472,Beautiful apartment in los_angeles,152.77960732758737,Entire home/apt,5,1,2,Historic Area,los_angeles,85.59429215074093,99.67673751500661
+473,Beautiful apartment in los_angeles,132.75189662531673,Entire home/apt,2,3,2,Downtown,los_angeles,-89.38914332132511,-153.2032838289728
+474,Beautiful apartment in los_angeles,134.3329545326433,Shared room,1,2,1,Suburb,los_angeles,-34.556267202733245,-70.13459725665687
+475,Beautiful apartment in los_angeles,116.75730064487524,Entire home/apt,5,2,2,Suburb,los_angeles,77.47420673032269,164.89455267737918
+476,Beautiful apartment in los_angeles,96.45848698926227,Entire home/apt,2,2,2,Downtown,los_angeles,-34.797917692077974,174.6889622810897
+477,Beautiful apartment in los_angeles,180.45714621052886,Private room,4,2,1,Suburb,los_angeles,-49.487982153376166,-121.89496972101595
+478,Beautiful apartment in los_angeles,133.10979405188726,Private room,5,2,2,Historic Area,los_angeles,41.41593205847704,21.924691716906068
+479,Beautiful apartment in los_angeles,180.95094900736865,Entire home/apt,2,3,2,Suburb,los_angeles,44.16100073997575,21.29357825650797
+480,Beautiful apartment in los_angeles,94.41863347594263,Entire home/apt,3,3,2,Suburb,los_angeles,-5.007981123448474,-17.142951408259194
+481,Beautiful apartment in los_angeles,116.73789211251787,Entire home/apt,5,2,1,Suburb,los_angeles,80.4451445757762,152.89205697503843
+482,Beautiful apartment in los_angeles,138.94084860766168,Entire home/apt,2,2,1,Downtown,los_angeles,-53.512725682468464,91.45220728469775
+483,Beautiful apartment in los_angeles,143.60664815918946,Private room,3,3,1,Downtown,los_angeles,74.41485011632756,95.2296968454998
+484,Beautiful apartment in los_angeles,187.7184362966105,Entire home/apt,3,2,1,Business District,los_angeles,45.991453774553236,-82.95500456303648
+485,Beautiful apartment in los_angeles,128.47453552038206,Private room,1,2,2,Suburb,los_angeles,-23.72249864627146,-23.644882007410047
+486,Beautiful apartment in los_angeles,187.33711214054375,Entire home/apt,2,2,1,Downtown,los_angeles,55.243551550207314,-4.527468548836879
+487,Beautiful apartment in los_angeles,168.74720042798472,Private room,1,1,2,Historic Area,los_angeles,-66.0236082455243,-72.39166516641006
+488,Beautiful apartment in los_angeles,144.65736949585255,Entire home/apt,1,2,2,Business District,los_angeles,-66.42315122521909,-145.86560094165912
+489,Beautiful apartment in los_angeles,102.43506017517402,Private room,4,1,1,Historic Area,los_angeles,77.38869658453308,-134.51067901000226
+490,Beautiful apartment in los_angeles,187.843763273166,Entire home/apt,1,2,1,Suburb,los_angeles,-72.9395085878259,-114.95839385486815
+491,Beautiful apartment in los_angeles,103.68312663431746,Private room,1,2,1,Historic Area,los_angeles,-89.26567076710715,-106.68479962861859
+492,Beautiful apartment in los_angeles,148.93598099213605,Entire home/apt,4,3,1,Business District,los_angeles,-19.974511514717648,-92.78574868420414
+493,Beautiful apartment in los_angeles,147.302977853196,Entire home/apt,4,3,2,Suburb,los_angeles,-71.306824602217,-88.03438957314202
+494,Beautiful apartment in los_angeles,139.64524286913587,Private room,5,3,2,Downtown,los_angeles,65.34656878396518,-15.942115624487059
+495,Beautiful apartment in los_angeles,130.53401385073428,Entire home/apt,1,1,2,Historic Area,los_angeles,76.08483241972792,3.4463486973748445
+496,Beautiful apartment in los_angeles,108.89616525191644,Entire home/apt,3,1,1,Historic Area,los_angeles,-3.1632544158457137,-68.80348507451185
+497,Beautiful apartment in los_angeles,69.15317813149609,Private room,4,2,1,Business District,los_angeles,-13.415124058193356,146.62671117146215
+498,Beautiful apartment in los_angeles,220.1902366420176,Private room,2,1,1,Downtown,los_angeles,7.027069849936552,19.130300402023636
+499,Beautiful apartment in los_angeles,125.41382678713754,Entire home/apt,5,3,1,Suburb,los_angeles,-49.28496752790248,103.49169409202642
+500,Beautiful apartment in los_angeles,143.59439524412653,Entire home/apt,5,1,2,Suburb,los_angeles,-36.366144944339524,152.72561967150358
+501,Beautiful apartment in los_angeles,143.28863080330296,Entire home/apt,1,2,1,Suburb,los_angeles,-71.82410931287913,-121.27135875271013
+502,Beautiful apartment in los_angeles,204.78021686143742,Private room,3,1,2,Business District,los_angeles,-9.6389835999546,-25.965185862371584
+503,Beautiful apartment in los_angeles,246.659711075882,Entire home/apt,4,3,2,Historic Area,los_angeles,20.104492056058675,-24.04425538274083
+504,Beautiful apartment in los_angeles,157.99237097943433,Private room,2,2,2,Historic Area,los_angeles,77.44027219048837,-52.38998984219249
+505,Beautiful apartment in los_angeles,142.1498665771541,Entire home/apt,1,1,1,Historic Area,los_angeles,43.033170712816485,-176.79388804140962
+506,Beautiful apartment in los_angeles,93.82714964202938,Entire home/apt,3,2,1,Historic Area,los_angeles,40.151472039573605,113.7499588001142
+507,Beautiful apartment in los_angeles,77.82057752936176,Entire home/apt,1,2,2,Business District,los_angeles,-34.56018682306161,-139.838644240595
+508,Beautiful apartment in los_angeles,61.30125351779495,Private room,1,1,1,Business District,los_angeles,69.89279355180801,178.37301525183318
+509,Beautiful apartment in los_angeles,110.2077520238266,Entire home/apt,5,2,1,Downtown,los_angeles,80.45202540239958,98.2650570880254
+510,Beautiful apartment in los_angeles,45.45726013434425,Entire home/apt,2,1,1,Business District,los_angeles,77.80732857756666,28.80360633834522
+511,Beautiful apartment in los_angeles,203.9414976870056,Entire home/apt,2,3,2,Historic Area,los_angeles,-83.0154552256107,-124.34168961302493
+512,Beautiful apartment in los_angeles,171.15481219967123,Entire home/apt,2,3,2,Suburb,los_angeles,18.78311453472388,5.5414697015689285
+513,Beautiful apartment in los_angeles,137.417974265761,Entire home/apt,2,1,2,Downtown,los_angeles,25.78051903055311,-86.0008532911888
+514,Beautiful apartment in los_angeles,205.4691990380395,Entire home/apt,4,1,2,Suburb,los_angeles,-36.888271161029365,-89.16389116449498
+515,Beautiful apartment in los_angeles,96.44219612983625,Private room,4,2,2,Suburb,los_angeles,88.63419296842736,118.63052977769473
+516,Beautiful apartment in los_angeles,109.00094723177227,Entire home/apt,2,1,1,Historic Area,los_angeles,-37.5862574126594,-42.96800737460353
+517,Beautiful apartment in los_angeles,53.310335984912754,Entire home/apt,3,2,1,Business District,los_angeles,-51.009901527409966,-17.73943077931054
+518,Beautiful apartment in los_angeles,188.7176847510106,Shared room,4,3,2,Business District,los_angeles,-2.85378292022547,123.46730560084256
+519,Beautiful apartment in los_angeles,109.48293568453632,Entire home/apt,4,1,2,Business District,los_angeles,-31.83347164133818,-148.39537474121667
+520,Beautiful apartment in los_angeles,150.7847806637912,Private room,3,3,2,Historic Area,los_angeles,76.32530277658995,34.06242711277784
+521,Beautiful apartment in los_angeles,200.12882002873388,Entire home/apt,2,1,2,Historic Area,los_angeles,-10.786188363340898,28.157645294293616
+522,Beautiful apartment in los_angeles,218.54253777497104,Entire home/apt,1,3,1,Suburb,los_angeles,-16.173080158934994,-26.92275506399693
+523,Beautiful apartment in los_angeles,148.54268242547147,Entire home/apt,4,1,2,Downtown,los_angeles,22.65518341953002,118.71887091267348
+524,Beautiful apartment in los_angeles,169.21187181356783,Entire home/apt,1,1,1,Business District,los_angeles,-75.3993591747978,159.44042208084937
+525,Beautiful apartment in los_angeles,104.80748769781697,Entire home/apt,1,2,2,Business District,los_angeles,46.211930426973936,-12.47908971110013
+526,Beautiful apartment in los_angeles,234.16866715037668,Entire home/apt,3,2,1,Downtown,los_angeles,48.31178792487685,-15.787061640576098
+527,Beautiful apartment in los_angeles,141.6924719850317,Private room,2,1,1,Suburb,los_angeles,-4.675349749019816,0.7429426814681221
+528,Beautiful apartment in los_angeles,154.01424759340603,Entire home/apt,1,2,1,Suburb,los_angeles,82.02562938007708,80.32465109990216
+529,Beautiful apartment in los_angeles,129.6573463868387,Entire home/apt,2,1,2,Downtown,los_angeles,14.281039943234589,60.501704651626426
+530,Beautiful apartment in los_angeles,209.96244992068782,Entire home/apt,5,1,2,Business District,los_angeles,35.142561764098346,-99.77941828552065
+531,Beautiful apartment in los_angeles,159.97969615415948,Private room,2,3,2,Historic Area,los_angeles,76.38209199055822,-156.99767450423641
+532,Beautiful apartment in los_angeles,188.04672887068122,Entire home/apt,3,2,2,Historic Area,los_angeles,29.94216181646263,161.73148673404415
+533,Beautiful apartment in los_angeles,167.6979069989441,Entire home/apt,3,2,1,Downtown,los_angeles,-12.271318609401519,-86.01488649586646
+534,Beautiful apartment in los_angeles,138.97953083919975,Private room,5,3,2,Business District,los_angeles,-85.5411883860333,49.89480648861303
+535,Beautiful apartment in los_angeles,196.4734280649796,Shared room,3,1,2,Downtown,los_angeles,41.0938768137257,118.23768098774008
+536,Beautiful apartment in los_angeles,167.26580972876906,Entire home/apt,2,2,2,Suburb,los_angeles,83.67588208818813,-71.90036980301294
+537,Beautiful apartment in los_angeles,101.95104695763831,Private room,2,1,2,Suburb,los_angeles,-5.35767776352111,48.75602891649436
+538,Beautiful apartment in los_angeles,100.53943080953098,Entire home/apt,2,2,2,Historic Area,los_angeles,-28.841645198112452,-141.15591318627904
+539,Beautiful apartment in los_angeles,157.44133645158172,Private room,3,2,1,Suburb,los_angeles,3.466696754480111,169.17531997523787
+540,Beautiful apartment in los_angeles,195.37289511938138,Private room,2,1,1,Suburb,los_angeles,41.11869702323867,-159.06302098177468
+541,Beautiful apartment in los_angeles,231.9710274253202,Private room,4,1,1,Downtown,los_angeles,-89.87571459323112,-22.257117417248537
+542,Beautiful apartment in los_angeles,61.13932712095986,Private room,5,2,2,Downtown,los_angeles,69.69811009173364,13.254927141608391
+543,Beautiful apartment in los_angeles,151.28299245493605,Entire home/apt,4,3,2,Business District,los_angeles,69.54531474209793,104.57344031881104
+544,Beautiful apartment in los_angeles,174.48238310874981,Entire home/apt,2,3,1,Downtown,los_angeles,7.433628049567588,-136.39373385392835
+545,Beautiful apartment in los_angeles,164.78345674973815,Entire home/apt,3,3,2,Business District,los_angeles,-67.97182208839057,-21.30912941213643
+546,Beautiful apartment in los_angeles,200.46635525168546,Entire home/apt,5,3,1,Historic Area,los_angeles,30.925043030451818,-72.10383496435715
+547,Beautiful apartment in los_angeles,182.7766988245751,Entire home/apt,4,3,1,Downtown,los_angeles,-65.1877806666036,-67.67614235039758
+548,Beautiful apartment in los_angeles,100.72499082098301,Shared room,2,1,1,Downtown,los_angeles,1.3584872578825298,100.3636497834903
+549,Beautiful apartment in los_angeles,99.26041556546345,Entire home/apt,3,2,1,Downtown,los_angeles,-73.14660504339894,-178.03405978854008
+550,Beautiful apartment in los_angeles,165.6227428075862,Entire home/apt,2,3,1,Historic Area,los_angeles,16.031760893550228,89.67011088094785
+551,Beautiful apartment in los_angeles,199.52527122112625,Entire home/apt,4,2,2,Downtown,los_angeles,-32.74752147876227,111.74343484431824
+552,Beautiful apartment in los_angeles,157.17087764763477,Private room,4,1,2,Suburb,los_angeles,59.57845465275051,144.49040778314486
+553,Beautiful apartment in los_angeles,71.10334652158609,Entire home/apt,5,2,2,Downtown,los_angeles,53.99030271751465,45.67744916297406
+554,Beautiful apartment in los_angeles,97.64142923418636,Entire home/apt,3,1,2,Business District,los_angeles,89.72529758539937,-59.956081821993166
+555,Beautiful apartment in los_angeles,184.57579279326654,Private room,1,2,1,Suburb,los_angeles,-43.649428553214335,-26.195496282406566
+556,Beautiful apartment in los_angeles,132.5677454541434,Private room,2,2,1,Downtown,los_angeles,-78.87580329967554,169.10498962347452
+557,Beautiful apartment in los_angeles,155.8978651601644,Private room,3,1,1,Downtown,los_angeles,-10.259412273207928,137.22725751690677
+558,Beautiful apartment in los_angeles,203.27090195758788,Private room,1,2,1,Historic Area,los_angeles,-74.98739970601726,-13.130672724200878
+559,Beautiful apartment in los_angeles,89.88954761900223,Entire home/apt,3,1,2,Business District,los_angeles,-57.870051288162635,159.50268255993205
+560,Beautiful apartment in los_angeles,129.28786720490228,Private room,2,2,1,Suburb,los_angeles,17.514025445079426,116.2637551463252
+561,Beautiful apartment in los_angeles,123.85635933130281,Entire home/apt,2,2,1,Suburb,los_angeles,16.583553241973732,144.39235019752613
+562,Beautiful apartment in los_angeles,167.77012682639332,Entire home/apt,5,3,1,Historic Area,los_angeles,-82.20105400865573,65.87180444733156
+563,Beautiful apartment in los_angeles,188.6444089135996,Entire home/apt,4,2,2,Suburb,los_angeles,-10.277144744709844,128.75545564631818
+564,Beautiful apartment in los_angeles,75.98662715506092,Entire home/apt,4,3,1,Suburb,los_angeles,5.439364716103498,141.03581088035725
+565,Beautiful apartment in los_angeles,149.72318204168653,Entire home/apt,4,3,1,Business District,los_angeles,-41.7556371924024,-146.87402956535828
+566,Beautiful apartment in los_angeles,193.46645520231058,Entire home/apt,5,1,1,Downtown,los_angeles,66.96777273758892,167.47811159783708
+567,Beautiful apartment in los_angeles,57.260677426958225,Entire home/apt,4,1,2,Downtown,los_angeles,-61.00224342364406,-59.89928444493721
+568,Beautiful apartment in los_angeles,146.78037792801965,Entire home/apt,3,2,2,Suburb,los_angeles,-44.297675098881406,-21.63617654999203
+569,Beautiful apartment in los_angeles,89.21077796083861,Private room,4,1,1,Business District,los_angeles,-61.741005294104454,105.0853533094135
+570,Beautiful apartment in los_angeles,117.92165482252335,Entire home/apt,4,3,2,Historic Area,los_angeles,-69.02160590329954,59.362670006099165
+571,Beautiful apartment in los_angeles,24.7482705259239,Private room,2,2,2,Downtown,los_angeles,68.21625312128268,141.50156847698065
+572,Beautiful apartment in los_angeles,219.63670593775134,Entire home/apt,5,1,1,Suburb,los_angeles,-39.985350287403264,-35.79344972036202
+573,Beautiful apartment in los_angeles,132.20854362982436,Private room,5,1,2,Suburb,los_angeles,40.054323504214125,-45.6162610765829
+574,Beautiful apartment in los_angeles,109.64040679820428,Private room,4,1,2,Business District,los_angeles,-12.963175249455034,-168.5920141651249
+575,Beautiful apartment in los_angeles,166.4133522728575,Shared room,1,3,1,Business District,los_angeles,24.457226532105025,-13.418864398923091
+576,Beautiful apartment in los_angeles,97.88448836563754,Entire home/apt,2,1,1,Business District,los_angeles,77.07171531099769,80.66547731847913
+577,Beautiful apartment in los_angeles,93.1377735559353,Entire home/apt,4,2,2,Suburb,los_angeles,62.029416067784894,-71.57566165456221
+578,Beautiful apartment in los_angeles,225.51645849068638,Entire home/apt,1,2,1,Business District,los_angeles,-77.58244936435719,-13.418455077417093
+579,Beautiful apartment in los_angeles,240.43315141633994,Entire home/apt,3,2,2,Suburb,los_angeles,62.13645635025918,-101.0168033452999
+580,Beautiful apartment in los_angeles,120.3968163858759,Entire home/apt,2,3,1,Downtown,los_angeles,-8.671767249474527,98.20361011372586
+581,Beautiful apartment in los_angeles,203.36773549580897,Private room,5,1,2,Suburb,los_angeles,-26.973769161620645,-158.21583791718706
+582,Beautiful apartment in los_angeles,167.80202219940432,Entire home/apt,1,2,1,Suburb,los_angeles,31.02982658309311,73.93789980017937
+583,Beautiful apartment in los_angeles,79.30843541448253,Entire home/apt,4,1,2,Downtown,los_angeles,81.03741715786464,-43.58159577180595
+584,Beautiful apartment in los_angeles,103.59340530751075,Entire home/apt,1,1,2,Business District,los_angeles,-73.05561043413526,-165.0254150206365
+585,Beautiful apartment in los_angeles,227.55498995984675,Entire home/apt,5,2,2,Business District,los_angeles,48.25386544504303,127.24905142504286
+586,Beautiful apartment in los_angeles,78.66024835879116,Private room,3,3,2,Suburb,los_angeles,-53.368554463568024,-4.420129254780534
+587,Beautiful apartment in los_angeles,264.0499669037429,Private room,1,2,2,Suburb,los_angeles,-21.575497891140216,35.754829061806475
+588,Beautiful apartment in los_angeles,121.43189120441104,Entire home/apt,4,2,2,Downtown,los_angeles,67.28814292738497,83.53104894880448
+589,Beautiful apartment in los_angeles,229.04074531466165,Entire home/apt,1,3,2,Business District,los_angeles,8.243853122221097,55.82679588042794
+590,Beautiful apartment in los_angeles,134.72181026785816,Private room,3,1,2,Downtown,los_angeles,-77.85780336892327,83.10847349326019
+591,Beautiful apartment in los_angeles,189.99517957505756,Entire home/apt,1,1,1,Suburb,los_angeles,1.4487390246129053,94.42140644802879
+592,Beautiful apartment in los_angeles,219.75165700603446,Private room,3,3,2,Suburb,los_angeles,52.13554229545636,32.09455100325991
+593,Beautiful apartment in los_angeles,219.49769088405048,Private room,3,2,1,Downtown,los_angeles,5.198505797806803,-48.37038087320758
+594,Beautiful apartment in los_angeles,120.78172346035149,Entire home/apt,2,3,1,Downtown,los_angeles,-59.95993698377059,-92.46882610211665
+595,Beautiful apartment in los_angeles,107.13059500504369,Entire home/apt,2,2,2,Historic Area,los_angeles,-9.892606489644265,145.0451651950034
+596,Beautiful apartment in los_angeles,145.93939951244326,Entire home/apt,4,3,1,Historic Area,los_angeles,76.38216624713687,169.1729440697593
+597,Beautiful apartment in los_angeles,84.97601894830109,Private room,4,1,1,Business District,los_angeles,28.47671821694034,-51.24140816464481
+598,Beautiful apartment in los_angeles,161.96320878052794,Entire home/apt,4,3,1,Downtown,los_angeles,41.379571171546075,-139.56813753397194
+599,Beautiful apartment in los_angeles,108.96016738612424,Entire home/apt,3,3,1,Business District,los_angeles,51.468571340901065,-99.88656223808475
+600,Beautiful apartment in los_angeles,204.1354886771458,Private room,3,2,1,Historic Area,los_angeles,-73.67518364519974,61.44024455538826
+601,Beautiful apartment in los_angeles,121.49437918909308,Private room,2,2,1,Business District,los_angeles,14.676580668593488,-117.74398681500094
+602,Beautiful apartment in los_angeles,62.887051525998984,Entire home/apt,3,2,2,Historic Area,los_angeles,-22.33526522664455,100.84401830195571
+603,Beautiful apartment in los_angeles,220.04573880846482,Entire home/apt,2,3,2,Downtown,los_angeles,-64.95135053902251,152.29088635489688
+604,Beautiful apartment in los_angeles,159.1684001665932,Entire home/apt,1,3,1,Downtown,los_angeles,-53.512279505275714,166.914545428385
+605,Beautiful apartment in los_angeles,151.45674452100366,Entire home/apt,4,2,2,Business District,los_angeles,50.60888527045219,-176.64281784903935
+606,Beautiful apartment in los_angeles,204.71973924731049,Entire home/apt,4,1,1,Downtown,los_angeles,-60.9319610478409,164.93549938359
+607,Beautiful apartment in los_angeles,193.57882511490786,Private room,5,2,1,Business District,los_angeles,-33.76465070009052,86.46999088666234
+608,Beautiful apartment in los_angeles,111.90732279947872,Entire home/apt,2,3,1,Business District,los_angeles,-38.72279911264533,-149.74191638503117
+609,Beautiful apartment in los_angeles,127.51091969869198,Entire home/apt,5,3,2,Historic Area,los_angeles,-81.24653449537783,-30.513431239658473
+610,Beautiful apartment in los_angeles,94.3522374970331,Entire home/apt,4,2,2,Suburb,los_angeles,-6.811479136915466,72.01637084862327
+611,Beautiful apartment in los_angeles,76.77739724375924,Entire home/apt,5,2,2,Business District,los_angeles,47.867371590457566,164.40677735797777
+612,Beautiful apartment in los_angeles,178.92962674576947,Private room,1,3,1,Historic Area,los_angeles,-86.01252610519806,-120.90909829989867
+613,Beautiful apartment in los_angeles,169.60921550208408,Private room,5,3,2,Historic Area,los_angeles,-69.7407389136187,-134.01601850629658
+614,Beautiful apartment in los_angeles,188.04146057612581,Private room,1,1,2,Historic Area,los_angeles,39.633602327562215,-9.955060825723734
+615,Beautiful apartment in los_angeles,214.0802720747971,Private room,4,2,1,Suburb,los_angeles,16.844578321124445,168.51560174585615
+616,Beautiful apartment in los_angeles,188.72373974628363,Private room,3,2,2,Downtown,los_angeles,38.74457052876275,169.6965174928838
+617,Beautiful apartment in los_angeles,193.1729738152629,Entire home/apt,2,1,2,Business District,los_angeles,-48.58128812211506,-97.95069322095264
+618,Beautiful apartment in los_angeles,46.10193709139314,Entire home/apt,5,3,2,Business District,los_angeles,54.67838099353287,-65.03502673027535
+619,Beautiful apartment in los_angeles,134.6507379037503,Private room,1,3,2,Downtown,los_angeles,-3.623209180150198,146.8915148320756
+620,Beautiful apartment in los_angeles,198.22882473349935,Entire home/apt,4,1,1,Downtown,los_angeles,19.854355352194275,84.54293670674309
+621,Beautiful apartment in los_angeles,91.58956318973918,Entire home/apt,4,2,1,Historic Area,los_angeles,-73.41238490384947,170.0339143167426
+622,Beautiful apartment in los_angeles,154.58356914188818,Entire home/apt,3,3,1,Historic Area,los_angeles,-53.09431499523217,141.53341068559956
+623,Beautiful apartment in los_angeles,175.97322203067532,Entire home/apt,4,1,1,Downtown,los_angeles,49.20441868985546,-102.5654218870524
+624,Beautiful apartment in los_angeles,172.14267469192433,Entire home/apt,4,1,1,Business District,los_angeles,-49.69648058601987,93.50166938856603
+625,Beautiful apartment in los_angeles,168.439815397915,Private room,3,1,1,Downtown,los_angeles,-73.34463104613744,-162.516516638358
+626,Beautiful apartment in los_angeles,179.94563595227876,Entire home/apt,4,3,2,Downtown,los_angeles,17.496590805378048,114.41980034693063
+627,Beautiful apartment in los_angeles,159.03719474641096,Private room,1,3,1,Suburb,los_angeles,8.628572909111895,36.560434480058916
+628,Beautiful apartment in los_angeles,76.85358963044933,Entire home/apt,5,1,1,Suburb,los_angeles,19.42090721699273,164.1963465491262
+629,Beautiful apartment in los_angeles,175.34777677017468,Entire home/apt,5,1,2,Historic Area,los_angeles,21.294989345356427,165.61168396886825
+630,Beautiful apartment in los_angeles,164.2373280276872,Entire home/apt,1,3,2,Historic Area,los_angeles,0.03552225561067246,-161.7065607512321
+631,Beautiful apartment in los_angeles,77.51257745722732,Entire home/apt,5,3,1,Business District,los_angeles,-1.1206942976419612,-122.21226519992358
+632,Beautiful apartment in los_angeles,218.98676055432855,Private room,4,3,2,Downtown,los_angeles,76.34980175210325,-5.685462965271029
+633,Beautiful apartment in los_angeles,176.691884987402,Entire home/apt,5,3,2,Downtown,los_angeles,6.098710478353254,136.6176689806137
+634,Beautiful apartment in los_angeles,80.98258395112707,Entire home/apt,5,3,1,Suburb,los_angeles,21.11403643449458,113.20025122658029
+635,Beautiful apartment in los_angeles,109.13874180139248,Entire home/apt,4,1,2,Business District,los_angeles,-41.94550945102598,167.17320948664036
+636,Beautiful apartment in los_angeles,121.79739791269101,Entire home/apt,5,3,2,Downtown,los_angeles,66.79677614439439,42.51028216008268
+637,Beautiful apartment in los_angeles,121.76182805996757,Entire home/apt,4,3,1,Business District,los_angeles,-85.61374332135063,-87.63713295781659
+638,Beautiful apartment in los_angeles,164.6525094409221,Entire home/apt,3,1,1,Suburb,los_angeles,10.300817213599402,-170.96160977813616
+639,Beautiful apartment in los_angeles,101.1824124470869,Entire home/apt,3,1,2,Downtown,los_angeles,-20.90694686434044,-99.74646334060239
+640,Beautiful apartment in los_angeles,206.40683735609673,Private room,5,2,2,Suburb,los_angeles,18.702755200885846,63.09835126330486
+641,Beautiful apartment in los_angeles,202.29017256839956,Private room,3,3,1,Suburb,los_angeles,-25.16903104115157,153.45893640348476
+642,Beautiful apartment in los_angeles,180.96586547997947,Entire home/apt,5,2,1,Suburb,los_angeles,39.18382410917644,-64.47467976902468
+643,Beautiful apartment in los_angeles,152.21208876969254,Entire home/apt,3,2,2,Downtown,los_angeles,-86.34034026478245,135.25355890414636
+644,Beautiful apartment in los_angeles,196.87237575757686,Private room,5,1,2,Business District,los_angeles,-16.939901021554263,-37.83663059718367
+645,Beautiful apartment in los_angeles,136.20261385979956,Private room,2,1,1,Downtown,los_angeles,59.62744795363446,-69.02235022732188
+646,Beautiful apartment in los_angeles,113.77555693083954,Entire home/apt,1,2,1,Suburb,los_angeles,-44.963870799701546,3.1839274100944976
+647,Beautiful apartment in los_angeles,209.50548228098705,Entire home/apt,3,2,1,Historic Area,los_angeles,-80.50484189154204,-20.781542732538526
+648,Beautiful apartment in los_angeles,165.87713785095048,Entire home/apt,4,2,2,Business District,los_angeles,-0.6256665782696587,148.9679526661265
+649,Beautiful apartment in los_angeles,115.79711797093042,Entire home/apt,1,2,1,Historic Area,los_angeles,85.7760228948222,-11.427498933074446
+650,Beautiful apartment in los_angeles,129.11288164792103,Entire home/apt,5,3,1,Suburb,los_angeles,-78.4514589236754,-80.15926059969283
+651,Beautiful apartment in los_angeles,113.1786008117366,Entire home/apt,1,2,1,Downtown,los_angeles,-77.3898313050372,123.32360790068532
+652,Beautiful apartment in los_angeles,251.10874294143025,Private room,4,1,2,Business District,los_angeles,17.120981690402076,179.54982419744402
+653,Beautiful apartment in los_angeles,150.20492187252623,Entire home/apt,4,2,2,Historic Area,los_angeles,-44.987811681936755,53.341710905276614
+654,Beautiful apartment in los_angeles,157.88856556268343,Entire home/apt,5,2,2,Downtown,los_angeles,-16.158377945299435,-89.83390718291089
+655,Beautiful apartment in los_angeles,186.060952393097,Private room,3,1,1,Business District,los_angeles,59.49128753989035,-94.02657227525546
+656,Beautiful apartment in los_angeles,89.23195086964972,Private room,3,2,1,Suburb,los_angeles,-54.20723684714704,-159.22558936250647
+657,Beautiful apartment in los_angeles,204.82736331431116,Entire home/apt,2,1,1,Suburb,los_angeles,39.47398865665795,-152.17450613492946
+658,Beautiful apartment in los_angeles,119.60769346060735,Entire home/apt,4,3,1,Suburb,los_angeles,0.8073923881601388,149.39391426579448
+659,Beautiful apartment in los_angeles,241.50081430575744,Entire home/apt,2,3,2,Downtown,los_angeles,72.89238463456891,-145.26464146216182
+660,Beautiful apartment in los_angeles,134.36706349927033,Entire home/apt,4,1,2,Downtown,los_angeles,85.1331600528415,-5.636214620359624
+661,Beautiful apartment in los_angeles,201.8820007381593,Entire home/apt,2,3,1,Suburb,los_angeles,-2.707058582388754,71.32384068954417
+662,Beautiful apartment in los_angeles,25.160094144045658,Entire home/apt,3,3,1,Suburb,los_angeles,15.236470640784034,126.12772179849713
+663,Beautiful apartment in los_angeles,91.24334619570148,Entire home/apt,4,3,1,Business District,los_angeles,44.251657332759606,-118.34245790865818
+664,Beautiful apartment in los_angeles,135.3196420501187,Private room,3,1,1,Historic Area,los_angeles,-32.63865446303909,-22.399675514871547
+665,Beautiful apartment in los_angeles,48.460850093755454,Entire home/apt,1,2,1,Business District,los_angeles,-49.18673690581557,-89.46712979504011
+666,Beautiful apartment in los_angeles,180.0442224420702,Entire home/apt,3,3,2,Historic Area,los_angeles,83.64333103974093,-87.90368761202342
+667,Beautiful apartment in los_angeles,165.64790627181245,Entire home/apt,4,2,1,Downtown,los_angeles,-12.129229580475936,-70.61784930479669
+668,Beautiful apartment in los_angeles,100.45861750700614,Private room,1,2,2,Business District,los_angeles,-89.71365122716074,31.36183719064823
+669,Beautiful apartment in los_angeles,149.20206850677508,Private room,2,3,2,Downtown,los_angeles,60.78929373451504,-174.03211019318826
+670,Beautiful apartment in los_angeles,190.32386149615627,Private room,5,3,1,Downtown,los_angeles,17.93954903239542,-32.84413692640996
+671,Beautiful apartment in los_angeles,44.84752415650131,Shared room,4,2,2,Historic Area,los_angeles,-59.65945871034526,-112.74115131619467
+672,Beautiful apartment in los_angeles,86.32554918826716,Entire home/apt,5,3,2,Historic Area,los_angeles,-84.57485522812578,168.16266306454855
+673,Beautiful apartment in los_angeles,133.2455850388328,Entire home/apt,5,1,1,Business District,los_angeles,-37.5331624124884,29.78249733011171
+674,Beautiful apartment in los_angeles,151.18618133162377,Entire home/apt,1,1,1,Business District,los_angeles,77.01967718525964,132.51436877891615
+675,Beautiful apartment in los_angeles,147.0694289199228,Entire home/apt,2,3,1,Business District,los_angeles,78.0284106064102,-109.55160476293968
+676,Beautiful apartment in los_angeles,194.46473927178553,Entire home/apt,3,2,1,Historic Area,los_angeles,-34.01937246561873,111.60565175656359
+677,Beautiful apartment in los_angeles,173.86056228276985,Entire home/apt,1,3,2,Suburb,los_angeles,60.46757870772902,-30.67831393011599
+678,Beautiful apartment in los_angeles,184.83174202855298,Entire home/apt,2,1,1,Suburb,los_angeles,-10.467841813722771,-116.02991201421513
+679,Beautiful apartment in los_angeles,80.50621335978174,Entire home/apt,3,2,2,Historic Area,los_angeles,27.78205484458701,94.04827285976381
+680,Beautiful apartment in los_angeles,157.241192739969,Shared room,3,3,2,Business District,los_angeles,-29.800102343203797,94.32399514150114
+681,Beautiful apartment in los_angeles,134.64287453810283,Entire home/apt,2,1,2,Suburb,los_angeles,2.8750673287773054,178.51964647106195
+682,Beautiful apartment in los_angeles,223.10359408343837,Entire home/apt,3,2,1,Downtown,los_angeles,-37.119699620941226,101.13741424733905
+683,Beautiful apartment in los_angeles,158.71978186889498,Entire home/apt,4,1,2,Suburb,los_angeles,-78.99941477583671,-127.70379074623398
+684,Beautiful apartment in los_angeles,116.54730326419855,Private room,4,3,2,Suburb,los_angeles,-64.911926485523,-63.88389295713783
+685,Beautiful apartment in los_angeles,192.625063797752,Private room,1,3,1,Historic Area,los_angeles,-37.6785909948173,-17.378309775187432
+686,Beautiful apartment in los_angeles,178.1648897932324,Entire home/apt,3,1,2,Historic Area,los_angeles,85.7256811157034,-134.40498994447375
+687,Beautiful apartment in los_angeles,108.91991636797601,Entire home/apt,3,1,2,Suburb,los_angeles,83.8209870449985,103.69403080121305
+688,Beautiful apartment in los_angeles,132.57551486154125,Private room,2,1,1,Downtown,los_angeles,58.97940164721561,9.611473648531131
+689,Beautiful apartment in los_angeles,133.42767701958192,Entire home/apt,4,1,2,Downtown,los_angeles,-48.14891080270436,160.00184487447126
+690,Beautiful apartment in los_angeles,211.37305461397688,Shared room,5,1,2,Business District,los_angeles,-10.511614702471945,32.15093202929529
+691,Beautiful apartment in los_angeles,160.1620936939221,Entire home/apt,1,2,2,Suburb,los_angeles,-10.839089071673229,8.243670145771404
+692,Beautiful apartment in los_angeles,186.33912392800858,Entire home/apt,4,3,1,Suburb,los_angeles,-20.344815932726902,-154.28694494416885
+693,Beautiful apartment in los_angeles,125.33641394349586,Private room,2,2,2,Downtown,los_angeles,-81.92154508384579,-126.235474219952
+694,Beautiful apartment in los_angeles,166.74001455697206,Entire home/apt,1,1,1,Historic Area,los_angeles,6.214927360377189,125.8293876350944
+695,Beautiful apartment in los_angeles,215.16804514648288,Entire home/apt,5,2,1,Suburb,los_angeles,-76.89384141752504,176.64335201729097
+696,Beautiful apartment in los_angeles,131.94616173746763,Entire home/apt,1,3,1,Downtown,los_angeles,54.345362529229874,-30.53551107662298
+697,Beautiful apartment in los_angeles,155.75774019188881,Private room,4,1,2,Suburb,los_angeles,34.435285712060676,111.63099014097446
+698,Beautiful apartment in los_angeles,81.83468718811963,Entire home/apt,5,1,2,Historic Area,los_angeles,-26.50733880416376,45.93087587903463
+699,Beautiful apartment in los_angeles,111.72209550449861,Entire home/apt,2,3,2,Business District,los_angeles,26.484548798243367,165.26133852181692
+700,Beautiful apartment in los_angeles,133.27785540010885,Entire home/apt,1,2,2,Historic Area,los_angeles,-48.053338819362345,-94.27059524012643
+701,Beautiful apartment in los_angeles,96.95803455241395,Private room,4,3,1,Historic Area,los_angeles,-42.25498830780617,16.140867482859477
+702,Beautiful apartment in los_angeles,216.09868387609234,Entire home/apt,2,3,2,Downtown,los_angeles,-33.455966953427115,-32.83350539666557
+703,Beautiful apartment in los_angeles,108.09964898792435,Entire home/apt,5,2,2,Downtown,los_angeles,53.46208798835937,15.017751339485471
+704,Beautiful apartment in los_angeles,189.33992960586227,Entire home/apt,1,2,1,Historic Area,los_angeles,-52.07555756770479,-83.21108996921213
+705,Beautiful apartment in los_angeles,159.34181187657384,Private room,3,1,2,Downtown,los_angeles,11.300620947486934,-0.8113814223321469
+706,Beautiful apartment in los_angeles,151.54259742552316,Private room,4,1,1,Historic Area,los_angeles,-53.915919404132694,44.92949282091544
+707,Beautiful apartment in los_angeles,224.30818224825788,Entire home/apt,4,1,1,Historic Area,los_angeles,-38.69326348876532,-150.76228176018284
+708,Beautiful apartment in los_angeles,36.969985153621025,Private room,3,3,1,Suburb,los_angeles,-47.61336726243156,87.47541173074433
+709,Beautiful apartment in los_angeles,140.18975515884475,Entire home/apt,2,2,1,Historic Area,los_angeles,26.100840793191452,74.34826673775024
+710,Beautiful apartment in los_angeles,95.9809831717279,Entire home/apt,4,2,2,Business District,los_angeles,4.811210002040454,136.96473652253468
+711,Beautiful apartment in los_angeles,51.92897954334812,Private room,2,1,1,Downtown,los_angeles,39.8338462629996,-26.6916413484268
+712,Beautiful apartment in los_angeles,90.26341331211543,Entire home/apt,5,3,1,Business District,los_angeles,-50.41018128006255,-157.79911225870163
+713,Beautiful apartment in los_angeles,150.86187675015356,Private room,3,3,2,Downtown,los_angeles,-88.3532635693133,-13.87399355219273
+714,Beautiful apartment in los_angeles,113.73264353967772,Private room,2,2,1,Historic Area,los_angeles,32.491722083460274,-130.4606980576939
+715,Beautiful apartment in los_angeles,194.83067949125743,Entire home/apt,5,2,1,Business District,los_angeles,-69.32628747088633,53.08085286785439
+716,Beautiful apartment in los_angeles,139.30770760293348,Entire home/apt,1,2,2,Suburb,los_angeles,-45.66505960368791,-163.0326513127299
+717,Beautiful apartment in los_angeles,133.76308226395284,Private room,4,2,1,Historic Area,los_angeles,-34.97649255697992,-45.361293758029746
+718,Beautiful apartment in los_angeles,133.98595247469538,Entire home/apt,3,3,2,Historic Area,los_angeles,44.42437661235624,-150.17655654450166
+719,Beautiful apartment in los_angeles,145.07527969352304,Entire home/apt,1,1,2,Historic Area,los_angeles,22.660525918336887,-178.78808373422282
+720,Beautiful apartment in los_angeles,129.07607325286236,Entire home/apt,1,2,1,Suburb,los_angeles,-56.83222142535081,165.80060060457305
+721,Beautiful apartment in los_angeles,107.43731512179184,Entire home/apt,1,2,2,Business District,los_angeles,17.619805911553513,178.6058452894609
+722,Beautiful apartment in los_angeles,199.4592441988018,Private room,2,2,1,Historic Area,los_angeles,37.46663911991014,19.98106255145271
+723,Beautiful apartment in los_angeles,118.7952474805527,Entire home/apt,4,3,2,Business District,los_angeles,-19.998503497769136,-93.9758940196258
+724,Beautiful apartment in los_angeles,130.8236691826907,Private room,3,1,2,Historic Area,los_angeles,-45.72847547498664,147.99565325111666
+725,Beautiful apartment in los_angeles,171.47025400451554,Private room,4,3,1,Historic Area,los_angeles,32.21689912466206,152.29317494739837
+726,Beautiful apartment in los_angeles,165.93706230786265,Entire home/apt,4,1,1,Historic Area,los_angeles,19.9604160254695,127.62320082145413
+727,Beautiful apartment in los_angeles,105.32809688269752,Entire home/apt,4,3,2,Suburb,los_angeles,-75.97581147525239,15.97319444425753
+728,Beautiful apartment in los_angeles,187.74909720553734,Private room,5,2,1,Historic Area,los_angeles,30.00233524207576,-153.10722207743012
+729,Beautiful apartment in los_angeles,176.88351699192023,Private room,5,2,1,Business District,los_angeles,-2.0667720896462356,-148.1619860867528
+730,Beautiful apartment in los_angeles,158.89874170936272,Entire home/apt,5,1,1,Historic Area,los_angeles,45.60641225599093,142.78312357655585
+731,Beautiful apartment in los_angeles,128.4341574709254,Entire home/apt,5,3,2,Business District,los_angeles,-55.670842461631175,135.29766508460256
+732,Beautiful apartment in los_angeles,129.66346547392956,Entire home/apt,4,1,1,Business District,los_angeles,-43.52104477775225,-23.61699029476162
+733,Beautiful apartment in los_angeles,139.91014484991953,Entire home/apt,4,3,2,Downtown,los_angeles,7.7962930375538235,-61.86433698848688
+734,Beautiful apartment in los_angeles,88.4084029436117,Entire home/apt,3,2,2,Business District,los_angeles,-3.2879649794041512,51.88461125187678
+735,Beautiful apartment in los_angeles,148.0365775701522,Private room,3,1,2,Downtown,los_angeles,-20.45423320983062,110.51566137198898
+736,Beautiful apartment in los_angeles,194.60510202234997,Entire home/apt,3,1,1,Suburb,los_angeles,44.28599659736199,83.40657913865556
+737,Beautiful apartment in los_angeles,193.81855949170117,Shared room,3,2,1,Historic Area,los_angeles,11.655281453090822,41.617057698254285
+738,Beautiful apartment in los_angeles,130.95741143617735,Private room,3,2,1,Suburb,los_angeles,37.84893370094136,-96.6560239998607
+739,Beautiful apartment in los_angeles,203.20416363627683,Entire home/apt,5,2,1,Suburb,los_angeles,-62.41410678255917,-85.49824708054255
+740,Beautiful apartment in los_angeles,245.29522772647226,Entire home/apt,4,2,1,Business District,los_angeles,41.217893126196685,80.6642933031726
+741,Beautiful apartment in los_angeles,134.18962323685864,Private room,3,2,1,Historic Area,los_angeles,-6.924940541947464,108.9431468823712
+742,Beautiful apartment in los_angeles,184.57573532160842,Private room,2,2,2,Historic Area,los_angeles,-83.92177157677433,-138.19133228414765
+743,Beautiful apartment in los_angeles,36.85950186546039,Shared room,3,3,2,Suburb,los_angeles,-47.79152028063016,-112.57306282392982
+744,Beautiful apartment in los_angeles,87.09266359090044,Entire home/apt,3,3,1,Downtown,los_angeles,-85.36384948669597,64.96929438385371
+745,Beautiful apartment in los_angeles,154.556051466676,Entire home/apt,4,1,2,Downtown,los_angeles,-7.762586041612124,-39.964828510295604
+746,Beautiful apartment in los_angeles,99.66334687408059,Private room,5,3,2,Business District,los_angeles,-31.34164310008463,22.785432217571042
+747,Beautiful apartment in los_angeles,251.96010223612242,Entire home/apt,1,1,2,Downtown,los_angeles,87.74092078438525,41.333382956029
+748,Beautiful apartment in los_angeles,179.89398436482767,Private room,4,3,1,Downtown,los_angeles,66.33074105223537,99.43324821623946
+749,Beautiful apartment in los_angeles,198.2915823429065,Entire home/apt,5,3,2,Suburb,los_angeles,58.62075486176687,110.0581022580867
+750,Beautiful apartment in los_angeles,148.54867969197065,Private room,2,2,2,Downtown,los_angeles,0.20097882562419045,-79.16535170587566
+751,Beautiful apartment in los_angeles,99.8395990068174,Entire home/apt,1,3,2,Historic Area,los_angeles,55.27574988313802,14.866822411981673
+752,Beautiful apartment in los_angeles,124.05948589125597,Private room,5,3,1,Suburb,los_angeles,-41.96346345670406,-135.5313820961231
+753,Beautiful apartment in los_angeles,162.71902398131797,Entire home/apt,5,3,2,Suburb,los_angeles,10.91690421237449,123.12546073111753
+754,Beautiful apartment in los_angeles,118.10423307954945,Shared room,4,2,1,Downtown,los_angeles,-19.27474896250621,124.36125779995041
+755,Beautiful apartment in los_angeles,183.55959958635998,Entire home/apt,5,2,1,Historic Area,los_angeles,-59.158455925908655,-72.17794116019569
+756,Beautiful apartment in los_angeles,185.57074846023193,Entire home/apt,3,3,1,Historic Area,los_angeles,-76.92958235368727,-122.17672532806469
+757,Beautiful apartment in los_angeles,150.24906519697942,Entire home/apt,5,1,1,Downtown,los_angeles,10.479308934890668,-154.76695984790405
+758,Beautiful apartment in los_angeles,58.71824564915002,Private room,1,3,2,Historic Area,los_angeles,-72.4249557215629,26.991519088170946
+759,Beautiful apartment in los_angeles,235.73924668329795,Entire home/apt,5,2,2,Business District,los_angeles,39.24055740347683,-147.08588385604327
+760,Beautiful apartment in los_angeles,139.3663571655241,Entire home/apt,2,2,2,Business District,los_angeles,75.86432617070804,65.01414406341598
+761,Beautiful apartment in los_angeles,285.4638324235518,Entire home/apt,3,1,2,Downtown,los_angeles,-60.820900251919035,64.12550437229268
+762,Beautiful apartment in los_angeles,182.62678481760975,Entire home/apt,1,2,2,Suburb,los_angeles,-5.2310558681589185,41.035466567384844
+763,Beautiful apartment in los_angeles,139.50224616339716,Entire home/apt,1,2,2,Suburb,los_angeles,42.97942675076854,135.56178067071397
+764,Beautiful apartment in los_angeles,172.3910938249002,Entire home/apt,4,3,2,Historic Area,los_angeles,-38.36886101405517,-43.81895061751257
+765,Beautiful apartment in los_angeles,49.0357241460694,Private room,4,1,2,Business District,los_angeles,75.73761353392871,144.8170497448479
+766,Beautiful apartment in los_angeles,201.3071201617983,Entire home/apt,3,2,1,Suburb,los_angeles,69.92380059658396,-166.7068672153929
+767,Beautiful apartment in los_angeles,278.3470618764738,Private room,1,2,1,Historic Area,los_angeles,-71.32421596865797,-139.40748434829328
+768,Beautiful apartment in los_angeles,45.538326307831056,Private room,2,3,2,Business District,los_angeles,-85.06804112426877,-31.605997493360405
+769,Beautiful apartment in los_angeles,135.62954950871463,Private room,5,3,1,Suburb,los_angeles,85.76252693629235,33.83748672788644
+770,Beautiful apartment in los_angeles,144.73309386042368,Private room,5,3,1,Historic Area,los_angeles,82.16550445880361,-168.3447708098284
+771,Beautiful apartment in los_angeles,193.7614314581532,Entire home/apt,5,3,1,Downtown,los_angeles,-13.98859119612662,24.276409712735074
+772,Beautiful apartment in los_angeles,255.29878370827683,Private room,4,1,2,Downtown,los_angeles,-80.89860166092497,-69.3366060661087
+773,Beautiful apartment in los_angeles,169.14410612977824,Entire home/apt,1,3,1,Suburb,los_angeles,21.397599494285018,139.3728508122585
+774,Beautiful apartment in los_angeles,257.08959121077635,Entire home/apt,1,1,1,Historic Area,los_angeles,-37.18618067004188,11.982453000743106
+775,Beautiful apartment in los_angeles,158.52162384423312,Private room,2,2,2,Business District,los_angeles,78.61013764209977,31.641806958276135
+776,Beautiful apartment in los_angeles,172.5711909398115,Private room,4,2,2,Downtown,los_angeles,53.03914650977461,160.423852001358
+777,Beautiful apartment in los_angeles,166.41177830801274,Entire home/apt,2,3,2,Business District,los_angeles,26.92688114401983,95.1015695956537
+778,Beautiful apartment in los_angeles,211.0149891502543,Entire home/apt,1,3,1,Historic Area,los_angeles,-38.789307447564866,-22.221624187164366
+779,Beautiful apartment in los_angeles,128.88394709448983,Entire home/apt,5,3,1,Downtown,los_angeles,36.228344299509146,-8.323338615833023
+780,Beautiful apartment in los_angeles,190.91433793807545,Entire home/apt,4,2,2,Suburb,los_angeles,-37.94971198334327,53.25259268138359
+781,Beautiful apartment in los_angeles,88.46016968717865,Private room,4,2,2,Downtown,los_angeles,-83.22642285266231,-107.92828200581528
+782,Beautiful apartment in los_angeles,135.77479476742954,Entire home/apt,4,2,2,Suburb,los_angeles,1.5182257716493268,-148.08569742211586
+783,Beautiful apartment in los_angeles,118.16281885305959,Entire home/apt,5,1,2,Business District,los_angeles,-2.036781938035631,-67.95485425957737
+784,Beautiful apartment in los_angeles,154.3980779308971,Entire home/apt,4,2,2,Downtown,los_angeles,47.341075144722026,100.21780725704292
+785,Beautiful apartment in los_angeles,134.1960125298109,Private room,3,3,1,Historic Area,los_angeles,65.82129882380005,-87.36343244281763
+786,Beautiful apartment in los_angeles,206.60668462284875,Private room,4,1,2,Business District,los_angeles,-26.19567203503283,-132.9266878790689
+787,Beautiful apartment in los_angeles,106.06659524141787,Private room,5,1,1,Business District,los_angeles,-9.09485816333924,-101.15186455358631
+788,Beautiful apartment in los_angeles,63.434203209449365,Entire home/apt,4,1,2,Suburb,los_angeles,-5.327924463984928,64.43024832205427
+789,Beautiful apartment in los_angeles,82.13580901442214,Private room,3,2,1,Historic Area,los_angeles,-31.639664812971716,41.021300409666765
+790,Beautiful apartment in los_angeles,199.70840231506597,Entire home/apt,3,2,1,Business District,los_angeles,43.809646252534264,67.79339902671703
+791,Beautiful apartment in los_angeles,101.52213283418891,Private room,4,2,2,Downtown,los_angeles,3.9782133371338944,-64.09507583506246
+792,Beautiful apartment in los_angeles,169.89222077603543,Entire home/apt,1,2,1,Suburb,los_angeles,74.51203938995516,144.3082056959778
+793,Beautiful apartment in los_angeles,135.26062483759603,Entire home/apt,1,3,1,Historic Area,los_angeles,27.055938941205497,-17.362671361867655
+794,Beautiful apartment in los_angeles,191.21220273766275,Entire home/apt,2,1,2,Suburb,los_angeles,-51.858619399084965,4.936691493699698
+795,Beautiful apartment in los_angeles,138.46171474416948,Entire home/apt,3,1,1,Suburb,los_angeles,-60.33444322553345,161.5708713607658
+796,Beautiful apartment in los_angeles,288.2174258058568,Entire home/apt,1,1,1,Business District,los_angeles,-22.97081917506742,172.53981646019122
+797,Beautiful apartment in los_angeles,244.90585079092523,Private room,2,1,1,Downtown,los_angeles,-27.55322275374482,58.15538132995863
+798,Beautiful apartment in los_angeles,134.23949097971538,Entire home/apt,1,1,2,Downtown,los_angeles,-16.716271524748166,160.13274932728478
+799,Beautiful apartment in los_angeles,127.39327054525069,Entire home/apt,4,3,2,Historic Area,los_angeles,-56.953607345200425,14.942659082559572
+800,Beautiful apartment in los_angeles,306.6163075404231,Entire home/apt,3,3,1,Historic Area,los_angeles,86.08008060476809,-69.37813959596218
+801,Beautiful apartment in los_angeles,96.05745193357052,Entire home/apt,1,1,1,Downtown,los_angeles,-63.7722408836288,-66.56657185204512
+802,Beautiful apartment in los_angeles,147.24882260408256,Private room,4,1,2,Suburb,los_angeles,27.476779360377776,21.21861235764439
+803,Beautiful apartment in los_angeles,151.12244598527138,Entire home/apt,2,2,2,Suburb,los_angeles,-87.64753768837383,37.81300343587142
+804,Beautiful apartment in los_angeles,149.8831051092713,Private room,4,1,1,Downtown,los_angeles,-16.74701310257764,-21.73785482889039
+805,Beautiful apartment in los_angeles,63.06441397347368,Entire home/apt,2,3,1,Business District,los_angeles,-34.34698816289346,138.15773406426382
+806,Beautiful apartment in los_angeles,174.83012048379703,Private room,1,2,1,Suburb,los_angeles,-21.235565206904667,-26.389397263121822
+807,Beautiful apartment in los_angeles,101.48249543038415,Entire home/apt,5,3,2,Downtown,los_angeles,-0.34607794083954957,-81.56748708083957
+808,Beautiful apartment in los_angeles,221.79945620845353,Private room,4,2,1,Business District,los_angeles,18.067500274377196,-177.12652379632567
+809,Beautiful apartment in los_angeles,77.20174787826892,Entire home/apt,5,2,1,Suburb,los_angeles,15.032042062974,169.40494013674925
+810,Beautiful apartment in los_angeles,152.97329636877382,Private room,3,1,1,Historic Area,los_angeles,23.52846062180035,116.75278193145999
+811,Beautiful apartment in los_angeles,39.19396765240559,Entire home/apt,5,3,2,Suburb,los_angeles,62.01858285968228,41.60145048671845
+812,Beautiful apartment in los_angeles,42.28081468296381,Entire home/apt,3,3,1,Suburb,los_angeles,69.60908801063724,118.9952114052461
+813,Beautiful apartment in los_angeles,108.03240208536837,Entire home/apt,1,1,1,Downtown,los_angeles,42.705054100943556,111.70412289033982
+814,Beautiful apartment in los_angeles,115.0894958831486,Private room,1,2,1,Suburb,los_angeles,-75.79039627360729,155.46628088129705
+815,Beautiful apartment in los_angeles,223.28632064947175,Entire home/apt,4,2,2,Suburb,los_angeles,83.0326304717882,-41.01563399026503
+816,Beautiful apartment in los_angeles,147.97040818690508,Entire home/apt,5,3,1,Business District,los_angeles,80.53165554246831,19.74680715093868
+817,Beautiful apartment in los_angeles,214.6203450455777,Private room,3,1,1,Downtown,los_angeles,38.106683018163665,-144.49391146071147
+818,Beautiful apartment in los_angeles,131.01067026616616,Private room,3,1,2,Business District,los_angeles,3.13903285234629,167.5135532588303
+819,Beautiful apartment in los_angeles,180.30425914401658,Shared room,5,3,1,Historic Area,los_angeles,-44.88869549953941,174.64574494169995
+820,Beautiful apartment in los_angeles,113.72623415405496,Entire home/apt,1,2,2,Suburb,los_angeles,46.14320510979769,104.0703292552326
+821,Beautiful apartment in los_angeles,110.32634654506994,Entire home/apt,1,2,2,Downtown,los_angeles,68.01483216893206,-16.516446066598746
+822,Beautiful apartment in los_angeles,58.95749305410527,Entire home/apt,3,1,2,Historic Area,los_angeles,29.733768160188816,-1.2359696708312526
+823,Beautiful apartment in los_angeles,166.78769969256373,Private room,4,2,2,Downtown,los_angeles,23.233073915118737,-23.267904124371483
+824,Beautiful apartment in los_angeles,163.10417073500747,Private room,1,2,2,Suburb,los_angeles,-55.25915317729449,-74.40817085199704
+825,Beautiful apartment in los_angeles,188.86564436429262,Shared room,2,2,2,Downtown,los_angeles,-25.596625879045874,10.004905997555966
+826,Beautiful apartment in los_angeles,160.74591435706978,Private room,3,3,1,Downtown,los_angeles,40.16451996585218,-160.75977497979594
+827,Beautiful apartment in los_angeles,251.3097988596984,Private room,5,1,2,Business District,los_angeles,-86.9582270067798,177.0793422973806
+828,Beautiful apartment in los_angeles,158.8013818338755,Shared room,5,3,1,Downtown,los_angeles,25.427569893999504,-27.341951340909304
+829,Beautiful apartment in los_angeles,199.59133571690603,Entire home/apt,3,3,2,Downtown,los_angeles,48.00065418184465,153.85197025335827
+830,Beautiful apartment in los_angeles,133.79454585004487,Private room,3,2,1,Business District,los_angeles,-29.753192471259304,80.73772583760132
+831,Beautiful apartment in los_angeles,104.57649828493055,Private room,1,1,1,Suburb,los_angeles,-76.28980154385798,-75.62054992898375
+832,Beautiful apartment in los_angeles,185.88475850933182,Entire home/apt,3,2,2,Historic Area,los_angeles,57.44148819911973,-100.06105745714312
+833,Beautiful apartment in los_angeles,145.54260060898295,Entire home/apt,3,1,1,Business District,los_angeles,-64.4693706926959,178.44315615444822
+834,Beautiful apartment in los_angeles,191.60215229648105,Entire home/apt,2,2,1,Suburb,los_angeles,-23.255800925440752,97.96548781945285
+835,Beautiful apartment in los_angeles,167.64682709223405,Private room,5,1,2,Suburb,los_angeles,37.3057389122004,-90.12186930623727
+836,Beautiful apartment in los_angeles,110.34933366049219,Private room,1,1,1,Historic Area,los_angeles,57.05747777725804,-155.71978265618617
+837,Beautiful apartment in los_angeles,203.7168938838514,Entire home/apt,4,2,1,Suburb,los_angeles,65.22874532793284,70.88995630849632
+838,Beautiful apartment in los_angeles,106.44050231076662,Private room,1,2,2,Business District,los_angeles,5.475094490000799,-70.9140755480125
+839,Beautiful apartment in los_angeles,181.26631316477523,Entire home/apt,5,3,1,Suburb,los_angeles,-4.343094637944191,-100.32090745402175
+840,Beautiful apartment in los_angeles,214.08055557629265,Private room,4,3,1,Historic Area,los_angeles,62.697109863245345,84.57746945376101
+841,Beautiful apartment in los_angeles,130.77025807924213,Private room,3,1,2,Historic Area,los_angeles,11.353877108544808,64.53407615556512
+842,Beautiful apartment in los_angeles,207.79972268361576,Shared room,2,2,1,Business District,los_angeles,14.157131114741603,-6.691437086331206
+843,Beautiful apartment in los_angeles,169.8808417026596,Entire home/apt,2,2,1,Business District,los_angeles,-11.884793761115873,159.35613579733433
+844,Beautiful apartment in los_angeles,192.59718891981316,Private room,5,3,2,Suburb,los_angeles,-22.893485054212874,64.66981178069679
+845,Beautiful apartment in los_angeles,108.1622154448707,Entire home/apt,5,2,1,Historic Area,los_angeles,-3.502645687830764,141.63104182316732
+846,Beautiful apartment in los_angeles,160.71501160268738,Entire home/apt,2,1,2,Historic Area,los_angeles,-24.3274511346971,-111.40094075410113
+847,Beautiful apartment in los_angeles,79.59593449877482,Entire home/apt,4,1,2,Suburb,los_angeles,-28.16163900553706,-73.20747237088007
+848,Beautiful apartment in los_angeles,235.5650257655232,Private room,4,1,1,Historic Area,los_angeles,88.8595815614209,-142.37275187025784
+849,Beautiful apartment in los_angeles,49.300083920774654,Shared room,1,3,1,Business District,los_angeles,-29.481571067067343,-70.35120076606727
+850,Beautiful apartment in los_angeles,132.2624090185575,Entire home/apt,3,1,2,Business District,los_angeles,-43.850925444119916,169.84019851429696
+851,Beautiful apartment in los_angeles,103.4145702900189,Private room,4,3,2,Suburb,los_angeles,-26.29366382832722,166.62824859322825
+852,Beautiful apartment in los_angeles,183.7350207601119,Entire home/apt,3,3,2,Suburb,los_angeles,16.340641314499095,93.73908763835675
+853,Beautiful apartment in los_angeles,246.19729729649592,Entire home/apt,5,1,2,Suburb,los_angeles,73.97828759216972,7.577374601864619
+854,Beautiful apartment in los_angeles,182.7457549343763,Entire home/apt,4,3,1,Business District,los_angeles,51.81556503559699,101.08072756520818
+855,Beautiful apartment in los_angeles,298.06418484756756,Entire home/apt,4,3,2,Business District,los_angeles,61.603405033626245,19.25530243693919
+856,Beautiful apartment in los_angeles,81.102991172058,Shared room,4,1,1,Historic Area,los_angeles,64.62154992309439,-178.73693831828038
+857,Beautiful apartment in los_angeles,84.94079337357174,Private room,1,1,1,Business District,los_angeles,75.69511136043613,0.5569466197015913
+858,Beautiful apartment in los_angeles,105.34428841923,Entire home/apt,5,3,1,Suburb,los_angeles,-47.68717807640162,35.61244056397891
+859,Beautiful apartment in los_angeles,156.0622347647953,Private room,2,3,1,Downtown,los_angeles,-7.494114413261599,-84.33059129891849
+860,Beautiful apartment in los_angeles,98.6538812358375,Entire home/apt,1,2,1,Downtown,los_angeles,-20.66442001623963,-106.81431687300184
+861,Beautiful apartment in los_angeles,112.41686228474872,Entire home/apt,1,1,1,Downtown,los_angeles,-21.262140969569927,-81.42872586996553
+862,Beautiful apartment in los_angeles,181.0241761963644,Entire home/apt,4,2,1,Downtown,los_angeles,27.411057306393275,44.50598982643166
+863,Beautiful apartment in los_angeles,88.04140584430911,Private room,1,3,1,Downtown,los_angeles,-17.675449142806187,-127.4169186232011
+864,Beautiful apartment in los_angeles,93.3401993514949,Shared room,2,2,2,Business District,los_angeles,20.939455065096666,79.31818847861979
+865,Beautiful apartment in los_angeles,130.0730623504964,Entire home/apt,1,3,1,Suburb,los_angeles,-21.1897145289946,-27.837064453820602
+866,Beautiful apartment in los_angeles,134.77784645803393,Entire home/apt,1,2,1,Suburb,los_angeles,-33.99692710960386,-52.79477068608281
+867,Beautiful apartment in los_angeles,200.5007858610658,Entire home/apt,4,3,1,Historic Area,los_angeles,-26.446107880227466,110.60326500492704
+868,Beautiful apartment in los_angeles,104.96801260109397,Entire home/apt,5,3,2,Suburb,los_angeles,54.676270082476776,2.182769797149575
+869,Beautiful apartment in los_angeles,113.98600079395513,Private room,2,3,1,Historic Area,los_angeles,18.189186521200384,-43.77579797126586
+870,Beautiful apartment in los_angeles,179.08350581395032,Entire home/apt,4,1,1,Suburb,los_angeles,85.31959194299063,136.13569760181764
+871,Beautiful apartment in los_angeles,190.06971618916913,Private room,1,3,1,Historic Area,los_angeles,59.878120748351876,-47.42941240818874
+872,Beautiful apartment in los_angeles,221.4362233563294,Entire home/apt,2,1,1,Historic Area,los_angeles,-2.559490499872595,129.2401018596134
+873,Beautiful apartment in los_angeles,173.4560177432377,Entire home/apt,3,3,2,Suburb,los_angeles,-46.372259683066346,1.5115314465209906
+874,Beautiful apartment in los_angeles,156.51820299809134,Entire home/apt,1,2,2,Downtown,los_angeles,31.30364006192613,-105.1174449161974
+875,Beautiful apartment in los_angeles,178.75192033730772,Entire home/apt,5,3,1,Suburb,los_angeles,40.79628491614844,40.614547719990156
+876,Beautiful apartment in los_angeles,136.62935970557263,Private room,1,3,1,Suburb,los_angeles,-6.448323637447373,-77.28353054281395
+877,Beautiful apartment in los_angeles,136.26162028122607,Entire home/apt,5,2,2,Downtown,los_angeles,-48.61401616607567,-127.02415241656975
+878,Beautiful apartment in los_angeles,61.29448438606232,Entire home/apt,3,3,2,Suburb,los_angeles,10.30289721538773,-148.84942629679938
+879,Beautiful apartment in los_angeles,194.6707978344667,Private room,4,3,2,Historic Area,los_angeles,-44.310734575299605,-92.98895911292088
+880,Beautiful apartment in los_angeles,160.57294725258734,Shared room,4,3,2,Downtown,los_angeles,79.19969717347877,85.15967112078886
+881,Beautiful apartment in los_angeles,188.8519633184153,Private room,4,2,2,Downtown,los_angeles,23.199164646069505,121.67972005526735
+882,Beautiful apartment in los_angeles,20.0,Entire home/apt,2,3,2,Business District,los_angeles,-37.45242689954133,130.2195045534918
+883,Beautiful apartment in los_angeles,147.6449146053227,Entire home/apt,5,1,1,Historic Area,los_angeles,-51.16847609978558,-82.74662146442029
+884,Beautiful apartment in los_angeles,107.20592468111838,Private room,1,1,1,Historic Area,los_angeles,39.01019100932177,57.95025586032307
+885,Beautiful apartment in los_angeles,225.06812524101167,Private room,2,1,2,Suburb,los_angeles,37.40279044351553,-97.07253843062537
+886,Beautiful apartment in los_angeles,180.71084577419145,Entire home/apt,2,1,2,Suburb,los_angeles,17.483801671543475,44.194361028566505
+887,Beautiful apartment in los_angeles,161.71177054052802,Entire home/apt,1,2,2,Historic Area,los_angeles,20.57418453225985,139.39595749501086
+888,Beautiful apartment in los_angeles,128.4033515329488,Entire home/apt,3,3,1,Historic Area,los_angeles,18.69642050861215,-165.2782742632507
+889,Beautiful apartment in los_angeles,169.86041550658234,Entire home/apt,4,1,2,Historic Area,los_angeles,-25.1813795741069,174.6812403811462
+890,Beautiful apartment in los_angeles,103.59071853109478,Entire home/apt,3,3,1,Suburb,los_angeles,78.7345938013452,117.75163588504023
+891,Beautiful apartment in los_angeles,145.01373261571172,Entire home/apt,3,3,1,Historic Area,los_angeles,-3.7298764326748,94.19836186573144
+892,Beautiful apartment in los_angeles,121.081830650629,Entire home/apt,4,2,2,Historic Area,los_angeles,-86.34097797379383,68.89064173624479
+893,Beautiful apartment in los_angeles,263.3244827490846,Entire home/apt,3,3,2,Downtown,los_angeles,-27.294958370101426,97.29860000899623
+894,Beautiful apartment in los_angeles,223.49738780954203,Entire home/apt,2,1,1,Historic Area,los_angeles,-66.54913584343208,178.05432817459655
+895,Beautiful apartment in los_angeles,203.15237419914152,Entire home/apt,1,1,1,Business District,los_angeles,-24.590917611380988,97.26886696051463
+896,Beautiful apartment in los_angeles,75.48444889229211,Entire home/apt,2,2,1,Suburb,los_angeles,19.487247306431883,-53.423717519402274
+897,Beautiful apartment in los_angeles,193.20785561420269,Private room,2,1,2,Downtown,los_angeles,-85.92039458605366,41.01186705606116
+898,Beautiful apartment in los_angeles,159.38333375709686,Entire home/apt,5,1,2,Historic Area,los_angeles,66.63609562101632,-58.707714182459114
+899,Beautiful apartment in los_angeles,211.17300697580728,Private room,4,2,2,Historic Area,los_angeles,19.855641324271588,169.22355957240148
+900,Beautiful apartment in los_angeles,166.11975475634696,Private room,4,2,1,Downtown,los_angeles,-36.833062273380946,144.05030381725214
+901,Beautiful apartment in los_angeles,149.66411669808483,Entire home/apt,2,1,2,Downtown,los_angeles,-33.98306869362931,24.343281886618257
+902,Beautiful apartment in los_angeles,161.68921481682793,Entire home/apt,4,2,2,Downtown,los_angeles,-6.179728227092866,101.25855161764167
+903,Beautiful apartment in los_angeles,59.718335418872755,Entire home/apt,5,2,2,Business District,los_angeles,-45.34347491967717,147.48729946983502
+904,Beautiful apartment in los_angeles,111.62983639161013,Private room,1,1,1,Business District,los_angeles,-89.21845300302968,-92.30390508363865
+905,Beautiful apartment in los_angeles,168.6667769351636,Entire home/apt,3,1,2,Downtown,los_angeles,-85.21965932773263,28.61346849436967
+906,Beautiful apartment in los_angeles,206.96941792032914,Entire home/apt,4,2,2,Historic Area,los_angeles,-25.60667904503643,-6.582125069082593
+907,Beautiful apartment in los_angeles,122.47534418439409,Private room,2,3,2,Suburb,los_angeles,-67.6400982104505,97.77288774345891
+908,Beautiful apartment in los_angeles,147.95965600680333,Private room,4,3,2,Business District,los_angeles,-85.97453856352526,-43.53029231982168
+909,Beautiful apartment in los_angeles,69.95037776623049,Entire home/apt,2,1,2,Suburb,los_angeles,64.66846860627126,75.232670294949
+910,Beautiful apartment in los_angeles,222.965540667688,Private room,3,1,1,Suburb,los_angeles,-40.65528354428642,-34.922487955774386
+911,Beautiful apartment in los_angeles,205.68708661165604,Entire home/apt,4,3,1,Business District,los_angeles,0.5620638900242199,-140.0130487279785
+912,Beautiful apartment in los_angeles,182.60513092835993,Private room,3,2,1,Suburb,los_angeles,-57.706364845507835,-141.4362846210058
+913,Beautiful apartment in los_angeles,170.34030938154453,Entire home/apt,2,3,1,Historic Area,los_angeles,-81.5895049961228,-137.13972316085255
+914,Beautiful apartment in los_angeles,227.62745325733988,Private room,5,3,1,Business District,los_angeles,44.07593390794466,-168.29284466442175
+915,Beautiful apartment in los_angeles,109.74945043426415,Entire home/apt,5,1,2,Business District,los_angeles,-67.50776616357899,11.870341774837925
+916,Beautiful apartment in los_angeles,104.34192218366707,Entire home/apt,1,2,1,Suburb,los_angeles,-85.37095756734145,61.88496551414457
+917,Beautiful apartment in los_angeles,203.07598931282143,Entire home/apt,2,3,1,Suburb,los_angeles,15.701459087413767,-134.37777534275176
+918,Beautiful apartment in los_angeles,199.71566908540623,Private room,2,2,2,Downtown,los_angeles,-87.57583696413907,40.2688800797803
+919,Beautiful apartment in los_angeles,90.3252206955424,Entire home/apt,2,1,1,Business District,los_angeles,-11.468529934142111,35.18642817284831
+920,Beautiful apartment in los_angeles,123.43200592115669,Entire home/apt,5,3,1,Suburb,los_angeles,-38.009511273993084,-127.04614149712954
+921,Beautiful apartment in los_angeles,234.45465655386948,Entire home/apt,5,1,1,Historic Area,los_angeles,-32.504762711204485,-34.530264013945214
+922,Beautiful apartment in los_angeles,170.58336641079518,Entire home/apt,5,3,1,Business District,los_angeles,-89.29817223947464,91.84885551755423
+923,Beautiful apartment in los_angeles,189.3580759009086,Private room,4,2,2,Downtown,los_angeles,83.58229446890317,-173.96783080127585
+924,Beautiful apartment in los_angeles,92.04767287353218,Shared room,4,1,2,Historic Area,los_angeles,3.0533584470368282,-127.09876179658025
+925,Beautiful apartment in los_angeles,182.83222622685892,Private room,5,2,1,Downtown,los_angeles,13.052183947503082,178.49821475690806
+926,Beautiful apartment in los_angeles,79.02292271145599,Private room,3,3,1,Downtown,los_angeles,29.902047284165036,84.07616297366144
+927,Beautiful apartment in los_angeles,51.008931719965744,Entire home/apt,4,1,2,Historic Area,los_angeles,53.55392238895806,-12.913099481067917
+928,Beautiful apartment in los_angeles,186.3411980090434,Entire home/apt,4,2,1,Downtown,los_angeles,19.423640935651633,46.728508352985074
+929,Beautiful apartment in los_angeles,221.72225848172445,Entire home/apt,4,2,2,Downtown,los_angeles,47.1956589887956,124.6395494154508
+930,Beautiful apartment in los_angeles,137.31069621254161,Shared room,4,3,2,Downtown,los_angeles,-9.22764701468239,123.22965079930924
+931,Beautiful apartment in los_angeles,122.67246590727709,Private room,1,1,1,Downtown,los_angeles,-23.170474727192115,-63.10748323396544
+932,Beautiful apartment in los_angeles,235.5424328123185,Entire home/apt,4,2,1,Downtown,los_angeles,58.164103346793325,-3.1350878837193363
+933,Beautiful apartment in los_angeles,140.26083154426962,Entire home/apt,3,1,1,Business District,los_angeles,65.75589435122333,49.699834739511715
+934,Beautiful apartment in los_angeles,146.711563822137,Entire home/apt,1,1,1,Suburb,los_angeles,-65.19479943835192,-154.11711005474254
+935,Beautiful apartment in los_angeles,234.69786132201676,Entire home/apt,4,1,1,Business District,los_angeles,7.678833652811008,160.48677578067083
+936,Beautiful apartment in los_angeles,132.3207593485895,Private room,2,1,1,Business District,los_angeles,33.05563748750869,-24.212942761545747
+937,Beautiful apartment in los_angeles,117.2986195327567,Entire home/apt,1,3,1,Suburb,los_angeles,-74.95222740624597,-46.489562187146305
+938,Beautiful apartment in los_angeles,190.7754112068544,Private room,4,2,1,Suburb,los_angeles,77.32742701369529,146.55613012193731
+939,Beautiful apartment in los_angeles,114.4071922810442,Private room,3,1,1,Historic Area,los_angeles,3.6197590890835443,-137.4168064488823
+940,Beautiful apartment in los_angeles,142.7699230938909,Private room,5,2,1,Downtown,los_angeles,26.1823351170154,-165.86611294064093
+941,Beautiful apartment in los_angeles,84.04206991439004,Private room,4,2,2,Suburb,los_angeles,-57.91630534373634,66.60086842809861
+942,Beautiful apartment in los_angeles,159.26985441882564,Entire home/apt,2,2,1,Historic Area,los_angeles,-42.40175580802309,-41.39893148216251
+943,Beautiful apartment in los_angeles,153.40487436015465,Shared room,3,3,1,Historic Area,los_angeles,-68.21978099738358,95.21129117883811
+944,Beautiful apartment in los_angeles,198.4010137361572,Entire home/apt,1,1,2,Business District,los_angeles,-42.48023006630001,-155.32393985036802
+945,Beautiful apartment in los_angeles,192.86282683308656,Private room,3,1,2,Historic Area,los_angeles,-1.3685822474762261,-41.8474283272609
+946,Beautiful apartment in los_angeles,177.57590042347908,Entire home/apt,4,2,1,Downtown,los_angeles,60.05332790231333,-95.2829236633996
+947,Beautiful apartment in los_angeles,169.71278463905065,Entire home/apt,2,2,2,Business District,los_angeles,6.070214703665428,86.25835186077501
+948,Beautiful apartment in los_angeles,146.33729431238294,Entire home/apt,3,3,1,Suburb,los_angeles,-45.996552318402706,-98.21876024614627
+949,Beautiful apartment in los_angeles,180.47779844979016,Entire home/apt,3,3,2,Business District,los_angeles,-81.96820651966897,-15.139679481232264
+950,Beautiful apartment in los_angeles,94.38339131655064,Private room,5,2,2,Business District,los_angeles,21.954570463260808,114.79591840921626
+951,Beautiful apartment in los_angeles,32.55169640728455,Private room,5,1,2,Downtown,los_angeles,-14.371218474003356,149.54059276720903
+952,Beautiful apartment in los_angeles,208.09588356064467,Entire home/apt,4,3,1,Downtown,los_angeles,87.18369602707261,80.13808571967996
+953,Beautiful apartment in los_angeles,183.70802311239567,Entire home/apt,1,1,2,Business District,los_angeles,50.35677937410472,-25.477771848136683
+954,Beautiful apartment in los_angeles,143.65067828600425,Private room,1,3,2,Suburb,los_angeles,55.505307469206485,25.914914907383917
+955,Beautiful apartment in los_angeles,203.72793042229932,Entire home/apt,2,1,2,Downtown,los_angeles,-87.79769588152858,68.28838097489779
+956,Beautiful apartment in los_angeles,113.42512915267363,Private room,4,2,2,Business District,los_angeles,50.003159922730276,134.97574556668252
+957,Beautiful apartment in los_angeles,114.72537339584248,Entire home/apt,1,3,2,Downtown,los_angeles,-54.969604078411294,139.88663451370502
+958,Beautiful apartment in los_angeles,107.79311381529163,Private room,3,2,2,Downtown,los_angeles,15.443257011895057,155.14901693580492
+959,Beautiful apartment in los_angeles,178.38109875579423,Shared room,4,3,1,Historic Area,los_angeles,-9.46411698317064,111.85599560665759
+960,Beautiful apartment in los_angeles,70.85209613926236,Entire home/apt,3,2,1,Suburb,los_angeles,12.88869310398239,-127.15274306099995
+961,Beautiful apartment in los_angeles,111.65191966089793,Entire home/apt,2,3,1,Business District,los_angeles,-65.98016470386068,89.15023201904751
+962,Beautiful apartment in los_angeles,164.48575116180677,Private room,4,3,2,Business District,los_angeles,-7.759497345993665,113.25325448275834
+963,Beautiful apartment in los_angeles,89.79244620386945,Private room,2,3,2,Historic Area,los_angeles,-83.34995652870064,136.03371396349814
+964,Beautiful apartment in los_angeles,116.98447971694074,Shared room,5,1,2,Business District,los_angeles,-82.62011733126646,152.9340820624173
+965,Beautiful apartment in los_angeles,39.42162114427181,Entire home/apt,2,1,1,Business District,los_angeles,28.392863539332566,3.2975328666410633
+966,Beautiful apartment in los_angeles,180.29033247007686,Entire home/apt,5,3,2,Historic Area,los_angeles,81.30570722499237,55.83337024475176
+967,Beautiful apartment in los_angeles,115.60824033288606,Entire home/apt,4,2,2,Historic Area,los_angeles,49.93072536686097,-176.56100041789114
+968,Beautiful apartment in los_angeles,95.03593749294228,Entire home/apt,3,2,2,Business District,los_angeles,-5.551959497224132,26.202084369276236
+969,Beautiful apartment in los_angeles,85.24886370207125,Private room,3,3,2,Historic Area,los_angeles,-79.94326678337288,-9.648582813381722
+970,Beautiful apartment in los_angeles,129.089324389745,Entire home/apt,3,1,2,Downtown,los_angeles,-81.89637309772124,166.43017609012782
+971,Beautiful apartment in los_angeles,70.99222065542801,Private room,2,1,2,Downtown,los_angeles,-61.579393000549544,144.61534749698177
+972,Beautiful apartment in los_angeles,247.11898385743336,Private room,4,1,1,Downtown,los_angeles,85.6458907081248,107.13741459601886
+973,Beautiful apartment in los_angeles,30.76276914155072,Shared room,4,1,1,Downtown,los_angeles,-18.24100804059063,-159.48209357270397
+974,Beautiful apartment in los_angeles,127.46904251067551,Entire home/apt,5,2,1,Historic Area,los_angeles,61.813312537076115,-35.26961677800003
+975,Beautiful apartment in los_angeles,155.34534646456274,Entire home/apt,4,3,2,Suburb,los_angeles,36.92563901074746,70.57519999004165
+976,Beautiful apartment in los_angeles,111.23104979317228,Private room,3,3,1,Suburb,los_angeles,18.977158658891923,-169.3221323168588
+977,Beautiful apartment in los_angeles,160.60658686465578,Entire home/apt,4,3,2,Business District,los_angeles,80.6087000976735,-95.10703496899158
+978,Beautiful apartment in los_angeles,110.01992125269193,Private room,5,2,2,Suburb,los_angeles,-48.525917288576046,139.50258844252636
+979,Beautiful apartment in los_angeles,226.50472318365746,Private room,4,1,1,Downtown,los_angeles,-8.119860755552352,-133.2789237722073
+980,Beautiful apartment in los_angeles,94.05614929451116,Entire home/apt,4,1,2,Historic Area,los_angeles,65.65013382142718,-161.50553843808808
+981,Beautiful apartment in los_angeles,32.438802932584025,Entire home/apt,3,2,1,Downtown,los_angeles,9.31703537560388,29.010872262480916
+982,Beautiful apartment in los_angeles,85.07500747733391,Entire home/apt,4,2,1,Downtown,los_angeles,-45.639874867300016,160.7272615540009
+983,Beautiful apartment in los_angeles,169.32473874068563,Private room,2,3,1,Historic Area,los_angeles,-52.395044968390174,120.4649063671099
+984,Beautiful apartment in los_angeles,144.10378102255677,Entire home/apt,5,3,2,Downtown,los_angeles,45.51858018761419,170.91810169954402
+985,Beautiful apartment in los_angeles,187.60664539910584,Private room,5,2,2,Downtown,los_angeles,-87.69799903462403,91.26833533064973
+986,Beautiful apartment in los_angeles,175.08723083554833,Private room,5,2,2,Historic Area,los_angeles,74.55457393251893,-22.546881329554225
+987,Beautiful apartment in los_angeles,118.1859825137398,Entire home/apt,4,2,1,Historic Area,los_angeles,-86.68476213926346,160.78191825235467
+988,Beautiful apartment in los_angeles,125.54582531022265,Shared room,2,1,1,Business District,los_angeles,23.578028438526744,-26.41201975680775
+989,Beautiful apartment in los_angeles,130.7335612173387,Private room,5,3,1,Business District,los_angeles,18.85463305956131,-53.96593811607204
+990,Beautiful apartment in los_angeles,244.21730417483263,Private room,1,2,2,Downtown,los_angeles,14.114007189860587,-18.649469603723816
+991,Beautiful apartment in los_angeles,184.54111573436847,Entire home/apt,3,2,2,Business District,los_angeles,-4.618250843984001,113.03062357768721
+992,Beautiful apartment in los_angeles,244.58434495892527,Entire home/apt,1,1,2,Suburb,los_angeles,63.43745988395,150.3696779455998
+993,Beautiful apartment in los_angeles,192.0389686170907,Entire home/apt,1,2,2,Suburb,los_angeles,28.67991665228716,-51.2344404145168
+994,Beautiful apartment in los_angeles,146.82083025392242,Entire home/apt,5,3,1,Downtown,los_angeles,50.73521066989085,-13.590915648385504
+995,Beautiful apartment in los_angeles,99.03192565071676,Entire home/apt,1,1,2,Business District,los_angeles,-69.20607492374583,143.3978363895779
+996,Beautiful apartment in los_angeles,160.07598355743718,Private room,1,2,2,Downtown,los_angeles,-81.01824525766037,-163.0642807696792
+997,Beautiful apartment in los_angeles,146.9565413891885,Entire home/apt,2,3,1,Business District,los_angeles,-84.86486839263985,102.19272988098652
+998,Beautiful apartment in los_angeles,145.3176357330893,Shared room,3,3,2,Historic Area,los_angeles,-63.5029226147533,-16.48160703563792
+999,Beautiful apartment in los_angeles,139.5450461550375,Entire home/apt,4,1,2,Historic Area,los_angeles,30.061420245794835,-44.45339362211834

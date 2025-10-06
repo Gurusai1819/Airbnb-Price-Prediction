@@ -1,0 +1,11 @@
+# Large data files
+data/processed_airbnb_data.csv
+data/*.csv
+
+# Model files (too large for Git)
+models/*.pkl
+models/*.joblib
+
+# Large files in general
+*.pkl
+*.joblib

@@ -1,0 +1,1001 @@
+id,name,price,room_type,accommodates,bedrooms,bathrooms,neighbourhood,city,latitude,longitude
+0,Beautiful apartment in sydney,171.67318370967632,Private room,1,3,1,Downtown,sydney,-71.34813667350471,105.24344825317047
+1,Beautiful apartment in sydney,183.36972190289174,Private room,5,3,1,Business District,sydney,69.1497186924222,-122.06078370891916
+2,Beautiful apartment in sydney,74.05024183713988,Entire home/apt,5,2,1,Suburb,sydney,-2.3370324884839704,-42.7182781257643
+3,Beautiful apartment in sydney,96.13055180505316,Entire home/apt,4,3,1,Business District,sydney,-11.022763883955534,-12.14127340767945
+4,Beautiful apartment in sydney,205.36552669696712,Private room,3,1,1,Business District,sydney,-16.675735601228354,-72.55497797563746
+5,Beautiful apartment in sydney,146.9565215034471,Entire home/apt,4,1,1,Business District,sydney,-24.297448705342987,-46.337179532947744
+6,Beautiful apartment in sydney,128.79617033165107,Private room,4,1,1,Downtown,sydney,4.680972649546945,-151.88213270720942
+7,Beautiful apartment in sydney,136.82502635369806,Entire home/apt,5,1,1,Suburb,sydney,18.817420790106752,-108.72590779815913
+8,Beautiful apartment in sydney,136.8147347211723,Private room,4,2,1,Business District,sydney,-6.042203356867944,-59.221180680865785
+9,Beautiful apartment in sydney,177.89688907621868,Entire home/apt,5,1,2,Downtown,sydney,71.396669421908,106.52055596392836
+10,Beautiful apartment in sydney,94.59918030096165,Entire home/apt,2,1,2,Business District,sydney,-32.82097886469049,-114.300952256569
+11,Beautiful apartment in sydney,151.23888732483806,Private room,1,1,1,Historic Area,sydney,14.096134221620645,-55.20946536567912
+12,Beautiful apartment in sydney,162.3058864725202,Entire home/apt,3,1,2,Suburb,sydney,-36.008294365082655,-156.62869624910334
+13,Beautiful apartment in sydney,169.81339582827516,Entire home/apt,2,2,2,Downtown,sydney,45.60300428265617,20.55756413757814
+14,Beautiful apartment in sydney,161.14319981051466,Entire home/apt,1,2,1,Historic Area,sydney,-71.61820212091759,40.050319730734
+15,Beautiful apartment in sydney,175.79531151570143,Entire home/apt,1,3,1,Business District,sydney,-56.03418057684014,131.58592684638012
+16,Beautiful apartment in sydney,121.36519244708435,Entire home/apt,3,2,2,Historic Area,sydney,54.21625378685113,114.88175946070703
+17,Beautiful apartment in sydney,102.90986338375222,Shared room,4,2,1,Historic Area,sydney,-57.02443286048303,-77.26393631380301
+18,Beautiful apartment in sydney,272.8502221625257,Private room,1,2,1,Downtown,sydney,22.634342315053217,-130.6966718916505
+19,Beautiful apartment in sydney,134.93676577128818,Entire home/apt,3,3,1,Suburb,sydney,84.64382134275544,-123.81005440425466
+20,Beautiful apartment in sydney,140.7772764672716,Private room,5,1,2,Suburb,sydney,4.1203104778738435,168.82701949456003
+21,Beautiful apartment in sydney,183.8920048858942,Entire home/apt,1,3,2,Downtown,sydney,-56.268639658787535,62.36129304264864
+22,Beautiful apartment in sydney,229.80446460971206,Entire home/apt,1,1,2,Business District,sydney,-32.275611775325245,-164.67451639083384
+23,Beautiful apartment in sydney,122.77359415326521,Entire home/apt,4,2,1,Historic Area,sydney,58.222453761762864,-130.75946818376593
+24,Beautiful apartment in sydney,100.05923659052371,Private room,4,1,1,Suburb,sydney,-26.701035638404733,-5.111976563655929
+25,Beautiful apartment in sydney,87.89233246041948,Private room,5,3,1,Suburb,sydney,40.23204462536643,-105.18163045447687
+26,Beautiful apartment in sydney,229.65531107514627,Entire home/apt,1,1,1,Historic Area,sydney,49.92301131912183,109.31723460000677
+27,Beautiful apartment in sydney,98.09465067694829,Entire home/apt,4,1,1,Business District,sydney,0.2129125041295481,26.358162324971346
+28,Beautiful apartment in sydney,148.62220317422165,Entire home/apt,3,2,2,Historic Area,sydney,50.97840918595003,40.54759480414742
+29,Beautiful apartment in sydney,101.13575839785155,Entire home/apt,1,1,1,Downtown,sydney,-32.957459202921406,-13.382802702283755
+30,Beautiful apartment in sydney,77.5822041020848,Entire home/apt,3,1,2,Downtown,sydney,2.9087364089530467,-87.81740084652643
+31,Beautiful apartment in sydney,135.3812323453157,Entire home/apt,2,2,1,Business District,sydney,33.58048751498529,32.18530075291676
+32,Beautiful apartment in sydney,103.11066668294198,Private room,5,3,2,Suburb,sydney,-59.74683348521153,78.10921661786347
+33,Beautiful apartment in sydney,115.41857872883436,Private room,4,2,1,Suburb,sydney,-40.74804587120585,-46.45869205313991
+34,Beautiful apartment in sydney,250.3052548708702,Entire home/apt,2,1,1,Business District,sydney,27.366588610857377,1.7797070224207232
+35,Beautiful apartment in sydney,171.24480520862014,Entire home/apt,4,2,1,Business District,sydney,27.964821569319625,122.28622936993196
+36,Beautiful apartment in sydney,196.57347597769945,Private room,2,2,1,Downtown,sydney,-1.205523638463788,-126.4745657439143
+37,Beautiful apartment in sydney,191.23297814246263,Private room,4,1,2,Downtown,sydney,53.20536422078169,16.28079093867612
+38,Beautiful apartment in sydney,144.95695384604875,Entire home/apt,5,3,1,Business District,sydney,-3.2301176391043924,-54.57144174147787
+39,Beautiful apartment in sydney,128.01408203111882,Entire home/apt,1,2,2,Suburb,sydney,68.63800777447199,73.00611295820298
+40,Beautiful apartment in sydney,162.44673059305583,Private room,3,3,2,Historic Area,sydney,42.462617556950164,-173.2283124615379
+41,Beautiful apartment in sydney,158.42253849662472,Private room,2,2,2,Historic Area,sydney,-33.354924605398566,61.37038792914794
+42,Beautiful apartment in sydney,121.55972914173459,Entire home/apt,3,1,1,Historic Area,sydney,-18.85427847278001,-142.95681575417254
+43,Beautiful apartment in sydney,156.49239152334303,Entire home/apt,3,1,1,Downtown,sydney,30.18360343857222,-156.68360892228313
+44,Beautiful apartment in sydney,114.6835146651854,Entire home/apt,4,2,2,Business District,sydney,71.00147138822842,80.86438834510068
+45,Beautiful apartment in sydney,141.427103467958,Entire home/apt,1,2,1,Suburb,sydney,-57.83242811336843,50.523175045466445
+46,Beautiful apartment in sydney,133.23582627413316,Private room,4,2,2,Downtown,sydney,2.6394369735564283,142.17693512135713
+47,Beautiful apartment in sydney,86.55637036971105,Entire home/apt,3,1,2,Business District,sydney,-68.61880416161219,7.07578408823224
+48,Beautiful apartment in sydney,32.442089344391505,Private room,5,2,1,Business District,sydney,-39.69807204237638,10.808793189780147
+49,Beautiful apartment in sydney,103.04683750301504,Entire home/apt,1,1,1,Historic Area,sydney,33.47664467278362,74.5264208075582
+50,Beautiful apartment in sydney,240.20523322931507,Entire home/apt,1,2,2,Historic Area,sydney,-76.0077656553309,-63.57687251282958
+51,Beautiful apartment in sydney,134.5159108981636,Private room,3,1,2,Suburb,sydney,29.224544739992538,-166.71151604810427
+52,Beautiful apartment in sydney,188.7984080448202,Private room,4,2,1,Suburb,sydney,72.14600177015348,-97.18350274113918
+53,Beautiful apartment in sydney,43.777742845332085,Shared room,5,3,1,Historic Area,sydney,84.4866523833239,-94.31517171730802
+54,Beautiful apartment in sydney,99.58569660178361,Entire home/apt,2,3,1,Historic Area,sydney,-51.00620381540721,-59.16281389985021
+55,Beautiful apartment in sydney,82.27551913188248,Entire home/apt,4,1,2,Business District,sydney,44.80163218941766,159.64658389456667
+56,Beautiful apartment in sydney,139.88499949564425,Shared room,1,2,2,Suburb,sydney,76.74668076699535,109.74340751873325
+57,Beautiful apartment in sydney,271.0977740267622,Private room,4,3,2,Business District,sydney,-73.55352404710152,156.94424827386916
+58,Beautiful apartment in sydney,173.01194716139588,Private room,2,2,1,Suburb,sydney,-15.475750471943044,179.49945244068016
+59,Beautiful apartment in sydney,234.78062666390434,Entire home/apt,5,2,2,Suburb,sydney,75.49375803698987,-23.839558528663986
+60,Beautiful apartment in sydney,137.27816361571684,Entire home/apt,5,2,2,Downtown,sydney,-53.49825031413058,-98.25360599509034
+61,Beautiful apartment in sydney,218.2434686927536,Entire home/apt,2,3,2,Historic Area,sydney,78.07692308181151,21.601498051889678
+62,Beautiful apartment in sydney,253.66283533414452,Private room,2,1,1,Downtown,sydney,4.894572795800116,137.20838902132277
+63,Beautiful apartment in sydney,144.5315466794771,Private room,3,3,2,Suburb,sydney,-72.01924514323997,-12.33653003475186
+64,Beautiful apartment in sydney,123.03676443863176,Entire home/apt,1,1,1,Business District,sydney,-9.022082984007298,1.943748926011267
+65,Beautiful apartment in sydney,84.10945315049236,Entire home/apt,3,3,2,Suburb,sydney,-31.272984815928083,-131.60192186598238
+66,Beautiful apartment in sydney,134.54698707115153,Entire home/apt,4,2,2,Downtown,sydney,-39.20325110067451,-28.63602267560603
+67,Beautiful apartment in sydney,154.09483376003956,Entire home/apt,2,2,1,Historic Area,sydney,7.46560361406307,-40.68186846891186
+68,Beautiful apartment in sydney,251.54768086745744,Entire home/apt,3,2,1,Business District,sydney,-2.9533156646633927,-53.39213896843813
+69,Beautiful apartment in sydney,85.25130129519567,Private room,1,3,1,Suburb,sydney,-3.245911268383452,139.42752117271192
+70,Beautiful apartment in sydney,152.9830946848489,Entire home/apt,1,3,2,Suburb,sydney,-74.13448840143924,-158.65148404356015
+71,Beautiful apartment in sydney,59.28459393051915,Entire home/apt,2,1,1,Historic Area,sydney,54.417272584884586,169.9729858430449
+72,Beautiful apartment in sydney,128.6618585580716,Entire home/apt,3,3,2,Suburb,sydney,-3.340923235956865,-177.03114290167102
+73,Beautiful apartment in sydney,165.56976787060094,Private room,5,1,2,Suburb,sydney,57.76304916633737,160.41384502193125
+74,Beautiful apartment in sydney,175.6291576344279,Entire home/apt,2,3,1,Historic Area,sydney,58.42703547917105,17.297101021875676
+75,Beautiful apartment in sydney,179.4511539820961,Private room,4,2,1,Downtown,sydney,-32.91564152735223,72.8802879840417
+76,Beautiful apartment in sydney,169.87020164434227,Private room,3,3,1,Downtown,sydney,-89.21766531462977,-112.63217410975564
+77,Beautiful apartment in sydney,179.02109700481205,Entire home/apt,3,2,1,Downtown,sydney,74.02422194246131,55.51615404597851
+78,Beautiful apartment in sydney,152.28695645013318,Entire home/apt,2,3,2,Downtown,sydney,46.92504475552326,137.50476066998374
+79,Beautiful apartment in sydney,97.60668470055143,Private room,3,1,2,Business District,sydney,-70.69464777177521,-129.78714965988542
+80,Beautiful apartment in sydney,57.41715181599719,Entire home/apt,3,3,1,Business District,sydney,36.310866120558245,-134.2506195816156
+81,Beautiful apartment in sydney,122.66560891313915,Entire home/apt,4,2,1,Historic Area,sydney,-86.39581163960149,-70.5679527061898
+82,Beautiful apartment in sydney,143.2692283468385,Private room,4,3,2,Historic Area,sydney,-85.00336754027427,-121.77867870885666
+83,Beautiful apartment in sydney,212.69658985877402,Private room,5,1,2,Historic Area,sydney,4.648183127611645,-140.16749468639506
+84,Beautiful apartment in sydney,144.96991624219066,Entire home/apt,4,1,1,Business District,sydney,-72.71326273745761,64.19485295470503
+85,Beautiful apartment in sydney,140.17154828916537,Entire home/apt,5,1,2,Suburb,sydney,83.58057404728538,-103.02241899150332
+86,Beautiful apartment in sydney,169.27635634208897,Private room,4,1,2,Business District,sydney,70.88962079704726,60.125363784715034
+87,Beautiful apartment in sydney,136.49940062743988,Entire home/apt,5,3,2,Downtown,sydney,26.966165624619265,130.2945217616939
+88,Beautiful apartment in sydney,190.52709994734693,Entire home/apt,4,1,2,Downtown,sydney,-78.53238524910361,54.7289249086802
+89,Beautiful apartment in sydney,248.9666809191939,Entire home/apt,4,3,2,Suburb,sydney,-31.52965359472828,-137.02785483045568
+90,Beautiful apartment in sydney,259.53927571053504,Entire home/apt,2,3,2,Historic Area,sydney,-23.0898603769121,26.48792665708021
+91,Beautiful apartment in sydney,154.85203136222447,Shared room,4,3,2,Business District,sydney,-3.4416295508340653,-38.29367368384169
+92,Beautiful apartment in sydney,166.8446182347724,Private room,5,1,2,Suburb,sydney,-59.5974826788386,-56.38646277990189
+93,Beautiful apartment in sydney,228.94280601867416,Private room,2,1,1,Suburb,sydney,13.95209570349526,-65.32867129326041
+94,Beautiful apartment in sydney,142.50189885518645,Shared room,5,3,2,Business District,sydney,-11.561283376339816,154.5956005750724
+95,Beautiful apartment in sydney,183.95960709620897,Entire home/apt,4,3,1,Suburb,sydney,80.51345341071453,87.30268440398197
+96,Beautiful apartment in sydney,93.24199351570874,Entire home/apt,4,3,1,Historic Area,sydney,78.51514133253943,-131.8144357510938
+97,Beautiful apartment in sydney,134.4580425862501,Entire home/apt,5,2,1,Business District,sydney,11.78531196119502,-8.638027296313055
+98,Beautiful apartment in sydney,207.80573083226534,Entire home/apt,3,2,1,Business District,sydney,25.982880478296337,-65.43969290858895
+99,Beautiful apartment in sydney,114.09021831061884,Entire home/apt,2,1,1,Suburb,sydney,-65.19663580072637,172.05779251654496
+100,Beautiful apartment in sydney,143.5974410635161,Entire home/apt,2,2,2,Historic Area,sydney,-49.80181700876911,172.090430263141
+101,Beautiful apartment in sydney,71.28951771989402,Entire home/apt,4,3,1,Historic Area,sydney,72.12877275634372,-64.96758924010742
+102,Beautiful apartment in sydney,250.28841472548186,Entire home/apt,2,3,2,Downtown,sydney,35.849866121232296,-53.2392781876363
+103,Beautiful apartment in sydney,213.15140349084515,Entire home/apt,5,1,1,Business District,sydney,-55.90256448904604,35.789114569156425
+104,Beautiful apartment in sydney,159.4049783076374,Entire home/apt,4,1,2,Downtown,sydney,12.637855093180121,-7.44947484209996
+105,Beautiful apartment in sydney,175.37564360411642,Entire home/apt,2,2,2,Historic Area,sydney,78.25702508810082,-103.28368602296109
+106,Beautiful apartment in sydney,169.79490534716842,Entire home/apt,1,3,1,Historic Area,sydney,-27.86920089085735,57.74838011590009
+107,Beautiful apartment in sydney,219.2155876515393,Entire home/apt,2,1,2,Downtown,sydney,-56.55233240656465,-59.71368820491416
+108,Beautiful apartment in sydney,124.05999788143137,Shared room,5,1,1,Business District,sydney,79.5645498436377,55.337939399580335
+109,Beautiful apartment in sydney,186.6133809964116,Private room,2,2,2,Downtown,sydney,-6.97223514742214,-41.8746519619921
+110,Beautiful apartment in sydney,203.87082494260866,Entire home/apt,3,1,2,Historic Area,sydney,-14.896440240702034,72.0755617882578
+111,Beautiful apartment in sydney,210.76629852382285,Shared room,3,2,1,Historic Area,sydney,-41.83790403730496,60.407809520274185
+112,Beautiful apartment in sydney,37.03145580841512,Shared room,4,3,2,Suburb,sydney,70.48535309048597,3.1725921315602648
+113,Beautiful apartment in sydney,120.03627608674277,Entire home/apt,3,2,2,Suburb,sydney,62.21101804012352,73.70639665589908
+114,Beautiful apartment in sydney,99.0414689349048,Entire home/apt,5,1,2,Downtown,sydney,-17.461728101384267,-14.052356556474507
+115,Beautiful apartment in sydney,157.47941427853428,Shared room,1,2,2,Suburb,sydney,-84.4896096185258,-138.19021212595575
+116,Beautiful apartment in sydney,49.19848902428639,Private room,1,2,2,Historic Area,sydney,-9.602742508894877,-114.44174879855233
+117,Beautiful apartment in sydney,47.71885545271985,Entire home/apt,4,3,2,Business District,sydney,-57.44555701559041,-91.44247170037937
+118,Beautiful apartment in sydney,258.504749593813,Private room,4,2,1,Business District,sydney,-64.30786737320139,-157.23758583874923
+119,Beautiful apartment in sydney,180.884469413167,Entire home/apt,3,1,2,Downtown,sydney,-19.243149858823756,76.09723942704125
+120,Beautiful apartment in sydney,156.0504621599406,Entire home/apt,5,1,1,Suburb,sydney,-72.1661512779671,-47.739518340617394
+121,Beautiful apartment in sydney,168.18363239194912,Entire home/apt,3,3,2,Downtown,sydney,82.3436112476997,-146.331613322281
+122,Beautiful apartment in sydney,157.317046187459,Entire home/apt,5,3,1,Suburb,sydney,-81.44294727936928,115.18492346120888
+123,Beautiful apartment in sydney,199.8675328275763,Entire home/apt,5,3,2,Business District,sydney,-17.753467068229114,66.11554240688696
+124,Beautiful apartment in sydney,118.37779039680106,Private room,1,1,1,Suburb,sydney,-60.71351363429492,-17.199274634027688
+125,Beautiful apartment in sydney,159.33074130367845,Entire home/apt,5,2,2,Suburb,sydney,33.98603787517611,-90.92687936661568
+126,Beautiful apartment in sydney,161.37106339688577,Entire home/apt,2,1,1,Downtown,sydney,-75.81393914137888,-125.37147823457516
+127,Beautiful apartment in sydney,97.65710207708311,Entire home/apt,5,1,1,Business District,sydney,8.425003357554175,-14.98529096817768
+128,Beautiful apartment in sydney,213.8491529531526,Entire home/apt,1,3,1,Suburb,sydney,49.158269136348764,138.68846748380247
+129,Beautiful apartment in sydney,127.71616300492953,Shared room,3,3,2,Business District,sydney,81.01077030881473,-112.17768362209083
+130,Beautiful apartment in sydney,200.87108349044505,Entire home/apt,5,2,2,Suburb,sydney,35.73496133449427,24.71732243693566
+131,Beautiful apartment in sydney,155.74563631857401,Entire home/apt,2,2,2,Business District,sydney,-72.09148362577497,166.20695828001215
+132,Beautiful apartment in sydney,231.6792416204529,Entire home/apt,4,2,1,Suburb,sydney,-74.06630105145462,49.36196691526064
+133,Beautiful apartment in sydney,97.9310455739238,Entire home/apt,3,2,2,Historic Area,sydney,41.687648736851855,-21.612697143887402
+134,Beautiful apartment in sydney,95.76205992447751,Entire home/apt,4,1,1,Business District,sydney,-51.24070709937564,77.89427025800705
+135,Beautiful apartment in sydney,104.71522044978457,Entire home/apt,2,2,2,Historic Area,sydney,-9.496924446015214,116.84805084673434
+136,Beautiful apartment in sydney,156.6647775257187,Entire home/apt,1,1,1,Historic Area,sydney,85.79179824324461,32.585867239263166
+137,Beautiful apartment in sydney,227.07341978891026,Entire home/apt,1,1,1,Historic Area,sydney,57.58322371269762,133.85964923747736
+138,Beautiful apartment in sydney,229.65468090826252,Private room,3,2,1,Suburb,sydney,62.38680431403611,5.253033375265545
+139,Beautiful apartment in sydney,34.50156997807801,Entire home/apt,5,2,2,Business District,sydney,64.93858285105415,118.81044079425237
+140,Beautiful apartment in sydney,162.48535806112693,Entire home/apt,5,1,1,Suburb,sydney,21.518161221880433,162.72692654605027
+141,Beautiful apartment in sydney,20.0,Private room,4,3,2,Suburb,sydney,43.908106295246114,0.44764812846614177
+142,Beautiful apartment in sydney,189.75158968925174,Private room,1,2,1,Business District,sydney,-25.387035365828297,37.80061761071707
+143,Beautiful apartment in sydney,205.90847074476034,Entire home/apt,5,3,2,Downtown,sydney,89.72032078311312,39.40831546194059
+144,Beautiful apartment in sydney,147.98778626539072,Shared room,5,1,1,Suburb,sydney,-39.668009462163894,101.31655089538464
+145,Beautiful apartment in sydney,154.19907887473772,Private room,1,3,1,Historic Area,sydney,16.201332594633513,116.26770246387218
+146,Beautiful apartment in sydney,153.681944647012,Entire home/apt,1,1,1,Suburb,sydney,-39.2288979021852,-170.19744616581815
+147,Beautiful apartment in sydney,110.77790406293768,Entire home/apt,2,3,2,Downtown,sydney,-69.82721089918684,84.00944307253963
+148,Beautiful apartment in sydney,171.585289266074,Entire home/apt,4,3,1,Historic Area,sydney,12.165446671861801,102.17348806688557
+149,Beautiful apartment in sydney,138.42959991733713,Entire home/apt,1,3,1,Suburb,sydney,-26.39723924409485,72.15459820496528
+150,Beautiful apartment in sydney,196.51458546448092,Entire home/apt,2,1,2,Business District,sydney,14.979468154209783,76.9304373563146
+151,Beautiful apartment in sydney,144.31865327403852,Entire home/apt,1,1,2,Historic Area,sydney,10.562125799698705,-165.094970693663
+152,Beautiful apartment in sydney,106.94884467558705,Private room,3,1,1,Downtown,sydney,7.606211245841081,-20.866081698393828
+153,Beautiful apartment in sydney,73.20676645672448,Entire home/apt,3,2,2,Suburb,sydney,-67.8057980316247,114.54467389982665
+154,Beautiful apartment in sydney,56.7967587472144,Entire home/apt,3,1,2,Business District,sydney,-10.767460616935722,156.24257086623732
+155,Beautiful apartment in sydney,215.62546719772178,Entire home/apt,1,2,1,Historic Area,sydney,56.16070909178251,-97.39154859410348
+156,Beautiful apartment in sydney,127.11053235704904,Private room,5,1,2,Historic Area,sydney,-33.27417080196555,28.510178527006218
+157,Beautiful apartment in sydney,166.92870950408243,Private room,5,2,1,Business District,sydney,-10.110329047428266,109.5588862382101
+158,Beautiful apartment in sydney,239.16149458722595,Entire home/apt,3,3,1,Downtown,sydney,-1.1103137423517495,90.86675142930687
+159,Beautiful apartment in sydney,121.85978343510544,Entire home/apt,4,3,1,Historic Area,sydney,65.29163626651405,42.80044211282848
+160,Beautiful apartment in sydney,118.62612578094232,Entire home/apt,2,1,2,Downtown,sydney,28.00795846068341,-173.27117222567992
+161,Beautiful apartment in sydney,143.3919123822338,Private room,3,2,2,Downtown,sydney,-71.96354372928349,80.59890244016373
+162,Beautiful apartment in sydney,151.47163502099963,Entire home/apt,2,3,1,Business District,sydney,65.73077744490382,98.36730118037337
+163,Beautiful apartment in sydney,244.37756751279233,Entire home/apt,2,3,1,Historic Area,sydney,59.77187558677619,80.22582238522858
+164,Beautiful apartment in sydney,228.29102970470566,Entire home/apt,3,2,2,Suburb,sydney,45.65627650785157,95.69129813638443
+165,Beautiful apartment in sydney,181.04377079533737,Private room,5,1,2,Business District,sydney,-6.1095567026092255,-24.870638635610305
+166,Beautiful apartment in sydney,222.4706884498434,Entire home/apt,4,3,1,Business District,sydney,46.35816902744523,177.75077253314072
+167,Beautiful apartment in sydney,141.0890493716072,Shared room,3,1,1,Downtown,sydney,-3.826428724303696,97.4832897141572
+168,Beautiful apartment in sydney,164.9582283594239,Entire home/apt,2,1,1,Suburb,sydney,42.59223617888932,28.324801900794796
+169,Beautiful apartment in sydney,134.92431777306524,Entire home/apt,1,2,2,Business District,sydney,68.41982969505654,156.3088571087846
+170,Beautiful apartment in sydney,85.48158087101802,Entire home/apt,1,2,1,Downtown,sydney,70.29748532350743,146.95140220488662
+171,Beautiful apartment in sydney,210.19373708967976,Private room,2,3,2,Historic Area,sydney,-8.175856646258168,113.2441435203354
+172,Beautiful apartment in sydney,176.58493669949303,Private room,3,2,1,Downtown,sydney,64.68168228336526,22.930170834155888
+173,Beautiful apartment in sydney,150.90367367118318,Private room,5,3,2,Suburb,sydney,-71.73767150861164,9.756366892816857
+174,Beautiful apartment in sydney,149.87660753439124,Private room,3,3,2,Suburb,sydney,-71.67250485237942,-61.66514448917253
+175,Beautiful apartment in sydney,74.68925645467458,Private room,4,3,1,Downtown,sydney,8.688050436146398,-89.68392752257859
+176,Beautiful apartment in sydney,101.12623334236423,Private room,1,1,2,Historic Area,sydney,27.332031322128415,4.449426111031158
+177,Beautiful apartment in sydney,166.80765850570123,Entire home/apt,2,1,2,Suburb,sydney,-62.46112032388751,28.00143421631057
+178,Beautiful apartment in sydney,123.5443666362747,Private room,5,2,1,Suburb,sydney,-5.007591934921265,-91.9704846748156
+179,Beautiful apartment in sydney,139.11434793912548,Private room,3,2,2,Historic Area,sydney,-73.01471979313385,152.13644771525236
+180,Beautiful apartment in sydney,144.76719676104491,Entire home/apt,4,3,2,Business District,sydney,18.37790739959587,20.61863882435466
+181,Beautiful apartment in sydney,115.87656154914447,Private room,3,3,1,Suburb,sydney,63.91692661551261,9.541917137572767
+182,Beautiful apartment in sydney,101.60408399879748,Entire home/apt,4,1,2,Downtown,sydney,42.77501568351428,-23.170180188189534
+183,Beautiful apartment in sydney,69.38211845373132,Entire home/apt,3,1,2,Historic Area,sydney,-21.90752056273118,-159.0943335419302
+184,Beautiful apartment in sydney,142.67408604942298,Entire home/apt,5,3,1,Suburb,sydney,88.8828833946819,137.6644804055457
+185,Beautiful apartment in sydney,180.93042738051417,Entire home/apt,5,3,1,Business District,sydney,29.32829576390462,-65.88207848050928
+186,Beautiful apartment in sydney,67.81829288900248,Entire home/apt,2,2,1,Suburb,sydney,56.74471819964623,51.285720408586
+187,Beautiful apartment in sydney,148.7976087450087,Private room,5,3,2,Business District,sydney,30.54552971251188,38.67608122921274
+188,Beautiful apartment in sydney,164.05716263457802,Entire home/apt,4,3,1,Suburb,sydney,88.09493239568278,30.415257138429638
+189,Beautiful apartment in sydney,100.52097981354277,Entire home/apt,2,3,1,Suburb,sydney,57.84475809919914,9.256392724170269
+190,Beautiful apartment in sydney,221.1070905774044,Private room,5,1,1,Downtown,sydney,3.496179221179304,-114.68165996472189
+191,Beautiful apartment in sydney,130.7142315480796,Entire home/apt,1,1,1,Historic Area,sydney,-23.961678689233835,-78.98193322273241
+192,Beautiful apartment in sydney,144.93701557717444,Entire home/apt,4,2,1,Historic Area,sydney,32.78786924679163,8.707705657308026
+193,Beautiful apartment in sydney,141.93652497010106,Entire home/apt,2,2,1,Downtown,sydney,16.239925585261602,104.16328257489334
+194,Beautiful apartment in sydney,61.4612788704472,Entire home/apt,4,2,1,Historic Area,sydney,23.28310638495816,-24.48397056584929
+195,Beautiful apartment in sydney,200.43760358420218,Entire home/apt,2,3,2,Historic Area,sydney,-28.25788206892375,-106.5878809033929
+196,Beautiful apartment in sydney,102.22406157903814,Private room,4,3,2,Historic Area,sydney,-12.828884297300192,-148.34000707004665
+197,Beautiful apartment in sydney,138.1739742297132,Entire home/apt,1,1,1,Suburb,sydney,10.457383480316963,58.68396125784872
+198,Beautiful apartment in sydney,179.88305006389976,Entire home/apt,5,3,1,Suburb,sydney,61.071012345931734,-27.59761057638076
+199,Beautiful apartment in sydney,223.0451713072267,Shared room,3,3,2,Business District,sydney,47.323605197322564,-134.8664786558489
+200,Beautiful apartment in sydney,96.00338590515804,Private room,3,1,1,Business District,sydney,-68.64194330949773,62.80807679531415
+201,Beautiful apartment in sydney,127.67582072027864,Entire home/apt,3,2,2,Historic Area,sydney,-45.800234996509474,-105.27165689242565
+202,Beautiful apartment in sydney,219.12093150035767,Entire home/apt,2,3,1,Historic Area,sydney,-85.20160951205506,3.245777389323763
+203,Beautiful apartment in sydney,173.18569396377234,Private room,5,1,2,Historic Area,sydney,-88.56709776619354,-69.77232897233023
+204,Beautiful apartment in sydney,183.5585679525804,Private room,2,1,1,Downtown,sydney,-49.61241552955648,155.4084231962401
+205,Beautiful apartment in sydney,97.44341321119161,Private room,2,2,2,Suburb,sydney,53.87777064167932,-97.81629614238038
+206,Beautiful apartment in sydney,131.0395235036721,Entire home/apt,2,1,2,Historic Area,sydney,72.85457847138969,-28.82933224486976
+207,Beautiful apartment in sydney,141.60822838097846,Entire home/apt,2,2,1,Historic Area,sydney,-19.481694138252337,165.4176948580821
+208,Beautiful apartment in sydney,107.1052621328513,Entire home/apt,5,2,2,Suburb,sydney,11.375747389202147,-65.25893522220646
+209,Beautiful apartment in sydney,66.27151871630464,Private room,3,2,2,Business District,sydney,37.089468351968534,52.05353868396003
+210,Beautiful apartment in sydney,124.47507206182021,Private room,4,2,1,Historic Area,sydney,81.52860586531077,-65.97826426572293
+211,Beautiful apartment in sydney,217.7144099792215,Entire home/apt,2,2,2,Historic Area,sydney,74.3278027135377,-140.15700751779036
+212,Beautiful apartment in sydney,152.9586732780248,Entire home/apt,5,1,2,Historic Area,sydney,-79.70538539135161,45.9170037663454
+213,Beautiful apartment in sydney,218.7145456786688,Shared room,1,3,2,Historic Area,sydney,-45.330148222329456,149.77135270272254
+214,Beautiful apartment in sydney,158.95104571147598,Entire home/apt,4,2,2,Suburb,sydney,-81.15398208806812,-17.076719795726945
+215,Beautiful apartment in sydney,111.76461352060187,Entire home/apt,2,2,1,Suburb,sydney,20.97763577802924,45.42355536928818
+216,Beautiful apartment in sydney,213.8809506615861,Private room,2,3,2,Suburb,sydney,37.88879696507503,39.203428772384314
+217,Beautiful apartment in sydney,160.61630703339495,Entire home/apt,4,3,2,Business District,sydney,-34.50898577582794,-30.567707053964682
+218,Beautiful apartment in sydney,198.09194162136987,Entire home/apt,4,2,2,Historic Area,sydney,63.69334346397861,41.362789955302986
+219,Beautiful apartment in sydney,96.58359144397143,Entire home/apt,2,3,2,Business District,sydney,-8.493704925930416,-86.64548960917001
+220,Beautiful apartment in sydney,201.93781448072517,Entire home/apt,5,2,1,Business District,sydney,89.70867271746226,-43.90635434290124
+221,Beautiful apartment in sydney,203.44446377720993,Entire home/apt,1,1,2,Suburb,sydney,-89.9280553339215,-20.765211709544957
+222,Beautiful apartment in sydney,164.48835721782677,Private room,5,3,1,Historic Area,sydney,-70.2918524846598,131.04312608249296
+223,Beautiful apartment in sydney,109.65389570951088,Entire home/apt,3,3,1,Historic Area,sydney,-35.677216271638734,-54.60015786002823
+224,Beautiful apartment in sydney,147.6995585643694,Private room,3,1,2,Business District,sydney,-85.40863236833164,48.64933732169749
+225,Beautiful apartment in sydney,180.5645573619122,Entire home/apt,3,3,1,Downtown,sydney,50.82110239288514,-103.17461852919648
+226,Beautiful apartment in sydney,161.72850099682668,Entire home/apt,2,1,2,Downtown,sydney,-80.5010781831683,-89.07489754058638
+227,Beautiful apartment in sydney,180.0541369053882,Private room,1,2,2,Historic Area,sydney,44.8163339928889,53.43439516559195
+228,Beautiful apartment in sydney,200.61229538264524,Entire home/apt,1,3,2,Historic Area,sydney,-80.5376774178811,94.4315738519773
+229,Beautiful apartment in sydney,117.57766733140394,Entire home/apt,2,3,1,Business District,sydney,-44.50909236245179,-13.63781645053868
+230,Beautiful apartment in sydney,92.24621895199304,Entire home/apt,2,1,1,Business District,sydney,61.42982681853533,-59.36410916000405
+231,Beautiful apartment in sydney,148.1230599313879,Entire home/apt,2,2,2,Suburb,sydney,81.19715296279037,147.69776013561807
+232,Beautiful apartment in sydney,133.5128420565066,Entire home/apt,1,2,1,Business District,sydney,-15.385258321107798,-131.10918658234462
+233,Beautiful apartment in sydney,189.29232065780752,Private room,2,1,1,Business District,sydney,84.58901357625925,79.45712555376497
+234,Beautiful apartment in sydney,96.27508051705959,Entire home/apt,4,3,1,Downtown,sydney,22.838566276537662,68.46146990895704
+235,Beautiful apartment in sydney,201.019093708884,Private room,4,3,1,Downtown,sydney,-15.149677962072346,68.4882585820059
+236,Beautiful apartment in sydney,217.6806054773383,Entire home/apt,4,1,2,Downtown,sydney,54.50424191422505,156.7513599924688
+237,Beautiful apartment in sydney,150.0152482131145,Entire home/apt,2,1,2,Downtown,sydney,-36.84086637476379,82.14850835308516
+238,Beautiful apartment in sydney,153.03680627906522,Entire home/apt,4,1,2,Business District,sydney,-42.15667295516069,-71.43653181254973
+239,Beautiful apartment in sydney,111.62267493849234,Entire home/apt,2,3,1,Historic Area,sydney,28.17858184399337,-52.77267927636868
+240,Beautiful apartment in sydney,122.86695505129669,Entire home/apt,4,1,2,Downtown,sydney,-19.71227484574291,-39.20004964803806
+241,Beautiful apartment in sydney,129.58316596771581,Private room,2,2,2,Suburb,sydney,-65.53475514990367,-168.9088773246818
+242,Beautiful apartment in sydney,222.14700339189653,Entire home/apt,5,1,2,Suburb,sydney,-77.94643764781641,148.86371354697252
+243,Beautiful apartment in sydney,146.4064607094613,Entire home/apt,3,2,1,Business District,sydney,51.81166372472592,-153.5210626086706
+244,Beautiful apartment in sydney,83.89135216799957,Shared room,5,2,1,Suburb,sydney,31.663931724422028,71.92594155508979
+245,Beautiful apartment in sydney,162.76771710560018,Entire home/apt,3,1,1,Downtown,sydney,-15.876319570811404,82.85796174359223
+246,Beautiful apartment in sydney,191.3145062311138,Entire home/apt,3,2,2,Historic Area,sydney,71.3209743307902,123.7374182269943
+247,Beautiful apartment in sydney,148.72943153392026,Entire home/apt,4,3,2,Historic Area,sydney,-16.04578456033208,19.210412014388112
+248,Beautiful apartment in sydney,223.46067198634947,Entire home/apt,3,1,2,Downtown,sydney,37.85318486376903,81.09519258835326
+249,Beautiful apartment in sydney,188.8754333632949,Entire home/apt,3,3,1,Suburb,sydney,73.6407495373127,-71.01974719225763
+250,Beautiful apartment in sydney,97.54356350560732,Entire home/apt,5,3,2,Business District,sydney,61.32878256751982,88.41024392860442
+251,Beautiful apartment in sydney,122.4283593801799,Entire home/apt,3,2,1,Historic Area,sydney,1.9988597411242068,-56.37033458572108
+252,Beautiful apartment in sydney,161.31131407123044,Private room,2,3,1,Downtown,sydney,32.51455064041188,145.02185223361056
+253,Beautiful apartment in sydney,66.69053809866963,Private room,2,3,1,Downtown,sydney,-15.540160189073575,-121.1825492041022
+254,Beautiful apartment in sydney,166.81783687353072,Private room,4,1,2,Suburb,sydney,26.49549101294052,-66.32736815737674
+255,Beautiful apartment in sydney,61.92087863726758,Entire home/apt,5,1,1,Business District,sydney,-43.640561097828744,-0.4429974401529648
+256,Beautiful apartment in sydney,201.17167277822548,Entire home/apt,1,3,2,Business District,sydney,-11.746419521480405,99.30620057331521
+257,Beautiful apartment in sydney,195.3636842395854,Entire home/apt,5,2,1,Suburb,sydney,-52.28176723166897,89.56767783709148
+258,Beautiful apartment in sydney,175.23906804575356,Entire home/apt,1,2,2,Downtown,sydney,-83.12670851768135,-104.14192524317875
+259,Beautiful apartment in sydney,116.20608178238443,Entire home/apt,3,1,1,Suburb,sydney,15.937173103567005,-128.0751492197533
+260,Beautiful apartment in sydney,158.51014123067694,Entire home/apt,1,1,2,Suburb,sydney,65.59728216314357,-70.57094245412463
+261,Beautiful apartment in sydney,124.33112562426754,Entire home/apt,3,1,2,Suburb,sydney,-85.39591056782552,-5.84850539667508
+262,Beautiful apartment in sydney,98.4592361274967,Private room,5,2,1,Downtown,sydney,-54.714646668726736,14.041816137270217
+263,Beautiful apartment in sydney,133.06284941142945,Entire home/apt,5,1,2,Historic Area,sydney,-7.166689331324406,-25.510467256099503
+264,Beautiful apartment in sydney,184.9132768246048,Shared room,4,3,2,Downtown,sydney,29.8614270316056,58.71244199328251
+265,Beautiful apartment in sydney,152.19070964158806,Private room,4,2,1,Historic Area,sydney,-59.17874513942044,-26.07878030499444
+266,Beautiful apartment in sydney,222.53549620672118,Entire home/apt,3,3,1,Historic Area,sydney,-79.79493078528763,160.67844357796605
+267,Beautiful apartment in sydney,188.28902697401372,Entire home/apt,3,1,2,Suburb,sydney,3.4287691908400575,-86.05121472664705
+268,Beautiful apartment in sydney,182.93454069528093,Entire home/apt,2,2,1,Business District,sydney,57.367748350315566,45.8539634412341
+269,Beautiful apartment in sydney,69.5536725277198,Private room,2,1,2,Suburb,sydney,-83.65771632370117,40.09605791764744
+270,Beautiful apartment in sydney,135.74207349223607,Entire home/apt,2,2,1,Downtown,sydney,-27.11349893537534,-78.63310012237774
+271,Beautiful apartment in sydney,96.78137947829002,Entire home/apt,5,1,1,Business District,sydney,29.432653702800337,-31.792455174950163
+272,Beautiful apartment in sydney,140.8498560188048,Entire home/apt,1,2,1,Business District,sydney,-66.46643890155593,-48.429497001610514
+273,Beautiful apartment in sydney,115.33619380384215,Entire home/apt,3,2,2,Downtown,sydney,-47.52958015930378,-117.90033839262384
+274,Beautiful apartment in sydney,131.11975234710306,Private room,4,2,1,Downtown,sydney,6.388675881527888,-8.173723452644168
+275,Beautiful apartment in sydney,203.05813661869252,Entire home/apt,3,3,2,Suburb,sydney,81.58170534555924,-40.80158891213708
+276,Beautiful apartment in sydney,173.7624964502917,Entire home/apt,1,1,2,Downtown,sydney,-38.27832871612391,-115.80575037582263
+277,Beautiful apartment in sydney,200.35572144908176,Entire home/apt,3,1,1,Historic Area,sydney,-2.245064180272138,-18.04318364960585
+278,Beautiful apartment in sydney,69.96584454920071,Private room,4,2,1,Historic Area,sydney,-18.01244464840471,-28.136171426853906
+279,Beautiful apartment in sydney,152.89873483078318,Entire home/apt,4,3,1,Business District,sydney,71.5314009654144,-132.70835604259452
+280,Beautiful apartment in sydney,198.33524906983004,Private room,1,2,1,Suburb,sydney,-77.05982447439919,-132.7724849095161
+281,Beautiful apartment in sydney,225.31479574435778,Private room,4,1,1,Suburb,sydney,11.906566441337574,53.10265674445105
+282,Beautiful apartment in sydney,72.59558051537535,Private room,5,1,2,Business District,sydney,62.301545854189925,74.36908969815741
+283,Beautiful apartment in sydney,132.42581819194152,Entire home/apt,4,2,1,Downtown,sydney,87.86116387126651,158.8249511672057
+284,Beautiful apartment in sydney,201.71133370023813,Entire home/apt,1,2,2,Suburb,sydney,35.77058955392532,-148.67831143400406
+285,Beautiful apartment in sydney,140.38608435942774,Entire home/apt,1,2,2,Business District,sydney,-21.611614380025586,-137.56986274382874
+286,Beautiful apartment in sydney,104.4791162915138,Entire home/apt,3,1,1,Business District,sydney,-15.871616543890099,-161.34547375155205
+287,Beautiful apartment in sydney,72.50004107519962,Entire home/apt,4,2,1,Historic Area,sydney,-26.697200446302496,11.602235072494807
+288,Beautiful apartment in sydney,102.56492326684166,Entire home/apt,4,2,2,Business District,sydney,18.650357965251615,44.18878114628154
+289,Beautiful apartment in sydney,65.55491657181355,Entire home/apt,1,1,2,Downtown,sydney,43.09303872928518,-34.731557304423234
+290,Beautiful apartment in sydney,152.92302284170128,Private room,3,2,1,Downtown,sydney,57.50416144600757,107.24479954600775
+291,Beautiful apartment in sydney,194.815509288933,Entire home/apt,3,3,2,Downtown,sydney,-15.013240257029068,67.21179696136804
+292,Beautiful apartment in sydney,86.95126205456981,Entire home/apt,5,1,2,Downtown,sydney,39.00753040662707,174.90255154086958
+293,Beautiful apartment in sydney,162.88648706055264,Private room,5,2,2,Business District,sydney,74.92006656535975,-130.3578060121157
+294,Beautiful apartment in sydney,192.26355147229333,Entire home/apt,1,2,1,Suburb,sydney,75.74846300112696,-159.0063608366995
+295,Beautiful apartment in sydney,149.86458365758253,Private room,3,1,2,Business District,sydney,36.72522048863566,-81.07066599502038
+296,Beautiful apartment in sydney,69.46528525413773,Entire home/apt,3,1,2,Suburb,sydney,24.642394706256496,-173.14192968593613
+297,Beautiful apartment in sydney,169.31057773312517,Shared room,5,3,2,Suburb,sydney,5.674693594501221,155.74011403194453
+298,Beautiful apartment in sydney,147.26765276177647,Private room,5,2,1,Suburb,sydney,-57.02441972721686,-70.57740287225685
+299,Beautiful apartment in sydney,142.17476756995723,Entire home/apt,1,2,1,Historic Area,sydney,-67.74666253102467,18.874860109725176
+300,Beautiful apartment in sydney,122.65813771197676,Private room,3,2,2,Downtown,sydney,-2.572018777911552,-65.49493216365292
+301,Beautiful apartment in sydney,154.33937131370206,Entire home/apt,1,1,2,Historic Area,sydney,-61.30005188265732,-91.50889608402355
+302,Beautiful apartment in sydney,175.490895422348,Entire home/apt,5,1,2,Business District,sydney,13.859986620480484,-125.1486993690432
+303,Beautiful apartment in sydney,269.5324067167924,Private room,4,1,1,Historic Area,sydney,26.22649145421927,-64.6682686815112
+304,Beautiful apartment in sydney,155.61660341936025,Private room,5,2,1,Suburb,sydney,4.61080755360733,41.550814946870844
+305,Beautiful apartment in sydney,225.55705800063367,Entire home/apt,3,2,2,Business District,sydney,-83.44319174772954,169.78363188751
+306,Beautiful apartment in sydney,167.88775417134383,Entire home/apt,1,1,2,Downtown,sydney,-79.60896741558021,20.913134532173785
+307,Beautiful apartment in sydney,145.02358361761233,Private room,3,3,2,Suburb,sydney,-69.59858675733261,11.775263795641848
+308,Beautiful apartment in sydney,157.42737638556463,Entire home/apt,5,2,2,Downtown,sydney,-62.34375510209898,-167.30531348214714
+309,Beautiful apartment in sydney,88.91318151537453,Private room,5,3,2,Historic Area,sydney,88.17887047847998,122.43564564036939
+310,Beautiful apartment in sydney,165.2930135376019,Private room,2,1,2,Downtown,sydney,-27.99089696463796,-163.85710500087364
+311,Beautiful apartment in sydney,50.39674675893137,Entire home/apt,5,2,2,Business District,sydney,-37.44479274456849,146.24361867725253
+312,Beautiful apartment in sydney,106.8666821055734,Entire home/apt,3,3,1,Suburb,sydney,-80.59200558043877,13.921821128418458
+313,Beautiful apartment in sydney,155.49215465669053,Entire home/apt,1,2,1,Downtown,sydney,24.357670323407376,-119.35202211574725
+314,Beautiful apartment in sydney,209.69911365894222,Private room,1,3,1,Historic Area,sydney,27.394341323630528,-17.385338877674855
+315,Beautiful apartment in sydney,221.5312198499197,Private room,2,2,2,Business District,sydney,-58.41923587584036,178.19441304595142
+316,Beautiful apartment in sydney,138.17267101795326,Entire home/apt,3,3,1,Suburb,sydney,75.46347736643037,-70.17017326412652
+317,Beautiful apartment in sydney,157.78586597652205,Entire home/apt,5,3,2,Historic Area,sydney,54.088838387122905,-82.99448332251168
+318,Beautiful apartment in sydney,199.2181234791014,Private room,4,1,1,Suburb,sydney,-48.54252297464855,-137.51787778469787
+319,Beautiful apartment in sydney,83.52532139035405,Entire home/apt,1,1,1,Downtown,sydney,-2.547048435023271,34.971245564701974
+320,Beautiful apartment in sydney,170.23737526577517,Private room,3,3,1,Historic Area,sydney,-7.489645884207022,-147.87828035497336
+321,Beautiful apartment in sydney,108.60535663170955,Entire home/apt,2,2,1,Historic Area,sydney,-27.26632001838226,95.7629029694678
+322,Beautiful apartment in sydney,141.40874776616405,Private room,4,3,1,Downtown,sydney,57.17424830861037,150.9204651590009
+323,Beautiful apartment in sydney,127.04883747528423,Private room,3,2,2,Historic Area,sydney,-70.33239258819282,155.47360003757979
+324,Beautiful apartment in sydney,171.76790635240738,Entire home/apt,5,2,2,Historic Area,sydney,-15.243436830997311,-141.1501489641224
+325,Beautiful apartment in sydney,177.51518370045451,Private room,1,2,1,Historic Area,sydney,-12.954396501140934,20.97453504706877
+326,Beautiful apartment in sydney,194.55393386986987,Entire home/apt,5,2,2,Downtown,sydney,-5.629391169447658,-145.04045223522002
+327,Beautiful apartment in sydney,167.40994142322242,Entire home/apt,2,1,1,Downtown,sydney,65.04299839775317,25.925810934347
+328,Beautiful apartment in sydney,158.58268849844484,Entire home/apt,1,3,1,Suburb,sydney,-50.72996336372977,113.3930106754492
+329,Beautiful apartment in sydney,242.70119002193007,Private room,4,2,1,Downtown,sydney,-71.4738287677909,13.6044584291825
+330,Beautiful apartment in sydney,73.78204649014114,Private room,1,1,2,Historic Area,sydney,21.20552330779944,133.9393773984052
+331,Beautiful apartment in sydney,234.780493006462,Private room,5,2,1,Downtown,sydney,-58.709794503951514,108.60276774577596
+332,Beautiful apartment in sydney,135.50890455658015,Private room,3,2,1,Historic Area,sydney,-76.51222454616844,-80.44259402162578
+333,Beautiful apartment in sydney,178.54457931841526,Entire home/apt,3,1,2,Historic Area,sydney,-13.203140297210368,46.836821837679
+334,Beautiful apartment in sydney,133.71701597031995,Entire home/apt,3,1,1,Historic Area,sydney,-50.46364244553463,-177.33163446859268
+335,Beautiful apartment in sydney,114.8729185224187,Entire home/apt,2,2,2,Downtown,sydney,-24.981008603762945,-37.42491026704883
+336,Beautiful apartment in sydney,174.22885963971143,Private room,2,3,2,Historic Area,sydney,-43.252005581557654,-94.33433959765374
+337,Beautiful apartment in sydney,202.10641543072217,Shared room,3,1,2,Suburb,sydney,-73.32543670978517,157.36188453965502
+338,Beautiful apartment in sydney,173.65039774837027,Entire home/apt,4,3,2,Business District,sydney,10.862496526356281,-34.0599557796624
+339,Beautiful apartment in sydney,122.8942106658559,Private room,5,2,2,Business District,sydney,-85.13668475289258,55.463194232093
+340,Beautiful apartment in sydney,330.56750314078346,Entire home/apt,4,2,2,Suburb,sydney,83.94756263899191,83.51337933849862
+341,Beautiful apartment in sydney,209.92868354331262,Entire home/apt,3,2,2,Business District,sydney,-28.560506087706074,98.35651392534271
+342,Beautiful apartment in sydney,196.66711521036262,Entire home/apt,5,2,2,Suburb,sydney,35.12835188816469,84.87906912631036
+343,Beautiful apartment in sydney,132.3517884628898,Private room,2,2,2,Downtown,sydney,55.86531705854097,-75.90057804441548
+344,Beautiful apartment in sydney,118.74171058554803,Entire home/apt,1,2,2,Business District,sydney,-39.761136802880074,66.98437082251994
+345,Beautiful apartment in sydney,136.00804620785303,Private room,1,3,2,Suburb,sydney,44.77296763981229,17.643413614422002
+346,Beautiful apartment in sydney,204.07032721962418,Entire home/apt,5,1,2,Suburb,sydney,59.835753976447734,35.05415932710679
+347,Beautiful apartment in sydney,100.4697831462086,Entire home/apt,4,2,2,Historic Area,sydney,-46.562897913909566,-179.70673776884826
+348,Beautiful apartment in sydney,96.58980842728415,Entire home/apt,5,1,2,Downtown,sydney,88.6490418412931,-87.02726365697164
+349,Beautiful apartment in sydney,176.9773766680509,Private room,4,3,2,Suburb,sydney,-86.27603708842392,155.04613081763597
+350,Beautiful apartment in sydney,165.959822232106,Entire home/apt,4,2,2,Business District,sydney,-50.93991355760261,-75.57261000993873
+351,Beautiful apartment in sydney,111.48432310545522,Private room,1,2,2,Historic Area,sydney,50.403736129858714,-22.31441199012866
+352,Beautiful apartment in sydney,95.43982107923875,Entire home/apt,2,1,1,Historic Area,sydney,-55.056415489964486,-112.79736640953323
+353,Beautiful apartment in sydney,221.8948496684216,Entire home/apt,3,1,1,Historic Area,sydney,35.68677539511717,-130.1030813146717
+354,Beautiful apartment in sydney,167.8502212649781,Private room,2,1,2,Downtown,sydney,63.99547289692265,-104.87917129006617
+355,Beautiful apartment in sydney,81.82320681359838,Entire home/apt,3,2,2,Suburb,sydney,82.65856907416682,19.313038392110286
+356,Beautiful apartment in sydney,85.3187231958853,Private room,1,1,1,Downtown,sydney,-4.635447227951488,150.8503145004389
+357,Beautiful apartment in sydney,131.92440137747653,Entire home/apt,3,1,1,Suburb,sydney,84.79964213678113,-62.5682952373715
+358,Beautiful apartment in sydney,186.64209034988164,Private room,4,3,2,Historic Area,sydney,-15.90798659729785,-63.573137205130436
+359,Beautiful apartment in sydney,179.750440105414,Private room,5,2,2,Business District,sydney,-50.736952858610564,23.090611279272593
+360,Beautiful apartment in sydney,206.5839268500609,Private room,3,2,1,Business District,sydney,2.50593355525055,-51.5726216304713
+361,Beautiful apartment in sydney,75.48250962696012,Entire home/apt,2,2,2,Downtown,sydney,26.968183976068673,147.74977727423567
+362,Beautiful apartment in sydney,161.19233448898282,Private room,1,1,1,Historic Area,sydney,-7.566603111010124,-43.97470464878572
+363,Beautiful apartment in sydney,221.29551661606803,Entire home/apt,1,3,2,Suburb,sydney,12.055039914022487,-3.4407890929918494
+364,Beautiful apartment in sydney,216.64008652380494,Entire home/apt,5,1,1,Downtown,sydney,-15.046346209106048,12.020142229347897
+365,Beautiful apartment in sydney,167.9454990706343,Entire home/apt,4,2,2,Historic Area,sydney,4.457151723824964,101.54440624696963
+366,Beautiful apartment in sydney,267.40092543269384,Entire home/apt,4,1,2,Downtown,sydney,81.46722095038109,23.006138189358126
+367,Beautiful apartment in sydney,180.46425582079297,Private room,1,2,1,Business District,sydney,-0.030392543460237675,-93.90416394696332
+368,Beautiful apartment in sydney,202.13733164206715,Private room,4,1,2,Historic Area,sydney,-44.427666094333155,-135.36460561450775
+369,Beautiful apartment in sydney,152.22239593877535,Entire home/apt,5,1,1,Downtown,sydney,46.57439187226271,157.59883680802704
+370,Beautiful apartment in sydney,110.95123535778563,Private room,1,2,1,Suburb,sydney,-29.23479759932112,108.56267807007868
+371,Beautiful apartment in sydney,106.23953996106269,Entire home/apt,4,1,1,Business District,sydney,56.91729074785033,-171.73252429599034
+372,Beautiful apartment in sydney,159.080760739721,Private room,3,2,2,Suburb,sydney,-79.76844198290067,115.75043435647711
+373,Beautiful apartment in sydney,139.42489965748965,Private room,3,1,1,Downtown,sydney,-30.207964120435555,32.615205805716755
+374,Beautiful apartment in sydney,61.570716504325944,Private room,4,1,2,Historic Area,sydney,-73.01521651308491,6.801924612579597
+375,Beautiful apartment in sydney,98.71032075371295,Entire home/apt,3,1,1,Business District,sydney,-74.64279163575034,-175.5974955515188
+376,Beautiful apartment in sydney,134.07982129729535,Private room,5,2,1,Suburb,sydney,28.510120651038704,101.11106029838948
+377,Beautiful apartment in sydney,186.36396879685796,Entire home/apt,2,1,1,Suburb,sydney,-20.63973575635066,-108.69659487314996
+378,Beautiful apartment in sydney,149.19630569189627,Private room,5,1,1,Historic Area,sydney,66.86620955732025,82.07323674986844
+379,Beautiful apartment in sydney,146.3967894749743,Entire home/apt,5,3,2,Downtown,sydney,2.9529248172352425,-174.2874309483058
+380,Beautiful apartment in sydney,100.6543686498342,Private room,4,3,2,Suburb,sydney,-36.838220188989105,106.687313879827
+381,Beautiful apartment in sydney,151.15830400310494,Entire home/apt,5,2,2,Downtown,sydney,39.75999983319505,-171.7057913921854
+382,Beautiful apartment in sydney,215.9550513722994,Entire home/apt,4,2,2,Downtown,sydney,22.323022485425938,-95.07855453389314
+383,Beautiful apartment in sydney,157.77875563792784,Entire home/apt,1,2,2,Downtown,sydney,53.9270317492566,-83.41984349542317
+384,Beautiful apartment in sydney,74.6343209259069,Private room,4,2,2,Historic Area,sydney,25.845889741539295,-123.2968902815065
+385,Beautiful apartment in sydney,87.42386028477344,Private room,4,1,1,Downtown,sydney,-59.937584922194354,-6.819049369667141
+386,Beautiful apartment in sydney,179.43944386115766,Private room,1,1,2,Business District,sydney,30.65580678007187,-77.8723345379848
+387,Beautiful apartment in sydney,138.78422623886902,Private room,2,2,2,Historic Area,sydney,-19.52114442915415,177.5836712618124
+388,Beautiful apartment in sydney,146.27098849482428,Entire home/apt,1,2,2,Suburb,sydney,-6.634254553637746,28.788765611558006
+389,Beautiful apartment in sydney,119.36329124926215,Private room,4,3,2,Historic Area,sydney,75.88162363272204,23.93201701952657
+390,Beautiful apartment in sydney,175.17061060999563,Entire home/apt,3,2,2,Suburb,sydney,-25.206471666405534,-100.48693316167612
+391,Beautiful apartment in sydney,134.95411433773253,Private room,4,3,2,Business District,sydney,20.15264573835097,-32.8718020626319
+392,Beautiful apartment in sydney,140.66933891356976,Private room,1,2,1,Downtown,sydney,-24.57328798579688,-135.3679220304
+393,Beautiful apartment in sydney,107.43883041684369,Entire home/apt,4,2,1,Downtown,sydney,-72.94905263559748,94.51053081013907
+394,Beautiful apartment in sydney,196.08456490713849,Private room,1,1,2,Downtown,sydney,-8.365438431305904,-60.78267138474831
+395,Beautiful apartment in sydney,138.94336041917893,Private room,5,2,1,Downtown,sydney,17.471070802737344,90.7077000215557
+396,Beautiful apartment in sydney,180.394016655988,Entire home/apt,2,3,2,Historic Area,sydney,-16.649407433232227,-46.18944002538885
+397,Beautiful apartment in sydney,90.32042179829911,Entire home/apt,2,1,1,Business District,sydney,-19.680086757926816,175.95260644134441
+398,Beautiful apartment in sydney,236.6941569189304,Entire home/apt,1,3,2,Suburb,sydney,57.66813250099145,-118.39621598833615
+399,Beautiful apartment in sydney,213.86870192566113,Shared room,2,2,1,Historic Area,sydney,-84.65666898789536,-179.45139820200075
+400,Beautiful apartment in sydney,54.51011651705366,Entire home/apt,3,1,1,Downtown,sydney,-36.79462858677841,34.13719489621886
+401,Beautiful apartment in sydney,109.90312624681425,Entire home/apt,3,3,2,Downtown,sydney,56.11630776789809,163.0631520316217
+402,Beautiful apartment in sydney,173.88171955049424,Entire home/apt,2,2,2,Downtown,sydney,75.69542675000949,52.93945976615257
+403,Beautiful apartment in sydney,84.0135671925498,Entire home/apt,1,3,1,Suburb,sydney,-15.786074548650916,-149.13953181065486
+404,Beautiful apartment in sydney,143.42029589183372,Private room,3,2,2,Suburb,sydney,69.98296377529374,14.572937687841147
+405,Beautiful apartment in sydney,171.33158929883984,Entire home/apt,2,3,2,Historic Area,sydney,-54.192578017494114,147.41529700958182
+406,Beautiful apartment in sydney,140.76370440102582,Shared room,4,2,2,Business District,sydney,-50.14312778516893,-177.6578155631954
+407,Beautiful apartment in sydney,176.94193517685483,Entire home/apt,3,3,2,Suburb,sydney,62.31444778526463,-119.91160337839244
+408,Beautiful apartment in sydney,115.33350476990591,Entire home/apt,5,1,2,Historic Area,sydney,72.58639344131129,113.24216019694188
+409,Beautiful apartment in sydney,37.790922891593894,Entire home/apt,3,2,2,Suburb,sydney,-49.89496176671985,141.80655836789384
+410,Beautiful apartment in sydney,199.10576560825302,Shared room,2,2,1,Historic Area,sydney,-79.32164580565001,74.57782351257754
+411,Beautiful apartment in sydney,198.79073268012652,Entire home/apt,2,3,2,Downtown,sydney,-73.7416553300482,176.96165891033547
+412,Beautiful apartment in sydney,275.18183211441664,Entire home/apt,2,2,2,Suburb,sydney,-42.951449632254615,-147.52226534883505
+413,Beautiful apartment in sydney,39.64067410328427,Entire home/apt,1,1,1,Downtown,sydney,47.06083388642307,16.443545701161696
+414,Beautiful apartment in sydney,187.5416054673408,Entire home/apt,1,3,1,Business District,sydney,1.7985290033309127,66.59810015313104
+415,Beautiful apartment in sydney,51.565893095830646,Private room,4,3,1,Downtown,sydney,-7.994008396301467,72.95209933287163
+416,Beautiful apartment in sydney,237.82466408376595,Private room,4,3,2,Business District,sydney,15.145187609880168,105.65446152390575
+417,Beautiful apartment in sydney,174.39334168480048,Entire home/apt,3,1,1,Suburb,sydney,70.24016042319352,150.34537623577796
+418,Beautiful apartment in sydney,102.40355761618736,Entire home/apt,2,1,1,Business District,sydney,-73.72253167818164,-49.80907957783873
+419,Beautiful apartment in sydney,189.0111237300718,Private room,4,2,1,Downtown,sydney,35.05034297458464,-164.5331785892511
+420,Beautiful apartment in sydney,122.3477496141532,Entire home/apt,2,3,1,Suburb,sydney,76.82235221797293,-49.52091078685501
+421,Beautiful apartment in sydney,165.02080497756344,Entire home/apt,3,1,1,Historic Area,sydney,-51.596992483488,61.78131481940457
+422,Beautiful apartment in sydney,160.2980358104542,Entire home/apt,1,2,1,Suburb,sydney,60.7990168731302,-103.15580855988833
+423,Beautiful apartment in sydney,237.20840680736472,Entire home/apt,4,1,1,Historic Area,sydney,35.64444793671041,111.59026256113577
+424,Beautiful apartment in sydney,240.74629550432564,Entire home/apt,5,1,1,Downtown,sydney,-87.39566350683396,-100.8847952197809
+425,Beautiful apartment in sydney,120.1367313363247,Entire home/apt,5,1,2,Suburb,sydney,-48.309897534816926,-176.3771751431376
+426,Beautiful apartment in sydney,202.90528089980182,Entire home/apt,5,2,2,Historic Area,sydney,19.052056961258543,2.9090787204885658
+427,Beautiful apartment in sydney,167.74200777851487,Entire home/apt,5,1,1,Downtown,sydney,0.43206110841809675,81.52616570530319
+428,Beautiful apartment in sydney,79.36589664965442,Private room,5,1,2,Business District,sydney,5.028525454835872,-54.12407740673976
+429,Beautiful apartment in sydney,115.188580981391,Shared room,5,1,2,Historic Area,sydney,-48.25252357077192,89.60248783324323
+430,Beautiful apartment in sydney,266.8073049799812,Shared room,5,3,2,Business District,sydney,31.500624727552804,-22.174439716437035
+431,Beautiful apartment in sydney,167.89272005523276,Private room,4,1,1,Suburb,sydney,-42.04469323138016,-118.18273776957525
+432,Beautiful apartment in sydney,199.98897897587614,Entire home/apt,5,3,1,Historic Area,sydney,-19.9017060338783,-147.39897823237624
+433,Beautiful apartment in sydney,139.39778438165044,Entire home/apt,5,1,2,Downtown,sydney,-23.595135141586283,75.81137936664507
+434,Beautiful apartment in sydney,123.0029042640329,Private room,3,3,1,Downtown,sydney,30.964503981581743,-41.142676462963976
+435,Beautiful apartment in sydney,151.36322538172374,Entire home/apt,4,1,2,Business District,sydney,-73.75450289702087,148.59855645255732
+436,Beautiful apartment in sydney,136.69479723768913,Entire home/apt,3,3,1,Downtown,sydney,-53.002457812766664,14.491821086621911
+437,Beautiful apartment in sydney,75.33735344842009,Entire home/apt,2,3,2,Suburb,sydney,-53.91052727668779,-54.56432944054707
+438,Beautiful apartment in sydney,99.8337271272984,Entire home/apt,5,3,1,Suburb,sydney,-70.48355865917219,-54.36326628369967
+439,Beautiful apartment in sydney,185.39422572061153,Private room,1,1,1,Business District,sydney,-52.63290380943737,-132.6823687970463
+440,Beautiful apartment in sydney,130.96546554487946,Private room,5,2,2,Historic Area,sydney,19.270848226203782,33.764095292096385
+441,Beautiful apartment in sydney,151.28524410139536,Private room,5,3,2,Downtown,sydney,41.79027075735388,29.580168747715987
+442,Beautiful apartment in sydney,161.74615252486052,Private room,3,3,2,Suburb,sydney,28.854620454442085,107.99772909713766
+443,Beautiful apartment in sydney,165.652502440936,Entire home/apt,2,3,2,Historic Area,sydney,-4.46613516344118,-107.56909351185261
+444,Beautiful apartment in sydney,207.32895306576853,Private room,3,3,1,Suburb,sydney,-80.56177720270854,-75.31572870870214
+445,Beautiful apartment in sydney,95.0652092465734,Entire home/apt,4,3,1,Suburb,sydney,82.6212619236195,-144.99433112559058
+446,Beautiful apartment in sydney,178.51263617718124,Private room,2,2,2,Historic Area,sydney,-59.74623704925145,-73.67680718319357
+447,Beautiful apartment in sydney,187.75138967598238,Entire home/apt,2,1,2,Historic Area,sydney,30.315846673020758,-25.883238328415757
+448,Beautiful apartment in sydney,199.29258895007527,Private room,2,2,1,Downtown,sydney,74.32031078678,167.05022614343414
+449,Beautiful apartment in sydney,79.35412002925638,Shared room,3,1,1,Business District,sydney,35.59987727657794,55.10376103496881
+450,Beautiful apartment in sydney,162.74096091734992,Entire home/apt,5,2,1,Business District,sydney,-50.75106476598896,101.83461472051039
+451,Beautiful apartment in sydney,235.80379731992588,Entire home/apt,5,1,1,Suburb,sydney,-33.15666622247585,-62.81644132062354
+452,Beautiful apartment in sydney,145.04397404216883,Entire home/apt,5,3,2,Business District,sydney,-84.56294393800287,-127.97538738908527
+453,Beautiful apartment in sydney,174.17473509821457,Entire home/apt,5,1,2,Suburb,sydney,20.296483351580434,-87.58082091120127
+454,Beautiful apartment in sydney,189.01977972925926,Entire home/apt,5,1,1,Historic Area,sydney,20.338736558681987,-87.67163124024441
+455,Beautiful apartment in sydney,98.72650778008699,Private room,4,3,1,Suburb,sydney,40.59010464774826,29.921518185633772
+456,Beautiful apartment in sydney,241.6912364499987,Entire home/apt,1,3,2,Downtown,sydney,-88.02066793038816,-57.07039231618967
+457,Beautiful apartment in sydney,174.9750398484452,Entire home/apt,2,1,2,Suburb,sydney,57.211431988404,128.6635911599804
+458,Beautiful apartment in sydney,175.9751407096713,Private room,1,1,1,Suburb,sydney,42.96797233205547,175.87602692513929
+459,Beautiful apartment in sydney,66.89863109947325,Entire home/apt,4,3,2,Downtown,sydney,-64.64041028566402,-56.412574105158555
+460,Beautiful apartment in sydney,189.72723991066565,Entire home/apt,5,2,2,Downtown,sydney,-27.42721033158385,73.82169852732386
+461,Beautiful apartment in sydney,175.32051706895686,Private room,4,3,1,Business District,sydney,24.93448072275902,56.69516949133276
+462,Beautiful apartment in sydney,231.2095663861032,Private room,4,1,2,Historic Area,sydney,-0.7565625107409772,-109.99350441637867
+463,Beautiful apartment in sydney,134.43673928478233,Entire home/apt,1,1,1,Historic Area,sydney,-69.28303249777277,150.48309413542825
+464,Beautiful apartment in sydney,100.61708352007791,Entire home/apt,2,1,1,Downtown,sydney,-74.27783247541382,-108.20066861217555
+465,Beautiful apartment in sydney,115.88805026128334,Entire home/apt,3,3,1,Historic Area,sydney,50.66213383945649,85.30456740109156
+466,Beautiful apartment in sydney,124.75108824963506,Entire home/apt,3,3,2,Suburb,sydney,-61.92591875679423,-54.86052878124751
+467,Beautiful apartment in sydney,94.0576740934313,Entire home/apt,2,2,2,Historic Area,sydney,-59.02331869252016,-47.850635876770326
+468,Beautiful apartment in sydney,214.50800118829966,Private room,5,1,2,Downtown,sydney,59.56616256421637,-16.038340959974278
+469,Beautiful apartment in sydney,216.38489314658335,Private room,4,1,1,Historic Area,sydney,20.185134221379073,131.22287209985024
+470,Beautiful apartment in sydney,140.21041494299723,Entire home/apt,5,3,2,Downtown,sydney,18.84880946771503,-129.50930105596365
+471,Beautiful apartment in sydney,130.3620038957903,Entire home/apt,4,1,2,Business District,sydney,-3.7177611545988043,-160.3549519794886
+472,Beautiful apartment in sydney,59.2259043340344,Entire home/apt,3,2,1,Downtown,sydney,12.419102592412372,-35.26530519103869
+473,Beautiful apartment in sydney,184.79806276518025,Entire home/apt,2,3,2,Suburb,sydney,18.318544266925983,-159.98936430884828
+474,Beautiful apartment in sydney,232.67200544129216,Private room,1,1,2,Suburb,sydney,84.20872227184447,67.53631790067857
+475,Beautiful apartment in sydney,118.14026413702217,Private room,1,3,1,Suburb,sydney,-49.864804655835734,93.71702700979677
+476,Beautiful apartment in sydney,144.1607737111801,Entire home/apt,2,3,2,Downtown,sydney,-51.37876445391736,127.69646211117322
+477,Beautiful apartment in sydney,171.71457306578654,Entire home/apt,3,2,2,Downtown,sydney,-79.70067221304318,87.7832083740949
+478,Beautiful apartment in sydney,236.22091803049528,Private room,4,3,2,Suburb,sydney,28.47578378567802,149.8865017293645
+479,Beautiful apartment in sydney,159.98881109175474,Entire home/apt,1,1,2,Historic Area,sydney,8.827592548007132,89.38840418035994
+480,Beautiful apartment in sydney,159.77149580132593,Entire home/apt,3,2,2,Downtown,sydney,-69.97694330760484,156.9872303562246
+481,Beautiful apartment in sydney,158.96592505799015,Entire home/apt,2,3,2,Historic Area,sydney,-24.3829916787263,-110.48011408462926
+482,Beautiful apartment in sydney,78.74837465481635,Entire home/apt,5,1,1,Business District,sydney,-57.840623040383306,-0.04927216761711861
+483,Beautiful apartment in sydney,77.66046730850677,Entire home/apt,3,3,1,Business District,sydney,-30.33328672784492,177.8150158937671
+484,Beautiful apartment in sydney,109.60024154425636,Shared room,3,3,1,Business District,sydney,81.22755049102983,65.36814571537764
+485,Beautiful apartment in sydney,200.64452870186864,Entire home/apt,5,2,2,Business District,sydney,32.997390998495206,136.31080247613266
+486,Beautiful apartment in sydney,133.23214647270035,Entire home/apt,3,2,1,Suburb,sydney,-88.63756185687446,-169.05823422017212
+487,Beautiful apartment in sydney,123.51979755988536,Private room,1,2,1,Downtown,sydney,-44.54854671885774,133.83284348463746
+488,Beautiful apartment in sydney,122.64126979281161,Entire home/apt,1,2,1,Business District,sydney,-88.13492152599977,71.17676444595517
+489,Beautiful apartment in sydney,143.11715607636614,Entire home/apt,1,1,2,Suburb,sydney,38.67632977836254,-118.52804376442417
+490,Beautiful apartment in sydney,235.105396705082,Entire home/apt,3,3,1,Business District,sydney,-5.504075630013901,-170.75485568750523
+491,Beautiful apartment in sydney,142.44013071514394,Entire home/apt,3,2,2,Downtown,sydney,88.92336452659006,-86.42643187476496
+492,Beautiful apartment in sydney,110.68512973125709,Private room,3,1,1,Business District,sydney,42.04498698407849,149.67840923739726
+493,Beautiful apartment in sydney,151.26228145408163,Entire home/apt,2,2,1,Business District,sydney,3.224329687418745,60.52785793210313
+494,Beautiful apartment in sydney,237.75418028807684,Private room,5,3,1,Historic Area,sydney,54.846977077464345,151.00887754199675
+495,Beautiful apartment in sydney,124.8587640532192,Private room,3,2,1,Historic Area,sydney,36.86465722213369,-19.385718302066607
+496,Beautiful apartment in sydney,90.94974957845275,Entire home/apt,5,3,2,Historic Area,sydney,-46.12028802552231,157.18575428468677
+497,Beautiful apartment in sydney,124.95043651347915,Entire home/apt,4,3,1,Historic Area,sydney,5.446489468952976,-13.334466439797978
+498,Beautiful apartment in sydney,156.43818681742164,Entire home/apt,1,1,1,Business District,sydney,10.079770470132758,-106.46829920939959
+499,Beautiful apartment in sydney,184.412047541267,Entire home/apt,2,2,1,Business District,sydney,-8.77829425059538,-125.49835289359896
+500,Beautiful apartment in sydney,200.34417893411228,Entire home/apt,5,2,2,Historic Area,sydney,-57.74532788603484,177.77225269261595
+501,Beautiful apartment in sydney,97.71413630188357,Entire home/apt,1,3,1,Downtown,sydney,-49.793570701580336,-59.80944186915448
+502,Beautiful apartment in sydney,102.45773327704651,Private room,2,2,1,Suburb,sydney,-39.41146782792691,-122.38091088566843
+503,Beautiful apartment in sydney,133.8368870306255,Entire home/apt,1,3,2,Business District,sydney,-88.15407311193053,-176.97296487932923
+504,Beautiful apartment in sydney,184.2246512348448,Entire home/apt,3,1,2,Historic Area,sydney,75.04990059051167,-77.19495604933594
+505,Beautiful apartment in sydney,86.99960511738723,Entire home/apt,3,2,1,Suburb,sydney,33.4972784850262,140.08181169691403
+506,Beautiful apartment in sydney,119.63365447911514,Entire home/apt,1,3,1,Historic Area,sydney,34.131116841204744,12.243355443828591
+507,Beautiful apartment in sydney,120.3628135294026,Private room,2,2,1,Historic Area,sydney,13.019510485641831,47.67661854898378
+508,Beautiful apartment in sydney,197.08744276821852,Private room,1,2,1,Downtown,sydney,34.07594546899065,152.06079740059187
+509,Beautiful apartment in sydney,176.41303803322188,Entire home/apt,4,1,2,Downtown,sydney,86.73525897725455,4.622370518530516
+510,Beautiful apartment in sydney,195.185918052496,Private room,2,3,1,Business District,sydney,-20.671139225791208,121.78074450694123
+511,Beautiful apartment in sydney,216.93389871165272,Private room,2,1,1,Historic Area,sydney,38.25460563778148,-63.420019892512684
+512,Beautiful apartment in sydney,134.71749524554596,Private room,1,1,1,Suburb,sydney,-25.284779212044924,171.75667062283918
+513,Beautiful apartment in sydney,90.62969225731591,Private room,5,1,2,Business District,sydney,63.77198377442866,-151.62700553551713
+514,Beautiful apartment in sydney,90.951819107649,Private room,1,3,2,Downtown,sydney,64.44514924020629,80.93862918477527
+515,Beautiful apartment in sydney,58.094621747058,Entire home/apt,5,3,1,Business District,sydney,72.40795657622729,57.80386323370598
+516,Beautiful apartment in sydney,127.06165851669036,Entire home/apt,2,2,2,Business District,sydney,-89.0166016364619,-110.9982578937059
+517,Beautiful apartment in sydney,130.7888692584131,Entire home/apt,3,3,1,Historic Area,sydney,-36.32553990070293,-40.01616041524704
+518,Beautiful apartment in sydney,189.3776703402524,Entire home/apt,3,1,1,Suburb,sydney,-65.8936167837127,-67.38151796027769
+519,Beautiful apartment in sydney,150.8457108588302,Private room,1,3,2,Downtown,sydney,-8.282484379771773,-145.98256740030166
+520,Beautiful apartment in sydney,125.48357778286969,Entire home/apt,5,2,2,Business District,sydney,-0.8190643177264008,30.52368826230284
+521,Beautiful apartment in sydney,144.2000636919707,Private room,1,1,2,Business District,sydney,-43.93727229066201,177.72114440345956
+522,Beautiful apartment in sydney,98.05132581426179,Entire home/apt,4,2,1,Historic Area,sydney,40.22036856811266,21.451730779220128
+523,Beautiful apartment in sydney,201.27032853756435,Private room,1,3,2,Business District,sydney,-41.44145090598551,16.293566476570305
+524,Beautiful apartment in sydney,110.70422185952458,Private room,1,2,1,Suburb,sydney,63.700447551004544,-165.4870653523626
+525,Beautiful apartment in sydney,93.00343640320523,Private room,1,2,2,Historic Area,sydney,-58.02131373447837,-129.88071958907145
+526,Beautiful apartment in sydney,190.89409833537349,Private room,1,3,1,Downtown,sydney,-23.897646942248954,4.758872076813958
+527,Beautiful apartment in sydney,178.70821041819258,Entire home/apt,5,2,1,Business District,sydney,22.002796516374914,174.66428310626566
+528,Beautiful apartment in sydney,63.81573107204942,Entire home/apt,5,3,1,Business District,sydney,18.960312683385595,135.57878476626922
+529,Beautiful apartment in sydney,192.75008173551112,Shared room,5,1,2,Historic Area,sydney,-75.95475983907417,-57.524716305659695
+530,Beautiful apartment in sydney,112.92036804529718,Entire home/apt,4,2,2,Business District,sydney,62.32655019437067,15.481531522125891
+531,Beautiful apartment in sydney,131.294773621804,Entire home/apt,4,1,2,Downtown,sydney,17.651688017359533,18.9728000114892
+532,Beautiful apartment in sydney,159.35100538469686,Entire home/apt,1,3,1,Suburb,sydney,66.5747187672903,66.72982059438596
+533,Beautiful apartment in sydney,179.33124413084107,Entire home/apt,5,3,2,Suburb,sydney,66.17440408101632,67.60153484608989
+534,Beautiful apartment in sydney,172.27395873437632,Private room,4,2,2,Historic Area,sydney,8.26536426750559,104.32529581895051
+535,Beautiful apartment in sydney,147.5090834546999,Private room,3,2,2,Business District,sydney,73.94066231605882,-171.01043105771433
+536,Beautiful apartment in sydney,128.76783355420446,Private room,1,3,2,Historic Area,sydney,62.71340378642208,159.7248686294805
+537,Beautiful apartment in sydney,170.61103467827238,Entire home/apt,2,3,1,Historic Area,sydney,82.46213002111878,-154.77766344387123
+538,Beautiful apartment in sydney,144.0806081327886,Entire home/apt,5,1,2,Historic Area,sydney,63.08971174069313,-8.582359868301637
+539,Beautiful apartment in sydney,240.2677229562962,Private room,1,1,1,Historic Area,sydney,57.8166931802069,151.04853948925535
+540,Beautiful apartment in sydney,179.3204504984951,Shared room,1,2,1,Historic Area,sydney,-5.515113478155925,-4.439221476811269
+541,Beautiful apartment in sydney,103.82921875048226,Shared room,2,2,1,Business District,sydney,-51.834409131973004,-157.09073967607793
+542,Beautiful apartment in sydney,126.12000243131743,Private room,3,2,1,Suburb,sydney,73.92757195358746,-97.47359286770188
+543,Beautiful apartment in sydney,152.4096088629915,Entire home/apt,4,2,1,Suburb,sydney,40.05885356029361,28.32003193263219
+544,Beautiful apartment in sydney,214.97156075352274,Entire home/apt,4,2,2,Suburb,sydney,-39.28538444426635,-148.36981755637115
+545,Beautiful apartment in sydney,220.55525045560677,Private room,2,2,2,Business District,sydney,-28.620769903984353,-27.47594483377327
+546,Beautiful apartment in sydney,130.19326398172177,Private room,2,2,1,Business District,sydney,33.494132134299704,-61.526424171094234
+547,Beautiful apartment in sydney,103.31828917052785,Private room,4,2,2,Historic Area,sydney,-3.9928844963392436,113.47474601672621
+548,Beautiful apartment in sydney,96.92511793969064,Entire home/apt,3,1,1,Suburb,sydney,-75.33313886765372,-140.3525021992383
+549,Beautiful apartment in sydney,162.621437860789,Private room,3,3,1,Historic Area,sydney,-64.53936976578174,65.80744205716306
+550,Beautiful apartment in sydney,265.18921546087466,Entire home/apt,1,3,1,Suburb,sydney,44.21676303221602,-33.62793448467272
+551,Beautiful apartment in sydney,176.95470521275513,Entire home/apt,2,2,1,Downtown,sydney,-30.857484873270444,31.5902449700383
+552,Beautiful apartment in sydney,70.30437366579963,Entire home/apt,2,3,2,Business District,sydney,1.376897112367061,-106.0085621086039
+553,Beautiful apartment in sydney,113.69979483769993,Private room,2,2,1,Downtown,sydney,47.991866085634626,39.493326514185185
+554,Beautiful apartment in sydney,118.80428990775435,Entire home/apt,4,1,2,Suburb,sydney,45.21160686708944,62.63198186980057
+555,Beautiful apartment in sydney,108.89987399425459,Entire home/apt,4,2,2,Historic Area,sydney,-59.9372951602907,-154.71663672201197
+556,Beautiful apartment in sydney,130.605308753289,Entire home/apt,4,1,2,Business District,sydney,-72.28910440817364,116.7639363298573
+557,Beautiful apartment in sydney,168.4697430509971,Private room,3,1,2,Business District,sydney,16.4074127337162,130.0514806397669
+558,Beautiful apartment in sydney,184.09905846613233,Entire home/apt,4,1,1,Historic Area,sydney,43.49391730762312,-157.1205399541939
+559,Beautiful apartment in sydney,204.5881745458322,Private room,1,2,2,Downtown,sydney,-63.17281404082613,37.14749571502287
+560,Beautiful apartment in sydney,176.2101286523589,Entire home/apt,4,1,1,Downtown,sydney,-23.048048281090544,33.84413891000173
+561,Beautiful apartment in sydney,52.29248798355796,Entire home/apt,3,2,2,Downtown,sydney,66.65003927417533,-175.5149717273604
+562,Beautiful apartment in sydney,97.13477062343432,Private room,2,1,1,Downtown,sydney,79.9601654808578,-56.75529097585752
+563,Beautiful apartment in sydney,142.09529815704045,Entire home/apt,1,1,1,Business District,sydney,-8.267443029056821,168.81328177694917
+564,Beautiful apartment in sydney,157.36399278837393,Entire home/apt,3,3,2,Suburb,sydney,-75.68713187445006,19.962270816747463
+565,Beautiful apartment in sydney,193.07091799381286,Entire home/apt,5,2,2,Historic Area,sydney,-43.61463788357207,155.95624898694183
+566,Beautiful apartment in sydney,152.15920881083863,Private room,2,3,2,Suburb,sydney,-48.06541434320406,63.232068915858235
+567,Beautiful apartment in sydney,152.5353626931837,Entire home/apt,4,1,1,Suburb,sydney,-46.986530302609744,-169.7794134396205
+568,Beautiful apartment in sydney,161.88986815695296,Entire home/apt,3,3,2,Downtown,sydney,-1.101293031734997,-152.02324870257885
+569,Beautiful apartment in sydney,137.2489130609399,Private room,5,1,2,Suburb,sydney,14.980617304482806,79.98442393227225
+570,Beautiful apartment in sydney,154.34425699389058,Entire home/apt,3,3,2,Downtown,sydney,-67.94827403761164,19.644404532846977
+571,Beautiful apartment in sydney,206.29160895058754,Entire home/apt,4,3,1,Downtown,sydney,70.08408117510018,-134.22540074404475
+572,Beautiful apartment in sydney,145.80445506079985,Entire home/apt,3,2,2,Suburb,sydney,21.59528819060067,41.06256420730185
+573,Beautiful apartment in sydney,148.48936366078584,Private room,5,2,2,Historic Area,sydney,17.505311448240974,111.70344980455064
+574,Beautiful apartment in sydney,148.32072976164054,Entire home/apt,3,3,1,Suburb,sydney,87.71021970917116,91.07367484774034
+575,Beautiful apartment in sydney,214.88869068955842,Private room,1,3,2,Suburb,sydney,23.065915948762566,-91.38151438845588
+576,Beautiful apartment in sydney,94.59733365852787,Private room,1,2,1,Business District,sydney,77.21264687421328,-87.04981200382419
+577,Beautiful apartment in sydney,238.79234473955978,Entire home/apt,4,1,1,Downtown,sydney,-38.47374497523749,168.42160983676092
+578,Beautiful apartment in sydney,91.18090727422435,Private room,5,1,1,Business District,sydney,-46.77669173763044,139.46572877497783
+579,Beautiful apartment in sydney,117.28898693361205,Entire home/apt,5,1,1,Historic Area,sydney,2.9733636284015574,-65.39856680488609
+580,Beautiful apartment in sydney,187.236913485766,Entire home/apt,5,1,1,Suburb,sydney,1.549610574599896,116.65961628084301
+581,Beautiful apartment in sydney,201.51583477368357,Private room,5,3,1,Business District,sydney,-49.232943092898566,-121.77412929628365
+582,Beautiful apartment in sydney,79.8250491500756,Entire home/apt,5,1,1,Business District,sydney,35.93801824199059,-109.13720352243682
+583,Beautiful apartment in sydney,95.3649068376457,Entire home/apt,2,3,1,Suburb,sydney,-84.66591253739522,-114.76942061567568
+584,Beautiful apartment in sydney,163.89214047359238,Entire home/apt,3,3,1,Suburb,sydney,34.31348505890148,-148.42052099513455
+585,Beautiful apartment in sydney,267.2209693881898,Entire home/apt,5,1,1,Downtown,sydney,-7.707980497805977,127.68412181808793
+586,Beautiful apartment in sydney,212.31313904993402,Entire home/apt,1,1,1,Downtown,sydney,34.02135195211423,28.370483353647103
+587,Beautiful apartment in sydney,137.59514751840948,Private room,3,1,1,Business District,sydney,-4.12548648452659,-86.77580670218211
+588,Beautiful apartment in sydney,29.043543096212204,Private room,4,2,1,Suburb,sydney,85.9200809192451,125.5158117819339
+589,Beautiful apartment in sydney,154.08213672105796,Entire home/apt,4,3,1,Downtown,sydney,-29.756708801438798,108.9528333814153
+590,Beautiful apartment in sydney,168.1148401823277,Entire home/apt,5,1,2,Downtown,sydney,86.86312866042988,-143.65745347400798
+591,Beautiful apartment in sydney,130.86524294585982,Entire home/apt,2,2,1,Historic Area,sydney,-78.30469035378444,51.89017454458988
+592,Beautiful apartment in sydney,107.46380047267021,Entire home/apt,2,3,2,Business District,sydney,33.07693945636018,79.86009654927739
+593,Beautiful apartment in sydney,157.95826301606942,Entire home/apt,3,3,2,Business District,sydney,-8.24054277871582,77.69784131494703
+594,Beautiful apartment in sydney,102.88694030530196,Entire home/apt,2,3,2,Business District,sydney,57.984772595346044,80.3313748274175
+595,Beautiful apartment in sydney,243.6224330404362,Entire home/apt,4,1,2,Suburb,sydney,52.13089254905964,-118.99519716634656
+596,Beautiful apartment in sydney,225.83723987669086,Entire home/apt,5,1,2,Historic Area,sydney,54.03783291766874,-66.56887646324303
+597,Beautiful apartment in sydney,182.89563157963806,Private room,1,3,2,Downtown,sydney,-72.94705212554645,123.90426306160646
+598,Beautiful apartment in sydney,154.48552845596583,Entire home/apt,4,3,1,Historic Area,sydney,58.02582597503306,143.42103008191782
+599,Beautiful apartment in sydney,116.99179566932202,Private room,4,2,2,Downtown,sydney,-51.47277166012303,-79.4920008366467
+600,Beautiful apartment in sydney,148.96064080545494,Private room,3,2,1,Downtown,sydney,-85.37755250537374,-171.7129741760091
+601,Beautiful apartment in sydney,231.9648567603638,Shared room,2,3,1,Historic Area,sydney,-50.80703045680595,129.51610097979892
+602,Beautiful apartment in sydney,193.4327029218314,Private room,1,2,2,Business District,sydney,-3.728681154030099,-44.24693838297026
+603,Beautiful apartment in sydney,160.18461392382298,Private room,1,3,1,Suburb,sydney,43.580044784057776,-61.393119854422906
+604,Beautiful apartment in sydney,196.19871670837978,Entire home/apt,2,2,1,Historic Area,sydney,-50.64615345008634,-55.08011531209476
+605,Beautiful apartment in sydney,177.2805331690414,Entire home/apt,5,3,2,Business District,sydney,-69.65864134375116,-30.34928737164907
+606,Beautiful apartment in sydney,169.8138769943436,Private room,2,1,1,Business District,sydney,26.274105904309607,-43.8240162042284
+607,Beautiful apartment in sydney,199.02816294957677,Private room,5,3,2,Suburb,sydney,87.10164654480317,23.915123688081735
+608,Beautiful apartment in sydney,175.8513822412379,Entire home/apt,1,1,2,Suburb,sydney,18.15665437541125,-151.58149974065154
+609,Beautiful apartment in sydney,192.92757350516894,Private room,3,3,2,Business District,sydney,34.39032554221592,169.75446995106546
+610,Beautiful apartment in sydney,158.06935248172545,Entire home/apt,4,1,2,Suburb,sydney,11.010139874355602,157.12237240997808
+611,Beautiful apartment in sydney,137.29370884049482,Entire home/apt,1,2,2,Business District,sydney,50.8227199611307,156.38639278157973
+612,Beautiful apartment in sydney,122.59185605299255,Entire home/apt,1,1,1,Downtown,sydney,85.64479563770007,136.53994466948882
+613,Beautiful apartment in sydney,116.63451972645207,Private room,1,2,2,Suburb,sydney,7.943261292753277,57.71746878542271
+614,Beautiful apartment in sydney,69.74147787792337,Private room,4,3,2,Downtown,sydney,-14.977707886309346,-100.40091741056435
+615,Beautiful apartment in sydney,104.40300265941679,Private room,5,2,1,Suburb,sydney,64.86175100882278,-162.18594462730596
+616,Beautiful apartment in sydney,102.95732352089095,Private room,3,2,2,Business District,sydney,84.55110187679821,-144.24441667856402
+617,Beautiful apartment in sydney,124.6327402007982,Entire home/apt,3,2,2,Business District,sydney,-66.74730464347778,-63.36269983238199
+618,Beautiful apartment in sydney,228.11221053191457,Private room,3,3,2,Business District,sydney,14.07077378529803,1.3978891784827567
+619,Beautiful apartment in sydney,142.12190222231112,Entire home/apt,5,1,2,Business District,sydney,52.64279865827953,177.57110562652582
+620,Beautiful apartment in sydney,162.0883444942155,Private room,2,2,2,Business District,sydney,6.001092928150342,-23.240342953944293
+621,Beautiful apartment in sydney,163.66598222559637,Entire home/apt,2,3,2,Business District,sydney,-16.344545725269228,8.872592576895642
+622,Beautiful apartment in sydney,229.37904564211834,Entire home/apt,3,2,2,Suburb,sydney,27.941367804375716,70.256608987709
+623,Beautiful apartment in sydney,121.22072730773543,Private room,1,1,1,Suburb,sydney,-41.37694298759731,-114.93577063879334
+624,Beautiful apartment in sydney,138.87389598709692,Private room,1,2,2,Downtown,sydney,-27.155926271093506,155.8177205624121
+625,Beautiful apartment in sydney,144.69003141129082,Entire home/apt,4,2,1,Historic Area,sydney,88.60979859864204,10.452458103384316
+626,Beautiful apartment in sydney,206.82674278873841,Private room,2,2,2,Suburb,sydney,24.563760187409173,-80.5477155833633
+627,Beautiful apartment in sydney,217.20528468772272,Entire home/apt,1,1,2,Suburb,sydney,67.12691369599344,156.63923508198258
+628,Beautiful apartment in sydney,173.72919098469723,Entire home/apt,3,1,2,Historic Area,sydney,55.398332346685834,45.16222268122203
+629,Beautiful apartment in sydney,211.645468703094,Private room,4,3,1,Historic Area,sydney,27.40905979092433,-5.871696750284229
+630,Beautiful apartment in sydney,158.88304982344945,Entire home/apt,2,2,1,Downtown,sydney,61.331234842579164,28.85612758587868
+631,Beautiful apartment in sydney,141.3698376191589,Private room,4,2,1,Downtown,sydney,-38.31147082195722,89.3887988058816
+632,Beautiful apartment in sydney,208.9362043292811,Entire home/apt,1,2,2,Business District,sydney,24.680960786213703,-124.3663186705368
+633,Beautiful apartment in sydney,174.3808837616899,Entire home/apt,3,2,2,Downtown,sydney,16.308628114316562,131.3389550531611
+634,Beautiful apartment in sydney,113.2234667046209,Entire home/apt,3,1,1,Downtown,sydney,22.035528142802065,165.4224517073567
+635,Beautiful apartment in sydney,199.87104690621754,Entire home/apt,3,1,1,Historic Area,sydney,-59.64625311358046,24.11987463002683
+636,Beautiful apartment in sydney,139.575368448986,Entire home/apt,1,2,2,Suburb,sydney,-40.096252800347685,65.61750484713531
+637,Beautiful apartment in sydney,133.45882386378977,Private room,5,2,2,Business District,sydney,-38.401502617342956,129.5400531046467
+638,Beautiful apartment in sydney,194.6502184099856,Shared room,3,2,2,Downtown,sydney,18.350309263097387,-45.06817269005981
+639,Beautiful apartment in sydney,145.55839295775434,Private room,5,2,1,Historic Area,sydney,85.05843847916151,177.4194461576634
+640,Beautiful apartment in sydney,169.44792680201448,Private room,3,3,1,Business District,sydney,81.73215921278666,64.98049295048315
+641,Beautiful apartment in sydney,183.09697920353997,Entire home/apt,5,3,2,Business District,sydney,-49.10588046185462,-27.36046859112645
+642,Beautiful apartment in sydney,110.85284603638078,Entire home/apt,2,2,2,Historic Area,sydney,-35.127856247980944,63.84167100058579
+643,Beautiful apartment in sydney,169.2425282341101,Entire home/apt,2,2,2,Downtown,sydney,-83.50885938974992,7.804811704837107
+644,Beautiful apartment in sydney,217.47365526308118,Entire home/apt,3,2,1,Downtown,sydney,-18.213193825309048,-139.80903424618853
+645,Beautiful apartment in sydney,102.1766428130195,Private room,4,3,2,Downtown,sydney,60.24134190246545,106.51150971695466
+646,Beautiful apartment in sydney,172.4954444415614,Entire home/apt,4,1,1,Downtown,sydney,74.8353130175052,23.175208891055547
+647,Beautiful apartment in sydney,108.52661327098562,Entire home/apt,1,3,1,Business District,sydney,-47.430633677770146,106.50440083459989
+648,Beautiful apartment in sydney,201.0698841920199,Entire home/apt,2,3,1,Suburb,sydney,-42.15699477200894,-124.23170146771231
+649,Beautiful apartment in sydney,200.59527918748856,Entire home/apt,2,2,2,Business District,sydney,-50.24703302842434,13.80857644827924
+650,Beautiful apartment in sydney,132.28388298754507,Entire home/apt,4,2,2,Business District,sydney,-26.98135783657583,95.98473799664862
+651,Beautiful apartment in sydney,260.48143260954316,Private room,3,1,1,Historic Area,sydney,54.856691746298054,175.78964433268737
+652,Beautiful apartment in sydney,205.33126545686423,Entire home/apt,1,2,1,Business District,sydney,26.43434457920283,138.3830194986931
+653,Beautiful apartment in sydney,185.34644925680846,Private room,2,2,2,Downtown,sydney,51.46936521546601,131.16586574183015
+654,Beautiful apartment in sydney,182.5305448053068,Entire home/apt,1,1,1,Historic Area,sydney,14.945599140355114,-90.91435026729673
+655,Beautiful apartment in sydney,199.1963454603112,Private room,2,2,2,Historic Area,sydney,-43.608045949353574,121.6744566152571
+656,Beautiful apartment in sydney,100.217879637792,Private room,5,2,2,Historic Area,sydney,-48.961047561742056,-119.0587400845333
+657,Beautiful apartment in sydney,159.7303799230512,Private room,5,2,2,Historic Area,sydney,-88.37987294452503,-108.68124076256393
+658,Beautiful apartment in sydney,169.15951926886638,Entire home/apt,1,3,2,Historic Area,sydney,50.57678463733305,-140.35797225235007
+659,Beautiful apartment in sydney,129.99319683487198,Entire home/apt,4,2,1,Downtown,sydney,62.481820709649185,128.73475105696338
+660,Beautiful apartment in sydney,173.23976347219826,Private room,4,3,2,Suburb,sydney,48.290867933114924,-141.02838127752528
+661,Beautiful apartment in sydney,211.5847150217003,Entire home/apt,2,2,1,Suburb,sydney,-76.60762960887166,-130.2798672917964
+662,Beautiful apartment in sydney,128.91154561170467,Entire home/apt,5,2,1,Historic Area,sydney,47.19989289057588,-91.48062597034111
+663,Beautiful apartment in sydney,147.2787849814347,Entire home/apt,5,3,1,Suburb,sydney,-81.76185843295153,26.15846728343078
+664,Beautiful apartment in sydney,108.97073520730277,Private room,1,3,2,Business District,sydney,-70.99324817284959,136.8648667081451
+665,Beautiful apartment in sydney,60.650549509460376,Entire home/apt,1,2,2,Suburb,sydney,-10.7144328721199,-29.437864107995466
+666,Beautiful apartment in sydney,188.94660902602556,Private room,4,1,1,Business District,sydney,-4.293538393528792,16.662941709042656
+667,Beautiful apartment in sydney,148.71331025803764,Entire home/apt,4,2,2,Downtown,sydney,56.90135459136533,-120.06381601538892
+668,Beautiful apartment in sydney,152.3789708576394,Entire home/apt,4,3,2,Historic Area,sydney,32.3148405673639,-84.25949187679501
+669,Beautiful apartment in sydney,100.66131909132366,Entire home/apt,3,2,2,Business District,sydney,-62.40236784638107,-131.786725505121
+670,Beautiful apartment in sydney,140.72482354819047,Entire home/apt,5,2,2,Downtown,sydney,-49.29357901881576,-32.4292158478477
+671,Beautiful apartment in sydney,204.82968945910616,Entire home/apt,5,3,2,Downtown,sydney,-38.578466113436384,32.52083712414927
+672,Beautiful apartment in sydney,150.041066838973,Entire home/apt,1,1,1,Historic Area,sydney,-67.7389252581255,-77.75296918795651
+673,Beautiful apartment in sydney,151.45918790277065,Entire home/apt,5,1,2,Suburb,sydney,-38.22392045533847,124.55850800692536
+674,Beautiful apartment in sydney,160.37641389317113,Private room,1,3,2,Downtown,sydney,41.147667997151956,173.24580636238835
+675,Beautiful apartment in sydney,88.1808935796772,Entire home/apt,3,3,1,Suburb,sydney,-46.54773538068907,-136.74425316675084
+676,Beautiful apartment in sydney,181.24602320511787,Entire home/apt,4,2,2,Suburb,sydney,60.36473647086956,-173.5703798344833
+677,Beautiful apartment in sydney,87.24009425420846,Entire home/apt,3,3,1,Suburb,sydney,-5.486940877462587,104.31968666212214
+678,Beautiful apartment in sydney,103.01922093604868,Entire home/apt,4,3,1,Business District,sydney,-31.87156297601001,-111.36863599079585
+679,Beautiful apartment in sydney,97.53926154964176,Entire home/apt,4,2,2,Suburb,sydney,-15.76474118120285,-52.867226642090756
+680,Beautiful apartment in sydney,141.23875166847273,Entire home/apt,1,2,1,Suburb,sydney,37.70941330682845,-38.076761420708294
+681,Beautiful apartment in sydney,132.37736482310711,Private room,4,2,1,Downtown,sydney,3.0226865842782473,149.97578000434004
+682,Beautiful apartment in sydney,149.93874808458727,Entire home/apt,3,1,2,Historic Area,sydney,-88.68984048448955,57.18175767581832
+683,Beautiful apartment in sydney,104.73719201117784,Private room,2,1,1,Business District,sydney,76.01829238531352,-165.38058349095934
+684,Beautiful apartment in sydney,200.2747660153189,Entire home/apt,1,3,2,Suburb,sydney,-78.12071945966669,-174.66831334290436
+685,Beautiful apartment in sydney,191.70137843631653,Private room,4,2,1,Historic Area,sydney,78.95184278658942,-108.15548488909914
+686,Beautiful apartment in sydney,141.309324355414,Entire home/apt,4,3,2,Suburb,sydney,-84.93249174839016,-65.4581012858239
+687,Beautiful apartment in sydney,126.0816641706031,Entire home/apt,5,3,1,Suburb,sydney,48.776280292340715,-5.571419728824395
+688,Beautiful apartment in sydney,121.03212533274004,Private room,1,1,2,Downtown,sydney,6.241447472991879,121.62218843118796
+689,Beautiful apartment in sydney,134.49275024946604,Entire home/apt,1,1,2,Historic Area,sydney,1.0307125087390858,-66.66560782748658
+690,Beautiful apartment in sydney,79.98773856244117,Entire home/apt,3,3,1,Downtown,sydney,-76.89986954207919,-44.44660106220411
+691,Beautiful apartment in sydney,102.01963438940797,Entire home/apt,2,2,1,Downtown,sydney,-47.02589813917507,-61.43834519652326
+692,Beautiful apartment in sydney,193.00601959924833,Private room,3,1,2,Suburb,sydney,49.95851707173455,-176.77247902815398
+693,Beautiful apartment in sydney,165.09062430379345,Private room,3,1,1,Suburb,sydney,70.42676938604893,163.8725540825231
+694,Beautiful apartment in sydney,231.71372429882655,Private room,3,1,1,Suburb,sydney,5.2413625895363225,-129.96148171086944
+695,Beautiful apartment in sydney,135.04024249153392,Private room,2,3,1,Historic Area,sydney,-26.398188654732834,-76.43970784683108
+696,Beautiful apartment in sydney,131.92433864465664,Entire home/apt,3,1,2,Historic Area,sydney,-79.21022254844205,-133.45081124528093
+697,Beautiful apartment in sydney,129.6050537728176,Entire home/apt,1,2,2,Historic Area,sydney,32.792134691941285,-3.404463783579871
+698,Beautiful apartment in sydney,134.04177583909157,Private room,2,1,2,Historic Area,sydney,-39.87961007646913,155.57980137929968
+699,Beautiful apartment in sydney,117.0022993426701,Shared room,4,3,1,Suburb,sydney,-80.09753130141357,-143.74774165482495
+700,Beautiful apartment in sydney,163.54941073436,Entire home/apt,5,3,1,Suburb,sydney,29.85331123775198,-21.2771075081414
+701,Beautiful apartment in sydney,151.45520335742057,Shared room,5,3,1,Downtown,sydney,-2.5704371639234864,-171.94505552223177
+702,Beautiful apartment in sydney,124.50427490808637,Entire home/apt,1,3,2,Suburb,sydney,-87.84681305368969,97.52335969901333
+703,Beautiful apartment in sydney,212.5574456509451,Private room,5,2,2,Historic Area,sydney,-70.03367296085753,50.841411679592994
+704,Beautiful apartment in sydney,244.82914612431534,Private room,5,3,2,Business District,sydney,35.85634726426994,71.89151893457407
+705,Beautiful apartment in sydney,208.32886027867002,Private room,5,1,2,Suburb,sydney,-78.53916004815807,-9.958910077536217
+706,Beautiful apartment in sydney,177.90620065416974,Entire home/apt,4,2,1,Historic Area,sydney,65.87335167173825,146.74789064030608
+707,Beautiful apartment in sydney,188.0884863131887,Entire home/apt,5,3,1,Downtown,sydney,-33.96127006441212,-32.55931768586058
+708,Beautiful apartment in sydney,242.82077589131677,Entire home/apt,3,3,1,Suburb,sydney,-74.04003532144357,5.070626923347703
+709,Beautiful apartment in sydney,188.0159657879712,Entire home/apt,1,2,2,Business District,sydney,46.75632807025178,70.30412001742658
+710,Beautiful apartment in sydney,120.74070737003576,Private room,1,1,1,Historic Area,sydney,4.396902201544279,7.401830794365594
+711,Beautiful apartment in sydney,169.61362633252742,Private room,1,2,1,Suburb,sydney,-34.804794171726435,-111.83916675012193
+712,Beautiful apartment in sydney,181.3122133031659,Entire home/apt,4,1,2,Historic Area,sydney,-16.902298499531767,-65.85457750383168
+713,Beautiful apartment in sydney,100.26413629820401,Entire home/apt,4,1,2,Business District,sydney,-86.14576879113135,-146.7739914700301
+714,Beautiful apartment in sydney,135.7534590678411,Entire home/apt,5,3,1,Business District,sydney,29.28573675709721,-24.259141001772804
+715,Beautiful apartment in sydney,205.0195912027733,Entire home/apt,3,2,2,Downtown,sydney,-24.16073598657998,39.38115351107808
+716,Beautiful apartment in sydney,58.825363247520684,Private room,5,2,1,Business District,sydney,38.52676255106334,-137.32922006310937
+717,Beautiful apartment in sydney,87.4785727479703,Private room,1,3,1,Suburb,sydney,23.070806271458494,47.011363729246426
+718,Beautiful apartment in sydney,141.17964731858362,Shared room,3,3,2,Business District,sydney,27.225753463752824,141.43397031075938
+719,Beautiful apartment in sydney,167.68397977528522,Entire home/apt,1,1,2,Suburb,sydney,52.720687980797834,-58.419456125212946
+720,Beautiful apartment in sydney,82.11837775255465,Entire home/apt,3,3,1,Suburb,sydney,23.608454107725194,-100.06808536122486
+721,Beautiful apartment in sydney,143.66053741670294,Entire home/apt,2,2,2,Historic Area,sydney,-14.62933273645936,141.48218298308512
+722,Beautiful apartment in sydney,207.68842695442834,Entire home/apt,4,3,2,Suburb,sydney,-19.813038887765586,69.1002849231175
+723,Beautiful apartment in sydney,153.4325728537142,Shared room,4,3,1,Suburb,sydney,-68.47522078232595,-142.05784749964062
+724,Beautiful apartment in sydney,196.95444718155653,Entire home/apt,1,3,1,Downtown,sydney,50.29981436812352,-33.07969725777633
+725,Beautiful apartment in sydney,120.39429393324983,Entire home/apt,1,3,1,Historic Area,sydney,46.999519515831906,62.672255911637535
+726,Beautiful apartment in sydney,109.50415716054091,Private room,2,3,2,Suburb,sydney,-45.66629392460578,26.7781949911637
+727,Beautiful apartment in sydney,192.44369151425238,Private room,5,1,2,Downtown,sydney,65.28274428566604,42.67696296595429
+728,Beautiful apartment in sydney,168.4632767328095,Entire home/apt,3,3,2,Historic Area,sydney,16.020586402313086,24.168662630613397
+729,Beautiful apartment in sydney,90.72019961127704,Private room,2,3,1,Business District,sydney,-3.8363683689778867,107.30209150976049
+730,Beautiful apartment in sydney,109.95795419186055,Entire home/apt,2,2,2,Suburb,sydney,-86.85066570741074,-64.6462955530877
+731,Beautiful apartment in sydney,228.22906205287072,Private room,1,3,1,Business District,sydney,-21.106586544423067,75.04644524377068
+732,Beautiful apartment in sydney,103.7722390265342,Entire home/apt,1,2,2,Historic Area,sydney,25.32073828241934,176.7885992979423
+733,Beautiful apartment in sydney,196.71643733629986,Entire home/apt,5,2,1,Historic Area,sydney,-73.84538921609098,-39.61481119877507
+734,Beautiful apartment in sydney,126.09066513831502,Entire home/apt,5,2,2,Downtown,sydney,-7.277884400241305,104.77739323972548
+735,Beautiful apartment in sydney,149.84120716164344,Entire home/apt,1,2,1,Suburb,sydney,88.8184712450873,-91.40067463097841
+736,Beautiful apartment in sydney,164.72963104716862,Entire home/apt,4,1,1,Suburb,sydney,38.97695469763215,-78.51718357774224
+737,Beautiful apartment in sydney,44.950939475020064,Private room,5,1,1,Downtown,sydney,8.436759750288786,156.55099470607553
+738,Beautiful apartment in sydney,76.86413322863504,Entire home/apt,2,2,1,Business District,sydney,5.945919289033796,-170.66219175047203
+739,Beautiful apartment in sydney,154.31665093935814,Private room,1,1,2,Historic Area,sydney,-82.122285193525,-101.72615585010146
+740,Beautiful apartment in sydney,113.78462181080599,Entire home/apt,3,1,2,Downtown,sydney,82.31659873342849,-6.148548787678891
+741,Beautiful apartment in sydney,199.8290647637311,Entire home/apt,3,3,2,Historic Area,sydney,77.07197885130773,-35.334856186492885
+742,Beautiful apartment in sydney,69.69395595659377,Shared room,4,1,2,Business District,sydney,32.83284792158037,46.50110324461127
+743,Beautiful apartment in sydney,178.26275281289935,Private room,1,2,2,Business District,sydney,-72.177903057321,-110.6200618702625
+744,Beautiful apartment in sydney,81.18893897978369,Entire home/apt,2,2,1,Business District,sydney,-52.589898585101125,-154.6030784273287
+745,Beautiful apartment in sydney,132.39475029277855,Entire home/apt,4,2,2,Suburb,sydney,-56.896283542394656,-47.039976790287454
+746,Beautiful apartment in sydney,96.78111178810181,Private room,2,2,2,Historic Area,sydney,3.5241273182193993,8.76788717190513
+747,Beautiful apartment in sydney,245.12149402355988,Entire home/apt,3,3,1,Historic Area,sydney,-52.5953025896426,22.320661350568088
+748,Beautiful apartment in sydney,83.02539185149821,Entire home/apt,2,1,2,Downtown,sydney,35.244101077955676,36.53766847528803
+749,Beautiful apartment in sydney,143.89701523154883,Entire home/apt,3,2,2,Historic Area,sydney,8.141379474490023,17.51831847415977
+750,Beautiful apartment in sydney,63.6581925989924,Entire home/apt,5,3,2,Suburb,sydney,-86.82152813232202,-91.52929045037246
+751,Beautiful apartment in sydney,229.97850610352947,Entire home/apt,3,2,1,Downtown,sydney,43.930302666417276,95.23790494884065
+752,Beautiful apartment in sydney,170.06412080886025,Private room,3,1,1,Business District,sydney,-56.010827402289266,-148.39910577381653
+753,Beautiful apartment in sydney,156.8486544799334,Entire home/apt,4,3,2,Historic Area,sydney,58.47932154252183,-108.59260336121413
+754,Beautiful apartment in sydney,223.71564696458628,Entire home/apt,4,1,1,Suburb,sydney,-26.091821317863783,86.17608324688109
+755,Beautiful apartment in sydney,157.37112207113063,Private room,1,3,2,Suburb,sydney,-29.048457603305437,-79.29859172210938
+756,Beautiful apartment in sydney,160.97856780705385,Private room,1,2,1,Historic Area,sydney,-87.8728795599221,-2.349561020614118
+757,Beautiful apartment in sydney,156.5862644032576,Entire home/apt,3,2,1,Suburb,sydney,87.79121692614308,-62.20881329199881
+758,Beautiful apartment in sydney,178.18171627215597,Private room,5,1,2,Business District,sydney,20.160781050935483,2.513236181761158
+759,Beautiful apartment in sydney,125.37793080393688,Private room,1,1,1,Historic Area,sydney,-13.908570086521678,-55.20391201894857
+760,Beautiful apartment in sydney,139.28563463183337,Entire home/apt,3,3,2,Historic Area,sydney,-72.60814719695897,177.91487636617813
+761,Beautiful apartment in sydney,190.51673142287228,Entire home/apt,4,1,1,Historic Area,sydney,35.84665154718303,-51.308067831067206
+762,Beautiful apartment in sydney,163.8686475778941,Private room,1,1,2,Downtown,sydney,-39.10851540145101,45.73779026315236
+763,Beautiful apartment in sydney,144.28780429489373,Entire home/apt,1,2,1,Business District,sydney,87.8905473075952,139.8035583543159
+764,Beautiful apartment in sydney,79.97388044846439,Entire home/apt,3,2,2,Suburb,sydney,81.09852464687816,49.65659797131016
+765,Beautiful apartment in sydney,224.90251422682977,Private room,3,2,2,Historic Area,sydney,42.35340218450196,23.70861183945911
+766,Beautiful apartment in sydney,116.92729450246146,Entire home/apt,2,2,2,Historic Area,sydney,84.79294745093443,24.922603712234974
+767,Beautiful apartment in sydney,199.36186192096284,Private room,2,2,2,Suburb,sydney,-70.98590475832269,-1.2741440675812044
+768,Beautiful apartment in sydney,158.78768258440428,Entire home/apt,5,2,1,Business District,sydney,-39.61523510342187,110.7289445056038
+769,Beautiful apartment in sydney,85.32747386350648,Entire home/apt,1,2,2,Suburb,sydney,-44.41620801758776,-161.84733178990248
+770,Beautiful apartment in sydney,212.61377387653076,Entire home/apt,2,3,1,Suburb,sydney,-77.03772147732555,138.64676685455794
+771,Beautiful apartment in sydney,162.72703231997698,Entire home/apt,3,2,1,Historic Area,sydney,85.00078763486204,31.065199288431387
+772,Beautiful apartment in sydney,216.7672678368521,Private room,1,2,2,Downtown,sydney,-79.20466440355911,125.59435965206939
+773,Beautiful apartment in sydney,140.87956496320405,Private room,2,2,2,Downtown,sydney,64.20400271897932,-176.25862708408494
+774,Beautiful apartment in sydney,185.20256149835274,Entire home/apt,5,2,2,Downtown,sydney,48.269056423831074,132.93950542618234
+775,Beautiful apartment in sydney,61.8736444327493,Shared room,5,2,2,Downtown,sydney,-22.343924255137296,-136.75049309762392
+776,Beautiful apartment in sydney,124.98920682031215,Entire home/apt,5,1,1,Downtown,sydney,-86.61467472663618,79.6384823012637
+777,Beautiful apartment in sydney,86.35033338843641,Entire home/apt,5,1,2,Historic Area,sydney,-88.90273710326349,-30.052298560376244
+778,Beautiful apartment in sydney,131.2608074980804,Entire home/apt,3,2,2,Downtown,sydney,-53.28110867509382,65.18606079525279
+779,Beautiful apartment in sydney,173.59058697530725,Entire home/apt,5,2,2,Suburb,sydney,-1.1022155939172507,46.148305563851096
+780,Beautiful apartment in sydney,119.77099561729271,Private room,4,2,2,Historic Area,sydney,-7.576203926672761,-121.17724305579294
+781,Beautiful apartment in sydney,193.1921046819391,Entire home/apt,5,3,1,Suburb,sydney,15.352663781686957,5.260955201118662
+782,Beautiful apartment in sydney,107.16936782249942,Entire home/apt,2,2,1,Downtown,sydney,48.95267573893719,-80.19702964996533
+783,Beautiful apartment in sydney,194.26183068249892,Entire home/apt,1,3,1,Business District,sydney,-22.076169325162965,21.757263425284464
+784,Beautiful apartment in sydney,215.4878582937018,Private room,2,3,2,Downtown,sydney,-61.13453480832287,85.68118189902384
+785,Beautiful apartment in sydney,200.67630675454927,Private room,1,2,1,Historic Area,sydney,54.0088050291163,-150.74697075053837
+786,Beautiful apartment in sydney,132.79054740851137,Private room,3,1,2,Suburb,sydney,-30.11567736038205,5.674472471169111
+787,Beautiful apartment in sydney,43.72732010279286,Entire home/apt,1,2,1,Business District,sydney,-38.36125839719687,42.34673547441304
+788,Beautiful apartment in sydney,179.1083498368674,Entire home/apt,4,2,2,Business District,sydney,47.576166917262356,-73.66771670500302
+789,Beautiful apartment in sydney,143.7382642642348,Entire home/apt,5,1,1,Business District,sydney,78.145098854966,163.0812538065626
+790,Beautiful apartment in sydney,101.08035299363233,Entire home/apt,2,1,2,Suburb,sydney,74.69303076193623,7.309017182458604
+791,Beautiful apartment in sydney,122.18604675647948,Private room,1,2,2,Historic Area,sydney,-65.26036334570786,-114.29384765546422
+792,Beautiful apartment in sydney,221.72126582224007,Entire home/apt,2,2,1,Business District,sydney,0.5684676244739251,-141.19622575225776
+793,Beautiful apartment in sydney,93.13298996949227,Entire home/apt,5,3,2,Suburb,sydney,-73.28334892892879,14.997437699531588
+794,Beautiful apartment in sydney,173.41545878106058,Entire home/apt,3,1,1,Suburb,sydney,82.97567260315196,-44.91418279430556
+795,Beautiful apartment in sydney,160.89790878187017,Entire home/apt,5,3,1,Downtown,sydney,-51.25898054216891,-110.68304480338153
+796,Beautiful apartment in sydney,132.1306167668384,Entire home/apt,3,3,1,Suburb,sydney,-54.46267654216055,-168.94854475712114
+797,Beautiful apartment in sydney,182.22663436565233,Entire home/apt,2,3,2,Historic Area,sydney,69.9994211411663,23.976028813636788
+798,Beautiful apartment in sydney,231.61226294494327,Entire home/apt,3,3,1,Historic Area,sydney,84.2130999219537,35.49608526011829
+799,Beautiful apartment in sydney,135.20142480569007,Private room,3,1,2,Business District,sydney,35.573806673146194,-128.95106357467134
+800,Beautiful apartment in sydney,137.84095259614494,Entire home/apt,3,1,2,Suburb,sydney,-68.21909393413952,36.625697917309566
+801,Beautiful apartment in sydney,181.10324524951,Private room,3,1,1,Suburb,sydney,-2.545990102678715,162.71019169473544
+802,Beautiful apartment in sydney,195.91214107175006,Private room,3,2,1,Downtown,sydney,56.98891693108868,172.18641959630617
+803,Beautiful apartment in sydney,143.61463964256825,Private room,1,3,2,Downtown,sydney,13.04589306748413,139.8574571605218
+804,Beautiful apartment in sydney,134.7313131953176,Entire home/apt,3,2,2,Suburb,sydney,-66.13292614889977,110.54828910086661
+805,Beautiful apartment in sydney,39.117673964011985,Entire home/apt,3,1,1,Suburb,sydney,-59.06020508941899,-104.62757878320075
+806,Beautiful apartment in sydney,111.09955438167233,Private room,5,1,2,Suburb,sydney,65.5455016502649,-123.68333430146515
+807,Beautiful apartment in sydney,93.03441639662248,Entire home/apt,5,2,2,Downtown,sydney,4.86524946374702,-19.81886317727239
+808,Beautiful apartment in sydney,184.23124981559457,Entire home/apt,5,3,2,Downtown,sydney,37.05061927800823,43.06743047467887
+809,Beautiful apartment in sydney,137.8048525699579,Entire home/apt,3,1,1,Historic Area,sydney,-22.84874527804834,126.24432624301608
+810,Beautiful apartment in sydney,135.8489197230536,Private room,5,3,1,Business District,sydney,5.847404925391473,-96.49330519075144
+811,Beautiful apartment in sydney,149.54718681885095,Shared room,1,3,1,Business District,sydney,85.8785652697845,-7.326755812680261
+812,Beautiful apartment in sydney,106.49117649373,Entire home/apt,2,1,2,Business District,sydney,-30.653453345735144,53.07848710446453
+813,Beautiful apartment in sydney,227.6623593344377,Entire home/apt,5,2,1,Business District,sydney,31.461934951489397,-19.586212367609107
+814,Beautiful apartment in sydney,214.90969558483056,Private room,5,3,1,Downtown,sydney,-58.94899970485864,-16.490276251457658
+815,Beautiful apartment in sydney,230.90533915238439,Entire home/apt,1,2,2,Downtown,sydney,-68.08682065314001,-98.95782202981954
+816,Beautiful apartment in sydney,184.17086156194458,Entire home/apt,4,3,1,Suburb,sydney,51.05522002662536,175.19792576798733
+817,Beautiful apartment in sydney,148.52609424890315,Entire home/apt,4,3,1,Historic Area,sydney,61.93947779768982,-8.930417973320374
+818,Beautiful apartment in sydney,230.73646515034426,Private room,1,1,1,Historic Area,sydney,30.29610516289479,11.78710034597708
+819,Beautiful apartment in sydney,115.95165820435102,Entire home/apt,5,2,2,Business District,sydney,-61.524749241994485,-101.31865513674154
+820,Beautiful apartment in sydney,106.43955104834939,Entire home/apt,2,3,2,Suburb,sydney,-46.694166184343054,5.089218599454711
+821,Beautiful apartment in sydney,119.92442426150704,Entire home/apt,5,2,1,Suburb,sydney,74.01162745712008,-88.07415892764958
+822,Beautiful apartment in sydney,176.1435633457149,Private room,1,3,2,Downtown,sydney,-38.033271216043865,-107.15894950195208
+823,Beautiful apartment in sydney,111.89474033061637,Private room,1,2,1,Suburb,sydney,57.394892915481165,-80.7399896605436
+824,Beautiful apartment in sydney,142.23135058910006,Entire home/apt,3,2,1,Historic Area,sydney,-38.53128799612771,-179.00652653809885
+825,Beautiful apartment in sydney,69.90723530576119,Private room,1,1,1,Historic Area,sydney,79.10326247821823,25.25440032060621
+826,Beautiful apartment in sydney,174.05488327141222,Entire home/apt,3,3,1,Suburb,sydney,74.60152431066055,-40.50719801177644
+827,Beautiful apartment in sydney,74.14483164084454,Entire home/apt,1,3,2,Downtown,sydney,-82.21262874681817,143.52804690981492
+828,Beautiful apartment in sydney,103.3919472567319,Private room,3,3,1,Historic Area,sydney,48.674517636133544,-165.34541749949238
+829,Beautiful apartment in sydney,210.8583567448322,Entire home/apt,3,3,2,Downtown,sydney,-59.49688315780673,-164.44789169192995
+830,Beautiful apartment in sydney,209.01591584930551,Entire home/apt,5,1,2,Downtown,sydney,-51.251107336851334,138.91446623253006
+831,Beautiful apartment in sydney,168.7156544773249,Entire home/apt,3,1,1,Historic Area,sydney,-7.227861780334351,-134.40792880643716
+832,Beautiful apartment in sydney,163.78317908676152,Private room,4,3,1,Downtown,sydney,13.737266954901017,-179.22236251535935
+833,Beautiful apartment in sydney,123.45201764228705,Private room,1,2,1,Business District,sydney,-31.356050585311444,-115.59100906331504
+834,Beautiful apartment in sydney,111.35481681288994,Private room,2,1,1,Business District,sydney,13.569005799757662,116.59542303513751
+835,Beautiful apartment in sydney,131.88791511213103,Entire home/apt,1,2,2,Business District,sydney,-59.28149315859541,108.97706979363682
+836,Beautiful apartment in sydney,74.3172912768841,Private room,5,2,2,Suburb,sydney,-85.97922221141333,-57.552404096357634
+837,Beautiful apartment in sydney,162.62242774768316,Entire home/apt,5,2,2,Historic Area,sydney,12.820389905117366,60.49113021354671
+838,Beautiful apartment in sydney,152.44155624042048,Private room,3,3,2,Business District,sydney,3.1347467932173885,2.609894640897977
+839,Beautiful apartment in sydney,103.32893666448666,Private room,5,1,1,Downtown,sydney,34.137713533666485,145.70459634452618
+840,Beautiful apartment in sydney,228.43409594206787,Entire home/apt,5,3,1,Business District,sydney,26.967971154208414,-159.68754884972796
+841,Beautiful apartment in sydney,180.3456855143524,Entire home/apt,1,2,2,Downtown,sydney,71.54754844211197,112.74448634518745
+842,Beautiful apartment in sydney,184.59209020044284,Entire home/apt,4,3,2,Historic Area,sydney,-7.2956483709217395,-118.58447900611438
+843,Beautiful apartment in sydney,125.63300369804173,Private room,4,2,2,Business District,sydney,-88.49349455527043,-39.01647692456663
+844,Beautiful apartment in sydney,149.93349609868383,Entire home/apt,3,3,1,Historic Area,sydney,23.517482687433727,-110.89542548348429
+845,Beautiful apartment in sydney,181.3686335093711,Entire home/apt,5,3,1,Business District,sydney,31.523837328579305,72.94118745389005
+846,Beautiful apartment in sydney,157.6391183550118,Entire home/apt,5,1,2,Downtown,sydney,3.8690980912745516,64.19742471117277
+847,Beautiful apartment in sydney,230.0950392384936,Entire home/apt,4,1,1,Downtown,sydney,34.07487664341882,17.243136611649675
+848,Beautiful apartment in sydney,139.81062152916243,Private room,3,2,2,Suburb,sydney,-31.754913617492512,71.33869324931587
+849,Beautiful apartment in sydney,124.77197338819447,Entire home/apt,5,2,2,Suburb,sydney,-63.21450542560575,50.243321017682575
+850,Beautiful apartment in sydney,181.7126438235713,Entire home/apt,3,2,1,Suburb,sydney,29.61965951215319,99.51914004633647
+851,Beautiful apartment in sydney,86.7676363856744,Private room,1,3,1,Business District,sydney,-45.866442741204835,-93.81360553540246
+852,Beautiful apartment in sydney,196.2148466154056,Private room,5,2,2,Historic Area,sydney,-7.863136328843126,-25.59145862134062
+853,Beautiful apartment in sydney,84.96440997040085,Entire home/apt,5,1,1,Business District,sydney,-1.5079084899032438,-125.41444943247767
+854,Beautiful apartment in sydney,181.9292333029275,Entire home/apt,5,2,1,Downtown,sydney,-4.104080915690076,-25.346316880730143
+855,Beautiful apartment in sydney,117.58632229136687,Private room,4,2,1,Historic Area,sydney,17.720845862392054,72.60903051132286
+856,Beautiful apartment in sydney,173.82920734916965,Entire home/apt,4,3,1,Downtown,sydney,-84.69833239334541,68.90081788236657
+857,Beautiful apartment in sydney,195.36714730305087,Private room,5,1,1,Suburb,sydney,88.14284908741587,75.39368518617943
+858,Beautiful apartment in sydney,157.67105977519594,Entire home/apt,5,2,1,Downtown,sydney,38.93588530894283,-68.84368968803165
+859,Beautiful apartment in sydney,90.018952417966,Entire home/apt,1,1,2,Business District,sydney,-13.430199276222723,58.397030564732574
+860,Beautiful apartment in sydney,105.1612377746424,Entire home/apt,1,2,2,Downtown,sydney,-55.560594547756025,-47.71212494798226
+861,Beautiful apartment in sydney,113.56704294831088,Entire home/apt,3,1,2,Downtown,sydney,-75.56808196019587,160.01713659781797
+862,Beautiful apartment in sydney,55.2496553201113,Private room,3,2,2,Downtown,sydney,30.994275712701935,-56.388108283078054
+863,Beautiful apartment in sydney,206.37389293659646,Shared room,4,2,1,Historic Area,sydney,-32.94798930745951,37.08656425597968
+864,Beautiful apartment in sydney,155.50537928781645,Shared room,2,3,2,Downtown,sydney,-48.69387751502376,90.05245710918336
+865,Beautiful apartment in sydney,93.22409774055026,Private room,1,3,1,Downtown,sydney,-21.608210319779985,146.30667444948284
+866,Beautiful apartment in sydney,222.78374287291786,Private room,3,1,2,Suburb,sydney,16.72615580538782,-22.34570275659206
+867,Beautiful apartment in sydney,114.93359499309184,Private room,1,1,2,Suburb,sydney,30.906939003120215,-50.22536104502353
+868,Beautiful apartment in sydney,162.52862445374356,Private room,1,1,1,Business District,sydney,26.130612483815426,-25.189856886027968
+869,Beautiful apartment in sydney,108.73647274018991,Entire home/apt,2,1,1,Suburb,sydney,65.38780502855525,-63.4693134420789
+870,Beautiful apartment in sydney,49.08699233354861,Entire home/apt,1,3,2,Downtown,sydney,-50.62366240737926,55.41281642423306
+871,Beautiful apartment in sydney,81.77797205743697,Private room,2,1,1,Suburb,sydney,24.614309375484396,155.77803504309026
+872,Beautiful apartment in sydney,127.57547845667844,Private room,2,2,1,Historic Area,sydney,-71.79941228650307,-134.61443766382797
+873,Beautiful apartment in sydney,194.9148435603024,Private room,1,2,1,Business District,sydney,8.628244181852011,21.931943317256497
+874,Beautiful apartment in sydney,167.32665734096227,Private room,1,2,1,Suburb,sydney,15.11251244814082,143.15354112971914
+875,Beautiful apartment in sydney,157.01025630856228,Entire home/apt,3,3,2,Business District,sydney,-51.07728619184874,-143.9587639238337
+876,Beautiful apartment in sydney,49.498618862755905,Private room,1,1,1,Business District,sydney,-19.495236601577375,-2.208452124138887
+877,Beautiful apartment in sydney,213.50430738400473,Shared room,1,2,2,Business District,sydney,58.89472012508443,131.4826545097606
+878,Beautiful apartment in sydney,161.1839848247778,Entire home/apt,1,2,2,Historic Area,sydney,-63.28637032446658,144.16279621634965
+879,Beautiful apartment in sydney,144.02911650539198,Private room,3,3,2,Downtown,sydney,-11.788884429148766,5.1667780150499425
+880,Beautiful apartment in sydney,206.62115549944477,Entire home/apt,2,3,2,Historic Area,sydney,77.89195281806133,-171.0173215916217
+881,Beautiful apartment in sydney,212.3748361784137,Private room,3,3,2,Business District,sydney,0.7396069859281624,-141.9698957659842
+882,Beautiful apartment in sydney,207.72951238045957,Private room,1,2,2,Suburb,sydney,40.52406812999166,31.218028286844145
+883,Beautiful apartment in sydney,137.6456751648356,Entire home/apt,5,3,2,Suburb,sydney,58.83588711999917,-135.4109016721158
+884,Beautiful apartment in sydney,99.82617196079022,Entire home/apt,1,2,1,Historic Area,sydney,-53.32061252781136,-126.20960031194252
+885,Beautiful apartment in sydney,199.44614585710366,Entire home/apt,3,1,2,Suburb,sydney,-50.72089760407217,97.96215520156102
+886,Beautiful apartment in sydney,81.74727784647915,Entire home/apt,3,2,1,Business District,sydney,46.546462097709025,90.24914108718013
+887,Beautiful apartment in sydney,247.3628369332141,Entire home/apt,4,1,1,Business District,sydney,45.59521287175215,123.39819339316989
+888,Beautiful apartment in sydney,151.39997725972813,Entire home/apt,5,2,2,Downtown,sydney,-79.16700228486857,-141.93535085780195
+889,Beautiful apartment in sydney,96.95578721502079,Private room,3,1,2,Business District,sydney,-31.950316674906418,-108.66784280514563
+890,Beautiful apartment in sydney,88.40657229216949,Entire home/apt,2,2,2,Suburb,sydney,-18.26415145648116,119.86611474911422
+891,Beautiful apartment in sydney,86.11975879719702,Entire home/apt,1,2,1,Downtown,sydney,59.227272624807654,79.59153913120514
+892,Beautiful apartment in sydney,157.01814533604215,Private room,2,2,1,Suburb,sydney,-14.064794022647263,110.14420601809445
+893,Beautiful apartment in sydney,149.68038399701064,Private room,3,2,1,Historic Area,sydney,76.66720027258387,176.30844296685194
+894,Beautiful apartment in sydney,88.20389132454035,Private room,3,3,2,Downtown,sydney,89.38939988531521,131.19537821605275
+895,Beautiful apartment in sydney,132.1772106722049,Entire home/apt,2,2,1,Business District,sydney,50.53070982498292,7.366770305913718
+896,Beautiful apartment in sydney,81.60323069543288,Entire home/apt,2,2,2,Downtown,sydney,29.949604122106336,-68.12345347298732
+897,Beautiful apartment in sydney,179.46509029720863,Entire home/apt,4,3,1,Business District,sydney,-19.458510122317904,25.083571166892398
+898,Beautiful apartment in sydney,147.27033669436432,Entire home/apt,1,3,2,Business District,sydney,-77.93289971063399,49.89115808440289
+899,Beautiful apartment in sydney,131.0798747041276,Private room,2,3,2,Suburb,sydney,13.164976151303492,-59.28762914653646
+900,Beautiful apartment in sydney,85.59446349662365,Entire home/apt,1,3,2,Business District,sydney,-24.893117002081638,97.53733349448424
+901,Beautiful apartment in sydney,134.99221998886173,Private room,5,3,1,Business District,sydney,-26.838346350178156,-146.60863464316077
+902,Beautiful apartment in sydney,129.26360593268367,Entire home/apt,3,3,1,Business District,sydney,33.787665487698405,100.58142624541557
+903,Beautiful apartment in sydney,165.88633506047984,Entire home/apt,2,3,1,Suburb,sydney,-6.544915452605565,-168.48053327449855
+904,Beautiful apartment in sydney,158.35089890584803,Entire home/apt,5,3,1,Business District,sydney,45.37689205886102,-0.7322181402635408
+905,Beautiful apartment in sydney,189.60300510396712,Private room,3,3,1,Historic Area,sydney,-18.32881991663176,130.1171268539759
+906,Beautiful apartment in sydney,125.77117282474688,Entire home/apt,4,3,2,Suburb,sydney,-62.84459061241873,-148.86170135229688
+907,Beautiful apartment in sydney,56.97942489017528,Entire home/apt,3,3,2,Historic Area,sydney,-6.957445285755625,6.386017137901092
+908,Beautiful apartment in sydney,199.554643829902,Entire home/apt,2,1,2,Downtown,sydney,81.1822525785654,-122.61908197392611
+909,Beautiful apartment in sydney,103.19837434759097,Entire home/apt,5,2,2,Suburb,sydney,54.2744332409805,142.13367002193672
+910,Beautiful apartment in sydney,94.65414734923723,Private room,5,2,1,Historic Area,sydney,-52.96513408679399,119.64438973210684
+911,Beautiful apartment in sydney,147.8441727443124,Entire home/apt,5,3,1,Suburb,sydney,-19.56590970391032,156.21020758565555
+912,Beautiful apartment in sydney,165.11352564772585,Entire home/apt,3,3,2,Business District,sydney,77.0025771396968,134.9936429508337
+913,Beautiful apartment in sydney,123.45817971426587,Private room,1,1,2,Suburb,sydney,-67.73416942921803,85.15919155175663
+914,Beautiful apartment in sydney,123.06536592659366,Entire home/apt,1,3,1,Downtown,sydney,-44.288956464311525,-113.43988958813898
+915,Beautiful apartment in sydney,130.44868411172226,Entire home/apt,3,1,1,Historic Area,sydney,-42.799923743058656,-71.09905835919575
+916,Beautiful apartment in sydney,220.82701754965717,Entire home/apt,2,2,2,Suburb,sydney,12.767917619157032,-1.1321430091173283
+917,Beautiful apartment in sydney,149.86609562209338,Entire home/apt,3,2,2,Business District,sydney,-16.068002451961902,32.00284134530054
+918,Beautiful apartment in sydney,101.6018580269102,Entire home/apt,1,3,1,Historic Area,sydney,-75.62327868066602,101.58602231275557
+919,Beautiful apartment in sydney,102.11083215485164,Private room,3,1,1,Historic Area,sydney,23.252661823875414,-98.29453385265806
+920,Beautiful apartment in sydney,137.45579102088152,Private room,5,1,1,Historic Area,sydney,-72.16598438637297,-133.82013810709321
+921,Beautiful apartment in sydney,161.89289670140036,Entire home/apt,2,2,2,Downtown,sydney,19.15468775623407,-6.260338586290999
+922,Beautiful apartment in sydney,174.19900809830952,Private room,2,2,2,Business District,sydney,1.2615084406846364,-123.1770920857486
+923,Beautiful apartment in sydney,156.20793019236078,Entire home/apt,4,1,1,Business District,sydney,-1.1396410694437407,69.745248838646
+924,Beautiful apartment in sydney,107.90633245414556,Entire home/apt,3,1,2,Historic Area,sydney,-77.85067584613863,27.22712043301823
+925,Beautiful apartment in sydney,128.80293502196088,Private room,5,2,2,Suburb,sydney,25.059680439036455,86.79880692679853
+926,Beautiful apartment in sydney,186.6953940932312,Entire home/apt,3,1,1,Historic Area,sydney,-12.362353453920463,-157.16283852416097
+927,Beautiful apartment in sydney,92.69540197734523,Entire home/apt,4,2,2,Business District,sydney,-16.000897988576426,167.29112175991338
+928,Beautiful apartment in sydney,126.71233034612688,Private room,4,1,2,Downtown,sydney,17.361251355336606,-179.99800679673433
+929,Beautiful apartment in sydney,179.87314289406763,Entire home/apt,3,3,2,Downtown,sydney,19.12465079037854,-62.84073059512748
+930,Beautiful apartment in sydney,193.76407133175883,Entire home/apt,3,2,1,Historic Area,sydney,-87.29400676284206,64.66852561184632
+931,Beautiful apartment in sydney,140.35423144543086,Private room,3,1,1,Downtown,sydney,-67.4593377834228,-163.7488534096372
+932,Beautiful apartment in sydney,129.4396594714592,Private room,1,2,2,Downtown,sydney,-47.426720247950286,-149.9941507112615
+933,Beautiful apartment in sydney,83.894102927813,Private room,4,1,2,Suburb,sydney,32.03592000227624,-152.3946825978407
+934,Beautiful apartment in sydney,176.2819961363547,Entire home/apt,2,3,2,Downtown,sydney,13.813402865329337,29.34350161955257
+935,Beautiful apartment in sydney,215.93898425733946,Entire home/apt,1,3,2,Suburb,sydney,46.37324382925567,142.5331134138737
+936,Beautiful apartment in sydney,278.2577029299846,Entire home/apt,5,3,1,Historic Area,sydney,43.30940499789426,19.957311976414303
+937,Beautiful apartment in sydney,169.32230917590232,Entire home/apt,2,2,2,Business District,sydney,63.57291645710714,37.285686820681775
+938,Beautiful apartment in sydney,147.45601741780095,Entire home/apt,2,3,2,Business District,sydney,-22.173324970965496,-55.439405565123806
+939,Beautiful apartment in sydney,104.00946934245464,Private room,2,2,2,Suburb,sydney,-27.8885040870055,-173.25318288400837
+940,Beautiful apartment in sydney,56.05715431284253,Entire home/apt,4,3,2,Business District,sydney,59.58277254962337,-172.21870160956212
+941,Beautiful apartment in sydney,158.84796248699166,Entire home/apt,5,2,1,Historic Area,sydney,-47.23172390390678,139.79158793312808
+942,Beautiful apartment in sydney,267.5169560077152,Entire home/apt,1,3,2,Business District,sydney,-6.988972738750746,-143.07392206092717
+943,Beautiful apartment in sydney,213.54061148284563,Shared room,5,1,1,Downtown,sydney,-55.02138263599505,179.9241738525343
+944,Beautiful apartment in sydney,205.8282134556899,Private room,1,1,1,Historic Area,sydney,74.49133358505844,-120.80785985593988
+945,Beautiful apartment in sydney,162.28014085289578,Shared room,4,2,2,Historic Area,sydney,-16.59545764260743,62.8683998238682
+946,Beautiful apartment in sydney,167.9761580140161,Entire home/apt,5,3,1,Business District,sydney,-51.7523583184509,161.62396998512605
+947,Beautiful apartment in sydney,28.812634086101127,Entire home/apt,2,3,1,Business District,sydney,34.56241030240416,-49.57586004887057
+948,Beautiful apartment in sydney,188.12552903819986,Entire home/apt,5,1,1,Suburb,sydney,-45.96395792211384,84.39594794927615
+949,Beautiful apartment in sydney,121.03297152120922,Private room,4,3,2,Downtown,sydney,79.83064857064022,-53.691608360759346
+950,Beautiful apartment in sydney,114.91363267020564,Entire home/apt,4,3,1,Business District,sydney,-23.828937334305934,-70.22121956587968
+951,Beautiful apartment in sydney,133.83715234756963,Entire home/apt,4,2,1,Business District,sydney,29.635328178330667,-107.350530272842
+952,Beautiful apartment in sydney,132.14977552744926,Entire home/apt,1,1,2,Suburb,sydney,-27.85591239166559,115.53656648359123
+953,Beautiful apartment in sydney,114.11822040141688,Entire home/apt,5,3,1,Business District,sydney,55.30420493882528,-87.34065710070676
+954,Beautiful apartment in sydney,150.6936036087988,Entire home/apt,2,3,2,Downtown,sydney,71.44609338409964,-78.06306135389126
+955,Beautiful apartment in sydney,122.08612018959734,Entire home/apt,2,2,2,Downtown,sydney,51.8253046946615,179.62910719155985
+956,Beautiful apartment in sydney,155.0161477878073,Entire home/apt,3,2,2,Historic Area,sydney,62.729823370953596,-62.16824323968487
+957,Beautiful apartment in sydney,75.64110927249835,Entire home/apt,4,2,2,Historic Area,sydney,-71.66145097122552,-27.801184020462387
+958,Beautiful apartment in sydney,139.29711146839912,Entire home/apt,2,2,2,Downtown,sydney,76.33164186595195,176.41996479894055
+959,Beautiful apartment in sydney,95.18522051568743,Private room,4,3,1,Suburb,sydney,22.374131197550454,-47.051875649726526
+960,Beautiful apartment in sydney,117.92753407510669,Entire home/apt,2,3,2,Historic Area,sydney,66.45915578991594,-48.185277395087894
+961,Beautiful apartment in sydney,157.16994215167654,Private room,5,3,1,Downtown,sydney,33.198617553374774,117.97720783698969
+962,Beautiful apartment in sydney,69.8001192622521,Entire home/apt,3,2,1,Downtown,sydney,-53.66741966213213,-67.70506734443086
+963,Beautiful apartment in sydney,108.87963113639313,Entire home/apt,4,3,2,Historic Area,sydney,19.719918296221763,-95.83700268873342
+964,Beautiful apartment in sydney,178.4482192418167,Entire home/apt,1,1,1,Downtown,sydney,-73.62967684983462,-27.64430813688398
+965,Beautiful apartment in sydney,79.34110790670995,Shared room,1,1,1,Downtown,sydney,35.230145439268554,72.23068820742938
+966,Beautiful apartment in sydney,238.89335701394037,Entire home/apt,2,3,2,Downtown,sydney,-16.37979460549691,-164.43251100746448
+967,Beautiful apartment in sydney,210.22039780653233,Entire home/apt,5,2,2,Downtown,sydney,-62.68802884196239,-45.39023020131597
+968,Beautiful apartment in sydney,125.27364577738604,Entire home/apt,4,1,2,Historic Area,sydney,86.26136685631454,-55.35183529949748
+969,Beautiful apartment in sydney,110.63951561074683,Entire home/apt,3,3,1,Suburb,sydney,72.19519635792261,-91.86539498566827
+970,Beautiful apartment in sydney,160.0969951667741,Entire home/apt,5,1,1,Downtown,sydney,70.83786841258569,55.5434409255642
+971,Beautiful apartment in sydney,77.62688714864203,Entire home/apt,2,1,1,Business District,sydney,51.987655143405505,-75.60357105107616
+972,Beautiful apartment in sydney,49.892863758378354,Entire home/apt,5,1,1,Suburb,sydney,34.55660252583317,38.4233612428811
+973,Beautiful apartment in sydney,127.03324379737167,Entire home/apt,3,1,2,Business District,sydney,27.914306452604123,1.5612629236657085
+974,Beautiful apartment in sydney,143.29756167489043,Private room,5,3,1,Business District,sydney,-70.90310921330605,-101.81164650267651
+975,Beautiful apartment in sydney,154.7213612176765,Entire home/apt,4,1,1,Downtown,sydney,72.10192235732174,-84.03621946481462
+976,Beautiful apartment in sydney,119.26296919410578,Entire home/apt,2,3,2,Historic Area,sydney,68.60311133482986,-118.58398080963698
+977,Beautiful apartment in sydney,213.69733647374738,Private room,3,1,1,Business District,sydney,44.61347277447362,-159.61348265365518
+978,Beautiful apartment in sydney,75.24301707580582,Private room,2,1,2,Business District,sydney,76.91669263352205,42.907846717768166
+979,Beautiful apartment in sydney,93.08689325209505,Entire home/apt,4,1,1,Business District,sydney,9.55502125163855,62.20392980916037
+980,Beautiful apartment in sydney,174.33179780724058,Entire home/apt,3,3,2,Downtown,sydney,-9.424379750840046,-120.24000230087884
+981,Beautiful apartment in sydney,91.91763071814293,Private room,3,1,1,Downtown,sydney,84.23053238993018,41.54125848698638
+982,Beautiful apartment in sydney,89.98397739013416,Entire home/apt,2,1,2,Historic Area,sydney,-6.456386196421917,173.55050642072808
+983,Beautiful apartment in sydney,156.16773961035818,Private room,5,2,1,Downtown,sydney,25.438399392088385,-153.21524582238402
+984,Beautiful apartment in sydney,97.32386898419843,Entire home/apt,5,1,1,Suburb,sydney,-22.84881356548098,-3.466485900409083
+985,Beautiful apartment in sydney,143.34577860396564,Entire home/apt,1,2,2,Historic Area,sydney,24.53872068355102,83.89375691178736
+986,Beautiful apartment in sydney,115.00717201711217,Private room,1,3,2,Downtown,sydney,39.61781921262377,-163.4366887812983
+987,Beautiful apartment in sydney,106.91681483136301,Shared room,3,1,2,Downtown,sydney,22.43799455193907,100.17845783914163
+988,Beautiful apartment in sydney,44.88473043275299,Entire home/apt,2,1,1,Business District,sydney,2.621329418915593,172.62404535343893
+989,Beautiful apartment in sydney,156.97815764106687,Private room,3,2,2,Downtown,sydney,-35.98005642745809,-148.14436912820887
+990,Beautiful apartment in sydney,87.64050039435355,Entire home/apt,2,2,2,Business District,sydney,25.892221704520196,116.00276596773313
+991,Beautiful apartment in sydney,141.58788982347403,Private room,4,1,1,Downtown,sydney,73.51720114704531,-43.710643975646065
+992,Beautiful apartment in sydney,124.39475508257175,Private room,1,3,2,Downtown,sydney,-88.75573358945988,-128.11816712375577
+993,Beautiful apartment in sydney,139.67459706500583,Entire home/apt,3,2,2,Downtown,sydney,-65.89277506265573,-2.450444689314793
+994,Beautiful apartment in sydney,142.51623129933697,Entire home/apt,4,1,2,Downtown,sydney,-68.44083147002597,-154.25325511876235
+995,Beautiful apartment in sydney,159.68141254591316,Entire home/apt,5,2,1,Downtown,sydney,76.17695452071374,7.956506940186301
+996,Beautiful apartment in sydney,113.61203492542786,Entire home/apt,1,3,1,Historic Area,sydney,29.29458401327065,-173.03155631854213
+997,Beautiful apartment in sydney,212.13482396366842,Entire home/apt,2,2,1,Downtown,sydney,81.32185916462709,82.30011900218284
+998,Beautiful apartment in sydney,57.62999695722117,Private room,5,1,2,Downtown,sydney,14.906389178237092,-4.33091310782811
+999,Beautiful apartment in sydney,138.67044407363855,Entire home/apt,5,2,1,Business District,sydney,-6.888078511334328,-14.781722063334996

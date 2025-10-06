@@ -1,0 +1,1001 @@
+id,name,price,room_type,accommodates,bedrooms,bathrooms,neighbourhood,city,latitude,longitude
+0,Beautiful apartment in new_york,174.83570765056163,Entire home/apt,3,3,1,Historic Area,new_york,-48.12540509038051,-113.96748834073583
+1,Beautiful apartment in new_york,143.08678494144075,Entire home/apt,4,3,2,Suburb,new_york,45.0469429357168,-177.53733066658913
+2,Beautiful apartment in new_york,182.38442690503462,Private room,4,2,1,Downtown,new_york,-40.588798768725916,-11.87356805217297
+3,Beautiful apartment in new_york,226.15149282040127,Private room,1,1,1,Business District,new_york,22.43951537106902,66.83462973547176
+4,Beautiful apartment in new_york,138.2923312638332,Entire home/apt,2,1,2,Downtown,new_york,-75.3904395965314,-98.54015970822947
+5,Beautiful apartment in new_york,138.29315215254098,Private room,5,3,2,Business District,new_york,-8.603553761363031,-132.54954123719543
+6,Beautiful apartment in new_york,228.96064077536957,Entire home/apt,5,2,1,Suburb,new_york,43.03645595873155,139.33538800090628
+7,Beautiful apartment in new_york,188.37173645764545,Entire home/apt,1,1,2,Historic Area,new_york,33.57250974778546,-80.9910819043928
+8,Beautiful apartment in new_york,126.5262807032524,Private room,2,2,1,Business District,new_york,56.71297812164522,-99.49945687464069
+9,Beautiful apartment in new_york,177.12800217929822,Private room,3,1,1,Business District,new_york,67.9413827885704,128.5548982595697
+10,Beautiful apartment in new_york,126.82911535937689,Private room,1,3,2,Downtown,new_york,49.173030226576486,114.15855570003407
+11,Beautiful apartment in new_york,126.71351232148716,Private room,1,3,2,Suburb,new_york,30.88579372900668,-18.595270611131895
+12,Beautiful apartment in new_york,162.0981135783017,Entire home/apt,5,2,2,Downtown,new_york,-84.2899514731144,-3.8740098860011756
+13,Beautiful apartment in new_york,54.33598776711011,Private room,1,3,1,Suburb,new_york,6.294001213699929,-101.61046625975209
+14,Beautiful apartment in new_york,63.75410837434836,Entire home/apt,1,1,2,Downtown,new_york,-83.2144095153265,-151.8113986273593
+15,Beautiful apartment in new_york,121.88562353795136,Private room,1,3,1,Business District,new_york,55.45220708088408,26.435457128037996
+16,Beautiful apartment in new_york,99.35844398327882,Entire home/apt,5,2,2,Downtown,new_york,-32.26958559720764,-144.59582822752327
+17,Beautiful apartment in new_york,165.7123666297637,Private room,3,2,1,Historic Area,new_york,11.237287341225766,-18.261163095606065
+18,Beautiful apartment in new_york,104.59879622393944,Entire home/apt,3,2,2,Suburb,new_york,-39.69984468259753,158.57899146468384
+19,Beautiful apartment in new_york,79.38481493323543,Private room,1,1,1,Suburb,new_york,50.85002598845284,163.02038010141035
+20,Beautiful apartment in new_york,223.28243844607772,Entire home/apt,5,1,2,Business District,new_york,69.57045479554245,-93.8403768429509
+21,Beautiful apartment in new_york,138.7111849756732,Private room,3,1,1,Suburb,new_york,-18.244351041648486,44.68083121643559
+22,Beautiful apartment in new_york,153.3764102343962,Entire home/apt,3,1,2,Historic Area,new_york,65.32603083197802,-9.332544921171262
+23,Beautiful apartment in new_york,78.76259068932715,Entire home/apt,3,1,2,Downtown,new_york,-41.92649865786017,135.24664593099817
+24,Beautiful apartment in new_york,122.78086377374086,Entire home/apt,5,3,1,Business District,new_york,6.238966153594291,-82.28488886062084
+25,Beautiful apartment in new_york,155.5461294854933,Entire home/apt,5,1,2,Historic Area,new_york,64.57705737096671,-178.66713354032993
+26,Beautiful apartment in new_york,92.45032112888487,Private room,1,1,1,Suburb,new_york,-31.34135832915773,-121.47796586469056
+27,Beautiful apartment in new_york,168.7849009172836,Entire home/apt,4,3,1,Suburb,new_york,81.72760771405544,-54.1717915790167
+28,Beautiful apartment in new_york,119.96806550405975,Shared room,3,1,2,Historic Area,new_york,-68.06168967935095,-66.3403932826241
+29,Beautiful apartment in new_york,135.41531251033615,Entire home/apt,4,2,1,Downtown,new_york,-86.71048744976888,104.89065088423894
+30,Beautiful apartment in new_york,119.91466938853016,Entire home/apt,5,1,2,Downtown,new_york,72.74436346407433,65.00183980998162
+31,Beautiful apartment in new_york,242.6139092254469,Private room,5,1,2,Business District,new_york,-77.643240093383,-72.15972493863698
+32,Beautiful apartment in new_york,149.3251387631033,Private room,5,2,1,Suburb,new_york,88.54005527054849,-15.212225820163184
+33,Beautiful apartment in new_york,97.11445355220499,Entire home/apt,4,2,2,Historic Area,new_york,81.2514351562391,-145.59872257499933
+34,Beautiful apartment in new_york,191.12724560515946,Entire home/apt,5,2,1,Downtown,new_york,-65.33623619346228,143.3327201352363
+35,Beautiful apartment in new_york,88.95781750144889,Private room,1,2,1,Business District,new_york,6.765232624661849,156.7529368014723
+36,Beautiful apartment in new_york,160.44317975023776,Entire home/apt,5,1,2,Suburb,new_york,-56.71434645591402,172.7292727371377
+37,Beautiful apartment in new_york,52.016493806011226,Shared room,2,2,2,Suburb,new_york,-12.932068854578432,132.67901908290156
+38,Beautiful apartment in new_york,83.59069755507848,Shared room,4,2,1,Business District,new_york,-78.94347673323011,-117.37408042935881
+39,Beautiful apartment in new_york,159.84306179345617,Private room,2,3,1,Business District,new_york,-49.69357419661389,-163.36926604741362
+40,Beautiful apartment in new_york,186.92332899977052,Entire home/apt,5,2,2,Downtown,new_york,-24.61089664819808,28.654821868562635
+41,Beautiful apartment in new_york,158.56841405949854,Private room,1,2,2,Historic Area,new_york,-11.04344995571013,148.53780967791977
+42,Beautiful apartment in new_york,144.21758588058796,Entire home/apt,3,3,2,Suburb,new_york,85.94932647760078,-116.15350980249258
+43,Beautiful apartment in new_york,134.94481522053556,Entire home/apt,5,3,2,Historic Area,new_york,55.41581622311662,-177.46455073530893
+44,Beautiful apartment in new_york,76.07390048162863,Entire home/apt,1,1,1,Suburb,new_york,42.73378997615032,109.97857657160796
+45,Beautiful apartment in new_york,114.00778958026457,Entire home/apt,4,3,2,Suburb,new_york,6.66743665355537,-152.35355365677577
+46,Beautiful apartment in new_york,126.96806145201063,Private room,2,1,1,Historic Area,new_york,61.199596908781814,-31.06582851238906
+47,Beautiful apartment in new_york,202.85611131094578,Private room,2,3,1,Business District,new_york,-28.921889581972003,64.39944138796261
+48,Beautiful apartment in new_york,167.18091447842306,Private room,2,3,2,Downtown,new_york,37.601840299196894,-94.75286923577515
+49,Beautiful apartment in new_york,61.8479922318633,Entire home/apt,4,1,1,Suburb,new_york,88.88111556807098,-149.77347715917838
+50,Beautiful apartment in new_york,166.20419846973977,Entire home/apt,1,3,2,Business District,new_york,-33.36679639166422,97.20764224409834
+51,Beautiful apartment in new_york,130.74588597918418,Entire home/apt,4,1,1,Suburb,new_york,31.323156279114116,46.86303055933493
+52,Beautiful apartment in new_york,116.15389998470206,Shared room,2,3,2,Downtown,new_york,61.97667554742884,175.85657441524972
+53,Beautiful apartment in new_york,180.5838144420434,Entire home/apt,5,2,1,Suburb,new_york,74.845365003121,-56.049108004814656
+54,Beautiful apartment in new_york,201.54997612479755,Private room,3,3,1,Downtown,new_york,39.227884369218316,-157.76554093552812
+55,Beautiful apartment in new_york,196.56400595580993,Entire home/apt,4,1,2,Downtown,new_york,-38.95057378491548,84.36601272070646
+56,Beautiful apartment in new_york,108.03912383886808,Entire home/apt,4,3,2,Suburb,new_york,-31.26921271758964,7.824030787168425
+57,Beautiful apartment in new_york,134.53938120743928,Private room,1,1,1,Suburb,new_york,-86.26355421768645,-103.24658469991138
+58,Beautiful apartment in new_york,166.5631715701782,Entire home/apt,1,1,1,Downtown,new_york,46.95947598087173,101.42243604171341
+59,Beautiful apartment in new_york,198.77725635611796,Private room,4,2,2,Business District,new_york,-82.30687090884875,-106.64802509402026
+60,Beautiful apartment in new_york,126.04128810773551,Private room,2,2,1,Historic Area,new_york,65.63742382849424,-86.16180426014283
+61,Beautiful apartment in new_york,140.71705116680914,Entire home/apt,3,1,2,Downtown,new_york,-68.64108939458302,-146.68972042798111
+62,Beautiful apartment in new_york,94.68325129969858,Entire home/apt,1,3,1,Suburb,new_york,-59.06222781553363,-36.204379548892405
+63,Beautiful apartment in new_york,90.18966879596647,Entire home/apt,2,1,2,Suburb,new_york,-4.2252352501972865,-29.185479382529195
+64,Beautiful apartment in new_york,190.6262911197099,Private room,5,1,1,Business District,new_york,42.81847473037362,5.242244525387434
+65,Beautiful apartment in new_york,217.81200142854115,Entire home/apt,1,3,2,Historic Area,new_york,-64.97960306416601,75.22713616455988
+66,Beautiful apartment in new_york,146.3994939209833,Private room,2,3,2,Downtown,new_york,-10.787206488030279,146.19633432495328
+67,Beautiful apartment in new_york,200.17664489460122,Private room,2,3,1,Downtown,new_york,-3.0867706061811333,-130.4157244003889
+68,Beautiful apartment in new_york,168.0818012523817,Private room,3,3,2,Historic Area,new_york,-51.78858449965356,-160.43468459448346
+69,Beautiful apartment in new_york,117.74401226974379,Entire home/apt,3,1,1,Downtown,new_york,-69.19949219748628,-173.32875590604002
+70,Beautiful apartment in new_york,168.0697802754207,Private room,5,1,2,Historic Area,new_york,60.555766137415105,-128.29630389522615
+71,Beautiful apartment in new_york,226.90182832329845,Private room,2,2,2,Suburb,new_york,0.44381695729779835,56.86181488138533
+72,Beautiful apartment in new_york,148.20869804450243,Entire home/apt,2,1,2,Historic Area,new_york,-87.41137752285246,81.89174807873877
+73,Beautiful apartment in new_york,228.2321827907003,Entire home/apt,3,3,1,Downtown,new_york,54.5366342356387,103.14205687012395
+74,Beautiful apartment in new_york,20.0,Shared room,1,2,2,Historic Area,new_york,86.54288497462528,-92.26504371443664
+75,Beautiful apartment in new_york,191.09512521876118,Entire home/apt,1,3,1,Business District,new_york,19.06671517456452,-69.87786722585284
+76,Beautiful apartment in new_york,154.35235341190855,Private room,4,1,2,Suburb,new_york,0.6675096751327345,-6.0715275964201965
+77,Beautiful apartment in new_york,135.04963247670662,Entire home/apt,3,2,1,Suburb,new_york,68.1148553480931,-157.25408513031846
+78,Beautiful apartment in new_york,154.58803882677512,Entire home/apt,4,3,1,Historic Area,new_york,81.45302214322774,40.0109483560486
+79,Beautiful apartment in new_york,50.621554269955354,Private room,3,2,1,Downtown,new_york,45.8166448624429,174.1446121232728
+80,Beautiful apartment in new_york,139.01640560812442,Entire home/apt,5,2,2,Business District,new_york,-9.818472647828187,-50.109727903919065
+81,Beautiful apartment in new_york,167.85562857558733,Entire home/apt,2,1,1,Suburb,new_york,16.599851879659283,91.02509103289822
+82,Beautiful apartment in new_york,223.89470223707582,Entire home/apt,5,3,2,Suburb,new_york,36.16836570323986,0.01220960505887092
+83,Beautiful apartment in new_york,124.08648908631763,Entire home/apt,3,2,1,Downtown,new_york,-55.03075721967574,-133.98773603026223
+84,Beautiful apartment in new_york,109.57531985534061,Entire home/apt,2,2,1,Downtown,new_york,-9.503814201041152,29.605481568931083
+85,Beautiful apartment in new_york,124.91214782077317,Entire home/apt,1,3,1,Business District,new_york,59.36782764911129,-72.04526336013662
+86,Beautiful apartment in new_york,195.7701058851037,Shared room,1,2,1,Historic Area,new_york,27.85056272971974,-167.61484495675504
+87,Beautiful apartment in new_york,166.43755548298424,Entire home/apt,4,2,2,Downtown,new_york,-15.983267901866256,48.57470284238775
+88,Beautiful apartment in new_york,123.51198981164806,Private room,3,2,1,Historic Area,new_york,29.40525612264264,129.21564575690195
+89,Beautiful apartment in new_york,175.66337165566782,Entire home/apt,3,3,1,Business District,new_york,-68.71996582695722,-55.8828839160453
+90,Beautiful apartment in new_york,154.85387746740201,Private room,1,3,2,Historic Area,new_york,-17.73043009832226,-39.493603003402626
+91,Beautiful apartment in new_york,198.43224952664445,Entire home/apt,5,3,1,Suburb,new_york,52.76313683335016,140.76780586819615
+92,Beautiful apartment in new_york,114.89734530613238,Shared room,2,3,1,Historic Area,new_york,-50.30841831540336,112.89917281224814
+93,Beautiful apartment in new_york,133.61689267011158,Entire home/apt,5,1,1,Business District,new_york,-56.52692863966482,77.38301647863977
+94,Beautiful apartment in new_york,130.3945923433921,Entire home/apt,5,2,1,Business District,new_york,81.14735878495765,-90.43305704886674
+95,Beautiful apartment in new_york,76.82425259339408,Entire home/apt,1,3,2,Business District,new_york,-52.21842667447847,147.67799578799202
+96,Beautiful apartment in new_york,164.8060138532288,Entire home/apt,1,2,2,Historic Area,new_york,-43.03465566296975,-124.41032728588331
+97,Beautiful apartment in new_york,163.05276360899447,Entire home/apt,1,2,1,Suburb,new_york,84.53086900278083,45.63738699019987
+98,Beautiful apartment in new_york,150.25567283212305,Entire home/apt,4,1,2,Downtown,new_york,42.24754264770462,-169.63157500325326
+99,Beautiful apartment in new_york,138.27064333124267,Private room,5,3,2,Suburb,new_york,35.92737594423508,51.73913027698052
+100,Beautiful apartment in new_york,79.23146289747929,Entire home/apt,3,3,1,Historic Area,new_york,63.526749093824634,-80.22803332559046
+101,Beautiful apartment in new_york,128.96773386173206,Entire home/apt,2,2,2,Historic Area,new_york,-69.15184519737703,-18.1162882138608
+102,Beautiful apartment in new_york,132.86427417366153,Private room,4,3,1,Downtown,new_york,37.072122584401285,-55.704761259460895
+103,Beautiful apartment in new_york,109.88613653891906,Private room,3,2,2,Historic Area,new_york,0.6639496790830037,-117.80756775136445
+104,Beautiful apartment in new_york,141.93571441669954,Entire home/apt,5,2,2,Business District,new_york,59.247115251145175,43.913084433794666
+105,Beautiful apartment in new_york,170.20254284072692,Entire home/apt,1,1,2,Business District,new_york,1.4655093597349804,137.51119985061865
+106,Beautiful apartment in new_york,244.3092950605265,Entire home/apt,5,1,1,Business District,new_york,21.643443768404182,165.27032722166524
+107,Beautiful apartment in new_york,158.72889064159196,Private room,2,1,2,Business District,new_york,-4.0064172480835225,-110.75530926459058
+108,Beautiful apartment in new_york,162.8775195361382,Private room,4,2,1,Business District,new_york,-3.9313937599480653,78.25419866267043
+109,Beautiful apartment in new_york,146.27770421169163,Entire home/apt,4,3,1,Historic Area,new_york,48.23459605112967,59.16217197804562
+110,Beautiful apartment in new_york,54.06143923504793,Private room,2,1,2,Downtown,new_york,23.14195211651098,-56.38399575315388
+111,Beautiful apartment in new_york,148.67430622753915,Private room,3,3,1,Downtown,new_york,23.98737628969387,-173.1242882326587
+112,Beautiful apartment in new_york,153.01151049705132,Entire home/apt,3,1,2,Business District,new_york,-8.949152910325353,68.32484903263179
+113,Beautiful apartment in new_york,273.1621056242643,Private room,4,1,1,Historic Area,new_york,5.59970934075497,160.37814980142008
+114,Beautiful apartment in new_york,140.38195176094388,Entire home/apt,4,2,1,Suburb,new_york,44.22917991686171,47.56324388963449
+115,Beautiful apartment in new_york,165.07736711668062,Entire home/apt,1,1,2,Suburb,new_york,58.66936544014527,-23.294619292451728
+116,Beautiful apartment in new_york,148.26441151473784,Entire home/apt,3,1,2,Historic Area,new_york,35.381052385928314,9.055401880186224
+117,Beautiful apartment in new_york,91.5660981190234,Entire home/apt,2,2,2,Business District,new_york,76.33313799222296,-108.13362924242969
+118,Beautiful apartment in new_york,207.14114072575103,Entire home/apt,3,3,2,Downtown,new_york,57.658335866496174,90.1958989513455
+119,Beautiful apartment in new_york,187.5966516343387,Private room,1,1,1,Historic Area,new_york,11.135482165713327,88.71113880354562
+120,Beautiful apartment in new_york,189.55159735215233,Entire home/apt,4,2,1,Suburb,new_york,30.853093075872636,-127.61377186052702
+121,Beautiful apartment in new_york,104.53062726026306,Entire home/apt,4,1,1,Suburb,new_york,76.73548984581527,136.07221769987729
+122,Beautiful apartment in new_york,220.13971554680495,Entire home/apt,1,2,2,Suburb,new_york,21.450247963750513,-83.0916937896101
+123,Beautiful apartment in new_york,79.90744686038596,Private room,2,3,1,Business District,new_york,58.46525063636952,173.61218193718133
+124,Beautiful apartment in new_york,179.34285469001352,Entire home/apt,4,3,2,Suburb,new_york,33.985890646197674,-42.154914946591504
+125,Beautiful apartment in new_york,259.5227812904989,Entire home/apt,5,2,1,Historic Area,new_york,9.348544990883966,-115.96173885558014
+126,Beautiful apartment in new_york,100.47318374346558,Entire home/apt,4,2,2,Historic Area,new_york,-46.46912482523644,-53.38075991556518
+127,Beautiful apartment in new_york,121.6851135198614,Entire home/apt,5,2,1,Suburb,new_york,-13.320446495682944,-21.53508166901048
+128,Beautiful apartment in new_york,154.98256825438207,Shared room,1,3,1,Historic Area,new_york,84.19370847006883,-155.04920170621386
+129,Beautiful apartment in new_york,124.82621729419004,Shared room,1,1,2,Suburb,new_york,28.397768989068013,28.158617240384217
+130,Beautiful apartment in new_york,72.46682844669337,Entire home/apt,4,3,1,Suburb,new_york,11.591168461018128,35.14767835280412
+131,Beautiful apartment in new_york,153.42814874030137,Shared room,3,2,2,Downtown,new_york,77.93219259508092,86.01496392580998
+132,Beautiful apartment in new_york,96.88481431369476,Private room,5,2,1,Business District,new_york,15.572120586740766,-169.49883877533242
+133,Beautiful apartment in new_york,173.67962153175907,Private room,2,3,1,Business District,new_york,4.694853315132534,14.845757196178852
+134,Beautiful apartment in new_york,104.02878828830984,Entire home/apt,4,2,2,Downtown,new_york,46.67595392703694,-160.95332402256082
+135,Beautiful apartment in new_york,227.496720250877,Entire home/apt,2,3,2,Downtown,new_york,38.279811417578,72.41191918799524
+136,Beautiful apartment in new_york,110.83733538318815,Entire home/apt,4,2,1,Business District,new_york,-55.23119848648211,-159.9379251476456
+137,Beautiful apartment in new_york,133.89692418971623,Private room,3,1,1,Suburb,new_york,-5.164510576658188,148.22202540298775
+138,Beautiful apartment in new_york,190.67586086848348,Entire home/apt,3,1,1,Suburb,new_york,-4.947220292474654,72.74972407841875
+139,Beautiful apartment in new_york,88.45678417830223,Entire home/apt,3,2,1,Business District,new_york,-21.919587256197943,2.660315430656567
+140,Beautiful apartment in new_york,161.37299673020647,Entire home/apt,3,3,1,Suburb,new_york,3.1128267874055666,-21.05858761877701
+141,Beautiful apartment in new_york,215.3571377141214,Private room,1,1,1,Downtown,new_york,-15.640668409114042,-132.95785305122553
+142,Beautiful apartment in new_york,69.62583827193862,Entire home/apt,1,3,2,Suburb,new_york,-54.11781189518704,-75.24021975672129
+143,Beautiful apartment in new_york,159.2316929266152,Private room,5,2,2,Suburb,new_york,-15.774032290557415,132.82527780752264
+144,Beautiful apartment in new_york,162.99413971242117,Shared room,2,3,2,Historic Area,new_york,-76.9901494368282,145.6030121624978
+145,Beautiful apartment in new_york,189.09114358886552,Entire home/apt,4,1,1,Historic Area,new_york,13.641455299394082,-179.7308249866088
+146,Beautiful apartment in new_york,88.1524644560959,Private room,4,3,1,Historic Area,new_york,63.65781880940014,33.88910093191845
+147,Beautiful apartment in new_york,83.97716934578618,Entire home/apt,1,3,1,Suburb,new_york,40.55167518381995,78.9482192490409
+148,Beautiful apartment in new_york,176.09707828084487,Private room,4,2,2,Business District,new_york,-25.129072790259983,42.748913684738255
+149,Beautiful apartment in new_york,164.8492336616593,Entire home/apt,1,2,2,Downtown,new_york,-74.32718299608453,-150.59528464811257
+150,Beautiful apartment in new_york,162.52464251729384,Private room,5,2,1,Suburb,new_york,-53.61310813945126,-101.6190364323952
+151,Beautiful apartment in new_york,167.3224104748488,Private room,2,1,1,Business District,new_york,8.188261289070425,-89.87750374270102
+152,Beautiful apartment in new_york,115.99876392107547,Private room,5,1,2,Suburb,new_york,-52.729724991054084,119.42086726983229
+153,Beautiful apartment in new_york,161.6126848580502,Private room,3,2,2,Downtown,new_york,7.91516003129415,-13.24820292878863
+154,Beautiful apartment in new_york,164.65362366493406,Entire home/apt,3,2,2,Suburb,new_york,-48.312175542498196,-4.74184370115475
+155,Beautiful apartment in new_york,114.2824290986816,Private room,3,1,1,Downtown,new_york,62.8062965056931,156.56149675962308
+156,Beautiful apartment in new_york,243.28872555723783,Private room,5,1,1,Suburb,new_york,-18.491134888717255,49.35091998769758
+157,Beautiful apartment in new_york,173.69164604558938,Entire home/apt,4,1,1,Downtown,new_york,-45.80088732999161,143.52037255895897
+158,Beautiful apartment in new_york,90.43482513986757,Entire home/apt,2,1,2,Suburb,new_york,56.218712444471095,-15.65681207704813
+159,Beautiful apartment in new_york,182.82768043169148,Private room,3,2,2,Downtown,new_york,-28.28898633501887,-126.20294693341407
+160,Beautiful apartment in new_york,101.26591648863393,Private room,3,1,1,Historic Area,new_york,-69.93221618901924,154.77681386667086
+161,Beautiful apartment in new_york,189.3542301871226,Private room,3,2,1,Suburb,new_york,12.67370845265549,-14.866158359686239
+162,Beautiful apartment in new_york,207.9297789503702,Entire home/apt,2,3,2,Suburb,new_york,14.681556798837974,-114.61268812362412
+163,Beautiful apartment in new_york,108.96588408241448,Private room,3,3,1,Business District,new_york,38.645221542432154,-71.137533490588
+164,Beautiful apartment in new_york,198.16880646221608,Entire home/apt,2,1,2,Business District,new_york,-46.7605020224906,-161.7110677119808
+165,Beautiful apartment in new_york,170.63904634682493,Private room,3,3,2,Downtown,new_york,-10.121158963395885,-11.41178707570134
+166,Beautiful apartment in new_york,191.1030079997245,Entire home/apt,5,3,1,Suburb,new_york,-39.173774572321875,127.12614188768515
+167,Beautiful apartment in new_york,244.8396491326974,Private room,5,3,2,Downtown,new_york,-75.42832749917613,156.08896416240816
+168,Beautiful apartment in new_york,137.73059419985648,Shared room,2,1,1,Historic Area,new_york,67.79048886286049,155.73679470131174
+169,Beautiful apartment in new_york,112.31319178212553,Entire home/apt,5,1,2,Business District,new_york,41.19656480790141,-134.91719077365116
+170,Beautiful apartment in new_york,105.52427851872383,Shared room,2,3,2,Downtown,new_york,-35.73664929741587,-42.46060229601949
+171,Beautiful apartment in new_york,109.2094857517281,Entire home/apt,5,2,1,Downtown,new_york,17.887138716957537,-169.8376465257457
+172,Beautiful apartment in new_york,146.1449145292948,Private room,5,3,2,Business District,new_york,-53.77251813579496,127.85952418973022
+173,Beautiful apartment in new_york,167.0575987408322,Private room,2,1,1,Suburb,new_york,70.24259192323876,-50.84792567234143
+174,Beautiful apartment in new_york,163.83453996650096,Entire home/apt,4,1,1,Downtown,new_york,-69.31685819485614,47.202130041204526
+175,Beautiful apartment in new_york,191.35916245180118,Private room,5,1,2,Business District,new_york,-89.30931380859583,77.36343770782389
+176,Beautiful apartment in new_york,150.65009459389535,Private room,3,3,1,Suburb,new_york,0.36147559305278776,-25.255918892464052
+177,Beautiful apartment in new_york,222.67670385786585,Entire home/apt,4,2,1,Historic Area,new_york,14.963008221516475,-69.68075884191252
+178,Beautiful apartment in new_york,136.7671583381022,Entire home/apt,2,1,1,Business District,new_york,14.213757653244784,166.39664764174006
+179,Beautiful apartment in new_york,286.00845832948096,Private room,4,1,1,Downtown,new_york,-80.18785306119126,167.21576100858755
+180,Beautiful apartment in new_york,181.28336738825033,Private room,1,3,1,Historic Area,new_york,-33.47211475468215,-75.80290750919211
+181,Beautiful apartment in new_york,107.14212217918588,Private room,1,2,1,Suburb,new_york,-0.14418956856027876,-7.334965171995094
+182,Beautiful apartment in new_york,96.45537509694438,Private room,5,3,2,Suburb,new_york,-51.01574658709664,170.22389711760803
+183,Beautiful apartment in new_york,174.12362076215928,Entire home/apt,5,1,1,Business District,new_york,67.07265938746136,-178.24737324401883
+184,Beautiful apartment in new_york,138.82686073370746,Private room,3,2,2,Business District,new_york,-74.32032789694188,-31.435830583506288
+185,Beautiful apartment in new_york,185.7000247046046,Entire home/apt,4,2,2,Business District,new_york,-2.2708004990322905,-143.83528211485137
+186,Beautiful apartment in new_york,173.66188122867723,Entire home/apt,1,1,1,Suburb,new_york,34.45489035236737,3.296867602536935
+187,Beautiful apartment in new_york,146.35855436715636,Entire home/apt,5,2,2,Historic Area,new_york,-42.88480197579316,-171.11881636542464
+188,Beautiful apartment in new_york,107.66031409657975,Entire home/apt,4,2,2,Suburb,new_york,22.363332659553265,-33.51656469937396
+189,Beautiful apartment in new_york,74.25763876570677,Entire home/apt,5,3,1,Downtown,new_york,59.289327025627415,-100.54833307727935
+190,Beautiful apartment in new_york,127.67425239664894,Entire home/apt,5,1,1,Suburb,new_york,-55.73934448289144,11.991010485146688
+191,Beautiful apartment in new_york,192.81993971617362,Private room,1,1,1,Downtown,new_york,75.09970652847531,178.55771367625186
+192,Beautiful apartment in new_york,160.7046872065102,Entire home/apt,1,1,2,Historic Area,new_york,9.640535879224444,108.19299784562918
+193,Beautiful apartment in new_york,87.71306106440059,Entire home/apt,5,1,2,Business District,new_york,-36.1382392258091,124.43115298479171
+194,Beautiful apartment in new_york,158.6590462925591,Entire home/apt,2,1,1,Business District,new_york,-12.445510431191266,48.695395449269114
+195,Beautiful apartment in new_york,169.26586898644183,Entire home/apt,5,2,1,Suburb,new_york,-33.805460918450166,-165.03845462198692
+196,Beautiful apartment in new_york,105.80712818994334,Entire home/apt,5,3,2,Business District,new_york,40.520008787996886,-105.55283662410812
+197,Beautiful apartment in new_york,157.6862552972764,Entire home/apt,3,1,2,Historic Area,new_york,53.3341194147238,153.0232403209398
+198,Beautiful apartment in new_york,152.9104359223,Private room,3,3,2,Business District,new_york,59.92873061735898,-48.19927754564955
+199,Beautiful apartment in new_york,92.85148510846884,Private room,3,3,2,Suburb,new_york,87.43828492543341,-142.6907784669136
+200,Beautiful apartment in new_york,167.88936801741417,Private room,2,2,1,Historic Area,new_york,52.43117264940304,72.8659317118327
+201,Beautiful apartment in new_york,178.03922631841172,Entire home/apt,2,1,2,Downtown,new_york,18.2491327239414,-72.19521938366833
+202,Beautiful apartment in new_york,204.15256215876386,Entire home/apt,5,2,2,Suburb,new_york,-28.940346289478917,-83.2115113544982
+203,Beautiful apartment in new_york,202.69010260174514,Private room,3,1,2,Downtown,new_york,8.027180767934894,179.27188400097373
+204,Beautiful apartment in new_york,81.11653160214544,Entire home/apt,2,2,2,Historic Area,new_york,-82.60772889772703,128.93001300959554
+205,Beautiful apartment in new_york,103.10874800424386,Entire home/apt,1,3,1,Suburb,new_york,44.06851359538436,-33.142385387577235
+206,Beautiful apartment in new_york,175.751763360433,Entire home/apt,5,1,1,Suburb,new_york,-9.728001883421683,172.89403481393964
+207,Beautiful apartment in new_york,175.68929754561043,Entire home/apt,4,3,2,Historic Area,new_york,-86.39581864820623,54.04076043091692
+208,Beautiful apartment in new_york,175.7523843153024,Entire home/apt,5,3,2,Business District,new_york,-78.74875052812605,87.12808267671369
+209,Beautiful apartment in new_york,342.63657453273606,Entire home/apt,4,2,1,Suburb,new_york,-20.25603651208381,-168.65530449040384
+210,Beautiful apartment in new_york,178.54452553465836,Entire home/apt,3,1,1,Suburb,new_york,15.015873423318311,-136.22210663469946
+211,Beautiful apartment in new_york,206.77828200902994,Entire home/apt,4,3,2,Downtown,new_york,-6.4432891886172,47.91064553864581
+212,Beautiful apartment in new_york,197.70008817466012,Private room,3,2,2,Business District,new_york,21.456777112587872,143.64863375381418
+213,Beautiful apartment in new_york,182.5695625652899,Private room,1,1,1,Downtown,new_york,-3.5470334175559515,44.54774139153443
+214,Beautiful apartment in new_york,134.23653776798272,Private room,4,1,1,Downtown,new_york,29.10669218664242,-131.75103804516294
+215,Beautiful apartment in new_york,187.94846102466337,Private room,5,3,1,Business District,new_york,-50.55730835925584,-138.32638335132313
+216,Beautiful apartment in new_york,111.35873927312142,Shared room,3,1,1,Business District,new_york,-69.68822630694814,123.90692249666938
+217,Beautiful apartment in new_york,138.15906966299957,Entire home/apt,5,3,1,Historic Area,new_york,17.35811183261879,-129.85115806515086
+218,Beautiful apartment in new_york,125.73182260854483,Entire home/apt,2,1,1,Business District,new_york,-2.7558869514646602,7.283505781449151
+219,Beautiful apartment in new_york,154.09370696931612,Entire home/apt,3,2,2,Suburb,new_york,-85.16382227191164,-166.63920481357118
+220,Beautiful apartment in new_york,265.73292833367543,Private room,4,3,1,Business District,new_york,-21.513260611253543,-150.95888373917614
+221,Beautiful apartment in new_york,56.636740370412596,Private room,3,3,1,Historic Area,new_york,-70.89739461162081,62.045376351431344
+222,Beautiful apartment in new_york,184.31300951872566,Entire home/apt,5,1,1,Historic Area,new_york,5.644229715485139,68.105307753906
+223,Beautiful apartment in new_york,69.36420644051742,Private room,1,1,1,Historic Area,new_york,-18.76001766112246,-57.07101362096074
+224,Beautiful apartment in new_york,126.40340671052833,Entire home/apt,3,3,2,Business District,new_york,20.36734399854322,-102.38048451250388
+225,Beautiful apartment in new_york,204.4475298483683,Private room,4,1,2,Business District,new_york,55.008399378642906,112.93569747263086
+226,Beautiful apartment in new_york,153.21400095477313,Entire home/apt,2,2,1,Downtown,new_york,-36.05963690853165,-101.84283739083948
+227,Beautiful apartment in new_york,96.1127611035347,Entire home/apt,1,1,2,Downtown,new_york,83.17837874970496,15.12974507989668
+228,Beautiful apartment in new_york,114.2348145370016,Entire home/apt,2,2,2,Suburb,new_york,6.414210105763402,168.55518271064597
+229,Beautiful apartment in new_york,183.97988744673378,Entire home/apt,3,2,2,Downtown,new_york,21.292343775861838,-126.77312236954184
+230,Beautiful apartment in new_york,113.48166841414317,Entire home/apt,5,2,2,Suburb,new_york,32.52102718063267,158.7154562980952
+231,Beautiful apartment in new_york,160.82292947909875,Entire home/apt,5,2,2,Historic Area,new_york,30.011675374366163,-114.15850089527929
+232,Beautiful apartment in new_york,152.27859199519068,Private room,4,2,2,Downtown,new_york,1.974733748111177,24.27955488836264
+233,Beautiful apartment in new_york,117.41998261970915,Entire home/apt,5,1,1,Business District,new_york,-12.82242759935697,-44.277223694851955
+234,Beautiful apartment in new_york,257.19720446626627,Entire home/apt,1,2,1,Downtown,new_york,-80.31924644807198,167.37429654065733
+235,Beautiful apartment in new_york,181.69595111590056,Private room,5,1,1,Suburb,new_york,-86.02454784578765,-81.52486955930272
+236,Beautiful apartment in new_york,48.74287066711965,Private room,4,2,1,Downtown,new_york,-25.566984984102362,-36.12311924912868
+237,Beautiful apartment in new_york,159.32271573847137,Entire home/apt,3,3,1,Historic Area,new_york,-29.941039685935323,173.8296424279514
+238,Beautiful apartment in new_york,116.9106767615806,Entire home/apt,3,2,2,Business District,new_york,-20.214872128978783,13.129340827850342
+239,Beautiful apartment in new_york,192.6216667398112,Entire home/apt,5,3,1,Suburb,new_york,-65.09372384012579,0.9468416236512667
+240,Beautiful apartment in new_york,110.37396307836497,Entire home/apt,2,2,1,Business District,new_york,42.87028869663186,-87.19974424656313
+241,Beautiful apartment in new_york,144.26317792665506,Private room,3,2,2,Business District,new_york,64.253594659723,72.49088171175893
+242,Beautiful apartment in new_york,175.24936394902286,Entire home/apt,5,2,2,Suburb,new_york,78.9686343673263,-174.82573736000006
+243,Beautiful apartment in new_york,193.2877597085061,Entire home/apt,4,3,1,Business District,new_york,-1.37478536646735,-162.17545330717434
+244,Beautiful apartment in new_york,89.9851796472112,Private room,5,3,2,Business District,new_york,36.15582584257716,35.76909136888898
+245,Beautiful apartment in new_york,133.27493820795257,Entire home/apt,3,2,2,Downtown,new_york,63.99920221845704,-56.997153425356515
+246,Beautiful apartment in new_york,126.25273444195219,Entire home/apt,4,1,2,Business District,new_york,-14.70760000317253,163.1938939923458
+247,Beautiful apartment in new_york,117.3335383713144,Entire home/apt,5,2,2,Business District,new_york,-34.30569692332001,145.14864866020287
+248,Beautiful apartment in new_york,238.27271201405483,Shared room,1,3,1,Business District,new_york,78.61042005362822,76.93425312361461
+249,Beautiful apartment in new_york,170.2490855480478,Entire home/apt,4,2,2,Business District,new_york,2.821779193873155,114.53240920600848
+250,Beautiful apartment in new_york,86.95580228324775,Private room,1,3,1,Suburb,new_york,-0.494300413641966,60.23946588036961
+251,Beautiful apartment in new_york,195.8930973527388,Entire home/apt,2,3,1,Historic Area,new_york,-57.88510261857076,-134.79044302434215
+252,Beautiful apartment in new_york,256.10780985063167,Entire home/apt,4,3,2,Downtown,new_york,-70.53209737679579,95.59561308811294
+253,Beautiful apartment in new_york,201.62326302755736,Private room,1,2,2,Business District,new_york,61.5792352470321,-104.3308912612153
+254,Beautiful apartment in new_york,74.03150170229932,Shared room,3,3,2,Business District,new_york,20.54397171375325,-63.560572163929166
+255,Beautiful apartment in new_york,125.78829635668743,Private room,3,3,1,Suburb,new_york,-31.351574876499235,114.92431635687126
+256,Beautiful apartment in new_york,213.34555745933113,Private room,2,2,2,Historic Area,new_york,-55.487480869752034,13.149219021641358
+257,Beautiful apartment in new_york,114.61652671906097,Private room,4,3,2,Business District,new_york,9.989510430533656,129.57865710602732
+258,Beautiful apartment in new_york,172.19097140731142,Entire home/apt,4,2,2,Suburb,new_york,15.105472067004357,-103.3072848564249
+259,Beautiful apartment in new_york,188.73170267146685,Entire home/apt,4,3,2,Downtown,new_york,-52.74115177588953,38.800237898479395
+260,Beautiful apartment in new_york,103.65347642109586,Private room,2,1,2,Downtown,new_york,63.253034620465314,-149.83524988262582
+261,Beautiful apartment in new_york,147.02373219691,Entire home/apt,4,1,1,Business District,new_york,-74.8324140919468,51.501957674410676
+262,Beautiful apartment in new_york,20.0,Private room,3,3,2,Business District,new_york,-25.903244670044103,94.51225359919249
+263,Beautiful apartment in new_york,98.7806179332855,Private room,1,1,2,Historic Area,new_york,32.46919447725398,30.57512183233979
+264,Beautiful apartment in new_york,137.371592430342,Entire home/apt,3,2,2,Historic Area,new_york,-40.658334512543874,-84.15665946042832
+265,Beautiful apartment in new_york,87.61084090175753,Entire home/apt,3,1,1,Business District,new_york,58.98153506062894,-168.71663921080798
+266,Beautiful apartment in new_york,231.62056519658177,Private room,1,3,2,Suburb,new_york,43.17620878807264,-136.9984017728571
+267,Beautiful apartment in new_york,78.49293110196837,Entire home/apt,3,3,1,Historic Area,new_york,52.02411201866417,44.02907246664944
+268,Beautiful apartment in new_york,127.99777566515081,Private room,2,2,1,Business District,new_york,-68.56082354219107,156.39127806330492
+269,Beautiful apartment in new_york,156.53702886430457,Entire home/apt,1,3,2,Historic Area,new_york,-64.70151696080228,-105.64761457007769
+270,Beautiful apartment in new_york,222.06366445330576,Private room,3,2,2,Business District,new_york,-38.43472720597495,84.60941367783556
+271,Beautiful apartment in new_york,78.20689244102803,Entire home/apt,5,1,2,Downtown,new_york,3.253889735560989,131.92238276965497
+272,Beautiful apartment in new_york,208.15818760774798,Private room,3,1,1,Business District,new_york,44.64289380589244,7.517584241103975
+273,Beautiful apartment in new_york,150.51165305097936,Entire home/apt,2,2,1,Downtown,new_york,60.57556033696264,60.935686503716795
+274,Beautiful apartment in new_york,100.92456744760246,Entire home/apt,4,2,1,Historic Area,new_york,36.78035687229249,113.40551400341332
+275,Beautiful apartment in new_york,173.10517371316354,Entire home/apt,3,3,1,Business District,new_york,77.1474386755149,-86.15694321338631
+276,Beautiful apartment in new_york,159.9529847786735,Private room,4,1,1,Historic Area,new_york,42.97383173086746,-73.11755726350452
+277,Beautiful apartment in new_york,119.98915614206027,Private room,5,2,1,Downtown,new_york,-34.87178033916935,-179.77409401375579
+278,Beautiful apartment in new_york,153.49010424950094,Entire home/apt,3,1,2,Business District,new_york,-42.285368819056934,166.7138871232089
+279,Beautiful apartment in new_york,130.734320156912,Entire home/apt,1,2,2,Historic Area,new_york,35.31464105419619,150.31616205468413
+280,Beautiful apartment in new_york,155.6758672625624,Entire home/apt,4,1,1,Downtown,new_york,-55.28329763586943,95.24457495339493
+281,Beautiful apartment in new_york,183.10653372605233,Private room,5,3,2,Historic Area,new_york,-73.31133405415142,-151.53263244840667
+282,Beautiful apartment in new_york,229.3008408072676,Private room,1,1,2,Suburb,new_york,5.800117474114899,-18.898959708177074
+283,Beautiful apartment in new_york,88.10922505865756,Entire home/apt,1,1,1,Downtown,new_york,57.895482560211946,-143.318968570241
+284,Beautiful apartment in new_york,256.65166873281333,Entire home/apt,1,1,1,Downtown,new_york,-71.75162835542457,-174.2687037853925
+285,Beautiful apartment in new_york,52.39561002387491,Entire home/apt,1,1,2,Downtown,new_york,52.54043828323125,41.825867476535024
+286,Beautiful apartment in new_york,142.41074524822082,Entire home/apt,3,1,1,Business District,new_york,56.08296078327865,165.8985901488678
+287,Beautiful apartment in new_york,179.41586032422882,Entire home/apt,3,3,1,Business District,new_york,-3.190679985322163,145.03248843557407
+288,Beautiful apartment in new_york,164.04959338675164,Shared room,3,2,2,Business District,new_york,-79.68414419811238,70.83173337674558
+289,Beautiful apartment in new_york,118.86502400897031,Entire home/apt,5,1,1,Suburb,new_york,-58.57382677550645,-145.20938970064628
+290,Beautiful apartment in new_york,139.59388748213624,Private room,5,3,2,Suburb,new_york,37.33672952914782,-81.30094643797196
+291,Beautiful apartment in new_york,125.34995326705837,Entire home/apt,5,1,2,Downtown,new_york,38.120030098370904,-64.77957832129525
+292,Beautiful apartment in new_york,120.53176215278943,Entire home/apt,2,1,2,Suburb,new_york,71.70394953017976,94.73402078840206
+293,Beautiful apartment in new_york,192.48010485105124,Private room,5,2,2,Historic Area,new_york,14.883506379824908,108.80970452464106
+294,Beautiful apartment in new_york,167.85077429825236,Private room,3,1,2,Downtown,new_york,-67.66067381152007,-41.36179572362866
+295,Beautiful apartment in new_york,115.35452023696729,Shared room,3,3,1,Downtown,new_york,-68.14531700910501,-29.561761217660518
+296,Beautiful apartment in new_york,194.97999377166252,Entire home/apt,2,3,1,Historic Area,new_york,39.80382432422826,-163.97674586057832
+297,Beautiful apartment in new_york,165.36497604383047,Entire home/apt,2,2,1,Downtown,new_york,-56.91876028057779,-75.91078136924605
+298,Beautiful apartment in new_york,190.64310594194802,Private room,5,1,1,Suburb,new_york,-30.89061006901104,-17.537336216049624
+299,Beautiful apartment in new_york,181.48144209618061,Entire home/apt,4,3,2,Business District,new_york,-2.3018387540554954,-137.8861033013073
+300,Beautiful apartment in new_york,108.55024945389638,Entire home/apt,2,1,2,Historic Area,new_york,-85.54232203629279,-16.823714128192307
+301,Beautiful apartment in new_york,121.99094799015153,Entire home/apt,1,1,1,Suburb,new_york,-45.21257513641226,127.14329241280814
+302,Beautiful apartment in new_york,187.3646802561631,Entire home/apt,3,1,2,Historic Area,new_york,-16.57987046868959,29.275567101019192
+303,Beautiful apartment in new_york,180.51851327167324,Private room,1,2,1,Historic Area,new_york,-39.665462671222876,-151.58525218617157
+304,Beautiful apartment in new_york,148.95492030179258,Entire home/apt,3,1,1,Downtown,new_york,-65.45334105583815,-110.99832522110124
+305,Beautiful apartment in new_york,155.8663691654391,Entire home/apt,3,3,1,Downtown,new_york,41.04220640331553,-9.164033942919758
+306,Beautiful apartment in new_york,213.88324478942124,Entire home/apt,2,1,2,Suburb,new_york,56.3665779302373,-49.86462606414764
+307,Beautiful apartment in new_york,120.4214305582085,Entire home/apt,2,3,2,Historic Area,new_york,-43.65378429412953,-50.85827296340446
+308,Beautiful apartment in new_york,177.3548690585019,Entire home/apt,1,1,2,Downtown,new_york,49.39550902913459,10.536281331692464
+309,Beautiful apartment in new_york,139.89036737830529,Entire home/apt,3,3,2,Downtown,new_york,-20.60035840776351,30.382531772204658
+310,Beautiful apartment in new_york,139.11593983863898,Entire home/apt,1,3,1,Historic Area,new_york,1.2034423537205043,106.87016529942878
+311,Beautiful apartment in new_york,204.9388425993595,Private room,4,1,2,Suburb,new_york,64.08019348076749,-57.252037153505526
+312,Beautiful apartment in new_york,191.27081744940148,Entire home/apt,1,1,2,Suburb,new_york,44.99166272443341,109.96786189461125
+313,Beautiful apartment in new_york,190.67548180003192,Entire home/apt,5,3,2,Historic Area,new_york,54.921033236911995,-58.09995751945229
+314,Beautiful apartment in new_york,215.27394035771647,Private room,1,2,1,Suburb,new_york,-65.36787001445578,-160.04412398115582
+315,Beautiful apartment in new_york,151.05019208163796,Private room,5,1,1,Downtown,new_york,-77.4505033499287,19.50755436172483
+316,Beautiful apartment in new_york,184.0976485647482,Entire home/apt,5,2,2,Historic Area,new_york,70.81285123583768,31.64483696213324
+317,Beautiful apartment in new_york,134.4866621703272,Entire home/apt,5,1,2,Downtown,new_york,-20.189831477203015,156.43448842386965
+318,Beautiful apartment in new_york,166.2083176244221,Entire home/apt,4,1,2,Business District,new_york,-38.181657947457445,81.38207738249082
+319,Beautiful apartment in new_york,143.49284728161578,Private room,1,1,2,Business District,new_york,40.445325767128395,150.3981548979982
+320,Beautiful apartment in new_york,154.8497982496359,Shared room,1,1,1,Suburb,new_york,60.554807384374186,147.00499568748347
+321,Beautiful apartment in new_york,179.75785127184568,Private room,4,2,2,Business District,new_york,65.24813194169417,37.64667969296718
+322,Beautiful apartment in new_york,109.08896583832637,Entire home/apt,3,1,2,Downtown,new_york,-33.12051459745908,9.994343521121124
+323,Beautiful apartment in new_york,254.619363784273,Private room,2,3,2,Business District,new_york,63.39823041630132,20.678748178895972
+324,Beautiful apartment in new_york,99.6991309250149,Entire home/apt,1,3,1,Downtown,new_york,-82.63189001261783,172.19909076380918
+325,Beautiful apartment in new_york,89.29056936061339,Entire home/apt,2,2,1,Suburb,new_york,-81.06093153725061,98.34036902890517
+326,Beautiful apartment in new_york,207.9055436750034,Entire home/apt,4,1,2,Suburb,new_york,22.233455131347796,-141.7442742747375
+327,Beautiful apartment in new_york,189.5831346981468,Shared room,3,3,2,Downtown,new_york,-78.64085355920167,100.23422644130397
+328,Beautiful apartment in new_york,181.20599085260775,Entire home/apt,3,2,2,Business District,new_york,-31.570349668170927,-118.60630239663868
+329,Beautiful apartment in new_york,181.417275463214,Private room,3,1,2,Suburb,new_york,31.096077524446315,-18.95380235797475
+330,Beautiful apartment in new_york,149.38766135765428,Entire home/apt,4,3,2,Historic Area,new_york,-29.291958710239264,-104.23451801644767
+331,Beautiful apartment in new_york,105.13728142570842,Entire home/apt,5,3,1,Suburb,new_york,-57.67203934078273,68.24990359196272
+332,Beautiful apartment in new_york,153.7902279096863,Entire home/apt,5,2,1,Business District,new_york,-39.35688806630851,135.83150502949286
+333,Beautiful apartment in new_york,116.14191442439441,Entire home/apt,2,1,1,Historic Area,new_york,-7.636440194922272,-75.46972126799486
+334,Beautiful apartment in new_york,198.75598667088755,Private room,5,1,2,Business District,new_york,-4.430546036013169,-150.47613316505246
+335,Beautiful apartment in new_york,142.64713092489308,Entire home/apt,5,3,1,Downtown,new_york,50.94004164249637,-72.54248469301322
+336,Beautiful apartment in new_york,108.72514016037442,Private room,3,3,1,Historic Area,new_york,45.02758129767224,62.05026885558999
+337,Beautiful apartment in new_york,133.93070791735033,Private room,3,3,1,Business District,new_york,-7.772795179895667,-61.64635408039803
+338,Beautiful apartment in new_york,170.6465727137812,Private room,2,1,2,Historic Area,new_york,62.22012283777886,-79.87961968063077
+339,Beautiful apartment in new_york,121.81377235980126,Entire home/apt,1,2,2,Business District,new_york,-69.43731505354876,-113.60333138966462
+340,Beautiful apartment in new_york,108.88898022167842,Entire home/apt,2,2,1,Historic Area,new_york,-44.03639695879773,-0.8940863252039151
+341,Beautiful apartment in new_york,162.18436057459562,Entire home/apt,2,1,2,Business District,new_york,59.03576343040527,-80.65842186341247
+342,Beautiful apartment in new_york,162.24832855543613,Shared room,4,2,1,Downtown,new_york,-21.961073047292444,83.16372569021394
+343,Beautiful apartment in new_york,124.65284123144352,Private room,4,3,1,Historic Area,new_york,86.61268058289158,-152.41593528280703
+344,Beautiful apartment in new_york,126.44808471908387,Entire home/apt,2,2,1,Historic Area,new_york,-6.074409324989631,59.051891920074326
+345,Beautiful apartment in new_york,161.60249686788183,Private room,2,2,1,Historic Area,new_york,52.54841213347754,-94.47839475560285
+346,Beautiful apartment in new_york,77.59578292513379,Entire home/apt,2,2,2,Historic Area,new_york,-17.584732551173047,-3.859466021422861
+347,Beautiful apartment in new_york,79.62681128117224,Private room,5,3,2,Downtown,new_york,-13.508366568762526,-77.00762806874619
+348,Beautiful apartment in new_york,114.0777889373782,Entire home/apt,4,1,2,Historic Area,new_york,-21.08103348884697,80.1967233638864
+349,Beautiful apartment in new_york,139.32764241440765,Private room,2,3,2,Suburb,new_york,39.43361169194611,160.3105344905892
+350,Beautiful apartment in new_york,165.54537827990023,Entire home/apt,3,1,1,Downtown,new_york,8.553219130799008,150.1476406091328
+351,Beautiful apartment in new_york,223.76781084747762,Private room,3,1,2,Suburb,new_york,79.88006004630643,30.0334374518728
+352,Beautiful apartment in new_york,192.88298116010097,Private room,5,1,1,Historic Area,new_york,-44.839743023861146,-13.460290827487768
+353,Beautiful apartment in new_york,142.00307350182865,Private room,5,2,2,Business District,new_york,-71.89870822498001,114.58818339817748
+354,Beautiful apartment in new_york,149.04918960486555,Entire home/apt,1,2,2,Suburb,new_york,-19.212932682141258,65.99749054598277
+355,Beautiful apartment in new_york,99.87353176810956,Entire home/apt,1,1,2,Historic Area,new_york,21.008287376419673,-113.91691888190417
+356,Beautiful apartment in new_york,149.0743432003805,Entire home/apt,1,1,1,Suburb,new_york,64.9438086447891,115.5309169006801
+357,Beautiful apartment in new_york,135.5670680539931,Entire home/apt,5,2,1,Historic Area,new_york,-27.68456039754102,-25.60161981790432
+358,Beautiful apartment in new_york,166.13592801690447,Entire home/apt,5,3,1,Historic Area,new_york,27.681615202403094,-111.96516241037696
+359,Beautiful apartment in new_york,108.63845282238385,Private room,5,1,1,Historic Area,new_york,-26.96423741582057,-78.55295385726272
+360,Beautiful apartment in new_york,175.96732571205862,Entire home/apt,3,3,2,Business District,new_york,21.099524939002464,-83.69026911059676
+361,Beautiful apartment in new_york,226.6369456501289,Entire home/apt,5,2,1,Suburb,new_york,69.26543046551717,6.914510857245631
+362,Beautiful apartment in new_york,144.56199257715713,Entire home/apt,3,1,1,Downtown,new_york,-48.35562439330638,-95.62676735596482
+363,Beautiful apartment in new_york,170.08558610494708,Entire home/apt,1,3,2,Downtown,new_york,-17.236504420732956,-135.51606453543258
+364,Beautiful apartment in new_york,184.5071995855556,Private room,1,3,2,Downtown,new_york,88.78773535735436,-135.47129377904614
+365,Beautiful apartment in new_york,129.9389764057082,Entire home/apt,1,3,1,Downtown,new_york,66.34026508490294,29.979430970074787
+366,Beautiful apartment in new_york,161.20462409052084,Private room,2,2,2,Historic Area,new_york,11.63517442131635,84.51334398577626
+367,Beautiful apartment in new_york,150.62962003908973,Entire home/apt,2,2,1,Suburb,new_york,2.992966533769561,-64.24811681819732
+368,Beautiful apartment in new_york,154.8838049274416,Shared room,4,3,2,Suburb,new_york,-38.77193118515742,-167.52574446695385
+369,Beautiful apartment in new_york,111.34951080722668,Private room,4,3,1,Business District,new_york,3.097696984835295,-134.19904070267614
+370,Beautiful apartment in new_york,151.22550871294715,Entire home/apt,4,2,1,Suburb,new_york,62.67266969039048,149.29004172134057
+371,Beautiful apartment in new_york,174.8999145622725,Private room,2,3,1,Suburb,new_york,33.331412390000494,-2.324282547796912
+372,Beautiful apartment in new_york,222.5571803897521,Entire home/apt,2,3,1,Suburb,new_york,-37.79207492796242,-16.713788538537074
+373,Beautiful apartment in new_york,197.96354130426033,Private room,4,2,1,Business District,new_york,-53.73649421036407,-166.30229580836726
+374,Beautiful apartment in new_york,257.65912287557785,Entire home/apt,4,3,2,Downtown,new_york,-42.26246334057076,82.30932803408365
+375,Beautiful apartment in new_york,111.63262185559753,Private room,5,3,1,Suburb,new_york,-59.44334374929123,10.104509135548398
+376,Beautiful apartment in new_york,193.61603183603393,Private room,4,3,1,Business District,new_york,-72.78467471573113,-107.25086300885252
+377,Beautiful apartment in new_york,159.1671002869176,Private room,5,2,1,Business District,new_york,-14.55548860043011,-140.37344633481942
+378,Beautiful apartment in new_york,259.4901466608836,Private room,3,3,1,Historic Area,new_york,-69.60607120831182,-41.980369092480544
+379,Beautiful apartment in new_york,109.58508573224242,Entire home/apt,2,2,1,Business District,new_york,-59.05573960912122,121.37830711020922
+380,Beautiful apartment in new_york,108.0139078909612,Entire home/apt,4,2,2,Downtown,new_york,8.5184431811075,131.50604131236884
+381,Beautiful apartment in new_york,120.03036772779889,Entire home/apt,2,1,2,Suburb,new_york,-60.37213073407655,37.0246969424291
+382,Beautiful apartment in new_york,43.80521378450966,Entire home/apt,2,1,1,Business District,new_york,-78.50164186243748,81.91311380285134
+383,Beautiful apartment in new_york,123.71224891596195,Private room,2,3,2,Downtown,new_york,-32.87000699498066,-138.54391653496668
+384,Beautiful apartment in new_york,112.0433669223151,Entire home/apt,3,2,1,Business District,new_york,-50.342562248045844,31.72538356842773
+385,Beautiful apartment in new_york,157.51968932381038,Shared room,1,1,2,Business District,new_york,2.75493383898781,60.10765325538543
+386,Beautiful apartment in new_york,167.08779878885798,Private room,4,3,2,Business District,new_york,-71.57392477502232,-107.7433765510348
+387,Beautiful apartment in new_york,243.80854196079432,Private room,1,1,1,Business District,new_york,45.31874178293606,136.85570384769323
+388,Beautiful apartment in new_york,197.5211919093025,Entire home/apt,1,1,2,Business District,new_york,73.12203349832495,-109.80117449243289
+389,Beautiful apartment in new_york,121.15481721687985,Private room,1,2,2,Downtown,new_york,43.81833131211499,-67.14815045527784
+390,Beautiful apartment in new_york,105.0792664325821,Private room,2,2,1,Suburb,new_york,5.908866732250971,43.4004649284451
+391,Beautiful apartment in new_york,174.59595857532528,Entire home/apt,5,1,1,Suburb,new_york,64.92020792199932,49.80602344706307
+392,Beautiful apartment in new_york,83.9883396489679,Private room,2,1,2,Suburb,new_york,35.08530836067135,71.77850675545221
+393,Beautiful apartment in new_york,241.57293829271768,Private room,2,2,2,Suburb,new_york,-88.10079795896583,-139.67578329544597
+394,Beautiful apartment in new_york,208.97200603606436,Entire home/apt,1,3,2,Downtown,new_york,-19.063772500589437,125.80719477427994
+395,Beautiful apartment in new_york,126.54121739476476,Entire home/apt,2,2,1,Historic Area,new_york,63.171341893223996,11.824967621973542
+396,Beautiful apartment in new_york,64.34327354545613,Entire home/apt,1,1,2,Historic Area,new_york,-27.74540556445153,-10.3241541221754
+397,Beautiful apartment in new_york,217.69361870827066,Entire home/apt,5,3,2,Downtown,new_york,-83.66126876540577,173.19514482486346
+398,Beautiful apartment in new_york,144.2730077373691,Entire home/apt,4,1,2,Downtown,new_york,44.31233493940903,86.53618689876708
+399,Beautiful apartment in new_york,211.8908155986731,Entire home/apt,1,3,1,Business District,new_york,54.36688865091634,-137.51783041702504
+400,Beautiful apartment in new_york,70.27861706028165,Entire home/apt,5,1,1,Business District,new_york,-61.09313489220446,92.35410020144667
+401,Beautiful apartment in new_york,120.03124885231136,Entire home/apt,4,3,1,Business District,new_york,6.721289431772618,-145.710383769767
+402,Beautiful apartment in new_york,150.26218498590916,Shared room,3,3,1,Suburb,new_york,-55.448020980769364,-170.11059749532546
+403,Beautiful apartment in new_york,152.3490296882371,Entire home/apt,1,1,2,Business District,new_york,39.462195427946426,-34.694677702837026
+404,Beautiful apartment in new_york,127.49672642603781,Shared room,1,3,1,Historic Area,new_york,-41.12091806805258,177.68814221491874
+405,Beautiful apartment in new_york,181.14249661737495,Entire home/apt,3,2,2,Suburb,new_york,-33.081277938600586,-117.04178296984945
+406,Beautiful apartment in new_york,96.61897853087028,Entire home/apt,3,1,2,Business District,new_york,62.094753655218256,62.1519636696444
+407,Beautiful apartment in new_york,142.88102574893531,Entire home/apt,1,2,2,Suburb,new_york,-4.2619766027572155,-117.57741616579703
+408,Beautiful apartment in new_york,156.01478158559493,Entire home/apt,3,1,2,Historic Area,new_york,30.555801219284604,80.92331098501899
+409,Beautiful apartment in new_york,175.72194170293744,Entire home/apt,2,3,1,Business District,new_york,-17.57285086995583,1.927320565617407
+410,Beautiful apartment in new_york,185.5807439044445,Private room,4,3,1,Historic Area,new_york,-36.35876570512403,64.78981563217548
+411,Beautiful apartment in new_york,93.76789540810654,Entire home/apt,4,3,1,Historic Area,new_york,22.586050876439046,-106.96565667087555
+412,Beautiful apartment in new_york,73.29429146321888,Private room,4,1,1,Historic Area,new_york,-62.125636665812166,88.4261997073807
+413,Beautiful apartment in new_york,213.88384109492546,Private room,2,2,1,Business District,new_york,-22.860029597964655,178.4228614641744
+414,Beautiful apartment in new_york,166.61570059897957,Entire home/apt,3,2,2,Downtown,new_york,-52.37333327053399,59.63418022534552
+415,Beautiful apartment in new_york,112.57567317217232,Entire home/apt,5,1,1,Business District,new_york,35.24309404933419,-2.347200693764023
+416,Beautiful apartment in new_york,227.55759877612616,Private room,3,1,1,Historic Area,new_york,79.95759090229936,152.34263590293534
+417,Beautiful apartment in new_york,155.78373171464293,Entire home/apt,1,2,1,Business District,new_york,89.19197424285593,-174.29333679652453
+418,Beautiful apartment in new_york,208.96485920319134,Entire home/apt,4,2,1,Historic Area,new_york,-8.950174120513665,82.77246694289562
+419,Beautiful apartment in new_york,153.37592407050545,Shared room,3,2,2,Downtown,new_york,-44.54452986544,139.94874605297264
+420,Beautiful apartment in new_york,253.03739624409934,Entire home/apt,5,2,2,Suburb,new_york,-10.29071333082166,-157.79714989645532
+421,Beautiful apartment in new_york,237.7670421221602,Private room,1,1,2,Downtown,new_york,62.508493793290285,-17.97689865032706
+422,Beautiful apartment in new_york,137.55179257604632,Shared room,2,1,2,Downtown,new_york,-52.91897786063282,-106.3009965780004
+423,Beautiful apartment in new_york,198.57854754771776,Entire home/apt,2,3,2,Suburb,new_york,81.37721729752627,23.946539611618817
+424,Beautiful apartment in new_york,182.2687974792574,Entire home/apt,5,2,1,Business District,new_york,-28.464161616332817,53.83546509731778
+425,Beautiful apartment in new_york,218.43157787661744,Entire home/apt,1,3,2,Suburb,new_york,87.44465870105489,-71.05565414564819
+426,Beautiful apartment in new_york,101.75382697099478,Entire home/apt,4,1,2,Business District,new_york,60.9495997561132,-14.406598915883706
+427,Beautiful apartment in new_york,184.30257299992195,Entire home/apt,3,1,2,Business District,new_york,55.54269614653026,-79.43778530043858
+428,Beautiful apartment in new_york,202.92122434247938,Private room,1,3,1,Historic Area,new_york,-32.777158720808956,-47.01918079615905
+429,Beautiful apartment in new_york,62.063025678844284,Entire home/apt,2,2,1,Historic Area,new_york,-88.4201018493727,-122.56561559216752
+430,Beautiful apartment in new_york,90.83707436671125,Entire home/apt,5,2,2,Suburb,new_york,-21.21607641132219,138.80139969082734
+431,Beautiful apartment in new_york,48.03839111199497,Shared room,5,2,1,Downtown,new_york,-35.67431346071514,-176.3962521987109
+432,Beautiful apartment in new_york,136.5296582777721,Private room,3,2,1,Suburb,new_york,-83.26854172641649,137.66730711976385
+433,Beautiful apartment in new_york,185.8771127897981,Private room,5,3,2,Business District,new_york,0.9657461710673374,25.804396205905874
+434,Beautiful apartment in new_york,225.11785260480139,Entire home/apt,5,3,1,Historic Area,new_york,-17.454363969107405,-60.6031760962737
+435,Beautiful apartment in new_york,153.70473902098877,Private room,1,1,1,Suburb,new_york,24.22016419347446,80.3005651657187
+436,Beautiful apartment in new_york,231.4307772785646,Entire home/apt,4,2,1,Suburb,new_york,21.813537994934975,2.790774670559159
+437,Beautiful apartment in new_york,80.99492708925543,Entire home/apt,3,2,2,Historic Area,new_york,-68.26560553859758,-0.32088308126165543
+438,Beautiful apartment in new_york,64.83087803224227,Entire home/apt,1,2,2,Historic Area,new_york,85.85379830279206,-140.3487781491721
+439,Beautiful apartment in new_york,147.22261505516906,Private room,4,3,2,Historic Area,new_york,-56.35234270053955,-39.774230659652886
+440,Beautiful apartment in new_york,169.20327244696537,Entire home/apt,1,2,1,Business District,new_york,-9.850675542353173,-93.21683549157481
+441,Beautiful apartment in new_york,148.36526259529535,Entire home/apt,1,3,2,Historic Area,new_york,-2.138842181927714,-174.34947398533933
+442,Beautiful apartment in new_york,46.62789499800617,Entire home/apt,5,2,1,Downtown,new_york,56.351303498541625,-50.364132918439225
+443,Beautiful apartment in new_york,145.54399802436058,Entire home/apt,4,2,1,Suburb,new_york,-72.13867270296359,-147.6640334067823
+444,Beautiful apartment in new_york,84.77652497475734,Private room,3,1,1,Historic Area,new_york,-12.844029742464286,-87.54118641893332
+445,Beautiful apartment in new_york,183.48362744150194,Private room,3,2,2,Historic Area,new_york,23.1303906425167,-146.694016374086
+446,Beautiful apartment in new_york,168.32991230484242,Private room,4,2,2,Business District,new_york,-51.27198810767,-143.66101479969643
+447,Beautiful apartment in new_york,103.00601068363224,Entire home/apt,5,1,2,Business District,new_york,22.944221777893105,-108.35593401053222
+448,Beautiful apartment in new_york,124.30665413316532,Entire home/apt,2,3,2,Suburb,new_york,76.25967075893749,179.94572801510407
+449,Beautiful apartment in new_york,97.03932390555242,Entire home/apt,1,3,1,Downtown,new_york,89.55326361108149,-179.21370857139044
+450,Beautiful apartment in new_york,146.8660451363414,Entire home/apt,5,2,2,Suburb,new_york,-84.15880617767837,49.92214900334588
+451,Beautiful apartment in new_york,197.75711602506192,Entire home/apt,4,3,1,Historic Area,new_york,-47.59411891595805,-129.15226871043936
+452,Beautiful apartment in new_york,100.71369768322282,Private room,1,2,2,Downtown,new_york,-34.14471915749446,151.4261292158793
+453,Beautiful apartment in new_york,175.20232577589223,Entire home/apt,3,1,2,Downtown,new_york,-18.157301919906104,-146.29215839989348
+454,Beautiful apartment in new_york,123.48711908137795,Entire home/apt,2,1,2,Downtown,new_york,-46.39371163474187,163.82274736544514
+455,Beautiful apartment in new_york,110.35635838688279,Entire home/apt,3,2,1,Downtown,new_york,-53.372160980043745,39.93349949405206
+456,Beautiful apartment in new_york,144.64848200227212,Entire home/apt,4,1,1,Suburb,new_york,81.81969163514998,-179.54349231042352
+457,Beautiful apartment in new_york,98.2378838790313,Entire home/apt,1,1,1,Business District,new_york,75.33388849869323,141.8425912500502
+458,Beautiful apartment in new_york,122.3175347326409,Shared room,4,2,1,Business District,new_york,-81.54134981943885,7.81624849209058
+459,Beautiful apartment in new_york,90.10610537055757,Private room,1,2,1,Historic Area,new_york,-29.013656111127332,-85.43889528102557
+460,Beautiful apartment in new_york,248.23625664581948,Shared room,5,1,2,Business District,new_york,-17.073260337886808,96.22050390562686
+461,Beautiful apartment in new_york,151.76317759858642,Entire home/apt,2,3,1,Business District,new_york,-46.977383760130195,153.5995993992732
+462,Beautiful apartment in new_york,115.01372460037072,Entire home/apt,5,3,1,Business District,new_york,23.19712145787159,-5.871303667154194
+463,Beautiful apartment in new_york,160.6989955367111,Entire home/apt,5,2,1,Business District,new_york,25.268534395963385,-66.40074920048008
+464,Beautiful apartment in new_york,144.38359751545852,Entire home/apt,4,2,1,Historic Area,new_york,63.09076109914747,104.02024461657362
+465,Beautiful apartment in new_york,138.95152002333884,Private room,2,3,2,Suburb,new_york,43.35646830933922,65.44277920384368
+466,Beautiful apartment in new_york,180.70833500217125,Entire home/apt,1,1,1,Downtown,new_york,7.663198853872018,139.95089415009807
+467,Beautiful apartment in new_york,187.87538550236525,Entire home/apt,1,3,2,Business District,new_york,27.645618607995587,69.30504459402945
+468,Beautiful apartment in new_york,123.47494261947362,Entire home/apt,3,3,2,Suburb,new_york,-40.68201932225674,-92.32979799616693
+469,Beautiful apartment in new_york,121.209087967766,Entire home/apt,1,3,2,Business District,new_york,16.75011419412438,155.39732991324684
+470,Beautiful apartment in new_york,136.2474151424178,Private room,4,3,1,Business District,new_york,-1.9390941450145363,-142.25913100584313
+471,Beautiful apartment in new_york,34.90394176322076,Entire home/apt,5,2,2,Downtown,new_york,-65.99799588305333,-83.54060996153477
+472,Beautiful apartment in new_york,74.24044689007239,Entire home/apt,5,2,1,Downtown,new_york,-46.34203021506527,7.270058780598816
+473,Beautiful apartment in new_york,218.34371337222623,Entire home/apt,5,1,1,Downtown,new_york,-37.495178870114515,23.667129385524504
+474,Beautiful apartment in new_york,232.24838567506418,Entire home/apt,2,1,1,Business District,new_york,76.37572206946044,-174.48818881431404
+475,Beautiful apartment in new_york,137.54819802218108,Private room,1,1,1,Business District,new_york,-48.5304049105399,101.0061812955384
+476,Beautiful apartment in new_york,178.8278481527883,Private room,4,1,1,Business District,new_york,-37.93609749245973,-49.821365366859766
+477,Beautiful apartment in new_york,165.5625077271768,Shared room,2,3,2,Downtown,new_york,-23.51625658390219,-33.689325239230385
+478,Beautiful apartment in new_york,303.9440404227619,Private room,3,2,2,Historic Area,new_york,29.473692952569664,111.37303599730046
+479,Beautiful apartment in new_york,205.97874557172884,Entire home/apt,4,2,1,Suburb,new_york,-68.7170893550147,-43.45797897808396
+480,Beautiful apartment in new_york,143.60412042596167,Private room,4,1,2,Historic Area,new_york,81.7101382488797,-162.99904446188827
+481,Beautiful apartment in new_york,102.22297796997871,Entire home/apt,4,1,1,Business District,new_york,65.80281961705762,-116.48168263067389
+482,Beautiful apartment in new_york,69.67768398712137,Entire home/apt,5,3,2,Business District,new_york,13.898893141611026,164.12514205974566
+483,Beautiful apartment in new_york,160.17318179336115,Private room,4,3,2,Historic Area,new_york,31.326816136492212,-154.6540695350949
+484,Beautiful apartment in new_york,112.18246273578484,Entire home/apt,1,1,2,Business District,new_york,-87.00111517604113,-52.224767651514156
+485,Beautiful apartment in new_york,78.88731452011629,Private room,4,2,2,Suburb,new_york,-28.989940437279238,1.1445001384840339
+486,Beautiful apartment in new_york,117.67135578787367,Entire home/apt,5,2,2,Business District,new_york,53.218841519059566,-2.418902158118385
+487,Beautiful apartment in new_york,95.92259981928025,Private room,4,2,1,Suburb,new_york,-76.05306471737055,-178.57442051562862
+488,Beautiful apartment in new_york,234.35708175362822,Private room,3,1,1,Historic Area,new_york,-39.183509842070364,0.41858332469652737
+489,Beautiful apartment in new_york,194.08198784747253,Private room,3,2,2,Historic Area,new_york,15.35342910017603,-41.84191512813268
+490,Beautiful apartment in new_york,149.60136793416913,Private room,5,3,1,Business District,new_york,-43.84565501419048,169.94856077084057
+491,Beautiful apartment in new_york,223.99720694450127,Private room,1,3,2,Suburb,new_york,78.11603534601346,-122.70272976222125
+492,Beautiful apartment in new_york,153.8684153823809,Entire home/apt,1,1,1,Business District,new_york,-66.40944645522774,-52.504489166581806
+493,Beautiful apartment in new_york,106.93578993358682,Entire home/apt,2,3,2,Downtown,new_york,53.530984423400156,-28.986665367664898
+494,Beautiful apartment in new_york,226.15620386348286,Entire home/apt,5,1,2,Downtown,new_york,1.4307645431534866,-39.350326643658434
+495,Beautiful apartment in new_york,176.94550218423294,Private room,4,2,2,Downtown,new_york,45.05953964759209,59.69909795467052
+496,Beautiful apartment in new_york,98.13769228367718,Entire home/apt,5,2,1,Downtown,new_york,-34.07124090393946,-102.41537128280322
+497,Beautiful apartment in new_york,140.4830660958196,Private room,2,2,1,Business District,new_york,2.608128416166977,-100.41424098696294
+498,Beautiful apartment in new_york,106.21908733076214,Entire home/apt,5,3,2,Downtown,new_york,64.23036295017172,82.51594146030709
+499,Beautiful apartment in new_york,80.8600134517832,Entire home/apt,5,1,2,Suburb,new_york,-5.961942157841207,0.10458672414466719
+500,Beautiful apartment in new_york,196.30887737658207,Private room,2,2,1,Historic Area,new_york,-25.25042485615147,-30.54395661936826
+501,Beautiful apartment in new_york,245.47083202350652,Entire home/apt,1,1,1,Historic Area,new_york,6.5079695254924985,-119.08690139618935
+502,Beautiful apartment in new_york,80.07162130904294,Entire home/apt,4,2,1,Downtown,new_york,39.12529554654603,-112.49019975162003
+503,Beautiful apartment in new_york,178.14846183452855,Entire home/apt,2,3,1,Downtown,new_york,-10.158597810269512,-176.2014107462758
+504,Beautiful apartment in new_york,117.46787154390864,Shared room,3,3,1,Downtown,new_york,78.99785552560914,-147.08654320978468
+505,Beautiful apartment in new_york,125.6437308117652,Private room,1,1,2,Business District,new_york,-36.909751672378434,20.46193008848678
+506,Beautiful apartment in new_york,120.38030378805654,Entire home/apt,3,3,1,Historic Area,new_york,-4.416550889558323,141.07432680302753
+507,Beautiful apartment in new_york,106.8004615160092,Entire home/apt,1,3,2,Downtown,new_york,46.24697868145947,-76.62068455299932
+508,Beautiful apartment in new_york,152.42608139724135,Entire home/apt,4,1,2,Suburb,new_york,34.04179628923647,-62.01099867739387
+509,Beautiful apartment in new_york,108.45249417944811,Private room,4,2,1,Downtown,new_york,65.45538943508811,-138.38198017985562
+510,Beautiful apartment in new_york,163.52284128899194,Private room,5,3,1,Historic Area,new_york,89.42565252259959,-40.09285958144301
+511,Beautiful apartment in new_york,147.48809452754315,Entire home/apt,3,1,2,Downtown,new_york,-13.165500816883878,-166.6001863550415
+512,Beautiful apartment in new_york,138.05259765667952,Entire home/apt,1,3,1,Historic Area,new_york,-69.99284163900387,150.33625065428407
+513,Beautiful apartment in new_york,104.6218168979201,Entire home/apt,4,3,2,Downtown,new_york,-84.52514145456577,62.32008532483033
+514,Beautiful apartment in new_york,121.16143347158336,Private room,2,3,1,Suburb,new_york,40.837843105158896,176.6695713815588
+515,Beautiful apartment in new_york,187.7695612912878,Private room,4,3,1,Downtown,new_york,67.32246083556882,137.8163385642577
+516,Beautiful apartment in new_york,175.04585938121903,Entire home/apt,2,1,1,Suburb,new_york,-50.271734530004636,-9.723386268665053
+517,Beautiful apartment in new_york,101.12223776007244,Entire home/apt,1,1,2,Suburb,new_york,-61.47935330581693,7.086611214135672
+518,Beautiful apartment in new_york,154.9666152714613,Entire home/apt,4,1,1,Downtown,new_york,-78.80308352537563,-111.39262325381021
+519,Beautiful apartment in new_york,187.56935616858945,Shared room,4,3,2,Suburb,new_york,58.08652590909716,-13.66583657775999
+520,Beautiful apartment in new_york,66.52973594393141,Entire home/apt,1,3,1,Business District,new_york,-33.95125081933482,145.09003445741217
+521,Beautiful apartment in new_york,177.16800961899676,Private room,4,3,2,Downtown,new_york,-17.694559303240226,-161.6927674911044
+522,Beautiful apartment in new_york,116.86881205270767,Private room,2,1,1,Downtown,new_york,0.4950344897302159,130.8804490793915
+523,Beautiful apartment in new_york,178.52993342965797,Entire home/apt,4,3,2,Suburb,new_york,61.10158215771915,-57.2587914086605
+524,Beautiful apartment in new_york,111.83704217287416,Entire home/apt,3,2,2,Suburb,new_york,27.14997988106728,143.82459543467155
+525,Beautiful apartment in new_york,59.75589496677405,Entire home/apt,5,3,2,Downtown,new_york,20.711633374406034,158.7167662829345
+526,Beautiful apartment in new_york,68.62287810584186,Private room,2,2,2,Business District,new_york,-58.37902200793607,61.511359320686125
+527,Beautiful apartment in new_york,152.4042473330691,Private room,3,3,2,Suburb,new_york,2.3741805077693527,59.19256317336402
+528,Beautiful apartment in new_york,162.98612508607408,Private room,1,1,2,Suburb,new_york,38.76858309215794,-17.00843842485358
+529,Beautiful apartment in new_york,104.78416874477958,Entire home/apt,2,3,1,Historic Area,new_york,85.18695894548853,120.7944808357347
+530,Beautiful apartment in new_york,181.9296229388687,Entire home/apt,5,2,2,Business District,new_york,-53.7468643415966,166.18059303598193
+531,Beautiful apartment in new_york,66.923996886552,Shared room,5,2,2,Business District,new_york,-88.28219644789921,99.0294481220829
+532,Beautiful apartment in new_york,146.69601006763418,Private room,1,3,2,Downtown,new_york,-76.44574195227544,43.897224152415305
+533,Beautiful apartment in new_york,89.44919001187716,Entire home/apt,1,2,1,Business District,new_york,-22.34655626724374,38.44544249568125
+534,Beautiful apartment in new_york,117.40819460989204,Shared room,2,2,1,Downtown,new_york,57.69803659427768,125.80916457011841
+535,Beautiful apartment in new_york,152.3699335658207,Private room,4,1,1,Historic Area,new_york,-88.71442528171589,14.833355677667413
+536,Beautiful apartment in new_york,106.97933173580239,Entire home/apt,1,3,2,Business District,new_york,-7.7884932805487495,109.38955904957618
+537,Beautiful apartment in new_york,130.77222278850874,Private room,4,3,1,Suburb,new_york,-30.738489238548986,3.198691862728481
+538,Beautiful apartment in new_york,200.31464046072202,Private room,3,3,1,Historic Area,new_york,-80.55329218204903,-157.52006100938732
+539,Beautiful apartment in new_york,121.15540652384256,Private room,5,2,2,Downtown,new_york,-8.957468398928896,-41.77907679450411
+540,Beautiful apartment in new_york,191.7846056032571,Entire home/apt,4,3,2,Historic Area,new_york,-44.14523267939061,-20.001255238260455
+541,Beautiful apartment in new_york,93.51465726711909,Entire home/apt,5,3,1,Downtown,new_york,-26.660729817538837,-129.01779180481782
+542,Beautiful apartment in new_york,176.49020889576414,Private room,4,1,2,Historic Area,new_york,37.01075486117274,-143.1013214918834
+543,Beautiful apartment in new_york,222.07843103289503,Entire home/apt,3,1,2,Downtown,new_york,3.8791771039740723,12.767381876503492
+544,Beautiful apartment in new_york,26.417774993635533,Entire home/apt,1,1,2,Business District,new_york,-67.5634627812936,-149.34829083981043
+545,Beautiful apartment in new_york,110.15523722647616,Entire home/apt,3,2,2,Suburb,new_york,83.05461727625502,-70.93973955956977
+546,Beautiful apartment in new_york,178.853606359027,Entire home/apt,1,3,1,Downtown,new_york,24.4639378277529,88.05491134670734
+547,Beautiful apartment in new_york,139.84773069785035,Private room,1,1,2,Historic Area,new_york,47.856316619255665,167.19558464447306
+548,Beautiful apartment in new_york,168.55729366856545,Private room,5,1,1,Downtown,new_york,-75.74163299849326,78.43340899869429
+549,Beautiful apartment in new_york,119.80074066420897,Entire home/apt,3,1,1,Downtown,new_york,-81.5294916971966,177.34519744303327
+550,Beautiful apartment in new_york,154.329489373645,Entire home/apt,4,3,1,Downtown,new_york,-86.49935093374539,71.40166966058496
+551,Beautiful apartment in new_york,142.216138230396,Entire home/apt,3,3,1,Historic Area,new_york,-56.01707500078,-74.2339905644421
+552,Beautiful apartment in new_york,208.38910308299037,Private room,5,3,2,Suburb,new_york,-15.406488410670875,61.93891458193028
+553,Beautiful apartment in new_york,162.72104216506065,Private room,1,2,2,Business District,new_york,78.4487040125081,72.77643547088539
+554,Beautiful apartment in new_york,166.8801331037601,Entire home/apt,5,2,2,Suburb,new_york,-7.729261332160263,-46.17828553807419
+555,Beautiful apartment in new_york,129.40615169387664,Private room,2,1,1,Downtown,new_york,-37.754081032944704,-173.62301378061994
+556,Beautiful apartment in new_york,125.61968879637533,Private room,2,3,1,Historic Area,new_york,11.148345633539407,73.15192251917529
+557,Beautiful apartment in new_york,128.37209060901895,Private room,4,1,1,Suburb,new_york,-69.85177593573793,-172.18796570080502
+558,Beautiful apartment in new_york,169.72260711891485,Private room,5,3,2,Downtown,new_york,19.71106038089698,47.22770810162561
+559,Beautiful apartment in new_york,128.95077595898687,Entire home/apt,4,3,1,Business District,new_york,12.317751779490592,-121.09806405268017
+560,Beautiful apartment in new_york,164.48874284482065,Private room,4,3,2,Business District,new_york,52.55874601302776,23.617269989295608
+561,Beautiful apartment in new_york,253.77003993227194,Entire home/apt,2,2,2,Business District,new_york,87.60377009106435,1.4086891370160117
+562,Beautiful apartment in new_york,193.5562351715846,Private room,4,2,2,Downtown,new_york,-44.84277509110011,-175.13508876977428
+563,Beautiful apartment in new_york,133.69882339160793,Private room,2,3,2,Historic Area,new_york,1.7381611446769227,-49.36830588176275
+564,Beautiful apartment in new_york,210.06069610819725,Private room,1,1,1,Suburb,new_york,73.59577313742065,36.39282026266898
+565,Beautiful apartment in new_york,129.59623134892243,Private room,5,3,2,Business District,new_york,51.33417919611145,125.4983586835607
+566,Beautiful apartment in new_york,48.0937732411073,Entire home/apt,4,3,1,Downtown,new_york,-2.266865441854634,139.91116098114622
+567,Beautiful apartment in new_york,99.5956844541298,Entire home/apt,2,1,2,Downtown,new_york,80.16689693066002,-5.81401078803961
+568,Beautiful apartment in new_york,56.46040394870721,Shared room,3,3,1,Suburb,new_york,-79.69739516697432,82.23209542779773
+569,Beautiful apartment in new_york,132.42432579793456,Private room,4,1,1,Business District,new_york,77.57975154826514,-66.07635244795524
+570,Beautiful apartment in new_york,150.92091895947758,Entire home/apt,1,2,2,Downtown,new_york,-80.90866937109482,-56.81289392688332
+571,Beautiful apartment in new_york,233.82186561376415,Entire home/apt,1,2,2,Suburb,new_york,8.514853940643178,-109.99313309436705
+572,Beautiful apartment in new_york,166.34636868820814,Entire home/apt,3,1,2,Historic Area,new_york,70.27937064019542,22.301319597566135
+573,Beautiful apartment in new_york,139.04497355955678,Private room,2,2,1,Historic Area,new_york,-42.710230158965494,-66.75690566614851
+574,Beautiful apartment in new_york,191.47027905917446,Private room,4,2,2,Historic Area,new_york,-4.995270189871462,-149.62647728213818
+575,Beautiful apartment in new_york,39.44323454960575,Entire home/apt,2,1,2,Business District,new_york,-31.620801755346008,66.60219119874435
+576,Beautiful apartment in new_york,161.7807279054283,Entire home/apt,1,2,1,Suburb,new_york,81.38590507374326,74.79115473794334
+577,Beautiful apartment in new_york,188.54325969434834,Private room,2,3,2,Suburb,new_york,58.25620705555636,-50.402729239539184
+578,Beautiful apartment in new_york,76.07068771100792,Private room,1,3,1,Downtown,new_york,37.620272038748325,-152.3795761958318
+579,Beautiful apartment in new_york,207.18770216034645,Entire home/apt,2,1,2,Downtown,new_york,15.772857590719568,-26.532821734766657
+580,Beautiful apartment in new_york,166.9248203747207,Entire home/apt,3,2,1,Downtown,new_york,57.706522078346666,-20.759235101922428
+581,Beautiful apartment in new_york,129.23560430495994,Entire home/apt,5,3,1,Suburb,new_york,-19.391932525761533,60.72151856324146
+582,Beautiful apartment in new_york,181.63909330531425,Entire home/apt,3,3,2,Downtown,new_york,-9.440666080908855,-66.45009914687395
+583,Beautiful apartment in new_york,263.5346428902198,Entire home/apt,3,2,1,Suburb,new_york,41.400309794555056,65.73574072126996
+584,Beautiful apartment in new_york,159.09331275292476,Private room,5,2,2,Suburb,new_york,-25.604142607131436,133.7358750326598
+585,Beautiful apartment in new_york,162.4110293150168,Private room,5,3,2,Historic Area,new_york,-78.49783043129271,-94.50502474960805
+586,Beautiful apartment in new_york,127.0319550229878,Private room,4,3,1,Downtown,new_york,-76.61977040050714,172.4110402031639
+587,Beautiful apartment in new_york,107.50778152676041,Private room,4,1,2,Historic Area,new_york,-69.23469576497331,-40.907470630749486
+588,Beautiful apartment in new_york,191.51679082721228,Entire home/apt,3,1,1,Business District,new_york,66.54263820185929,-83.78687334705776
+589,Beautiful apartment in new_york,107.19580870455664,Entire home/apt,3,3,1,Business District,new_york,-4.999243363883224,-28.25597429629542
+590,Beautiful apartment in new_york,153.57831186096962,Entire home/apt,1,1,1,Business District,new_york,38.31882648205257,-146.0169086746107
+591,Beautiful apartment in new_york,126.11712766174416,Entire home/apt,1,3,1,Suburb,new_york,-19.276319591119204,-134.74587365563838
+592,Beautiful apartment in new_york,173.9489912873196,Private room,4,3,1,Suburb,new_york,-43.43202946518579,-30.80374309140069
+593,Beautiful apartment in new_york,166.6831052643474,Shared room,4,1,1,Suburb,new_york,-27.505409838801853,94.480027898076
+594,Beautiful apartment in new_york,201.87699721289496,Entire home/apt,1,1,1,Downtown,new_york,52.95282215709304,144.1124062468167
+595,Beautiful apartment in new_york,124.49918005726265,Entire home/apt,1,2,1,Historic Area,new_york,22.538902505658882,59.33447665785752
+596,Beautiful apartment in new_york,136.50625323533143,Private room,2,2,2,Suburb,new_york,78.77516039242238,-142.1209601142589
+597,Beautiful apartment in new_york,101.06181421088463,Entire home/apt,2,2,2,Historic Area,new_york,32.34686014383011,61.92711438499262
+598,Beautiful apartment in new_york,127.78533699619442,Entire home/apt,1,3,1,Historic Area,new_york,12.632693715844908,48.754051453069906
+599,Beautiful apartment in new_york,168.8650246522426,Private room,2,1,2,Historic Area,new_york,19.835281617450207,110.07501058559927
+600,Beautiful apartment in new_york,187.8494308322676,Private room,5,3,2,Downtown,new_york,79.62685910431463,117.08951999478512
+601,Beautiful apartment in new_york,103.89173379111872,Entire home/apt,4,1,2,Downtown,new_york,51.87616737600709,132.5531072804324
+602,Beautiful apartment in new_york,193.480296005283,Entire home/apt,4,3,2,Business District,new_york,-85.67257727404119,-30.9126547515246
+603,Beautiful apartment in new_york,217.78189294024753,Private room,1,2,2,Business District,new_york,6.145145304425498,71.23118232677194
+604,Beautiful apartment in new_york,170.67174516118504,Entire home/apt,3,2,2,Historic Area,new_york,33.900914078381675,-83.42987078796813
+605,Beautiful apartment in new_york,243.8397906279033,Entire home/apt,1,2,1,Business District,new_york,44.76572611904791,179.76106079406156
+606,Beautiful apartment in new_york,111.31054004482135,Private room,2,3,2,Historic Area,new_york,-51.6344185234914,-116.87967310433042
+607,Beautiful apartment in new_york,87.76726483442914,Entire home/apt,3,1,2,Downtown,new_york,66.09192380124341,-176.3588046020991
+608,Beautiful apartment in new_york,61.06398755478607,Private room,2,1,2,Downtown,new_york,82.05176649152946,-126.42886277345664
+609,Beautiful apartment in new_york,224.80221557445915,Entire home/apt,5,2,2,Downtown,new_york,-47.39124494792344,99.3140242358856
+610,Beautiful apartment in new_york,182.71828281770289,Shared room,2,2,1,Suburb,new_york,68.87078235310423,-19.15787645704387
+611,Beautiful apartment in new_york,147.22076645447726,Entire home/apt,5,2,1,Historic Area,new_york,-72.54382274710284,-18.89991078824582
+612,Beautiful apartment in new_york,163.998431315991,Entire home/apt,5,2,1,Downtown,new_york,-79.97276949925586,163.8082510602007
+613,Beautiful apartment in new_york,93.72554763508117,Entire home/apt,2,1,1,Historic Area,new_york,-66.73971598150511,151.06856689010675
+614,Beautiful apartment in new_york,272.2875989808413,Entire home/apt,2,3,2,Business District,new_york,-79.60660569593352,-67.96989439055669
+615,Beautiful apartment in new_york,156.46105909876138,Private room,5,3,1,Business District,new_york,62.102202688039654,-104.73907363888819
+616,Beautiful apartment in new_york,155.46973973024464,Shared room,3,3,1,Downtown,new_york,-79.37097399751104,125.45359557614631
+617,Beautiful apartment in new_york,186.28833119493459,Entire home/apt,5,3,1,Historic Area,new_york,-41.10044555454201,146.16686557597075
+618,Beautiful apartment in new_york,174.05046158683567,Entire home/apt,4,2,1,Downtown,new_york,-71.32385816354585,14.974892207455298
+619,Beautiful apartment in new_york,161.19420121395657,Private room,5,2,2,Business District,new_york,-36.824033463522305,46.59253600215618
+620,Beautiful apartment in new_york,110.47627722773441,Private room,3,2,1,Downtown,new_york,-73.69929583183432,-87.51085751077439
+621,Beautiful apartment in new_york,173.57341785679978,Entire home/apt,4,3,2,Historic Area,new_york,30.240585133742528,108.28896767226888
+622,Beautiful apartment in new_york,244.1012248237517,Entire home/apt,1,2,1,Business District,new_york,-66.00117305833648,47.56407424164831
+623,Beautiful apartment in new_york,217.2710023077489,Entire home/apt,1,2,2,Suburb,new_york,63.33226665099983,1.2648640672787792
+624,Beautiful apartment in new_york,229.65933133196984,Private room,3,1,2,Business District,new_york,57.09438913079538,-158.3609198117775
+625,Beautiful apartment in new_york,124.43921617844074,Entire home/apt,5,1,1,Suburb,new_york,-87.54089661529031,149.73658650401535
+626,Beautiful apartment in new_york,100.51975898707096,Private room,2,2,1,Downtown,new_york,71.23074399272062,41.56251133838617
+627,Beautiful apartment in new_york,143.7106539950176,Entire home/apt,3,1,1,Downtown,new_york,-84.79002298619393,-110.63120591053153
+628,Beautiful apartment in new_york,152.78624561443473,Private room,4,1,1,Historic Area,new_york,-46.86375870763981,38.29900211389901
+629,Beautiful apartment in new_york,204.70957592354742,Entire home/apt,4,2,2,Suburb,new_york,-84.16995520032089,63.88680752639041
+630,Beautiful apartment in new_york,65.37676851425903,Entire home/apt,1,2,2,Downtown,new_york,-29.548172332923123,9.277321205961186
+631,Beautiful apartment in new_york,226.47751597303068,Entire home/apt,4,2,1,Suburb,new_york,2.4959746283888933,78.51662566416809
+632,Beautiful apartment in new_york,142.09960507105052,Private room,3,2,1,Downtown,new_york,53.39607642272486,29.32342125430472
+633,Beautiful apartment in new_york,128.655946502629,Entire home/apt,4,3,2,Business District,new_york,-29.163320915429495,161.19704953157338
+634,Beautiful apartment in new_york,99.39478123699163,Entire home/apt,3,3,1,Downtown,new_york,36.98820444116102,-160.66905170424954
+635,Beautiful apartment in new_york,67.25716640671153,Entire home/apt,2,2,2,Historic Area,new_york,-56.24919771858354,-141.75154495095822
+636,Beautiful apartment in new_york,191.15852919809572,Entire home/apt,1,1,1,Business District,new_york,45.107722213942765,-117.47821069643766
+637,Beautiful apartment in new_york,153.6658983594202,Private room,4,2,2,Historic Area,new_york,-47.52061093633724,68.46158541755958
+638,Beautiful apartment in new_york,85.5019550129473,Private room,3,2,2,Business District,new_york,-64.16194393012177,52.41451418993111
+639,Beautiful apartment in new_york,85.2460613968192,Private room,5,1,2,Suburb,new_york,-56.62640693267023,141.14118967548984
+640,Beautiful apartment in new_york,133.21076503549358,Entire home/apt,1,3,2,Historic Area,new_york,-57.22863680126603,83.8358830382034
+641,Beautiful apartment in new_york,233.45107626446963,Private room,2,2,2,Downtown,new_york,2.3153182878584033,3.007975523253208
+642,Beautiful apartment in new_york,137.02043243181976,Entire home/apt,3,2,1,Suburb,new_york,62.063564613866305,177.0594452869069
+643,Beautiful apartment in new_york,74.8428523440947,Entire home/apt,2,3,2,Downtown,new_york,-75.67108614134898,-84.2011357790523
+644,Beautiful apartment in new_york,137.71284679570277,Entire home/apt,2,3,1,Business District,new_york,37.252137328816076,119.94899752276342
+645,Beautiful apartment in new_york,136.36382151261648,Entire home/apt,4,1,2,Business District,new_york,27.782362737514376,-26.35546601018902
+646,Beautiful apartment in new_york,20.0,Private room,4,3,2,Downtown,new_york,67.05359132928524,53.54464999526431
+647,Beautiful apartment in new_york,147.28525667410938,Private room,3,3,1,Downtown,new_york,-46.0534391087567,81.81664936287626
+648,Beautiful apartment in new_york,138.4532734895661,Private room,5,3,1,Suburb,new_york,-8.980225436694667,48.15147138852109
+649,Beautiful apartment in new_york,184.8103182406709,Entire home/apt,3,1,1,Downtown,new_york,76.64892739983313,-129.41737088090642
+650,Beautiful apartment in new_york,242.44780474726724,Entire home/apt,5,3,1,Historic Area,new_york,28.798821024357096,-20.537636130744204
+651,Beautiful apartment in new_york,206.32825147738788,Entire home/apt,2,3,2,Historic Area,new_york,-20.021685684912555,22.117816055924777
+652,Beautiful apartment in new_york,136.55556547225848,Entire home/apt,1,1,1,Downtown,new_york,-66.34577108605168,125.65575330429482
+653,Beautiful apartment in new_york,94.67370456291648,Entire home/apt,3,3,2,Historic Area,new_york,-42.75269857789361,-20.28753043251396
+654,Beautiful apartment in new_york,278.667990162493,Entire home/apt,3,3,1,Downtown,new_york,14.618785948088998,150.74902972953055
+655,Beautiful apartment in new_york,152.9609217007244,Entire home/apt,5,1,1,Suburb,new_york,39.27023056089246,-21.465279710924165
+656,Beautiful apartment in new_york,150.6964645956473,Entire home/apt,2,2,2,Historic Area,new_york,-67.60406036665917,17.560749334684203
+657,Beautiful apartment in new_york,148.79374564449984,Private room,2,1,2,Historic Area,new_york,17.927506807929717,106.66284585940838
+658,Beautiful apartment in new_york,159.90423803839275,Shared room,5,3,1,Downtown,new_york,9.063230190975176,29.904366391971706
+659,Beautiful apartment in new_york,142.78197940380286,Private room,2,3,2,Historic Area,new_york,2.5119804043274456,165.6785060578169
+660,Beautiful apartment in new_york,121.31689965598818,Private room,4,3,2,Business District,new_york,34.222161182761425,57.72089898508594
+661,Beautiful apartment in new_york,122.6570529379804,Entire home/apt,1,1,2,Suburb,new_york,60.74092711502314,8.17540346433637
+662,Beautiful apartment in new_york,148.3623364892001,Private room,3,3,2,Suburb,new_york,-31.86185702816369,-171.50689159891348
+663,Beautiful apartment in new_york,122.82876144331175,Private room,1,3,2,Historic Area,new_york,70.0221942199727,-31.05615687108127
+664,Beautiful apartment in new_york,114.35771086614179,Entire home/apt,3,1,2,Historic Area,new_york,-61.08594972866088,-72.27056906634225
+665,Beautiful apartment in new_york,155.32151138459483,Entire home/apt,4,2,2,Business District,new_york,-58.85570344479042,89.31804043949614
+666,Beautiful apartment in new_york,137.25113912895725,Private room,2,2,2,Business District,new_york,-41.9810285476937,-105.02003694472351
+667,Beautiful apartment in new_york,225.1996494291344,Entire home/apt,5,3,1,Historic Area,new_york,-68.484443481526,-106.12076857413415
+668,Beautiful apartment in new_york,20.0,Entire home/apt,4,1,2,Historic Area,new_york,-48.54253955708204,-111.77314443454436
+669,Beautiful apartment in new_york,204.57534259612308,Entire home/apt,1,3,1,Business District,new_york,-70.84588267748796,-134.77837926375506
+670,Beautiful apartment in new_york,212.30425962488147,Entire home/apt,5,1,2,Downtown,new_york,57.915435057370274,-68.03747867848054
+671,Beautiful apartment in new_york,46.33048837959252,Entire home/apt,2,1,2,Business District,new_york,-64.98558146040757,138.931961199633
+672,Beautiful apartment in new_york,132.86562029598255,Entire home/apt,4,2,2,Downtown,new_york,44.51356036077422,98.97425003014376
+673,Beautiful apartment in new_york,131.42795670021042,Entire home/apt,5,2,2,Suburb,new_york,-81.37550377559992,84.69043787044563
+674,Beautiful apartment in new_york,79.62441526410893,Entire home/apt,4,1,1,Suburb,new_york,80.73365895250473,107.04125003398656
+675,Beautiful apartment in new_york,111.10916562045624,Private room,4,3,1,Business District,new_york,38.0088157549979,-83.0095598413542
+676,Beautiful apartment in new_york,94.47120772670857,Entire home/apt,2,2,2,Downtown,new_york,-88.77662125449987,139.4790086708956
+677,Beautiful apartment in new_york,237.61352217118113,Entire home/apt,3,3,1,Business District,new_york,47.494170036038525,-130.57078494902242
+678,Beautiful apartment in new_york,196.78391965737305,Entire home/apt,5,2,2,Business District,new_york,2.5347457379133544,-58.91553838239051
+679,Beautiful apartment in new_york,213.57775474970794,Private room,2,2,2,Downtown,new_york,50.28573066032155,31.229322828243454
+680,Beautiful apartment in new_york,186.08360320216175,Entire home/apt,4,3,1,Business District,new_york,4.0494256003059235,-142.95416819687978
+681,Beautiful apartment in new_york,93.54741143913854,Entire home/apt,2,2,1,Suburb,new_york,25.384474374363833,82.84686759951296
+682,Beautiful apartment in new_york,123.77398668601131,Private room,3,2,2,Historic Area,new_york,51.53969797110727,-40.59142264674901
+683,Beautiful apartment in new_york,174.4687280613959,Private room,5,3,2,Historic Area,new_york,-17.080550174185788,102.38603961902402
+684,Beautiful apartment in new_york,88.89360955540273,Entire home/apt,3,2,1,Business District,new_york,-89.51253303231863,-2.5573371895430057
+685,Beautiful apartment in new_york,185.6499215086194,Private room,1,2,2,Downtown,new_york,62.990369270133925,-114.88517120687891
+686,Beautiful apartment in new_york,137.98373009209325,Entire home/apt,5,2,1,Downtown,new_york,-21.439734727560733,84.51425208792398
+687,Beautiful apartment in new_york,131.25895962252014,Entire home/apt,3,3,2,Suburb,new_york,-0.7123093170150554,-89.22817589798032
+688,Beautiful apartment in new_york,185.54799841017456,Entire home/apt,4,1,2,Downtown,new_york,-88.60200441228564,-3.3082915435045948
+689,Beautiful apartment in new_york,172.213165574302,Entire home/apt,5,3,1,Downtown,new_york,-1.4234381369823694,-152.80802310351325
+690,Beautiful apartment in new_york,131.951691709046,Private room,5,1,1,Suburb,new_york,87.56773228291132,42.43199558833322
+691,Beautiful apartment in new_york,207.9664901682124,Entire home/apt,2,2,1,Business District,new_york,-39.91182105262146,59.70879583785981
+692,Beautiful apartment in new_york,95.94683362000514,Entire home/apt,4,1,2,Historic Area,new_york,-18.82471135637195,-43.67728440979792
+693,Beautiful apartment in new_york,180.7967803472132,Private room,1,3,2,Suburb,new_york,33.69419936436179,163.5922009155866
+694,Beautiful apartment in new_york,179.6550628984192,Private room,3,3,2,Business District,new_york,56.66286015425857,134.70081173354464
+695,Beautiful apartment in new_york,134.5226780343005,Entire home/apt,2,2,2,Suburb,new_york,-14.86950767890194,74.85872966639812
+696,Beautiful apartment in new_york,166.3066511121059,Private room,3,1,1,Business District,new_york,-34.259603327767344,76.91474681774736
+697,Beautiful apartment in new_york,87.44432118073485,Entire home/apt,1,2,2,Suburb,new_york,78.80864399731209,-89.13538262082555
+698,Beautiful apartment in new_york,196.20135096034505,Private room,1,2,2,Business District,new_york,31.886094000900457,56.45348319184163
+699,Beautiful apartment in new_york,140.75489317785053,Private room,5,3,2,Suburb,new_york,-68.57616519123461,-108.64574451521293
+700,Beautiful apartment in new_york,123.86384897404803,Shared room,1,1,1,Business District,new_york,-77.59298193576325,-128.15883938886404
+701,Beautiful apartment in new_york,202.45046129184448,Entire home/apt,3,1,2,Suburb,new_york,-2.9610268577335717,179.80844191292886
+702,Beautiful apartment in new_york,114.78281547286204,Entire home/apt,4,1,2,Historic Area,new_york,-50.38378811149096,44.0553353303427
+703,Beautiful apartment in new_york,79.57693518182202,Entire home/apt,4,1,1,Historic Area,new_york,-44.282744392274374,-24.844365843411424
+704,Beautiful apartment in new_york,72.16854132380482,Entire home/apt,5,2,2,Downtown,new_york,67.98459218901269,-76.26077176177752
+705,Beautiful apartment in new_york,180.30049756728198,Entire home/apt,3,2,2,Business District,new_york,-73.87811562306408,37.411359718401854
+706,Beautiful apartment in new_york,85.97853237518585,Private room,3,3,1,Suburb,new_york,38.76554074120014,-162.146337040769
+707,Beautiful apartment in new_york,237.73970909921823,Entire home/apt,1,2,2,Business District,new_york,-41.19439439149415,-145.9148434182738
+708,Beautiful apartment in new_york,45.9035296058139,Entire home/apt,3,2,2,Historic Area,new_york,46.8590798527448,-168.1715888134573
+709,Beautiful apartment in new_york,234.8228184145019,Private room,2,3,2,Business District,new_york,40.03404920343803,-0.29886002544176904
+710,Beautiful apartment in new_york,160.5508733601309,Entire home/apt,1,3,1,Suburb,new_york,-88.66945774002725,36.21838650738573
+711,Beautiful apartment in new_york,145.16434440648038,Private room,2,3,2,Business District,new_york,1.6443743258878385,-157.50728591118448
+712,Beautiful apartment in new_york,122.75404565955252,Entire home/apt,5,2,2,Suburb,new_york,-64.92249317195166,79.64080829960994
+713,Beautiful apartment in new_york,169.95680571760354,Entire home/apt,4,2,1,Historic Area,new_york,65.92086550416181,-97.05777425475682
+714,Beautiful apartment in new_york,148.11826487875757,Entire home/apt,5,3,1,Historic Area,new_york,66.88545891523319,66.67252335715179
+715,Beautiful apartment in new_york,205.16509410082608,Entire home/apt,4,3,2,Historic Area,new_york,-14.697754651123546,173.48297041268842
+716,Beautiful apartment in new_york,155.711382433102,Private room,5,3,2,Downtown,new_york,-10.008788678805502,68.79811321938641
+717,Beautiful apartment in new_york,157.5150880730939,Entire home/apt,3,2,2,Historic Area,new_york,-35.40907090718512,137.94949905249905
+718,Beautiful apartment in new_york,131.81938938930722,Entire home/apt,2,2,2,Business District,new_york,38.98913381280559,161.35146242750426
+719,Beautiful apartment in new_york,147.15271881394662,Entire home/apt,4,1,1,Downtown,new_york,-25.440954655237363,-4.769622593166417
+720,Beautiful apartment in new_york,165.39008844460295,Entire home/apt,1,2,2,Historic Area,new_york,-41.79735458592592,72.83699259109446
+721,Beautiful apartment in new_york,64.49158036716872,Private room,2,2,1,Business District,new_york,-12.198409289188518,126.708931280103
+722,Beautiful apartment in new_york,82.59072889471435,Entire home/apt,1,2,1,Business District,new_york,-73.53224669025744,-51.62079136522101
+723,Beautiful apartment in new_york,187.16320470113575,Private room,2,3,2,Business District,new_york,44.388576835956684,-85.89696603825784
+724,Beautiful apartment in new_york,158.54327190639708,Shared room,2,2,2,Suburb,new_york,-87.73264777107835,160.77548620020195
+725,Beautiful apartment in new_york,140.80083318236603,Entire home/apt,5,3,1,Downtown,new_york,26.0073110737069,81.46926013277448
+726,Beautiful apartment in new_york,150.92169665326966,Private room,4,1,1,Business District,new_york,-57.084385184122965,-100.91443198470253
+727,Beautiful apartment in new_york,167.37908526808354,Entire home/apt,4,1,2,Suburb,new_york,-48.16727168140564,-18.32997863659918
+728,Beautiful apartment in new_york,123.01201598453193,Entire home/apt,2,3,1,Historic Area,new_york,24.413759755207195,106.72263703361136
+729,Beautiful apartment in new_york,111.08476372988437,Entire home/apt,3,3,2,Business District,new_york,88.72982384092327,16.942676730639164
+730,Beautiful apartment in new_york,159.79226275488406,Private room,3,3,2,Suburb,new_york,49.98914803305911,53.98275533972006
+731,Beautiful apartment in new_york,101.0813611192484,Shared room,1,2,1,Business District,new_york,-49.34886619978944,91.35655273621887
+732,Beautiful apartment in new_york,170.4126377857236,Entire home/apt,1,1,1,Downtown,new_york,-58.315544092595914,43.923307971233015
+733,Beautiful apartment in new_york,64.87081978810798,Private room,5,3,2,Downtown,new_york,65.92191664818066,14.42855589199047
+734,Beautiful apartment in new_york,201.45778186628218,Entire home/apt,2,2,1,Historic Area,new_york,-10.046889374129222,89.86114237959845
+735,Beautiful apartment in new_york,173.62987412065215,Entire home/apt,1,1,2,Business District,new_york,-65.33049549093201,81.92269275559227
+736,Beautiful apartment in new_york,162.80148671569378,Entire home/apt,1,2,2,Suburb,new_york,65.19805619794886,46.75406406594442
+737,Beautiful apartment in new_york,199.1345491972757,Shared room,2,1,2,Historic Area,new_york,56.89662352456705,-50.47581118250534
+738,Beautiful apartment in new_york,233.27372222312883,Private room,5,2,1,Business District,new_york,87.10314550148945,-33.90764680790224
+739,Beautiful apartment in new_york,200.7185032509065,Entire home/apt,1,1,2,Historic Area,new_york,73.7538636082831,169.35787759827508
+740,Beautiful apartment in new_york,57.95628843341774,Entire home/apt,5,1,2,Suburb,new_york,63.32226095889749,-139.5410643750507
+741,Beautiful apartment in new_york,86.02115166321492,Entire home/apt,4,2,2,Historic Area,new_york,-80.53660839401944,-83.33822978897929
+742,Beautiful apartment in new_york,118.75907111521606,Entire home/apt,5,3,2,Historic Area,new_york,-71.20523349033876,-2.7353666864391357
+743,Beautiful apartment in new_york,151.3045525105417,Entire home/apt,3,1,2,Historic Area,new_york,12.416974974742104,121.2226870117629
+744,Beautiful apartment in new_york,175.88295102345614,Private room,3,3,2,Business District,new_york,5.666264330727756,-121.07676105729797
+745,Beautiful apartment in new_york,113.71280934232672,Entire home/apt,5,2,2,Suburb,new_york,-7.566621391883615,-80.29633747514045
+746,Beautiful apartment in new_york,159.33833822385392,Entire home/apt,3,3,2,Downtown,new_york,-18.57792142537484,-156.31264159371398
+747,Beautiful apartment in new_york,112.23085338233388,Entire home/apt,4,3,2,Business District,new_york,-12.382112724420793,74.15469577829464
+748,Beautiful apartment in new_york,119.42410985040259,Private room,2,3,2,Downtown,new_york,12.473628144263145,-94.24460322877819
+749,Beautiful apartment in new_york,79.66694515758888,Private room,3,3,2,Downtown,new_york,-89.62622683198538,-40.07708975845782
+750,Beautiful apartment in new_york,103.8383376944548,Entire home/apt,3,3,1,Business District,new_york,-43.07242065608661,-20.267479069319563
+751,Beautiful apartment in new_york,82.41576971918332,Private room,5,1,2,Business District,new_york,3.290349723967992,140.87301681832406
+752,Beautiful apartment in new_york,101.20633735113336,Entire home/apt,4,1,2,Suburb,new_york,39.99889776125633,-31.921095480754758
+753,Beautiful apartment in new_york,202.682089830392,Entire home/apt,2,1,2,Suburb,new_york,-58.65179536882866,-127.71899283051033
+754,Beautiful apartment in new_york,102.53005555840285,Entire home/apt,5,2,1,Historic Area,new_york,8.438611281737934,8.753377802443566
+755,Beautiful apartment in new_york,281.61910324186954,Entire home/apt,5,3,2,Downtown,new_york,38.602743099440715,166.66487807350666
+756,Beautiful apartment in new_york,174.66589504404448,Entire home/apt,4,1,1,Suburb,new_york,-9.967021575497157,38.76683077829196
+757,Beautiful apartment in new_york,159.2418061847437,Private room,2,2,2,Historic Area,new_york,-85.12539593939081,174.01939936580612
+758,Beautiful apartment in new_york,107.08211099093933,Private room,4,1,2,Suburb,new_york,-9.131731476185394,122.79863121799326
+759,Beautiful apartment in new_york,185.01549397044957,Private room,2,1,1,Business District,new_york,-36.63992020605244,-167.05232776317138
+760,Beautiful apartment in new_york,121.2181086881113,Entire home/apt,4,3,2,Suburb,new_york,77.33692938623909,57.02385433573505
+761,Beautiful apartment in new_york,156.10049073226807,Entire home/apt,5,2,1,Downtown,new_york,-67.56959057790107,-76.76392407916188
+762,Beautiful apartment in new_york,278.00422691343977,Private room,5,3,1,Suburb,new_york,27.44567199130178,21.462068032100575
+763,Beautiful apartment in new_york,145.1970050137675,Entire home/apt,1,3,2,Downtown,new_york,-80.5104420597898,-79.43573126475843
+764,Beautiful apartment in new_york,207.46366631428378,Entire home/apt,3,1,2,Business District,new_york,-9.689321193714633,-54.40665002209546
+765,Beautiful apartment in new_york,114.84117874370563,Entire home/apt,4,3,2,Downtown,new_york,9.716307699614504,152.3407362315046
+766,Beautiful apartment in new_york,148.25057547515192,Private room,1,2,2,Suburb,new_york,-36.36811236296422,-105.60845343898609
+767,Beautiful apartment in new_york,238.5400317817755,Entire home/apt,3,3,1,Historic Area,new_york,-8.086385606330808,134.67928248929894
+768,Beautiful apartment in new_york,118.65164711061163,Entire home/apt,4,3,1,Business District,new_york,-60.56031698456627,-169.03518909462116
+769,Beautiful apartment in new_york,240.62242789984646,Private room,2,3,2,Suburb,new_york,-35.25770709575349,-147.28444618692657
+770,Beautiful apartment in new_york,185.38759677277378,Entire home/apt,3,1,1,Business District,new_york,21.799138483836543,127.68301489833487
+771,Beautiful apartment in new_york,121.87666120528661,Entire home/apt,5,2,1,Business District,new_york,-35.67598994499208,47.000171127310324
+772,Beautiful apartment in new_york,181.62038695277604,Entire home/apt,1,1,2,Suburb,new_york,71.95375411359691,89.00500969423808
+773,Beautiful apartment in new_york,198.6277224813365,Entire home/apt,3,1,1,Suburb,new_york,23.113252375378153,-104.60963850413248
+774,Beautiful apartment in new_york,181.0904981108598,Private room,3,1,1,Historic Area,new_york,-11.043176681522795,13.350044012437252
+775,Beautiful apartment in new_york,71.48876400547718,Entire home/apt,5,1,2,Business District,new_york,-83.02375160024715,85.39892048566969
+776,Beautiful apartment in new_york,113.64314120875656,Entire home/apt,4,1,1,Business District,new_york,-0.08129966315917159,45.83308932369451
+777,Beautiful apartment in new_york,137.62406822242477,Private room,2,2,2,Suburb,new_york,47.65972358251605,-10.188443919164598
+778,Beautiful apartment in new_york,146.2783285449977,Private room,5,3,1,Downtown,new_york,-42.199632357765545,165.5221631175773
+779,Beautiful apartment in new_york,181.0336048775339,Private room,2,1,2,Suburb,new_york,55.219242536778125,63.41664004324031
+780,Beautiful apartment in new_york,158.88505004666268,Entire home/apt,4,1,1,Business District,new_york,-44.674782110841335,146.79028808684564
+781,Beautiful apartment in new_york,83.23278206449494,Entire home/apt,3,2,1,Suburb,new_york,58.27434983114409,82.71738416652522
+782,Beautiful apartment in new_york,169.00989255029816,Shared room,2,2,2,Historic Area,new_york,-74.65169850989807,84.76687029516592
+783,Beautiful apartment in new_york,180.52928726419117,Private room,1,3,2,Downtown,new_york,65.91306759642532,-151.19342288723544
+784,Beautiful apartment in new_york,177.989522396552,Entire home/apt,1,2,2,Suburb,new_york,-0.14643883200051278,-50.59273613258031
+785,Beautiful apartment in new_york,204.0390362777311,Entire home/apt,5,3,2,Historic Area,new_york,-36.62323386835284,129.01298641907704
+786,Beautiful apartment in new_york,191.6961077274452,Entire home/apt,4,1,1,Business District,new_york,-42.27961492527322,-96.26260962644785
+787,Beautiful apartment in new_york,172.95900396142184,Private room,5,1,1,Suburb,new_york,-12.238099392534721,-138.41788818367218
+788,Beautiful apartment in new_york,146.49171442706765,Entire home/apt,5,3,1,Business District,new_york,89.8289096586561,-62.60181961003437
+789,Beautiful apartment in new_york,66.95195332420043,Entire home/apt,5,2,2,Historic Area,new_york,-50.34106918123514,-100.64236143865898
+790,Beautiful apartment in new_york,171.4809109566293,Entire home/apt,1,3,1,Business District,new_york,-71.42100320178007,153.10375012553584
+791,Beautiful apartment in new_york,160.38438435815556,Private room,1,2,1,Historic Area,new_york,15.306330369359145,132.46799112076724
+792,Beautiful apartment in new_york,163.57894185976866,Private room,5,1,2,Historic Area,new_york,-2.0623560407537127,-0.11403709815448337
+793,Beautiful apartment in new_york,86.16257120898453,Entire home/apt,1,2,2,Historic Area,new_york,4.355328791395323,-157.9162051858075
+794,Beautiful apartment in new_york,95.94717297958688,Private room,4,3,1,Suburb,new_york,30.048375160299074,77.24244459353628
+795,Beautiful apartment in new_york,202.6576426666452,Shared room,5,3,2,Business District,new_york,-41.91406742328312,44.42822328105527
+796,Beautiful apartment in new_york,148.02224230716726,Entire home/apt,1,1,1,Business District,new_york,73.91969916909991,169.3996814622585
+797,Beautiful apartment in new_york,184.07503486863123,Entire home/apt,2,2,1,Downtown,new_york,-11.579028097987731,21.22316649733571
+798,Beautiful apartment in new_york,151.41591880652305,Entire home/apt,5,2,2,Downtown,new_york,-66.76448487435688,-58.89825957495262
+799,Beautiful apartment in new_york,151.48780697478725,Private room,5,2,1,Downtown,new_york,43.61377621210997,6.84780968828008
+800,Beautiful apartment in new_york,196.9141902987999,Entire home/apt,4,1,2,Downtown,new_york,25.75878347121305,172.53478490562588
+801,Beautiful apartment in new_york,124.19776358913131,Private room,3,2,2,Business District,new_york,-33.166187552873325,70.690475711891
+802,Beautiful apartment in new_york,154.80603884704917,Private room,3,3,1,Historic Area,new_york,21.873370326128736,61.91140965373842
+803,Beautiful apartment in new_york,126.88623556474788,Entire home/apt,4,2,1,Historic Area,new_york,-50.42484785358416,-93.35462769868127
+804,Beautiful apartment in new_york,128.27518862838423,Private room,4,1,1,Suburb,new_york,-9.928915318704682,87.69690632182238
+805,Beautiful apartment in new_york,134.54139382656803,Entire home/apt,4,2,2,Historic Area,new_york,71.89425399011856,90.09785860983783
+806,Beautiful apartment in new_york,161.10668858168563,Entire home/apt,3,2,1,Business District,new_york,-65.96383803106511,-65.77596584067409
+807,Beautiful apartment in new_york,126.06256891682614,Private room,4,3,2,Business District,new_york,-20.394639002256838,-5.863020339343251
+808,Beautiful apartment in new_york,212.78780627867604,Private room,1,2,2,Business District,new_york,57.8056364496625,-73.94280014143582
+809,Beautiful apartment in new_york,105.26963488902481,Entire home/apt,5,3,1,Suburb,new_york,84.50836189311207,-86.86617468325679
+810,Beautiful apartment in new_york,140.65641779193206,Private room,5,3,2,Downtown,new_york,-8.293295444076733,-170.67741471018536
+811,Beautiful apartment in new_york,128.01344708629125,Private room,2,1,1,Historic Area,new_york,1.2599316258025368,-77.32377192480044
+812,Beautiful apartment in new_york,222.34889421768665,Entire home/apt,2,3,1,Business District,new_york,12.990953121078547,19.42918195617895
+813,Beautiful apartment in new_york,159.82773882557873,Shared room,5,3,1,Business District,new_york,77.82266549406796,-179.4235724823496
+814,Beautiful apartment in new_york,201.59222697343174,Entire home/apt,1,1,1,Downtown,new_york,64.47722237586535,-78.04112982851973
+815,Beautiful apartment in new_york,75.7219813481514,Entire home/apt,3,3,1,Business District,new_york,-59.291797568104016,137.30771963637
+816,Beautiful apartment in new_york,163.35251329346295,Entire home/apt,3,1,1,Historic Area,new_york,-11.383592787526496,33.713490638649915
+817,Beautiful apartment in new_york,194.48153978117185,Private room,1,2,1,Suburb,new_york,-6.479922924643262,38.83061666915296
+818,Beautiful apartment in new_york,154.1141994637712,Private room,3,1,2,Business District,new_york,52.03730009677622,-34.788850190512846
+819,Beautiful apartment in new_york,203.27401875326757,Entire home/apt,4,3,1,Historic Area,new_york,18.52071886897835,63.529971657267964
+820,Beautiful apartment in new_york,124.13557749498139,Entire home/apt,5,1,2,Business District,new_york,27.759683165222327,-111.62420415707071
+821,Beautiful apartment in new_york,220.467372009279,Private room,5,3,2,Downtown,new_york,89.67598337981116,114.74885173830899
+822,Beautiful apartment in new_york,264.9449061809625,Entire home/apt,1,2,2,Business District,new_york,-76.50719217539765,-137.99191682307605
+823,Beautiful apartment in new_york,131.85807197801705,Private room,3,1,1,Business District,new_york,-49.85823176392806,56.16048767511933
+824,Beautiful apartment in new_york,127.7248739299614,Private room,2,2,2,Suburb,new_york,-16.578731273121576,-57.18624270491411
+825,Beautiful apartment in new_york,222.66922385588504,Entire home/apt,2,3,2,Downtown,new_york,-27.399167451200306,89.10466940969167
+826,Beautiful apartment in new_york,228.97860728653563,Shared room,3,3,1,Downtown,new_york,-86.10379895754295,17.915238455767195
+827,Beautiful apartment in new_york,123.85699864233658,Entire home/apt,2,2,1,Suburb,new_york,-73.48003083518836,-17.15290614766215
+828,Beautiful apartment in new_york,128.99065914520713,Shared room,1,1,2,Business District,new_york,32.57159245264371,-119.00793524643109
+829,Beautiful apartment in new_york,135.91076955697463,Private room,1,1,1,Historic Area,new_york,68.27840340526092,49.25572714236702
+830,Beautiful apartment in new_york,82.77747444828614,Private room,3,3,1,Downtown,new_york,2.56086202787597,170.91714363134872
+831,Beautiful apartment in new_york,104.06740267579009,Entire home/apt,2,2,1,Downtown,new_york,7.054394312453937,117.21723296652539
+832,Beautiful apartment in new_york,99.7929616623966,Private room,1,2,1,Business District,new_york,-44.08318209017171,-158.39705066795574
+833,Beautiful apartment in new_york,111.61012174479359,Entire home/apt,1,1,2,Business District,new_york,48.21774545406805,-44.55742378997121
+834,Beautiful apartment in new_york,148.26575563066095,Entire home/apt,4,1,1,Downtown,new_york,45.32302572610615,153.20988330849787
+835,Beautiful apartment in new_york,161.71073662682605,Entire home/apt,4,1,1,Business District,new_york,15.905824059178201,1.0957491205276995
+836,Beautiful apartment in new_york,227.52502464070386,Entire home/apt,1,2,1,Historic Area,new_york,-51.72042842795829,58.3602572909445
+837,Beautiful apartment in new_york,100.08229796306046,Entire home/apt,3,1,2,Downtown,new_york,-72.5367207173239,148.53576441290056
+838,Beautiful apartment in new_york,199.21611992382918,Private room,5,1,2,Historic Area,new_york,-78.43705634571734,134.56608855115707
+839,Beautiful apartment in new_york,139.30055778872455,Private room,5,3,1,Historic Area,new_york,16.685291995718003,0.6553351945839552
+840,Beautiful apartment in new_york,147.52681451737834,Entire home/apt,1,1,1,Business District,new_york,58.506357445704,-22.44733104326326
+841,Beautiful apartment in new_york,183.7409746083302,Private room,1,1,2,Historic Area,new_york,64.49947772056646,-57.71065734734864
+842,Beautiful apartment in new_york,93.86389892188507,Entire home/apt,1,2,1,Business District,new_york,-6.548026618179037,78.84699953864083
+843,Beautiful apartment in new_york,169.12048730920253,Private room,3,2,1,Suburb,new_york,51.16883387520903,-76.68475219024442
+844,Beautiful apartment in new_york,158.3226104106528,Private room,4,3,2,Business District,new_york,80.43843534138426,-90.04046168487595
+845,Beautiful apartment in new_york,174.62256320040746,Entire home/apt,1,1,1,Historic Area,new_york,-40.46937975214776,-51.75003794263915
+846,Beautiful apartment in new_york,164.4584321953909,Private room,1,3,1,Suburb,new_york,-18.367137651463707,-116.20257952363488
+847,Beautiful apartment in new_york,272.7650069955447,Entire home/apt,2,2,2,Business District,new_york,77.66621866740252,70.24313374047622
+848,Beautiful apartment in new_york,118.1130007874342,Entire home/apt,3,3,2,Historic Area,new_york,-29.118425882888722,41.84663375902042
+849,Beautiful apartment in new_york,123.45015224990911,Private room,1,2,1,Downtown,new_york,74.49773225792333,-6.163727718296315
+850,Beautiful apartment in new_york,118.84297367876178,Entire home/apt,2,3,2,Downtown,new_york,86.58807520580385,-39.48271946584032
+851,Beautiful apartment in new_york,122.22614404198727,Entire home/apt,5,3,1,Business District,new_york,29.125931143396443,147.26251544282331
+852,Beautiful apartment in new_york,118.13064363467412,Entire home/apt,1,1,1,Business District,new_york,57.04025211075029,-169.5154374039221
+853,Beautiful apartment in new_york,209.4508265553776,Private room,1,3,1,Downtown,new_york,44.918201559795335,96.8787876626277
+854,Beautiful apartment in new_york,221.02521239949274,Entire home/apt,2,1,2,Historic Area,new_york,35.916166370794286,144.68744582959994
+855,Beautiful apartment in new_york,121.46268531252619,Entire home/apt,3,1,2,Historic Area,new_york,-34.75240686337814,-19.31235140522665
+856,Beautiful apartment in new_york,108.38222134478856,Private room,1,1,1,Historic Area,new_york,-79.72301917657013,18.24857692943283
+857,Beautiful apartment in new_york,173.5707778193202,Private room,5,1,1,Business District,new_york,-28.250688146462892,160.00692763753364
+858,Beautiful apartment in new_york,122.38884778595144,Entire home/apt,1,3,2,Suburb,new_york,30.048477336703186,-103.58009449721482
+859,Beautiful apartment in new_york,181.64659088777555,Entire home/apt,5,2,2,Suburb,new_york,-71.54474431899575,7.248545202486554
+860,Beautiful apartment in new_york,160.14615104256498,Entire home/apt,4,2,2,Suburb,new_york,-87.85476306391642,-9.10039423384336
+861,Beautiful apartment in new_york,74.2127942501384,Entire home/apt,4,2,1,Suburb,new_york,-64.85537293147104,-86.97864676666677
+862,Beautiful apartment in new_york,227.37526006650307,Entire home/apt,5,3,2,Suburb,new_york,38.83246675394315,114.69356293431883
+863,Beautiful apartment in new_york,239.7938836547761,Private room,3,1,2,Business District,new_york,85.10286629815991,143.8562141147649
+864,Beautiful apartment in new_york,119.36056547578069,Private room,1,2,1,Business District,new_york,86.9516459306677,101.49572872375518
+865,Beautiful apartment in new_york,130.6149220032008,Private room,1,3,1,Suburb,new_york,-1.0837531547661712,-109.67077409450098
+866,Beautiful apartment in new_york,164.29326953624525,Entire home/apt,4,1,1,Business District,new_york,66.48341417862252,-148.77049121950265
+867,Beautiful apartment in new_york,166.72283949935124,Private room,5,2,2,Business District,new_york,42.62876203527074,37.96001470992323
+868,Beautiful apartment in new_york,182.92721363364151,Entire home/apt,1,1,1,Suburb,new_york,0.187242657228623,-159.44588621644178
+869,Beautiful apartment in new_york,250.5102269383175,Shared room,1,2,1,Historic Area,new_york,13.096895931915626,62.21731988091031
+870,Beautiful apartment in new_york,141.15263862529753,Private room,3,2,1,Business District,new_york,-65.29911360896321,10.95271931780735
+871,Beautiful apartment in new_york,110.08513777307732,Entire home/apt,2,2,1,Historic Area,new_york,78.77906291098657,58.60286378771889
+872,Beautiful apartment in new_york,81.03403859927364,Private room,4,1,2,Business District,new_york,-26.652641268280178,32.46147851390785
+873,Beautiful apartment in new_york,113.45349800290404,Entire home/apt,4,3,1,Business District,new_york,-9.693133837709482,-27.827074970217808
+874,Beautiful apartment in new_york,148.34365135631015,Private room,2,1,2,Suburb,new_york,30.898841579621774,-107.68421514951783
+875,Beautiful apartment in new_york,239.7278931758894,Entire home/apt,1,2,2,Business District,new_york,-29.897555125220293,-69.94723110822412
+876,Beautiful apartment in new_york,124.11943504819143,Entire home/apt,3,1,2,Downtown,new_york,-44.233351021992505,8.820206718831514
+877,Beautiful apartment in new_york,161.18939758194492,Private room,3,3,1,Downtown,new_york,23.588890788639702,54.67251371313813
+878,Beautiful apartment in new_york,149.1788551963624,Entire home/apt,4,1,2,Suburb,new_york,-85.5028651892671,100.61388607843026
+879,Beautiful apartment in new_york,209.4196636724042,Private room,3,3,1,Historic Area,new_york,39.730520164802186,96.18145864166189
+880,Beautiful apartment in new_york,276.3466212936811,Entire home/apt,2,3,1,Historic Area,new_york,2.524206577771764,170.16794757399072
+881,Beautiful apartment in new_york,123.45656135398397,Private room,1,1,1,Historic Area,new_york,19.03567149376819,-77.0970784811726
+882,Beautiful apartment in new_york,125.52802787408889,Private room,2,2,2,Downtown,new_york,23.738428664439326,-154.40014504316275
+883,Beautiful apartment in new_york,202.2080438534536,Entire home/apt,5,3,1,Historic Area,new_york,4.8690281686614725,-55.563503204930655
+884,Beautiful apartment in new_york,184.09457448131556,Entire home/apt,4,1,1,Historic Area,new_york,14.856079939332474,87.58601108066762
+885,Beautiful apartment in new_york,242.33536628680167,Entire home/apt,3,3,1,Suburb,new_york,33.08187616017743,-22.27980562801372
+886,Beautiful apartment in new_york,179.1964092662982,Entire home/apt,5,2,2,Historic Area,new_york,45.561392492341355,114.403835012191
+887,Beautiful apartment in new_york,132.035395460647,Entire home/apt,3,1,2,Downtown,new_york,40.941430431501686,17.757491466965377
+888,Beautiful apartment in new_york,179.53274153461547,Private room,1,1,2,Downtown,new_york,66.5309623918071,154.72502014698108
+889,Beautiful apartment in new_york,205.4351790291454,Private room,1,1,1,Downtown,new_york,-55.9001820298675,161.23083911966478
+890,Beautiful apartment in new_york,191.0241090598682,Private room,1,2,2,Suburb,new_york,-17.793365491476436,-155.05037783325048
+891,Beautiful apartment in new_york,175.36370155536488,Private room,3,3,1,Suburb,new_york,80.60329188260226,-15.691161703527257
+892,Beautiful apartment in new_york,203.3337344794577,Private room,5,1,1,Business District,new_york,-18.61369661046065,39.48806204984447
+893,Beautiful apartment in new_york,208.46477952228364,Private room,1,3,2,Historic Area,new_york,-67.52338615693392,-87.8858853076034
+894,Beautiful apartment in new_york,219.10794955187635,Entire home/apt,5,3,1,Suburb,new_york,4.5801227451923125,-33.45235942356712
+895,Beautiful apartment in new_york,182.43549437948212,Private room,3,2,2,Downtown,new_york,-70.29162494019681,63.965354802371394
+896,Beautiful apartment in new_york,141.64409598415727,Private room,5,1,1,Downtown,new_york,-53.48641702898426,-98.37567831658988
+897,Beautiful apartment in new_york,157.33568432166615,Entire home/apt,3,3,2,Suburb,new_york,89.69737618277222,36.71328707080286
+898,Beautiful apartment in new_york,210.32544832541782,Entire home/apt,3,1,1,Suburb,new_york,7.4452749113037555,71.0812181391502
+899,Beautiful apartment in new_york,109.1532164506382,Entire home/apt,4,1,1,Suburb,new_york,-38.869489972722775,-147.42132800548796
+900,Beautiful apartment in new_york,168.43366544364505,Entire home/apt,3,2,1,Business District,new_york,89.05949182330309,-0.8894462301170165
+901,Beautiful apartment in new_york,130.33305938363196,Private room,3,1,1,Downtown,new_york,83.98060533992577,-85.29118922729133
+902,Beautiful apartment in new_york,151.4372411467409,Entire home/apt,2,1,1,Business District,new_york,-10.666972604832566,80.77908815929607
+903,Beautiful apartment in new_york,213.92259313036493,Entire home/apt,1,3,2,Business District,new_york,-43.12744041817649,-111.76001692670143
+904,Beautiful apartment in new_york,159.55495340099517,Shared room,4,2,1,Historic Area,new_york,60.9119348565942,141.2056495937183
+905,Beautiful apartment in new_york,152.32182740780743,Entire home/apt,4,1,2,Downtown,new_york,38.81172905492144,-24.86111885340233
+906,Beautiful apartment in new_york,82.00719295100404,Entire home/apt,4,3,2,Downtown,new_york,33.64945830063186,-108.71890908928074
+907,Beautiful apartment in new_york,187.31267830136102,Entire home/apt,2,2,2,Suburb,new_york,70.76047343804507,-22.312153313881424
+908,Beautiful apartment in new_york,182.27420905705378,Private room,3,2,1,Suburb,new_york,34.095084096838434,-32.85224538892996
+909,Beautiful apartment in new_york,258.16273616527303,Private room,1,3,1,Historic Area,new_york,-38.916370252521155,-25.58917458226429
+910,Beautiful apartment in new_york,134.61108825234996,Entire home/apt,5,3,1,Business District,new_york,34.8953691376318,30.80206565908088
+911,Beautiful apartment in new_york,160.95751638319695,Private room,3,3,2,Suburb,new_york,-34.95356796894049,7.622540968873523
+912,Beautiful apartment in new_york,162.46918418553776,Entire home/apt,2,3,1,Suburb,new_york,46.6630163382591,-126.08023259487504
+913,Beautiful apartment in new_york,228.8726639881737,Private room,3,3,1,Downtown,new_york,21.554613808481875,-156.39153384721092
+914,Beautiful apartment in new_york,145.2352233806524,Private room,3,1,2,Downtown,new_york,-76.0659206427449,82.58956154155459
+915,Beautiful apartment in new_york,163.95107628851696,Private room,2,1,2,Suburb,new_york,2.3103652383255735,21.49827693419286
+916,Beautiful apartment in new_york,180.39482548582697,Entire home/apt,4,2,2,Downtown,new_york,-28.205825544766633,-50.75972349146505
+917,Beautiful apartment in new_york,159.3304561578179,Shared room,4,1,2,Historic Area,new_york,-30.857286108187033,111.00881609930661
+918,Beautiful apartment in new_york,127.67831927247359,Private room,1,1,2,Suburb,new_york,18.40613442790631,-40.2989492660555
+919,Beautiful apartment in new_york,159.7044996449154,Entire home/apt,1,1,2,Downtown,new_york,-31.98153159550352,106.54743225621871
+920,Beautiful apartment in new_york,203.6815874929886,Private room,4,3,1,Historic Area,new_york,49.84087467687709,-69.92779409554511
+921,Beautiful apartment in new_york,98.67423502944699,Entire home/apt,5,2,2,Downtown,new_york,-77.2575415179886,-153.77569288372808
+922,Beautiful apartment in new_york,156.64848370734381,Private room,3,2,1,Downtown,new_york,28.869885431248576,155.75028976797444
+923,Beautiful apartment in new_york,114.99395925304134,Entire home/apt,5,2,1,Downtown,new_york,55.65506465821343,-37.961593458705664
+924,Beautiful apartment in new_york,209.75233144624212,Private room,3,2,1,Suburb,new_york,31.109704185677415,105.36932622577604
+925,Beautiful apartment in new_york,73.84065476081126,Entire home/apt,4,1,2,Business District,new_york,-0.49874489640076547,-79.50811203997038
+926,Beautiful apartment in new_york,122.05390763642058,Entire home/apt,1,1,1,Downtown,new_york,81.05526247251262,52.691440364516154
+927,Beautiful apartment in new_york,168.86059375322606,Entire home/apt,1,3,2,Historic Area,new_york,-36.011071836348556,134.3919143727822
+928,Beautiful apartment in new_york,228.27620146171702,Entire home/apt,5,2,2,Suburb,new_york,-86.549780245504,-165.00815195760708
+929,Beautiful apartment in new_york,146.71248694635062,Entire home/apt,1,1,1,Suburb,new_york,-12.24191313658065,119.0288752869921
+930,Beautiful apartment in new_york,122.24002366534009,Entire home/apt,4,1,2,Historic Area,new_york,-84.05785153794109,25.679881789894296
+931,Beautiful apartment in new_york,244.0578534720295,Entire home/apt,5,3,1,Downtown,new_york,81.70861545475358,38.68983140708491
+932,Beautiful apartment in new_york,77.5993049791878,Entire home/apt,3,3,1,Business District,new_york,-52.21475176535073,8.336880290153744
+933,Beautiful apartment in new_york,40.0597021689959,Entire home/apt,1,3,2,Downtown,new_york,52.006864310798306,134.81103718211125
+934,Beautiful apartment in new_york,172.00072250266663,Private room,2,1,1,Historic Area,new_york,49.422974971385685,-164.3639913951705
+935,Beautiful apartment in new_york,124.89728878236944,Entire home/apt,1,1,1,Suburb,new_york,-50.80879805707197,-86.02977904709468
+936,Beautiful apartment in new_york,98.93835914346434,Private room,3,3,1,Business District,new_york,21.820775486430108,135.27451398929594
+937,Beautiful apartment in new_york,185.41782236496766,Private room,5,2,2,Suburb,new_york,-81.34578567243896,90.84445291150416
+938,Beautiful apartment in new_york,162.19003568855993,Private room,3,3,1,Historic Area,new_york,-2.956574573303854,-173.6477423357019
+939,Beautiful apartment in new_york,121.79606846316358,Entire home/apt,2,3,2,Downtown,new_york,-87.36351709095239,6.122261955495105
+940,Beautiful apartment in new_york,85.98478006645529,Private room,4,3,2,Business District,new_york,75.80589843255152,10.64616505656295
+941,Beautiful apartment in new_york,193.62286641400723,Entire home/apt,1,3,1,Suburb,new_york,85.6954843559229,-35.68243135395227
+942,Beautiful apartment in new_york,182.51005889793305,Entire home/apt,5,1,1,Suburb,new_york,-49.989102005054654,-72.93840045768371
+943,Beautiful apartment in new_york,145.04120681103086,Entire home/apt,4,2,2,Suburb,new_york,-52.5409137726529,65.42094614844316
+944,Beautiful apartment in new_york,242.3318498023833,Private room,3,3,2,Downtown,new_york,45.66963178118334,-105.19543270628863
+945,Beautiful apartment in new_york,96.49576168369236,Entire home/apt,5,2,1,Business District,new_york,-44.3917082107198,107.62148234581417
+946,Beautiful apartment in new_york,73.72374145376305,Entire home/apt,4,2,1,Downtown,new_york,71.11378064913211,109.09337787628982
+947,Beautiful apartment in new_york,115.40459650593777,Shared room,5,2,2,Downtown,new_york,13.307244502136797,-30.505882473784624
+948,Beautiful apartment in new_york,147.7206991822251,Private room,2,3,2,Downtown,new_york,-26.860027858143816,-77.92271607252684
+949,Beautiful apartment in new_york,162.16697246613458,Entire home/apt,2,1,2,Historic Area,new_york,59.884874342895614,-77.80385462734324
+950,Beautiful apartment in new_york,137.9381971071835,Entire home/apt,1,3,2,Historic Area,new_york,-1.1867939255888729,-6.375123361364359
+951,Beautiful apartment in new_york,167.60276982571483,Private room,1,2,2,Historic Area,new_york,74.0939244675256,79.04852090976914
+952,Beautiful apartment in new_york,87.42302879047779,Entire home/apt,2,2,1,Business District,new_york,77.04256261128859,-50.807271242210845
+953,Beautiful apartment in new_york,222.18823020366295,Entire home/apt,5,1,2,Downtown,new_york,-60.22437261688632,39.615604364790556
+954,Beautiful apartment in new_york,145.89244108037155,Entire home/apt,2,3,2,Downtown,new_york,-89.58178689625255,-42.30559419026605
+955,Beautiful apartment in new_york,205.8647915794064,Private room,1,2,1,Historic Area,new_york,87.1075692256324,-70.371651905502
+956,Beautiful apartment in new_york,167.13626731888522,Private room,2,1,1,Downtown,new_york,73.10475650294629,-171.0505742703141
+957,Beautiful apartment in new_york,172.8376609576892,Private room,2,2,2,Downtown,new_york,-80.01985757330854,-178.59092193525936
+958,Beautiful apartment in new_york,178.4883640116102,Private room,5,1,2,Suburb,new_york,59.94616750939258,-98.20523598047839
+959,Beautiful apartment in new_york,172.38542800086574,Entire home/apt,4,1,1,Downtown,new_york,-7.5951121393428025,-33.69373675164164
+960,Beautiful apartment in new_york,182.1361379933772,Entire home/apt,1,3,2,Suburb,new_york,-43.38691109550446,126.45402025034167
+961,Beautiful apartment in new_york,216.45762650662158,Entire home/apt,5,2,2,Downtown,new_york,68.17437426184736,107.45432745495316
+962,Beautiful apartment in new_york,159.8260584850735,Entire home/apt,2,3,1,Business District,new_york,-54.59989816974469,-83.82050546832363
+963,Beautiful apartment in new_york,185.4501878794256,Entire home/apt,2,2,2,Historic Area,new_york,80.51399989561205,-91.96544052565224
+964,Beautiful apartment in new_york,145.51321528563867,Private room,4,3,1,Suburb,new_york,-52.98813221411861,-98.16405441479012
+965,Beautiful apartment in new_york,222.00586077247362,Private room,1,2,1,Historic Area,new_york,20.462973791173837,-57.874557409607874
+966,Beautiful apartment in new_york,116.18038489703652,Private room,1,3,1,Suburb,new_york,-49.844459784784526,-0.6484609577932758
+967,Beautiful apartment in new_york,240.04702164554078,Entire home/apt,3,1,1,Suburb,new_york,8.220359694354258,-22.079602068632823
+968,Beautiful apartment in new_york,147.99210246778284,Private room,1,2,2,Suburb,new_york,33.115523384725435,-101.42164843866225
+969,Beautiful apartment in new_york,78.46124489409759,Private room,4,2,1,Business District,new_york,-55.75897245237524,-133.0374924202975
+970,Beautiful apartment in new_york,156.40522074553945,Entire home/apt,3,1,2,Downtown,new_york,3.7594408861222632,-175.47198750496966
+971,Beautiful apartment in new_york,115.94741712625596,Private room,3,3,2,Suburb,new_york,-5.569246009778581,-124.57323408005861
+972,Beautiful apartment in new_york,192.0321774494362,Entire home/apt,2,2,2,Business District,new_york,-77.21326414739858,73.92829326988257
+973,Beautiful apartment in new_york,117.36880103488045,Entire home/apt,2,2,2,Suburb,new_york,57.29540718155454,-92.29011503559015
+974,Beautiful apartment in new_york,127.69082833926102,Entire home/apt,1,3,2,Downtown,new_york,-29.577167884288492,-11.303348356256464
+975,Beautiful apartment in new_york,55.522963452723445,Entire home/apt,3,1,1,Suburb,new_york,13.424795559338321,32.8684136123681
+976,Beautiful apartment in new_york,127.38468403754617,Entire home/apt,2,3,1,Business District,new_york,2.6611622879641885,139.26272501937854
+977,Beautiful apartment in new_york,28.80603366855216,Private room,4,3,1,Downtown,new_york,2.3868908226796037,139.98783542163102
+978,Beautiful apartment in new_york,70.80485882571384,Shared room,2,3,1,Business District,new_york,-70.69996904247226,88.46414412528924
+979,Beautiful apartment in new_york,188.02073280721487,Private room,2,2,2,Downtown,new_york,-13.773238335120098,-167.34348286253947
+980,Beautiful apartment in new_york,189.2900079325416,Private room,3,1,1,Downtown,new_york,-8.573983342817357,27.02535087074935
+981,Beautiful apartment in new_york,171.27287808924825,Entire home/apt,3,1,2,Historic Area,new_york,42.055711265600735,103.17004949934233
+982,Beautiful apartment in new_york,101.65119284353935,Private room,5,3,2,Historic Area,new_york,61.20338974572573,-173.77630388518924
+983,Beautiful apartment in new_york,147.614432192901,Entire home/apt,4,2,1,Historic Area,new_york,8.096810058003243,17.88646091636818
+984,Beautiful apartment in new_york,149.81987304547158,Entire home/apt,3,3,1,Downtown,new_york,-74.37906826830171,128.79509248297057
+985,Beautiful apartment in new_york,92.08176554037286,Entire home/apt,1,2,1,Suburb,new_york,-47.36709529262167,-9.323252696783896
+986,Beautiful apartment in new_york,225.16991508835753,Entire home/apt,4,2,1,Business District,new_york,-60.31187516650841,-178.52176695691855
+987,Beautiful apartment in new_york,193.86811452878356,Entire home/apt,4,2,2,Business District,new_york,-67.56928862595754,-176.0351909991813
+988,Beautiful apartment in new_york,138.95179130851682,Entire home/apt,3,2,2,Business District,new_york,-24.138126248794634,-30.011026531049794
+989,Beautiful apartment in new_york,151.34429194972654,Entire home/apt,4,1,1,Historic Area,new_york,-48.709169612211234,-124.19687972996836
+990,Beautiful apartment in new_york,160.41914039737762,Shared room,3,2,2,Downtown,new_york,-50.70543987392779,59.20223655357344
+991,Beautiful apartment in new_york,47.913256578785465,Entire home/apt,2,2,2,Historic Area,new_york,-80.15522857627182,75.16773536621542
+992,Beautiful apartment in new_york,137.64113087397016,Entire home/apt,5,3,2,Suburb,new_york,-86.8193919368219,-115.9632736341737
+993,Beautiful apartment in new_york,115.90078760011008,Entire home/apt,2,3,1,Downtown,new_york,-71.50171632303928,139.87198386881454
+994,Beautiful apartment in new_york,99.91899950525422,Private room,3,1,2,Business District,new_york,-59.00445370374605,-20.913175807586697
+995,Beautiful apartment in new_york,135.94498535570224,Entire home/apt,3,3,1,Historic Area,new_york,-12.42292880732343,-128.57547326690747
+996,Beautiful apartment in new_york,239.88432634247613,Entire home/apt,2,2,1,Historic Area,new_york,1.8936470337920355,95.13057530498236
+997,Beautiful apartment in new_york,182.0421430633505,Entire home/apt,1,3,2,Suburb,new_york,-64.6934547287942,104.39082000603821
+998,Beautiful apartment in new_york,121.44105051086015,Entire home/apt,1,1,2,Suburb,new_york,-13.538998525646463,50.1463701595647
+999,Beautiful apartment in new_york,178.62913906780793,Entire home/apt,1,3,1,Historic Area,new_york,-28.485208381333088,127.24759915291912
